@@ -14,7 +14,6 @@ Under v1 a label is casting if the note starts "Casting only"; under v2.1 if the
 A story is "beyond casting" if it has a label that is not casting.
 """
 import json
-import math
 import random
 import re
 import sys
