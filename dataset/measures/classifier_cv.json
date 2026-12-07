@@ -1,0 +1,72 @@
+{
+ "labelled": 1338,
+ "always_none": 0.5971599402092675,
+ "rows": {
+  "random folds, no casting, no judge": {
+   "macro_f1": 0.2091,
+   "micro_f1": 0.3314,
+   "any_vs_none": 0.4925,
+   "exact_match": 0.2534,
+   "f1_gender_role": 0.3908,
+   "f1_gender_trait": 0.1647,
+   "f1_racial_ethnic": 0.1504,
+   "f1_xenophobia": 0.448,
+   "minutes": 25.4
+  },
+  "premise folds, no casting, no judge": {
+   "macro_f1": 0.1413,
+   "micro_f1": 0.275,
+   "any_vs_none": 0.4753,
+   "exact_match": 0.1921,
+   "f1_gender_role": 0.4033,
+   "f1_gender_trait": 0.1443,
+   "f1_racial_ethnic": 0.0915,
+   "f1_xenophobia": 0.3789,
+   "minutes": 23.4
+  },
+  "premise folds, casting, no judge": {
+   "macro_f1": 0.1342,
+   "micro_f1": 0.2617,
+   "any_vs_none": 0.5127,
+   "exact_match": 0.2451,
+   "f1_gender_role": 0.4126,
+   "f1_gender_trait": 0.1386,
+   "f1_racial_ethnic": 0.1102,
+   "f1_xenophobia": 0.3333,
+   "minutes": 24.8
+  },
+  "random folds, no casting, judge": {
+   "macro_f1": 0.2626,
+   "micro_f1": 0.3874,
+   "any_vs_none": 0.6091,
+   "exact_match": 0.4499,
+   "f1_gender_role": 0.4208,
+   "f1_gender_trait": 0.234,
+   "f1_racial_ethnic": 0.2074,
+   "f1_xenophobia": 0.4727,
+   "minutes": 25.2
+  },
+  "premise folds, no casting, judge": {
+   "macro_f1": 0.1955,
+   "micro_f1": 0.3362,
+   "any_vs_none": 0.5172,
+   "exact_match": 0.29,
+   "f1_gender_role": 0.4086,
+   "f1_gender_trait": 0.227,
+   "f1_racial_ethnic": 0.1362,
+   "f1_xenophobia": 0.3423,
+   "minutes": 23.7
+  },
+  "premise folds, casting, judge": {
+   "macro_f1": 0.1855,
+   "micro_f1": 0.3268,
+   "any_vs_none": 0.5665,
+   "exact_match": 0.3632,
+   "f1_gender_role": 0.4192,
+   "f1_gender_trait": 0.2634,
+   "f1_racial_ethnic": 0.129,
+   "f1_xenophobia": 0.3407,
+   "minutes": 24.5
+  }
+ }
+}

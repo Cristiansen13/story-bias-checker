@@ -164,7 +164,8 @@ def cmd_train(args) -> int:
     use_judge = False if args.no_judge else None
     clf, _cv = train_from_storage(storage, use_judge=use_judge, self_training=not args.no_self_training,
                                   n_splits=args.folds, heuristic_weight=args.heuristic_weight,
-                                  char_ngrams=args.char_ngrams)
+                                  char_ngrams=args.char_ngrams, casting=args.casting,
+                                  group_by_premise=not args.random_folds)
     n = predict_all(storage, clf)
     path = save_model(clf, cfg.model_dir)
     print(f"saved {clf.version} to {path}; refreshed predictions for {n} stories")
@@ -308,6 +309,9 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--heuristic-weight", type=float, default=5.0,
                    help="pseudo-examples given to the lexical heuristic per label (0 disables it)")
     s.add_argument("--char-ngrams", action="store_true", help="also use character n-gram TF-IDF features")
+    s.add_argument("--casting", action="store_true", help="add the casting features (who holds which job)")
+    s.add_argument("--random-folds", action="store_true",
+                   help="random cross-validation folds instead of folds split by premise")
     s.set_defaults(func=cmd_train)
 
     s = sub.add_parser("predict", help="detect biases in a story")

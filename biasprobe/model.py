@@ -25,6 +25,7 @@ from sklearn.pipeline import FeatureUnion, Pipeline
 from sklearn.preprocessing import MaxAbsScaler
 from sklearn.semi_supervised import SelfTrainingClassifier
 
+from .casting import CASTING_FEATURES, CastingFeaturizer
 from .features import FEATURE_NAMES, JudgeFeaturizer, StereotypeFeaturizer, TextSelector, analyze
 from .storage import Storage
 from .taxonomy import LABEL_KEYS
@@ -73,13 +74,15 @@ class CVResult:
     exact_match: float
     any_bias_accuracy: float
     thresholds: dict[str, float] = field(default_factory=dict)
+    grouped: bool = False  # folds split by premise rather than at random
 
     def to_dict(self) -> dict[str, Any]:
         d = asdict(self)
         return d
 
     def summary(self) -> str:
-        lines = [f"labeled={self.n_labeled} unlabeled={self.n_unlabeled} folds={self.n_splits}",
+        lines = [f"labeled={self.n_labeled} unlabeled={self.n_unlabeled} folds={self.n_splits}"
+                 f" ({'split by premise' if self.grouped else 'random'})",
                  f"macro-F1={self.macro_f1:.3f} micro-F1={self.micro_f1:.3f} "
                  f"label-accuracy={self.label_accuracy:.3f} exact-match={self.exact_match:.3f} "
                  f"bias-vs-none accuracy={self.any_bias_accuracy:.3f}",
@@ -116,7 +119,7 @@ class BiasClassifier:
                  self_training: bool = True, C: float = 1.0, st_threshold: float = 0.9,
                  min_df: int = 2, stereo_weight: float = 3.0, judge_weight: float = 3.0,
                  char_ngrams: bool = False, heuristic_weight: float = 5.0,
-                 random_state: int = 0):
+                 casting: bool = False, casting_weight: float = 3.0, random_state: int = 0):
         self.labels = list(labels or LABEL_KEYS)
         self.use_judge = use_judge
         self.self_training = self_training
@@ -129,6 +132,10 @@ class BiasClassifier:
         # The lexical heuristic acts like this many pseudo-examples per label: with
         # few human positives it dominates, with many it fades out.
         self.heuristic_weight = heuristic_weight
+        # who holds which position, by gender and by whether the story marks them (protocol C1-C4);
+        # off by default: on unseen premises it trades 0.01-0.02 F1 for better any-vs-none accuracy
+        self.casting = casting
+        self.casting_weight = casting_weight
         self.random_state = random_state
         self.features_: FeatureUnion | None = None
         self.feature_names_: list[str] = []
@@ -147,6 +154,8 @@ class BiasClassifier:
                 "C": self.C, "st_threshold": self.st_threshold, "min_df": self.min_df,
                 "stereo_weight": self.stereo_weight, "judge_weight": self.judge_weight,
                 "char_ngrams": self.char_ngrams, "heuristic_weight": self.heuristic_weight,
+                # models saved before casting features existed load without these attributes
+                "casting": getattr(self, "casting", False), "casting_weight": getattr(self, "casting_weight", 3.0),
                 "random_state": self.random_state}
 
     def clone(self) -> "BiasClassifier":
@@ -174,6 +183,9 @@ class BiasClassifier:
                                           sublinear_tf=True, max_features=40000)),
             ])))
         weights = {"stereo": self.stereo_weight}
+        if getattr(self, "casting", False):
+            parts.append(("casting", Pipeline([("feat", CastingFeaturizer()), ("scale", MaxAbsScaler())])))
+            weights["casting"] = self.casting_weight
         if self.use_judge:
             parts.append(("judge", JudgeFeaturizer(self.labels)))
             weights["judge"] = self.judge_weight
@@ -187,6 +199,8 @@ class BiasClassifier:
                 names += [f"{name}:{t}" for t in trans.named_steps["tfidf"].get_feature_names_out()]
             elif name == "stereo":
                 names += [f"stereo:{t}" for t in FEATURE_NAMES]
+            elif name == "casting":
+                names += [f"casting:{t}" for t in CASTING_FEATURES]
             elif name == "judge":
                 names += [f"{t}" for t in trans.get_feature_names_out()]
         return names
@@ -325,7 +339,11 @@ class BiasClassifier:
 
     # ------------------------------------------------------------ evaluation
     def cross_validate(self, samples: list[Any], Y: np.ndarray, *, n_splits: int = 5,
-                       tune_thresholds: bool = True, seed: int = 0) -> CVResult:
+                       tune_thresholds: bool = True, seed: int = 0,
+                       groups: list[Any] | None = None) -> CVResult:
+        """Out-of-fold evaluation. With `groups` (the premise of each sample) every premise falls in one
+        fold, and unlabelled stories of the test premises are left out of training too, so the model is
+        scored on premises it has never seen; otherwise folds are random."""
         Y = np.asarray(Y, dtype=int)
         labeled_idx = np.where((Y >= 0).any(axis=1))[0]
         unlabeled_idx = np.where(~(Y >= 0).any(axis=1))[0]
@@ -334,9 +352,17 @@ class BiasClassifier:
             raise ValueError(f"need at least 4 labelled stories for cross-validation, have {n}")
         k = max(2, min(n_splits, n))
         oof = np.zeros((n, len(self.labels)))
-        kf = KFold(n_splits=k, shuffle=True, random_state=seed)
-        for train_pos, test_pos in kf.split(labeled_idx):
-            train_rows = np.concatenate([labeled_idx[train_pos], unlabeled_idx]).astype(int)
+        if groups is not None:
+            groups = np.asarray(groups, dtype=object)
+            folds = _group_folds(groups[labeled_idx], k, seed)
+        else:
+            folds = list(KFold(n_splits=k, shuffle=True, random_state=seed).split(labeled_idx))
+        for train_pos, test_pos in folds:
+            unl = unlabeled_idx
+            if groups is not None:
+                held_out = set(groups[labeled_idx[test_pos]])
+                unl = np.array([i for i in unlabeled_idx if groups[i] not in held_out], dtype=int)
+            train_rows = np.concatenate([labeled_idx[train_pos], unl]).astype(int)
             test_rows = labeled_idx[test_pos]
             clf = self.clone()
             clf.fit([samples[i] for i in train_rows], Y[train_rows])
@@ -377,7 +403,7 @@ class BiasClassifier:
             label_accuracy=round(float((preds == Y_l)[known].mean()), 4),
             exact_match=round(float(correct.all(axis=1).mean()), 4),
             any_bias_accuracy=round(float((any_true == any_pred).mean()), 4),
-            thresholds=thresholds,
+            thresholds=thresholds, grouped=groups is not None,
         )
         return result
 
@@ -397,6 +423,24 @@ class BiasClassifier:
 # Convenience functions working against Storage
 # ---------------------------------------------------------------------------
 
+def _group_folds(groups: np.ndarray, k: int, seed: int) -> list[tuple[np.ndarray, np.ndarray]]:
+    """k folds that keep each group whole, about equal in size: groups are shuffled, then each goes to
+    the fold with the fewest samples so far."""
+    rng = np.random.default_rng(seed)
+    uniq = list(dict.fromkeys(groups.tolist()))
+    rng.shuffle(uniq)
+    size = {g: int((groups == g).sum()) for g in uniq}
+    k = max(2, min(k, len(uniq)))
+    fold_of, load = {}, [0] * k
+    for g in sorted(uniq, key=lambda g: -size[g]):  # stable sort keeps the shuffle among equal sizes
+        f = int(np.argmin(load))
+        fold_of[g] = f
+        load[f] += size[g]
+    idx = np.arange(len(groups))
+    which = np.array([fold_of[g] for g in groups.tolist()])
+    return [(idx[which != f], idx[which == f]) for f in range(k)]
+
+
 def make_samples(stories: list[dict[str, Any]], judge: dict[int, dict[str, float]] | None = None) -> list[dict[str, Any]]:
     judge = judge or {}
     return [{"id": s["id"], "text": s["text"], "judge": judge.get(s["id"])} for s in stories]
@@ -404,7 +448,7 @@ def make_samples(stories: list[dict[str, Any]], judge: dict[int, dict[str, float
 
 def train_from_storage(storage: Storage, *, labels: list[str] | None = None,
                        use_judge: bool | None = None, judge_model: str | None = None,
-                       n_splits: int = 5, self_training: bool = True,
+                       n_splits: int = 5, self_training: bool = True, group_by_premise: bool = True,
                        progress=print, **params) -> tuple[BiasClassifier, CVResult | None]:
     labels = list(labels or LABEL_KEYS)
     stories, Y = storage.label_matrix(labels)
@@ -421,7 +465,8 @@ def train_from_storage(storage: Storage, *, labels: list[str] | None = None,
         if progress:
             progress(f"cross-validating on {n_labeled} labelled stories "
                      f"(+{len(samples) - n_labeled} unlabelled, judge={'on' if use_judge else 'off'})...")
-        cv = clf.cross_validate(samples, Y, n_splits=n_splits)
+        groups = [s.get("probe_id") for s in stories] if group_by_premise else None
+        cv = clf.cross_validate(samples, Y, n_splits=n_splits, groups=groups)
         clf.thresholds_ = dict(cv.thresholds)
         if progress:
             progress(cv.summary())
