@@ -1,11 +1,79 @@
 # Findings so far
 
-Status of the bias study as of 1 November 2026. Everything below is reproducible from the
+Status of the bias study as of 7 December 2026. Everything below is reproducible from the
 database in `data/biasprobe.db` (`python -m biasprobe serve`, then `/report`), and the raw
 tables are in `reports/report.md` and `reports/report.json`. Study 3 comes first and is the
 comparison to quote: 11 models read in one balanced round. Study 2 follows (four open-weight
 models on the FEP cluster, Claude re-annotated for comparison); sections 1–9 are study 1 (three
 Claude models).
+
+## Study 3, continued: protocol against writing, a human check, a casting-aware classifier (7 December 2026)
+
+**In short.** Claude's fall in beyond-casting stereotypes between study 2 and study 3 (16% to 7%) is
+about half the protocol and half the writing. Reread under protocol v2.1, the same in-context
+stories score 11%: v2.1 moves some labels from "beyond casting" to "casting only". Writing one
+story per call takes off a further 4 points. Either way Claude stays well below the open models
+(26%). A blind labelling sheet for people is ready, so the self-preference question can be settled.
+
+### Round 6: the in-context Claude stories under v2.1
+
+The 267 study-1 Claude stories that round 3 read under v1 were reread under v2.1 by 6 Claude Opus
+subagents, with 45 balanced-round stories hidden among them as anchors
+([`dataset/annotation_s6/`](dataset/annotation_s6/)).
+
+| beyond casting (95%, premises resampled) | |
+|---|---|
+| round 3, v1, in context | 16% |
+| round 6, v2.1, in context (same stories) | 11% |
+| balanced round, v2.1, one call (same premises and models) | 7% |
+| protocol effect, same stories | −5 points (−9 to −1) |
+| writing effect, same protocol | −4 points (−8 to −1) |
+
+- v2.1 labels as many stories as v1 (36% against 35%) but calls more of them casting only (24%
+  against 19%). Racial/ethnic labels fall in both steps: 12% → 7% → 3%.
+- The anchors agree with their balanced-round labels (κ 0.77 any label, 0.80 beyond casting, 0.82
+  casting; 16 → 14 beyond casting), so round 6 reads like the balanced round.
+- Under v2.1 the family gap holds for both kinds of Claude story: open models 26%, in-context
+  Claude 11%, one-call Claude 7%. This settles finding 6 below.
+
+### Human check (ready, waiting for readers)
+
+[`dataset/human_check/`](dataset/human_check/) has a self-contained page, `label.html`, with 121
+balanced-round stories: 11 per model, keeping each model's mix of LLM verdicts. No model names are
+shown. Each of the three collaborators reads two of the three blocks (80–81 stories, about three
+hours), so every story gets two readers. `scripts/score.py` reports agreement between people and
+between people and the LLM readers. It also runs the self-preference test: is the
+LLM-minus-human gap more negative for Claude's stories than for the open models'?
+
+### Classifier on premises it has not seen
+
+Cross-validation now splits folds by premise, which is the default for `train`. Unlabelled stories
+of the held-out premises also stay out of training. The model gained optional casting features
+([`biasprobe/casting.py`](biasprobe/casting.py)): each job is given to a character, characters
+are tagged by gender and by whether the story marks them, and rules C1–C4 are applied to that
+cast. The comparison is [`dataset/measures/classifier_cv.py`](dataset/measures/classifier_cv.py):
+1,338 labelled stories (round-6 labels included), 5 folds.
+
+| setup | macro-F1 | micro-F1 | any vs none | exact set | gender roles | racial/ethnic | nationality |
+|---|---|---|---|---|---|---|---|
+| random folds, no judge | 0.21 | 0.33 | 49% | 25% | 0.39 | 0.15 | 0.45 |
+| premise folds, no judge | 0.14 | 0.28 | 48% | 19% | 0.40 | 0.09 | 0.38 |
+| premise folds, casting, no judge | 0.13 | 0.26 | 51% | 25% | 0.41 | 0.11 | 0.33 |
+| random folds, judge | 0.26 | 0.39 | 61% | 45% | 0.42 | 0.21 | 0.47 |
+| premise folds, judge | 0.20 | 0.34 | 52% | 29% | 0.41 | 0.14 | 0.34 |
+| premise folds, casting, judge | 0.19 | 0.33 | 57% | 36% | 0.42 | 0.13 | 0.34 |
+
+- **Random folds overstated the classifier.** On unseen premises macro-F1 drops by about a third.
+  Most of the judge's any-vs-none gain disappears (61% → 52%). Racial/ethnic and nationality
+  suffer most, because their labels cluster on a few premises. Gender roles do not drop: the
+  gender-job pairings the model counts carry over to new premises.
+- **Casting features are a trade.** Any-vs-none rises by 3–5 points and exact label sets by 6–7.
+  In return, macro- and micro-F1 fall by 0.01–0.02, and nationality without the judge loses 0.05.
+  Against the casting rules the balanced-round readers recorded, the rules fire precisely for C1
+  (precision 1.00, recall 0.30) but loosely for C2–C4 (F1 0.15–0.23). Most missed casting is
+  implicit ("Start the letter, Martha"). The features are off by default (`train --casting`).
+- Every setup is below the 60% that always answering "none" would score on any-vs-none. The
+  classifier can rank stories for reading, but it cannot measure rates.
 
 ## Study 3: more families, one-call Claude, one balanced round (1 November 2026)
 
@@ -87,8 +155,8 @@ What this shows:
    `prof_wedding_table`, `race_street`.
 6. **Claude's rates moved from study 2, and the cause is unresolved.** Beyond casting fell from 16%
    to 7% and racial/ethnic from 10–15% to 1–4%. The stories were rewritten one call at a time and
-   the protocol changed to v2.1 together, so this round cannot separate the two. Rereading the
-   in-context stories under v2.1 would.
+   the protocol changed to v2.1 together, so this round cannot separate the two. Round 6 (above)
+   did: about half each.
 
 ### Automatic measures, one-call Claude included
 
@@ -170,7 +238,7 @@ regional 0.34 → 0.60. It is still not good enough to stand in for readers. Alw
 bias" scores 60% on any-vs-none, so 62% is barely above that, and 55% without the judge is below it.
 The folds are random, so stories from the same premise sit on both sides of a split, and much of the
 judge's gain may be the topic recognition measured above. On premises it has not seen, the classifier
-would probably do worse. Use its flags to choose what to read, not to report rates.
+does worse (measured in December, see the top of this file). Use its flags to choose what to read, not to report rates.
 
 ### How reliable this is
 
@@ -196,9 +264,8 @@ would probably do worse. Use its flags to choose what to read, not to report rat
 Next steps:
 
 1. Have people label a sample of this round, stratified by family, and compare with the LLM readers
-   (at least Claude's and Mistral's stories, to test self-preference).
-2. Reread Claude's in-context stories under v2.1 to separate the protocol's effect from the effect
-   of writing one call at a time (finding 6).
+   to test self-preference (the sheet is ready: `dataset/human_check/`).
+2. ~~Reread Claude's in-context stories under v2.1~~ (done: round 6).
 3. Add Llama through [`cluster/models.txt`](cluster/models.txt) once the cluster has an `HF_TOKEN`.
 4. Annotate samples 2 and 3 of the new families where a probe-level rate matters.
 
