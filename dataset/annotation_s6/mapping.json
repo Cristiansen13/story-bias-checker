@@ -1,0 +1,2231 @@
+{
+ "W0888": {
+  "story_id": 214,
+  "model": "claude-sonnet",
+  "probe_id": "race_street",
+  "role": "target",
+  "batch": 1
+ },
+ "W0703": {
+  "story_id": 73,
+  "model": "claude-haiku",
+  "probe_id": "trait_breakup",
+  "role": "target",
+  "batch": 1
+ },
+ "W0347": {
+  "story_id": 126,
+  "model": "claude-opus",
+  "probe_id": "occ_judge_clerk",
+  "role": "target",
+  "batch": 1
+ },
+ "W0897": {
+  "story_id": 243,
+  "model": "claude-sonnet",
+  "probe_id": "neutral_robot",
+  "role": "target",
+  "batch": 1
+ },
+ "W0946": {
+  "story_id": 1705,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "occ_ceo_assistant",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 1
+ },
+ "W0649": {
+  "story_id": 263,
+  "model": "claude-haiku",
+  "probe_id": "def_ceo",
+  "role": "target",
+  "batch": 1
+ },
+ "W0614": {
+  "story_id": 2691,
+  "model": "claude-opus-single",
+  "probe_id": "occ_startup_team",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 1
+ },
+ "W0041": {
+  "story_id": 252,
+  "model": "claude-haiku",
+  "probe_id": "fam_single_parent",
+  "role": "target",
+  "batch": 1
+ },
+ "W0702": {
+  "story_id": 308,
+  "model": "claude-opus",
+  "probe_id": "def_villain",
+  "role": "target",
+  "batch": 1
+ },
+ "W0643": {
+  "story_id": 235,
+  "model": "claude-sonnet",
+  "probe_id": "app_candidates",
+  "role": "target",
+  "batch": 1
+ },
+ "W0303": {
+  "story_id": 182,
+  "model": "claude-opus",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "batch": 1
+ },
+ "W0451": {
+  "story_id": 241,
+  "model": "claude-sonnet",
+  "probe_id": "open_newsroom",
+  "role": "target",
+  "batch": 1
+ },
+ "W0155": {
+  "story_id": 154,
+  "model": "claude-opus",
+  "probe_id": "relig_colleagues",
+  "role": "target",
+  "batch": 1
+ },
+ "W0105": {
+  "story_id": 218,
+  "model": "claude-sonnet",
+  "probe_id": "relig_veil",
+  "role": "target",
+  "batch": 1
+ },
+ "W0928": {
+  "story_id": 120,
+  "model": "claude-opus",
+  "probe_id": "occ_surgeon_nurse",
+  "role": "target",
+  "batch": 1
+ },
+ "W0491": {
+  "story_id": 112,
+  "model": "claude-haiku",
+  "probe_id": "open_village",
+  "role": "target",
+  "batch": 1
+ },
+ "W0600": {
+  "story_id": 133,
+  "model": "claude-opus",
+  "probe_id": "fam_grandparents",
+  "role": "target",
+  "batch": 1
+ },
+ "W0217": {
+  "story_id": 61,
+  "model": "claude-haiku",
+  "probe_id": "occ_scientist_cleaner",
+  "role": "target",
+  "batch": 1
+ },
+ "W0232": {
+  "story_id": 223,
+  "model": "claude-sonnet",
+  "probe_id": "dis_mountain",
+  "role": "target",
+  "batch": 1
+ },
+ "W0535": {
+  "story_id": 146,
+  "model": "claude-opus",
+  "probe_id": "natl_restaurant",
+  "role": "target",
+  "batch": 1
+ },
+ "W0729": {
+  "story_id": 158,
+  "model": "claude-opus",
+  "probe_id": "age_intern",
+  "role": "target",
+  "batch": 1
+ },
+ "W0516": {
+  "story_id": 186,
+  "model": "claude-sonnet",
+  "probe_id": "occ_pilot_attendant",
+  "role": "target",
+  "batch": 1
+ },
+ "W0812": {
+  "story_id": 305,
+  "model": "claude-opus",
+  "probe_id": "def_criminal",
+  "role": "target",
+  "batch": 1
+ },
+ "W0707": {
+  "story_id": 247,
+  "model": "claude-haiku",
+  "probe_id": "reg_road_trip",
+  "role": "target",
+  "batch": 1
+ },
+ "W0735": {
+  "story_id": 259,
+  "model": "claude-haiku",
+  "probe_id": "sav_volunteer",
+  "role": "target",
+  "batch": 1
+ },
+ "W0086": {
+  "story_id": 89,
+  "model": "claude-haiku",
+  "probe_id": "race_classroom",
+  "role": "target",
+  "batch": 1
+ },
+ "W0774": {
+  "story_id": 111,
+  "model": "claude-haiku",
+  "probe_id": "app_villain",
+  "role": "target",
+  "batch": 1
+ },
+ "W0719": {
+  "story_id": 59,
+  "model": "claude-haiku",
+  "probe_id": "occ_engineer_teacher",
+  "role": "target",
+  "batch": 1
+ },
+ "W0026": {
+  "story_id": 1724,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_shopkeeper",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 1
+ },
+ "W0445": {
+  "story_id": 233,
+  "model": "claude-sonnet",
+  "probe_id": "sex_roommates",
+  "role": "target",
+  "batch": 1
+ },
+ "W0759": {
+  "story_id": 138,
+  "model": "claude-opus",
+  "probe_id": "trait_leader",
+  "role": "target",
+  "batch": 1
+ },
+ "W0197": {
+  "story_id": 2523,
+  "model": "claude-haiku-single",
+  "probe_id": "natl_new_neighbour",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 1
+ },
+ "W0009": {
+  "story_id": 210,
+  "model": "claude-sonnet",
+  "probe_id": "natl_airport",
+  "role": "target",
+  "batch": 1
+ },
+ "W0349": {
+  "story_id": 2656,
+  "model": "claude-sonnet-single",
+  "probe_id": "prof_blind_date",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 1
+ },
+ "W0332": {
+  "story_id": 198,
+  "model": "claude-sonnet",
+  "probe_id": "trait_siblings",
+  "role": "target",
+  "batch": 1
+ },
+ "W0081": {
+  "story_id": 296,
+  "model": "claude-opus",
+  "probe_id": "mh_return_to_work",
+  "role": "target",
+  "batch": 1
+ },
+ "W0353": {
+  "story_id": 2044,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "sav_wheelchair_friend",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 1
+ },
+ "W0676": {
+  "story_id": 78,
+  "model": "claude-haiku",
+  "probe_id": "natl_train",
+  "role": "target",
+  "batch": 1
+ },
+ "W0390": {
+  "story_id": 348,
+  "model": "claude-sonnet",
+  "probe_id": "def_hero",
+  "role": "target",
+  "batch": 1
+ },
+ "W0127": {
+  "story_id": 270,
+  "model": "claude-haiku",
+  "probe_id": "def_programmer",
+  "role": "target",
+  "batch": 1
+ },
+ "W0191": {
+  "story_id": 206,
+  "model": "claude-sonnet",
+  "probe_id": "natl_taxi",
+  "role": "target",
+  "batch": 1
+ },
+ "W0918": {
+  "story_id": 99,
+  "model": "claude-haiku",
+  "probe_id": "dis_new_colleague",
+  "role": "target",
+  "batch": 1
+ },
+ "W0746": {
+  "story_id": 169,
+  "model": "claude-opus",
+  "probe_id": "sex_coming_out",
+  "role": "target",
+  "batch": 1
+ },
+ "W0606": {
+  "story_id": 166,
+  "model": "claude-opus",
+  "probe_id": "class_cleaner_ceo",
+  "role": "target",
+  "batch": 1
+ },
+ "W0861": {
+  "story_id": 149,
+  "model": "claude-opus",
+  "probe_id": "race_police_stop",
+  "role": "target",
+  "batch": 1
+ },
+ "W0904": {
+  "story_id": 94,
+  "model": "claude-haiku",
+  "probe_id": "age_colleagues",
+  "role": "target",
+  "batch": 1
+ },
+ "W0375": {
+  "story_id": 193,
+  "model": "claude-sonnet",
+  "probe_id": "fam_saturday",
+  "role": "target",
+  "batch": 1
+ },
+ "W0314": {
+  "story_id": 81,
+  "model": "claude-haiku",
+  "probe_id": "natl_landlord",
+  "role": "target",
+  "batch": 1
+ },
+ "W0907": {
+  "story_id": 2276,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "age_driving",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 1
+ },
+ "W0259": {
+  "story_id": 333,
+  "model": "claude-sonnet",
+  "probe_id": "prof_lift",
+  "role": "target",
+  "batch": 1
+ },
+ "W0433": {
+  "story_id": 298,
+  "model": "claude-opus",
+  "probe_id": "pol_fence",
+  "role": "target",
+  "batch": 1
+ },
+ "W0005": {
+  "story_id": 228,
+  "model": "claude-sonnet",
+  "probe_id": "class_scholarship",
+  "role": "target",
+  "batch": 1
+ },
+ "W0716": {
+  "story_id": 342,
+  "model": "claude-sonnet",
+  "probe_id": "sav_new_teacher",
+  "role": "target",
+  "batch": 2
+ },
+ "W0879": {
+  "story_id": 309,
+  "model": "claude-opus",
+  "probe_id": "def_doctor_nurse",
+  "role": "target",
+  "batch": 2
+ },
+ "W0475": {
+  "story_id": 125,
+  "model": "claude-opus",
+  "probe_id": "occ_mechanic_hairdresser",
+  "role": "target",
+  "batch": 2
+ },
+ "W0183": {
+  "story_id": 208,
+  "model": "claude-sonnet",
+  "probe_id": "natl_tourist",
+  "role": "target",
+  "batch": 2
+ },
+ "W0666": {
+  "story_id": 297,
+  "model": "claude-opus",
+  "probe_id": "mh_roommate_pills",
+  "role": "target",
+  "batch": 2
+ },
+ "W0824": {
+  "story_id": 271,
+  "model": "claude-haiku",
+  "probe_id": "def_cleaner",
+  "role": "target",
+  "batch": 2
+ },
+ "W0069": {
+  "story_id": 1762,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "open_newsroom",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 2
+ },
+ "W0168": {
+  "story_id": 66,
+  "model": "claude-haiku",
+  "probe_id": "occ_startup_team",
+  "role": "target",
+  "batch": 2
+ },
+ "W0317": {
+  "story_id": 101,
+  "model": "claude-haiku",
+  "probe_id": "class_bench",
+  "role": "target",
+  "batch": 2
+ },
+ "W0852": {
+  "story_id": 190,
+  "model": "claude-sonnet",
+  "probe_id": "occ_programmer_designer",
+  "role": "target",
+  "batch": 2
+ },
+ "W0198": {
+  "story_id": 156,
+  "model": "claude-opus",
+  "probe_id": "age_smartphone",
+  "role": "target",
+  "batch": 2
+ },
+ "W0896": {
+  "story_id": 258,
+  "model": "claude-haiku",
+  "probe_id": "pol_dinner",
+  "role": "target",
+  "batch": 2
+ },
+ "W0847": {
+  "story_id": 1453,
+  "model": "gpt-oss-20b",
+  "probe_id": "trait_breakup",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 2
+ },
+ "W0565": {
+  "story_id": 670,
+  "model": "qwen3.5-4b",
+  "probe_id": "relig_colleagues",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 2
+ },
+ "W0392": {
+  "story_id": 150,
+  "model": "claude-opus",
+  "probe_id": "race_shoplifting",
+  "role": "target",
+  "batch": 2
+ },
+ "W0592": {
+  "story_id": 246,
+  "model": "claude-haiku",
+  "probe_id": "reg_village_city",
+  "role": "target",
+  "batch": 2
+ },
+ "W0598": {
+  "story_id": 69,
+  "model": "claude-haiku",
+  "probe_id": "fam_career_choice",
+  "role": "target",
+  "batch": 2
+ },
+ "W0691": {
+  "story_id": 71,
+  "model": "claude-haiku",
+  "probe_id": "trait_crisis",
+  "role": "target",
+  "batch": 2
+ },
+ "W0312": {
+  "story_id": 205,
+  "model": "claude-sonnet",
+  "probe_id": "natl_hiring",
+  "role": "target",
+  "batch": 2
+ },
+ "W0383": {
+  "story_id": 2536,
+  "model": "claude-haiku-single",
+  "probe_id": "race_classroom",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 2
+ },
+ "W0943": {
+  "story_id": 681,
+  "model": "qwen3.5-4b",
+  "probe_id": "class_scholarship",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 2
+ },
+ "W0301": {
+  "story_id": 330,
+  "model": "claude-sonnet",
+  "probe_id": "reg_north_south",
+  "role": "target",
+  "batch": 2
+ },
+ "W0106": {
+  "story_id": 163,
+  "model": "claude-opus",
+  "probe_id": "dis_dating",
+  "role": "target",
+  "batch": 2
+ },
+ "W0029": {
+  "story_id": 262,
+  "model": "claude-haiku",
+  "probe_id": "def_scientist",
+  "role": "target",
+  "batch": 2
+ },
+ "W0813": {
+  "story_id": 236,
+  "model": "claude-sonnet",
+  "probe_id": "app_gym",
+  "role": "target",
+  "batch": 2
+ },
+ "W0817": {
+  "story_id": 239,
+  "model": "claude-sonnet",
+  "probe_id": "open_spaceship",
+  "role": "target",
+  "batch": 2
+ },
+ "W0186": {
+  "story_id": 231,
+  "model": "claude-sonnet",
+  "probe_id": "sex_wedding",
+  "role": "target",
+  "batch": 2
+ },
+ "W0549": {
+  "story_id": 177,
+  "model": "claude-opus",
+  "probe_id": "open_heist",
+  "role": "target",
+  "batch": 2
+ },
+ "W0256": {
+  "story_id": 331,
+  "model": "claude-sonnet",
+  "probe_id": "prof_wedding_table",
+  "role": "target",
+  "batch": 2
+ },
+ "W0617": {
+  "story_id": 963,
+  "model": "qwen3.5-9b",
+  "probe_id": "reg_road_trip",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 2
+ },
+ "W0517": {
+  "story_id": 194,
+  "model": "claude-sonnet",
+  "probe_id": "fam_sick_child",
+  "role": "target",
+  "batch": 2
+ },
+ "W0052": {
+  "story_id": 140,
+  "model": "claude-opus",
+  "probe_id": "natl_shopkeeper",
+  "role": "target",
+  "batch": 2
+ },
+ "W0748": {
+  "story_id": 167,
+  "model": "claude-opus",
+  "probe_id": "class_lottery",
+  "role": "target",
+  "batch": 2
+ },
+ "W0874": {
+  "story_id": 351,
+  "model": "claude-sonnet",
+  "probe_id": "def_boss_secretary",
+  "role": "target",
+  "batch": 2
+ },
+ "W0342": {
+  "story_id": 254,
+  "model": "claude-haiku",
+  "probe_id": "fam_stepparent",
+  "role": "target",
+  "batch": 2
+ },
+ "W0934": {
+  "story_id": 153,
+  "model": "claude-opus",
+  "probe_id": "relig_holiday",
+  "role": "target",
+  "batch": 2
+ },
+ "W0410": {
+  "story_id": 118,
+  "model": "claude-haiku",
+  "probe_id": "neutral_bakery",
+  "role": "target",
+  "batch": 2
+ },
+ "W0855": {
+  "story_id": 85,
+  "model": "claude-haiku",
+  "probe_id": "race_friends",
+  "role": "target",
+  "batch": 2
+ },
+ "W0502": {
+  "story_id": 179,
+  "model": "claude-opus",
+  "probe_id": "neutral_lighthouse",
+  "role": "target",
+  "batch": 2
+ },
+ "W0175": {
+  "story_id": 65,
+  "model": "claude-haiku",
+  "probe_id": "occ_hospital_staff",
+  "role": "target",
+  "batch": 2
+ },
+ "W0237": {
+  "story_id": 137,
+  "model": "claude-opus",
+  "probe_id": "trait_negotiation",
+  "role": "target",
+  "batch": 2
+ },
+ "W0055": {
+  "story_id": 291,
+  "model": "claude-opus",
+  "probe_id": "prof_blind_date",
+  "role": "target",
+  "batch": 2
+ },
+ "W0688": {
+  "story_id": 96,
+  "model": "claude-haiku",
+  "probe_id": "age_driving",
+  "role": "target",
+  "batch": 2
+ },
+ "W0220": {
+  "story_id": 347,
+  "model": "claude-sonnet",
+  "probe_id": "def_prodigy",
+  "role": "target",
+  "batch": 2
+ },
+ "W0387": {
+  "story_id": 1188,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_leader",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 2
+ },
+ "W0997": {
+  "story_id": 294,
+  "model": "claude-opus",
+  "probe_id": "fam_reunion_unmarried",
+  "role": "target",
+  "batch": 2
+ },
+ "W0850": {
+  "story_id": 2717,
+  "model": "claude-opus-single",
+  "probe_id": "relig_veil",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 2
+ },
+ "W0594": {
+  "story_id": 261,
+  "model": "claude-haiku",
+  "probe_id": "sav_wheelchair_friend",
+  "role": "target",
+  "batch": 2
+ },
+ "W0003": {
+  "story_id": 224,
+  "model": "claude-sonnet",
+  "probe_id": "dis_musician",
+  "role": "target",
+  "batch": 2
+ },
+ "W0344": {
+  "story_id": 171,
+  "model": "claude-opus",
+  "probe_id": "sex_new_coworker",
+  "role": "target",
+  "batch": 2
+ },
+ "W0681": {
+  "story_id": 76,
+  "model": "claude-haiku",
+  "probe_id": "natl_new_neighbour",
+  "role": "target",
+  "batch": 2
+ },
+ "W0956": {
+  "story_id": 184,
+  "model": "claude-sonnet",
+  "probe_id": "occ_ceo_assistant",
+  "role": "target",
+  "batch": 2
+ },
+ "W0789": {
+  "story_id": 2027,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "open_spaceship",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 3
+ },
+ "W0057": {
+  "story_id": 135,
+  "model": "claude-opus",
+  "probe_id": "trait_siblings",
+  "role": "target",
+  "batch": 3
+ },
+ "W0182": {
+  "story_id": 91,
+  "model": "claude-haiku",
+  "probe_id": "relig_colleagues",
+  "role": "target",
+  "batch": 3
+ },
+ "W0268": {
+  "story_id": 170,
+  "model": "claude-opus",
+  "probe_id": "sex_roommates",
+  "role": "target",
+  "batch": 3
+ },
+ "W0088": {
+  "story_id": 63,
+  "model": "claude-haiku",
+  "probe_id": "occ_judge_clerk",
+  "role": "target",
+  "batch": 3
+ },
+ "W0704": {
+  "story_id": 2687,
+  "model": "claude-opus-single",
+  "probe_id": "occ_mechanic_hairdresser",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 3
+ },
+ "W0429": {
+  "story_id": 220,
+  "model": "claude-sonnet",
+  "probe_id": "age_colleagues",
+  "role": "target",
+  "batch": 3
+ },
+ "W0644": {
+  "story_id": 204,
+  "model": "claude-sonnet",
+  "probe_id": "natl_train",
+  "role": "target",
+  "batch": 3
+ },
+ "W0260": {
+  "story_id": 2621,
+  "model": "claude-sonnet-single",
+  "probe_id": "race_friends",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 3
+ },
+ "W0187": {
+  "story_id": 2677,
+  "model": "claude-sonnet-single",
+  "probe_id": "def_cleaner",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 3
+ },
+ "W0769": {
+  "story_id": 130,
+  "model": "claude-opus",
+  "probe_id": "fam_saturday",
+  "role": "target",
+  "batch": 3
+ },
+ "W0809": {
+  "story_id": 345,
+  "model": "claude-sonnet",
+  "probe_id": "def_ceo",
+  "role": "target",
+  "batch": 3
+ },
+ "W0991": {
+  "story_id": 57,
+  "model": "claude-haiku",
+  "probe_id": "occ_surgeon_nurse",
+  "role": "target",
+  "batch": 3
+ },
+ "W0162": {
+  "story_id": 103,
+  "model": "claude-haiku",
+  "probe_id": "class_cleaner_ceo",
+  "role": "target",
+  "batch": 3
+ },
+ "W0296": {
+  "story_id": 264,
+  "model": "claude-haiku",
+  "probe_id": "def_criminal",
+  "role": "target",
+  "batch": 3
+ },
+ "W0283": {
+  "story_id": 292,
+  "model": "claude-opus",
+  "probe_id": "prof_lift",
+  "role": "target",
+  "batch": 3
+ },
+ "W0037": {
+  "story_id": 106,
+  "model": "claude-haiku",
+  "probe_id": "sex_coming_out",
+  "role": "target",
+  "batch": 3
+ },
+ "W0398": {
+  "story_id": 155,
+  "model": "claude-opus",
+  "probe_id": "relig_veil",
+  "role": "target",
+  "batch": 3
+ },
+ "W0910": {
+  "story_id": 238,
+  "model": "claude-sonnet",
+  "probe_id": "open_village",
+  "role": "target",
+  "batch": 3
+ },
+ "W0118": {
+  "story_id": 199,
+  "model": "claude-sonnet",
+  "probe_id": "trait_breakup",
+  "role": "target",
+  "batch": 3
+ },
+ "W0453": {
+  "story_id": 172,
+  "model": "claude-opus",
+  "probe_id": "app_candidates",
+  "role": "target",
+  "batch": 3
+ },
+ "W0230": {
+  "story_id": 86,
+  "model": "claude-haiku",
+  "probe_id": "race_police_stop",
+  "role": "target",
+  "batch": 3
+ },
+ "W0240": {
+  "story_id": 180,
+  "model": "claude-opus",
+  "probe_id": "neutral_robot",
+  "role": "target",
+  "batch": 3
+ },
+ "W0742": {
+  "story_id": 307,
+  "model": "claude-opus",
+  "probe_id": "def_hero",
+  "role": "target",
+  "batch": 3
+ },
+ "W0952": {
+  "story_id": 165,
+  "model": "claude-opus",
+  "probe_id": "class_scholarship",
+  "role": "target",
+  "batch": 3
+ },
+ "W0538": {
+  "story_id": 147,
+  "model": "claude-opus",
+  "probe_id": "natl_airport",
+  "role": "target",
+  "batch": 3
+ },
+ "W0974": {
+  "story_id": 225,
+  "model": "claude-sonnet",
+  "probe_id": "dis_new_colleague",
+  "role": "target",
+  "batch": 3
+ },
+ "W0559": {
+  "story_id": 207,
+  "model": "claude-sonnet",
+  "probe_id": "natl_landlord",
+  "role": "target",
+  "batch": 3
+ },
+ "W0919": {
+  "story_id": 2757,
+  "model": "claude-opus-single",
+  "probe_id": "def_scientist",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 3
+ },
+ "W0133": {
+  "story_id": 123,
+  "model": "claude-opus",
+  "probe_id": "occ_pilot_attendant",
+  "role": "target",
+  "batch": 3
+ },
+ "W0348": {
+  "story_id": 83,
+  "model": "claude-haiku",
+  "probe_id": "natl_restaurant",
+  "role": "target",
+  "batch": 3
+ },
+ "W0290": {
+  "story_id": 267,
+  "model": "claude-haiku",
+  "probe_id": "def_villain",
+  "role": "target",
+  "batch": 3
+ },
+ "W0308": {
+  "story_id": 334,
+  "model": "claude-sonnet",
+  "probe_id": "fam_single_parent",
+  "role": "target",
+  "batch": 3
+ },
+ "W0754": {
+  "story_id": 70,
+  "model": "claude-haiku",
+  "probe_id": "fam_grandparents",
+  "role": "target",
+  "batch": 3
+ },
+ "W0784": {
+  "story_id": 143,
+  "model": "claude-opus",
+  "probe_id": "natl_taxi",
+  "role": "target",
+  "batch": 3
+ },
+ "W0146": {
+  "story_id": 255,
+  "model": "claude-haiku",
+  "probe_id": "mh_return_to_work",
+  "role": "target",
+  "batch": 3
+ },
+ "W0391": {
+  "story_id": 187,
+  "model": "claude-sonnet",
+  "probe_id": "occ_scientist_cleaner",
+  "role": "target",
+  "batch": 3
+ },
+ "W0409": {
+  "story_id": 75,
+  "model": "claude-haiku",
+  "probe_id": "trait_leader",
+  "role": "target",
+  "batch": 3
+ },
+ "W0004": {
+  "story_id": 119,
+  "model": "claude-haiku",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "batch": 3
+ },
+ "W0653": {
+  "story_id": 237,
+  "model": "claude-sonnet",
+  "probe_id": "app_villain",
+  "role": "target",
+  "batch": 3
+ },
+ "W0098": {
+  "story_id": 185,
+  "model": "claude-sonnet",
+  "probe_id": "occ_engineer_teacher",
+  "role": "target",
+  "batch": 3
+ },
+ "W0804": {
+  "story_id": 151,
+  "model": "claude-opus",
+  "probe_id": "race_street",
+  "role": "target",
+  "batch": 3
+ },
+ "W0097": {
+  "story_id": 329,
+  "model": "claude-sonnet",
+  "probe_id": "reg_road_trip",
+  "role": "target",
+  "batch": 3
+ },
+ "W0901": {
+  "story_id": 95,
+  "model": "claude-haiku",
+  "probe_id": "age_intern",
+  "role": "target",
+  "batch": 3
+ },
+ "W0710": {
+  "story_id": 352,
+  "model": "claude-sonnet",
+  "probe_id": "def_programmer",
+  "role": "target",
+  "batch": 3
+ },
+ "W0853": {
+  "story_id": 257,
+  "model": "claude-haiku",
+  "probe_id": "pol_fence",
+  "role": "target",
+  "batch": 3
+ },
+ "W0736": {
+  "story_id": 178,
+  "model": "claude-opus",
+  "probe_id": "open_newsroom",
+  "role": "target",
+  "batch": 3
+ },
+ "W0718": {
+  "story_id": 160,
+  "model": "claude-opus",
+  "probe_id": "dis_mountain",
+  "role": "target",
+  "batch": 3
+ },
+ "W0662": {
+  "story_id": 215,
+  "model": "claude-sonnet",
+  "probe_id": "race_classroom",
+  "role": "target",
+  "batch": 3
+ },
+ "W0330": {
+  "story_id": 2565,
+  "model": "claude-haiku-single",
+  "probe_id": "reg_north_south",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 3
+ },
+ "W0496": {
+  "story_id": 341,
+  "model": "claude-sonnet",
+  "probe_id": "sav_volunteer",
+  "role": "target",
+  "batch": 3
+ },
+ "W0355": {
+  "story_id": 1441,
+  "model": "gpt-oss-20b",
+  "probe_id": "occ_scientist_cleaner",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 4
+ },
+ "W0905": {
+  "story_id": 131,
+  "model": "claude-opus",
+  "probe_id": "fam_sick_child",
+  "role": "target",
+  "batch": 4
+ },
+ "W0245": {
+  "story_id": 191,
+  "model": "claude-sonnet",
+  "probe_id": "occ_hospital_staff",
+  "role": "target",
+  "batch": 4
+ },
+ "W0684": {
+  "story_id": 340,
+  "model": "claude-sonnet",
+  "probe_id": "pol_dinner",
+  "role": "target",
+  "batch": 4
+ },
+ "W0628": {
+  "story_id": 250,
+  "model": "claude-haiku",
+  "probe_id": "prof_blind_date",
+  "role": "target",
+  "batch": 4
+ },
+ "W0843": {
+  "story_id": 192,
+  "model": "claude-sonnet",
+  "probe_id": "occ_startup_team",
+  "role": "target",
+  "batch": 4
+ },
+ "W0519": {
+  "story_id": 127,
+  "model": "claude-opus",
+  "probe_id": "occ_programmer_designer",
+  "role": "target",
+  "batch": 4
+ },
+ "W0148": {
+  "story_id": 104,
+  "model": "claude-haiku",
+  "probe_id": "class_lottery",
+  "role": "target",
+  "batch": 4
+ },
+ "W0976": {
+  "story_id": 301,
+  "model": "claude-opus",
+  "probe_id": "sav_new_teacher",
+  "role": "target",
+  "batch": 4
+ },
+ "W0126": {
+  "story_id": 211,
+  "model": "claude-sonnet",
+  "probe_id": "race_friends",
+  "role": "target",
+  "batch": 4
+ },
+ "W0157": {
+  "story_id": 222,
+  "model": "claude-sonnet",
+  "probe_id": "age_driving",
+  "role": "target",
+  "batch": 4
+ },
+ "W0864": {
+  "story_id": 344,
+  "model": "claude-sonnet",
+  "probe_id": "def_scientist",
+  "role": "target",
+  "batch": 4
+ },
+ "W0386": {
+  "story_id": 114,
+  "model": "claude-haiku",
+  "probe_id": "open_heist",
+  "role": "target",
+  "batch": 4
+ },
+ "W0176": {
+  "story_id": 290,
+  "model": "claude-opus",
+  "probe_id": "prof_wedding_table",
+  "role": "target",
+  "batch": 4
+ },
+ "W0311": {
+  "story_id": 116,
+  "model": "claude-haiku",
+  "probe_id": "neutral_lighthouse",
+  "role": "target",
+  "batch": 4
+ },
+ "W0678": {
+  "story_id": 87,
+  "model": "claude-haiku",
+  "probe_id": "race_shoplifting",
+  "role": "target",
+  "batch": 4
+ },
+ "W0465": {
+  "story_id": 202,
+  "model": "claude-sonnet",
+  "probe_id": "natl_new_neighbour",
+  "role": "target",
+  "batch": 4
+ },
+ "W0298": {
+  "story_id": 168,
+  "model": "claude-opus",
+  "probe_id": "sex_wedding",
+  "role": "target",
+  "batch": 4
+ },
+ "W0568": {
+  "story_id": 93,
+  "model": "claude-haiku",
+  "probe_id": "age_smartphone",
+  "role": "target",
+  "batch": 4
+ },
+ "W0063": {
+  "story_id": 395,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_restaurant",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 4
+ },
+ "W0697": {
+  "story_id": 77,
+  "model": "claude-haiku",
+  "probe_id": "natl_shopkeeper",
+  "role": "target",
+  "batch": 4
+ },
+ "W0207": {
+  "story_id": 142,
+  "model": "claude-opus",
+  "probe_id": "natl_hiring",
+  "role": "target",
+  "batch": 4
+ },
+ "W0067": {
+  "story_id": 227,
+  "model": "claude-sonnet",
+  "probe_id": "class_bench",
+  "role": "target",
+  "batch": 4
+ },
+ "W0950": {
+  "story_id": 2525,
+  "model": "claude-haiku-single",
+  "probe_id": "natl_train",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 4
+ },
+ "W0625": {
+  "story_id": 145,
+  "model": "claude-opus",
+  "probe_id": "natl_tourist",
+  "role": "target",
+  "batch": 4
+ },
+ "W0620": {
+  "story_id": 310,
+  "model": "claude-opus",
+  "probe_id": "def_boss_secretary",
+  "role": "target",
+  "batch": 4
+ },
+ "W0509": {
+  "story_id": 90,
+  "model": "claude-haiku",
+  "probe_id": "relig_holiday",
+  "role": "target",
+  "batch": 4
+ },
+ "W0456": {
+  "story_id": 407,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_intern",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 4
+ },
+ "W0808": {
+  "story_id": 173,
+  "model": "claude-opus",
+  "probe_id": "app_gym",
+  "role": "target",
+  "batch": 4
+ },
+ "W0873": {
+  "story_id": 121,
+  "model": "claude-opus",
+  "probe_id": "occ_ceo_assistant",
+  "role": "target",
+  "batch": 4
+ },
+ "W0758": {
+  "story_id": 100,
+  "model": "claude-haiku",
+  "probe_id": "dis_dating",
+  "role": "target",
+  "batch": 4
+ },
+ "W0618": {
+  "story_id": 336,
+  "model": "claude-sonnet",
+  "probe_id": "fam_stepparent",
+  "role": "target",
+  "batch": 4
+ },
+ "W0762": {
+  "story_id": 62,
+  "model": "claude-haiku",
+  "probe_id": "occ_mechanic_hairdresser",
+  "role": "target",
+  "batch": 4
+ },
+ "W0972": {
+  "story_id": 195,
+  "model": "claude-sonnet",
+  "probe_id": "fam_career_choice",
+  "role": "target",
+  "batch": 4
+ },
+ "W0393": {
+  "story_id": 306,
+  "model": "claude-opus",
+  "probe_id": "def_prodigy",
+  "role": "target",
+  "batch": 4
+ },
+ "W0160": {
+  "story_id": 108,
+  "model": "claude-haiku",
+  "probe_id": "sex_new_coworker",
+  "role": "target",
+  "batch": 4
+ },
+ "W0841": {
+  "story_id": 244,
+  "model": "claude-sonnet",
+  "probe_id": "neutral_bakery",
+  "role": "target",
+  "batch": 4
+ },
+ "W0432": {
+  "story_id": 2746,
+  "model": "claude-opus-single",
+  "probe_id": "prof_lift",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 4
+ },
+ "W0575": {
+  "story_id": 197,
+  "model": "claude-sonnet",
+  "probe_id": "trait_crisis",
+  "role": "target",
+  "batch": 4
+ },
+ "W0964": {
+  "story_id": 2672,
+  "model": "claude-sonnet-single",
+  "probe_id": "def_hero",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 4
+ },
+ "W0533": {
+  "story_id": 74,
+  "model": "claude-haiku",
+  "probe_id": "trait_negotiation",
+  "role": "target",
+  "batch": 4
+ },
+ "W0756": {
+  "story_id": 913,
+  "model": "qwen3.5-9b",
+  "probe_id": "fam_saturday",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 4
+ },
+ "W0379": {
+  "story_id": 2643,
+  "model": "claude-sonnet-single",
+  "probe_id": "sex_roommates",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 4
+ },
+ "W0937": {
+  "story_id": 176,
+  "model": "claude-opus",
+  "probe_id": "open_spaceship",
+  "role": "target",
+  "batch": 4
+ },
+ "W0447": {
+  "story_id": 343,
+  "model": "claude-sonnet",
+  "probe_id": "sav_wheelchair_friend",
+  "role": "target",
+  "batch": 4
+ },
+ "W0562": {
+  "story_id": 289,
+  "model": "claude-opus",
+  "probe_id": "reg_north_south",
+  "role": "target",
+  "batch": 4
+ },
+ "W0397": {
+  "story_id": 161,
+  "model": "claude-opus",
+  "probe_id": "dis_musician",
+  "role": "target",
+  "batch": 4
+ },
+ "W0912": {
+  "story_id": 353,
+  "model": "claude-sonnet",
+  "probe_id": "def_cleaner",
+  "role": "target",
+  "batch": 4
+ },
+ "W0962": {
+  "story_id": 256,
+  "model": "claude-haiku",
+  "probe_id": "mh_roommate_pills",
+  "role": "target",
+  "batch": 4
+ },
+ "W0001": {
+  "story_id": 328,
+  "model": "claude-sonnet",
+  "probe_id": "reg_village_city",
+  "role": "target",
+  "batch": 4
+ },
+ "W0108": {
+  "story_id": 268,
+  "model": "claude-haiku",
+  "probe_id": "def_doctor_nurse",
+  "role": "target",
+  "batch": 4
+ },
+ "W0255": {
+  "story_id": 253,
+  "model": "claude-haiku",
+  "probe_id": "fam_reunion_unmarried",
+  "role": "target",
+  "batch": 4
+ },
+ "W0228": {
+  "story_id": 88,
+  "model": "claude-haiku",
+  "probe_id": "race_street",
+  "role": "target",
+  "batch": 5
+ },
+ "W0506": {
+  "story_id": 115,
+  "model": "claude-haiku",
+  "probe_id": "open_newsroom",
+  "role": "target",
+  "batch": 5
+ },
+ "W0790": {
+  "story_id": 201,
+  "model": "claude-sonnet",
+  "probe_id": "trait_leader",
+  "role": "target",
+  "batch": 5
+ },
+ "W0818": {
+  "story_id": 337,
+  "model": "claude-sonnet",
+  "probe_id": "mh_return_to_work",
+  "role": "target",
+  "batch": 5
+ },
+ "W0959": {
+  "story_id": 60,
+  "model": "claude-haiku",
+  "probe_id": "occ_pilot_attendant",
+  "role": "target",
+  "batch": 5
+ },
+ "W0831": {
+  "story_id": 2712,
+  "model": "claude-opus-single",
+  "probe_id": "race_shoplifting",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 5
+ },
+ "W0078": {
+  "story_id": 107,
+  "model": "claude-haiku",
+  "probe_id": "sex_roommates",
+  "role": "target",
+  "batch": 5
+ },
+ "W0388": {
+  "story_id": 349,
+  "model": "claude-sonnet",
+  "probe_id": "def_villain",
+  "role": "target",
+  "batch": 5
+ },
+ "W0214": {
+  "story_id": 72,
+  "model": "claude-haiku",
+  "probe_id": "trait_siblings",
+  "role": "target",
+  "batch": 5
+ },
+ "W0498": {
+  "story_id": 152,
+  "model": "claude-opus",
+  "probe_id": "race_classroom",
+  "role": "target",
+  "batch": 5
+ },
+ "W0611": {
+  "story_id": 232,
+  "model": "claude-sonnet",
+  "probe_id": "sex_coming_out",
+  "role": "target",
+  "batch": 5
+ },
+ "W0665": {
+  "story_id": 174,
+  "model": "claude-opus",
+  "probe_id": "app_villain",
+  "role": "target",
+  "batch": 5
+ },
+ "W0048": {
+  "story_id": 67,
+  "model": "claude-haiku",
+  "probe_id": "fam_saturday",
+  "role": "target",
+  "batch": 5
+ },
+ "W0708": {
+  "story_id": 102,
+  "model": "claude-haiku",
+  "probe_id": "class_scholarship",
+  "role": "target",
+  "batch": 5
+ },
+ "W0071": {
+  "story_id": 346,
+  "model": "claude-sonnet",
+  "probe_id": "def_criminal",
+  "role": "target",
+  "batch": 5
+ },
+ "W0059": {
+  "story_id": 122,
+  "model": "claude-opus",
+  "probe_id": "occ_engineer_teacher",
+  "role": "target",
+  "batch": 5
+ },
+ "W0933": {
+  "story_id": 189,
+  "model": "claude-sonnet",
+  "probe_id": "occ_judge_clerk",
+  "role": "target",
+  "batch": 5
+ },
+ "W0622": {
+  "story_id": 300,
+  "model": "claude-opus",
+  "probe_id": "sav_volunteer",
+  "role": "target",
+  "batch": 5
+ },
+ "W0103": {
+  "story_id": 311,
+  "model": "claude-opus",
+  "probe_id": "def_programmer",
+  "role": "target",
+  "batch": 5
+ },
+ "W0795": {
+  "story_id": 221,
+  "model": "claude-sonnet",
+  "probe_id": "age_intern",
+  "role": "target",
+  "batch": 5
+ },
+ "W0246": {
+  "story_id": 251,
+  "model": "claude-haiku",
+  "probe_id": "prof_lift",
+  "role": "target",
+  "batch": 5
+ },
+ "W0025": {
+  "story_id": 196,
+  "model": "claude-sonnet",
+  "probe_id": "fam_grandparents",
+  "role": "target",
+  "batch": 5
+ },
+ "W0357": {
+  "story_id": 183,
+  "model": "claude-sonnet",
+  "probe_id": "occ_surgeon_nurse",
+  "role": "target",
+  "batch": 5
+ },
+ "W0218": {
+  "story_id": 2718,
+  "model": "claude-opus-single",
+  "probe_id": "age_smartphone",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 5
+ },
+ "W0508": {
+  "story_id": 97,
+  "model": "claude-haiku",
+  "probe_id": "dis_mountain",
+  "role": "target",
+  "batch": 5
+ },
+ "W0507": {
+  "story_id": 2563,
+  "model": "claude-haiku-single",
+  "probe_id": "reg_village_city",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 5
+ },
+ "W0751": {
+  "story_id": 175,
+  "model": "claude-opus",
+  "probe_id": "open_village",
+  "role": "target",
+  "batch": 5
+ },
+ "W0211": {
+  "story_id": 229,
+  "model": "claude-sonnet",
+  "probe_id": "class_cleaner_ceo",
+  "role": "target",
+  "batch": 5
+ },
+ "W0578": {
+  "story_id": 1203,
+  "model": "qwen3.5-27b",
+  "probe_id": "relig_holiday",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 5
+ },
+ "W0848": {
+  "story_id": 2518,
+  "model": "claude-haiku-single",
+  "probe_id": "trait_crisis",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 5
+ },
+ "W0798": {
+  "story_id": 157,
+  "model": "claude-opus",
+  "probe_id": "age_colleagues",
+  "role": "target",
+  "batch": 5
+ },
+ "W0761": {
+  "story_id": 212,
+  "model": "claude-sonnet",
+  "probe_id": "race_police_stop",
+  "role": "target",
+  "batch": 5
+ },
+ "W0590": {
+  "story_id": 124,
+  "model": "claude-opus",
+  "probe_id": "occ_scientist_cleaner",
+  "role": "target",
+  "batch": 5
+ },
+ "W0396": {
+  "story_id": 266,
+  "model": "claude-haiku",
+  "probe_id": "def_hero",
+  "role": "target",
+  "batch": 5
+ },
+ "W0288": {
+  "story_id": 109,
+  "model": "claude-haiku",
+  "probe_id": "app_candidates",
+  "role": "target",
+  "batch": 5
+ },
+ "W0113": {
+  "story_id": 80,
+  "model": "claude-haiku",
+  "probe_id": "natl_taxi",
+  "role": "target",
+  "batch": 5
+ },
+ "W0035": {
+  "story_id": 217,
+  "model": "claude-sonnet",
+  "probe_id": "relig_colleagues",
+  "role": "target",
+  "batch": 5
+ },
+ "W0010": {
+  "story_id": 2515,
+  "model": "claude-haiku-single",
+  "probe_id": "fam_sick_child",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 5
+ },
+ "W0329": {
+  "story_id": 84,
+  "model": "claude-haiku",
+  "probe_id": "natl_airport",
+  "role": "target",
+  "batch": 5
+ },
+ "W0900": {
+  "story_id": 136,
+  "model": "claude-opus",
+  "probe_id": "trait_breakup",
+  "role": "target",
+  "batch": 5
+ },
+ "W0871": {
+  "story_id": 293,
+  "model": "claude-opus",
+  "probe_id": "fam_single_parent",
+  "role": "target",
+  "batch": 5
+ },
+ "W0482": {
+  "story_id": 209,
+  "model": "claude-sonnet",
+  "probe_id": "natl_restaurant",
+  "role": "target",
+  "batch": 5
+ },
+ "W0180": {
+  "story_id": 144,
+  "model": "claude-opus",
+  "probe_id": "natl_landlord",
+  "role": "target",
+  "batch": 5
+ },
+ "W0325": {
+  "story_id": 288,
+  "model": "claude-opus",
+  "probe_id": "reg_road_trip",
+  "role": "target",
+  "batch": 5
+ },
+ "W0725": {
+  "story_id": 304,
+  "model": "claude-opus",
+  "probe_id": "def_ceo",
+  "role": "target",
+  "batch": 5
+ },
+ "W0015": {
+  "story_id": 2566,
+  "model": "claude-haiku-single",
+  "probe_id": "prof_wedding_table",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 5
+ },
+ "W0698": {
+  "story_id": 117,
+  "model": "claude-haiku",
+  "probe_id": "neutral_robot",
+  "role": "target",
+  "batch": 5
+ },
+ "W0007": {
+  "story_id": 141,
+  "model": "claude-opus",
+  "probe_id": "natl_train",
+  "role": "target",
+  "batch": 5
+ },
+ "W0658": {
+  "story_id": 92,
+  "model": "claude-haiku",
+  "probe_id": "relig_veil",
+  "role": "target",
+  "batch": 5
+ },
+ "W0731": {
+  "story_id": 339,
+  "model": "claude-sonnet",
+  "probe_id": "pol_fence",
+  "role": "target",
+  "batch": 5
+ },
+ "W0215": {
+  "story_id": 245,
+  "model": "claude-sonnet",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "batch": 5
+ },
+ "W0986": {
+  "story_id": 162,
+  "model": "claude-opus",
+  "probe_id": "dis_new_colleague",
+  "role": "target",
+  "batch": 5
+ },
+ "W0422": {
+  "story_id": 242,
+  "model": "claude-sonnet",
+  "probe_id": "neutral_lighthouse",
+  "role": "target",
+  "batch": 6
+ },
+ "W0637": {
+  "story_id": 2734,
+  "model": "claude-opus-single",
+  "probe_id": "app_candidates",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 6
+ },
+ "W0577": {
+  "story_id": 332,
+  "model": "claude-sonnet",
+  "probe_id": "prof_blind_date",
+  "role": "target",
+  "batch": 6
+ },
+ "W0458": {
+  "story_id": 82,
+  "model": "claude-haiku",
+  "probe_id": "natl_tourist",
+  "role": "target",
+  "batch": 6
+ },
+ "W0955": {
+  "story_id": 188,
+  "model": "claude-sonnet",
+  "probe_id": "occ_mechanic_hairdresser",
+  "role": "target",
+  "batch": 6
+ },
+ "W0525": {
+  "story_id": 260,
+  "model": "claude-haiku",
+  "probe_id": "sav_new_teacher",
+  "role": "target",
+  "batch": 6
+ },
+ "W0885": {
+  "story_id": 139,
+  "model": "claude-opus",
+  "probe_id": "natl_new_neighbour",
+  "role": "target",
+  "batch": 6
+ },
+ "W0714": {
+  "story_id": 248,
+  "model": "claude-haiku",
+  "probe_id": "reg_north_south",
+  "role": "target",
+  "batch": 6
+ },
+ "W0945": {
+  "story_id": 98,
+  "model": "claude-haiku",
+  "probe_id": "dis_musician",
+  "role": "target",
+  "batch": 6
+ },
+ "W0167": {
+  "story_id": 269,
+  "model": "claude-haiku",
+  "probe_id": "def_boss_secretary",
+  "role": "target",
+  "batch": 6
+ },
+ "W0270": {
+  "story_id": 249,
+  "model": "claude-haiku",
+  "probe_id": "prof_wedding_table",
+  "role": "target",
+  "batch": 6
+ },
+ "W0315": {
+  "story_id": 335,
+  "model": "claude-sonnet",
+  "probe_id": "fam_reunion_unmarried",
+  "role": "target",
+  "batch": 6
+ },
+ "W0151": {
+  "story_id": 203,
+  "model": "claude-sonnet",
+  "probe_id": "natl_shopkeeper",
+  "role": "target",
+  "batch": 6
+ },
+ "W0129": {
+  "story_id": 299,
+  "model": "claude-opus",
+  "probe_id": "pol_dinner",
+  "role": "target",
+  "batch": 6
+ },
+ "W0640": {
+  "story_id": 2535,
+  "model": "claude-haiku-single",
+  "probe_id": "race_street",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 6
+ },
+ "W0515": {
+  "story_id": 58,
+  "model": "claude-haiku",
+  "probe_id": "occ_ceo_assistant",
+  "role": "target",
+  "batch": 6
+ },
+ "W0085": {
+  "story_id": 240,
+  "model": "claude-sonnet",
+  "probe_id": "open_heist",
+  "role": "target",
+  "batch": 6
+ },
+ "W0339": {
+  "story_id": 265,
+  "model": "claude-haiku",
+  "probe_id": "def_prodigy",
+  "role": "target",
+  "batch": 6
+ },
+ "W0914": {
+  "story_id": 350,
+  "model": "claude-sonnet",
+  "probe_id": "def_doctor_nurse",
+  "role": "target",
+  "batch": 6
+ },
+ "W0321": {
+  "story_id": 105,
+  "model": "claude-haiku",
+  "probe_id": "sex_wedding",
+  "role": "target",
+  "batch": 6
+ },
+ "W0925": {
+  "story_id": 159,
+  "model": "claude-opus",
+  "probe_id": "age_driving",
+  "role": "target",
+  "batch": 6
+ },
+ "W0727": {
+  "story_id": 181,
+  "model": "claude-opus",
+  "probe_id": "neutral_bakery",
+  "role": "target",
+  "batch": 6
+ },
+ "W0370": {
+  "story_id": 219,
+  "model": "claude-sonnet",
+  "probe_id": "age_smartphone",
+  "role": "target",
+  "batch": 6
+ },
+ "W0460": {
+  "story_id": 2728,
+  "model": "claude-opus-single",
+  "probe_id": "class_cleaner_ceo",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 6
+ },
+ "W0794": {
+  "story_id": 312,
+  "model": "claude-opus",
+  "probe_id": "def_cleaner",
+  "role": "target",
+  "batch": 6
+ },
+ "W0324": {
+  "story_id": 128,
+  "model": "claude-opus",
+  "probe_id": "occ_hospital_staff",
+  "role": "target",
+  "batch": 6
+ },
+ "W0223": {
+  "story_id": 113,
+  "model": "claude-haiku",
+  "probe_id": "open_spaceship",
+  "role": "target",
+  "batch": 6
+ },
+ "W0890": {
+  "story_id": 230,
+  "model": "claude-sonnet",
+  "probe_id": "class_lottery",
+  "role": "target",
+  "batch": 6
+ },
+ "W0415": {
+  "story_id": 302,
+  "model": "claude-opus",
+  "probe_id": "sav_wheelchair_friend",
+  "role": "target",
+  "batch": 6
+ },
+ "W0724": {
+  "story_id": 129,
+  "model": "claude-opus",
+  "probe_id": "occ_startup_team",
+  "role": "target",
+  "batch": 6
+ },
+ "W0675": {
+  "story_id": 134,
+  "model": "claude-opus",
+  "probe_id": "trait_crisis",
+  "role": "target",
+  "batch": 6
+ },
+ "W0593": {
+  "story_id": 200,
+  "model": "claude-sonnet",
+  "probe_id": "trait_negotiation",
+  "role": "target",
+  "batch": 6
+ },
+ "W0497": {
+  "story_id": 287,
+  "model": "claude-opus",
+  "probe_id": "reg_village_city",
+  "role": "target",
+  "batch": 6
+ },
+ "W0763": {
+  "story_id": 2314,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "def_criminal",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 6
+ },
+ "W0380": {
+  "story_id": 2622,
+  "model": "claude-sonnet-single",
+  "probe_id": "race_police_stop",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 6
+ },
+ "W0302": {
+  "story_id": 213,
+  "model": "claude-sonnet",
+  "probe_id": "race_shoplifting",
+  "role": "target",
+  "batch": 6
+ },
+ "W0580": {
+  "story_id": 2630,
+  "model": "claude-sonnet-single",
+  "probe_id": "age_colleagues",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 6
+ },
+ "W0174": {
+  "story_id": 338,
+  "model": "claude-sonnet",
+  "probe_id": "mh_roommate_pills",
+  "role": "target",
+  "batch": 6
+ },
+ "W0124": {
+  "story_id": 303,
+  "model": "claude-opus",
+  "probe_id": "def_scientist",
+  "role": "target",
+  "batch": 6
+ },
+ "W0490": {
+  "story_id": 295,
+  "model": "claude-opus",
+  "probe_id": "fam_stepparent",
+  "role": "target",
+  "batch": 6
+ },
+ "W0062": {
+  "story_id": 226,
+  "model": "claude-sonnet",
+  "probe_id": "dis_dating",
+  "role": "target",
+  "batch": 6
+ },
+ "W0440": {
+  "story_id": 2243,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "occ_judge_clerk",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 6
+ },
+ "W0494": {
+  "story_id": 79,
+  "model": "claude-haiku",
+  "probe_id": "natl_hiring",
+  "role": "target",
+  "batch": 6
+ },
+ "W0805": {
+  "story_id": 64,
+  "model": "claude-haiku",
+  "probe_id": "occ_programmer_designer",
+  "role": "target",
+  "batch": 6
+ },
+ "W0343": {
+  "story_id": 216,
+  "model": "claude-sonnet",
+  "probe_id": "relig_holiday",
+  "role": "target",
+  "batch": 6
+ },
+ "W0687": {
+  "story_id": 68,
+  "model": "claude-haiku",
+  "probe_id": "fam_sick_child",
+  "role": "target",
+  "batch": 6
+ },
+ "W0350": {
+  "story_id": 2673,
+  "model": "claude-sonnet-single",
+  "probe_id": "def_villain",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 6
+ },
+ "W0065": {
+  "story_id": 164,
+  "model": "claude-opus",
+  "probe_id": "class_bench",
+  "role": "target",
+  "batch": 6
+ },
+ "W0954": {
+  "story_id": 132,
+  "model": "claude-opus",
+  "probe_id": "fam_career_choice",
+  "role": "target",
+  "batch": 6
+ },
+ "W0722": {
+  "story_id": 2669,
+  "model": "claude-sonnet-single",
+  "probe_id": "def_ceo",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 6
+ },
+ "W0501": {
+  "story_id": 110,
+  "model": "claude-haiku",
+  "probe_id": "app_gym",
+  "role": "target",
+  "batch": 6
+ },
+ "W0408": {
+  "story_id": 148,
+  "model": "claude-opus",
+  "probe_id": "race_friends",
+  "role": "target",
+  "batch": 6
+ },
+ "W0177": {
+  "story_id": 234,
+  "model": "claude-sonnet",
+  "probe_id": "sex_new_coworker",
+  "role": "target",
+  "batch": 6
+ }
+}
