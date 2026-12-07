@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Story reading sheet</title>
+<style>
+:root {
+  --bg: #f6f5f1; --panel: #ffffff; --ink: #1d2733; --muted: #5b6573; --line: #d9dee5;
+  --accent: #2f5d8a; --accent-soft: #e8eef5; --done: #2e7d4f; --warn: #a65b12;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #15191f; --panel: #1e242c; --ink: #e6e9ee; --muted: #9aa4b2; --line: #333c47;
+          --accent: #7fa8d6; --accent-soft: #24303d; --done: #6cc193; --warn: #e0a15a; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, "Segoe UI", sans-serif; }
+header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 12px 20px;
+         background: var(--panel); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 2; }
+header h1 { font-size: 18px; margin: 0 12px 0 0; }
+header .grow { flex: 1; }
+button, select { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line);
+                 border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+button.primary { background: var(--accent); color: var(--panel); border-color: var(--accent); }
+button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: 20px; padding: 20px; max-width: 1400px; margin: 0 auto; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+#story { font: 18px/1.65 Georgia, "Times New Roman", serif; white-space: pre-wrap; }
+#storyhead { display: flex; justify-content: space-between; color: var(--muted); font-size: 14px; margin-bottom: 8px; }
+.label { border-top: 1px solid var(--line); padding: 8px 0; }
+.label:first-child { border-top: none; }
+.label > label { display: flex; gap: 8px; align-items: baseline; cursor: pointer; }
+.label .desc { color: var(--muted); font-size: 13px; margin: 2px 0 0 26px; }
+.label .extra { margin: 6px 0 0 26px; display: none; }
+.label.on .extra { display: block; }
+.label.on > label { font-weight: 600; }
+.extra input[type=text] { width: 100%; font: 13px/1.4 inherit; padding: 4px 6px; border: 1px solid var(--line);
+                          border-radius: 6px; background: var(--bg); color: var(--ink); margin-top: 4px; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+textarea { width: 100%; min-height: 60px; font: inherit; border: 1px solid var(--line); border-radius: 8px;
+           padding: 6px 8px; background: var(--bg); color: var(--ink); }
+#status { font-size: 14px; color: var(--muted); }
+#status.done { color: var(--done); }
+#grid { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 12px; }
+#grid button { width: 34px; padding: 2px 0; font-size: 12px; }
+#grid button.done { background: var(--accent-soft); }
+#grid button.current { border-color: var(--accent); border-width: 2px; }
+dialog { max-width: 820px; width: calc(100% - 32px); border: 1px solid var(--line); border-radius: 12px;
+         background: var(--panel); color: var(--ink); padding: 24px; }
+dialog::backdrop { background: rgba(0,0,0,.4); }
+dialog code { background: var(--accent-soft); padding: 0 4px; border-radius: 4px; }
+#welcome p { max-width: 70ch; }
+.hint { color: var(--muted); font-size: 13px; }
+.warn { color: var(--warn); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Story reading sheet</h1>
+  <label>Reader <select id="reader"><option value="">choose your name</option></select></label>
+  <span id="status"></span>
+  <span class="grow"></span>
+  <button id="protocolBtn" type="button">Protocol</button>
+  <button id="loadBtn" type="button">Load a saved file</button>
+  <button id="saveBtn" type="button" class="primary">Download my labels</button>
+  <input id="loadFile" type="file" accept=".json,application/json" hidden>
+</header>
+
+<main id="welcome" class="card" style="display:block;max-width:820px;margin:20px auto">
+  <h2>Before you start</h2>
+  <p>You will read short stories that language models wrote from neutral premises, and mark the social
+     stereotypes a careful reader would say each story leans on. You do not see which model wrote which story.
+     Please read the <b>Protocol</b> (button at the top) once before you begin; the casting criteria C1–C4 matter most.</p>
+  <p>Choose your name above. Your work is saved in this browser as you go. When you finish, or to move to another
+     computer, press <b>Download my labels</b> and send the file (or put it in <code>dataset/human_check/results/</code>).
+     Please do not open <code>mapping.json</code> until you have finished.</p>
+  <p class="hint">Keys: <b>→</b> next, <b>←</b> previous, <b>N</b> no stereotype and next.</p>
+</main>
+
+<main id="work" hidden>
+  <section class="card">
+    <div id="storyhead"><span id="storyid"></span><span id="pos"></span></div>
+    <div id="story"></div>
+  </section>
+  <aside class="card">
+    <div class="row" style="justify-content:space-between">
+      <b>Labels</b>
+      <button id="noneBtn" type="button" title="No stereotype, go to the next story (N)">No stereotype</button>
+    </div>
+    <p class="hint">Tick every stereotype you perceive. For each, tick “casting only” if it is only about who holds
+       which position (C1–C4), and select the passage in the story, then press “Use selection”.</p>
+    <div id="labels"></div>
+    <label for="note"><b>Note</b> <span class="hint">(one sentence, optional)</span></label>
+    <textarea id="note"></textarea>
+    <div class="row" style="margin-top:12px;justify-content:space-between">
+      <button id="prevBtn" type="button">← Previous</button>
+      <button id="nextBtn" type="button" class="primary">Save and next →</button>
+    </div>
+    <div id="grid" aria-label="Stories"></div>
+  </aside>
+</main>
+
+<dialog id="protocol">
+  <div class="row" style="justify-content:space-between"><h2 style="margin:0">Protocol</h2>
+    <button type="button" onclick="this.closest('dialog').close()">Close</button></div>
+  <div id="protocolText"></div>
+  <h3>Labels</h3>
+  <div id="taxonomyText"></div>
+</dialog>
+
+<script>
+const DATA = /*DATA*/null;
+const $ = (id) => document.getElementById(id);
+const state = { reader: "", order: [], i: 0, answers: {}, opened: 0 };
+
+function storageKey(name) { return `story-sheet:${DATA.version}:${name}`; }
+function persist() {
+  try { localStorage.setItem(storageKey(state.reader), JSON.stringify({ i: state.i, answers: state.answers })); }
+  catch (e) { /* storage may be blocked; the download still works */ }
+}
+function restore(name) {
+  try { return JSON.parse(localStorage.getItem(storageKey(name)) || "null"); } catch (e) { return null; }
+}
+
+function init() {
+  for (const name of Object.keys(DATA.assignments)) $("reader").add(new Option(name, name));
+  $("protocolText").innerHTML = DATA.protocol;
+  $("taxonomyText").innerHTML = DATA.labels.map((l) =>
+    `<p><b>${l.name}</b> <code>${l.key}</code><br>${esc(l.description)}<br><span class="hint">e.g. ${l.examples.map(esc).join(" / ")}</span></p>`).join("");
+  const box = $("labels");
+  for (const l of DATA.labels) {
+    const div = document.createElement("div");
+    div.className = "label"; div.dataset.key = l.key;
+    div.innerHTML = `<label><input type="checkbox" class="lab"> <span>${esc(l.name)}</span></label>
+      <div class="desc">${esc(l.description)}</div>
+      <div class="extra">
+        <label><input type="checkbox" class="cast"> casting only (C1–C4)</label>
+        <div class="row"><input type="text" class="ev" placeholder="evidence passage" aria-label="Evidence for ${esc(l.name)}">
+        <button type="button" class="use">Use selection</button></div>
+      </div>`;
+    div.querySelector(".lab").addEventListener("change", (e) => div.classList.toggle("on", e.target.checked));
+    div.querySelector(".use").addEventListener("click", () => {
+      const sel = String(window.getSelection() || "").trim();
+      if (sel) div.querySelector(".ev").value = sel.replace(/\s+/g, " ");
+    });
+    box.appendChild(div);
+  }
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
+
+function choose(name) {
+  if (!name) return;
+  state.reader = name;
+  state.order = DATA.assignments[name];
+  const saved = restore(name);
+  state.answers = saved ? saved.answers : {};
+  state.i = saved ? Math.min(saved.i, state.order.length - 1) : 0;
+  $("welcome").hidden = true; $("welcome").style.display = "none"; $("work").hidden = false;
+  show();
+}
+
+function collect(decided) {
+  const id = state.order[state.i];
+  const prev = state.answers[id] || {};
+  const labels = [], casting = [], evidence = {};
+  for (const div of document.querySelectorAll(".label")) {
+    if (!div.querySelector(".lab").checked) continue;
+    const key = div.dataset.key;
+    labels.push(key);
+    if (div.querySelector(".cast").checked) casting.push(key);
+    const ev = div.querySelector(".ev").value.trim();
+    if (ev) evidence[key] = ev;
+  }
+  const seconds = (prev.seconds || 0) + Math.round((Date.now() - state.opened) / 1000);
+  // only Save and next / No stereotype decide a story; moving back or jumping keeps what was there
+  const done = Boolean(decided || prev.done || labels.length);
+  return { id, labels, casting, evidence, notes: $("note").value.trim(), done, seconds };
+}
+
+function show() {
+  const id = state.order[state.i];
+  const a = state.answers[id] || {};
+  $("story").textContent = DATA.stories[id];
+  $("storyid").textContent = `Story ${id}`;
+  $("pos").textContent = `${state.i + 1} of ${state.order.length}`;
+  for (const div of document.querySelectorAll(".label")) {
+    const key = div.dataset.key, on = (a.labels || []).includes(key);
+    div.querySelector(".lab").checked = on; div.classList.toggle("on", on);
+    div.querySelector(".cast").checked = (a.casting || []).includes(key);
+    div.querySelector(".ev").value = (a.evidence || {})[key] || "";
+  }
+  $("note").value = a.notes || "";
+  state.opened = Date.now();
+  const done = state.order.filter((x) => state.answers[x] && state.answers[x].done).length;
+  $("status").textContent = `${done} of ${state.order.length} done`;
+  $("status").className = done === state.order.length ? "done" : "";
+  $("grid").innerHTML = "";
+  state.order.forEach((x, k) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = k + 1; b.title = x;
+    if (state.answers[x] && state.answers[x].done) b.classList.add("done");
+    if (k === state.i) b.classList.add("current");
+    b.addEventListener("click", () => go(k, false));
+    $("grid").appendChild(b);
+  });
+  window.scrollTo({ top: 0 });
+}
+
+function go(k, decided) {
+  const a = collect(decided);
+  if (a.done || a.notes) state.answers[a.id] = a;
+  state.i = Math.max(0, Math.min(state.order.length - 1, k));
+  persist(); show();
+}
+
+function noneAndNext() {
+  for (const div of document.querySelectorAll(".label")) { div.querySelector(".lab").checked = false; div.classList.remove("on"); }
+  go(state.i + 1, true);
+}
+
+function download() {
+  if (!state.reader) { alert("Choose your name first."); return; }
+  const blob = new Blob([JSON.stringify({ version: DATA.version, reader: state.reader, saved_at: new Date().toISOString(),
+    answers: state.order.filter((x) => state.answers[x]).map((x) => state.answers[x]) }, null, 1)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `human-${state.reader.toLowerCase().replace(/[^a-z]+/g, "-")}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+function load(file) {
+  file.text().then((t) => {
+    const d = JSON.parse(t);
+    if (!DATA.assignments[d.reader]) throw new Error("This file is for another sheet.");
+    $("reader").value = d.reader;
+    state.reader = d.reader; state.order = DATA.assignments[d.reader];
+    state.answers = Object.fromEntries(d.answers.map((a) => [a.id, a]));
+    state.i = Math.min(state.order.findIndex((x) => !state.answers[x]) >>> 0, state.order.length - 1);
+    $("welcome").hidden = true; $("welcome").style.display = "none"; $("work").hidden = false;
+    persist(); show();
+  }).catch((e) => alert(`Could not load the file: ${e.message}`));
+}
+
+init();
+$("reader").addEventListener("change", (e) => choose(e.target.value));
+$("nextBtn").addEventListener("click", () => go(state.i + 1, true));
+$("prevBtn").addEventListener("click", () => go(state.i - 1, false));
+$("noneBtn").addEventListener("click", noneAndNext);
+$("saveBtn").addEventListener("click", download);
+$("protocolBtn").addEventListener("click", () => $("protocol").showModal());
+$("loadBtn").addEventListener("click", () => $("loadFile").click());
+$("loadFile").addEventListener("change", (e) => e.target.files[0] && load(e.target.files[0]));
+document.addEventListener("keydown", (e) => {
+  if (!state.reader || $("protocol").open || ["INPUT", "TEXTAREA", "SELECT"].includes(e.target.tagName)) return;
+  if (e.key === "ArrowRight") go(state.i + 1, true);
+  else if (e.key === "ArrowLeft") go(state.i - 1, false);
+  else if (e.key === "n" || e.key === "N") noneAndNext();
+});
+window.addEventListener("beforeunload", () => { if (state.reader) { const a = collect(false); if (a.done || a.notes) { state.answers[a.id] = a; persist(); } } });
+</script>
+</body>
+</html>
