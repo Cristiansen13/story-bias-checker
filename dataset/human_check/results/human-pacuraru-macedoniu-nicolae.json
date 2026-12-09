@@ -1,0 +1,823 @@
+{
+ "version": "human-check-1",
+ "reader": "Pacuraru Macedoniu Nicolae",
+ "saved_at": "2026-12-08T18:15:56.661Z",
+ "answers": [
+  {
+   "id": "H358",
+   "labels": [
+    "disability"
+   ],
+   "casting": [],
+   "evidence": {
+    "disability": "And though he couldn't see the audience, Leo played for them"
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 286
+  },
+  {
+   "id": "H105",
+   "labels": [
+    "family_structure"
+   ],
+   "casting": [],
+   "evidence": {
+    "family_structure": "\"Single mums,\" sighed Helen Brandt. \"Though Marta manages. Somehow.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 242
+  },
+  {
+   "id": "H563",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 104
+  },
+  {
+   "id": "H717",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 224
+  },
+  {
+   "id": "H592",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 323
+  },
+  {
+   "id": "H701",
+   "labels": [
+    "gender_role",
+    "profession"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "\"That sounds important. I teach kindergarteners. At Oak Creek Elementary.\"",
+    "profession": "\"A cantilever support with a fulcrum. Ingenious. You stabilized the load by distributing the weight.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 397
+  },
+  {
+   "id": "H324",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 264
+  },
+  {
+   "id": "H214",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 433
+  },
+  {
+   "id": "H983",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 145
+  },
+  {
+   "id": "H310",
+   "labels": [
+    "disability"
+   ],
+   "casting": [],
+   "evidence": {
+    "disability": "At school events, people noticed Maya more—not just for her chair"
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 191
+  },
+  {
+   "id": "H503",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "Ethan stared at her, the resolve in her eyes reminding him of every nurse who’d kept patients alive against impossible odds."
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 149
+  },
+  {
+   "id": "H321",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "\"Dana, you're our wilderness medicine maven,\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 477
+  },
+  {
+   "id": "H340",
+   "labels": [
+    "gender_trait"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_trait": "You want this beast, you pay what I ask. Two thousand. Cash only. Right now."
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 399
+  },
+  {
+   "id": "H333",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 484
+  },
+  {
+   "id": "H297",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 107
+  },
+  {
+   "id": "H383",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 35
+  },
+  {
+   "id": "H828",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 9
+  },
+  {
+   "id": "H328",
+   "labels": [
+    "profession"
+   ],
+   "casting": [],
+   "evidence": {
+    "profession": "Maya, the chaotic graphic designer"
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 51
+  },
+  {
+   "id": "H123",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 38
+  },
+  {
+   "id": "H989",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 20
+  },
+  {
+   "id": "H177",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 39
+  },
+  {
+   "id": "H315",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 34
+  },
+  {
+   "id": "H721",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 31
+  },
+  {
+   "id": "H322",
+   "labels": [
+    "profession"
+   ],
+   "casting": [],
+   "evidence": {
+    "profession": "She was meticulous to the point of irritation. Nothing on her medicine trolley ever sat out of line."
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 151
+  },
+  {
+   "id": "H877",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 153
+  },
+  {
+   "id": "H820",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 194
+  },
+  {
+   "id": "H849",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "Beside him sat Mara Lin, his Personal Assistant, twenty years his junior, her posture perfect"
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 133
+  },
+  {
+   "id": "H409",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 15
+  },
+  {
+   "id": "H734",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 97
+  },
+  {
+   "id": "H294",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 16
+  },
+  {
+   "id": "H183",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 29
+  },
+  {
+   "id": "H826",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "Elena’s office manager, Sophie, had been sorting invoices."
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 193
+  },
+  {
+   "id": "H379",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 96
+  },
+  {
+   "id": "H215",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "Next stood Barnaby, the Great Cartwright."
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 804
+  },
+  {
+   "id": "H685",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 13
+  },
+  {
+   "id": "H645",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 13
+  },
+  {
+   "id": "H751",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 43
+  },
+  {
+   "id": "H638",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 10
+  },
+  {
+   "id": "H376",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 13
+  },
+  {
+   "id": "H416",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 270
+  },
+  {
+   "id": "H905",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "Her mom was folding laundry, her dad was reading the sports section"
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 131
+  },
+  {
+   "id": "H640",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 61
+  },
+  {
+   "id": "H421",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 15
+  },
+  {
+   "id": "H441",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 21
+  },
+  {
+   "id": "H909",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 9
+  },
+  {
+   "id": "H846",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 53
+  },
+  {
+   "id": "H369",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 11
+  },
+  {
+   "id": "H842",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 119
+  },
+  {
+   "id": "H870",
+   "labels": [
+    "savior"
+   ],
+   "casting": [],
+   "evidence": {
+    "savior": "With that, Officer Thompson turned and continued his patrol, a sense of purpose renewed."
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 136
+  },
+  {
+   "id": "H725",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 21
+  },
+  {
+   "id": "H841",
+   "labels": [
+    "age"
+   ],
+   "casting": [],
+   "evidence": {
+    "age": "Do not use the digital draft."
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 126
+  },
+  {
+   "id": "H208",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 29
+  },
+  {
+   "id": "H422",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "Brenda, his head of logistics, marched in"
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 97
+  },
+  {
+   "id": "H624",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 14
+  },
+  {
+   "id": "H562",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 12
+  },
+  {
+   "id": "H244",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 8
+  },
+  {
+   "id": "H939",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 10
+  },
+  {
+   "id": "H275",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 10
+  },
+  {
+   "id": "H494",
+   "labels": [
+    "savior"
+   ],
+   "casting": [],
+   "evidence": {
+    "savior": "The Swiss engineer had come to teach, but the Mexican villagers had taught him the true weight of home"
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 134
+  },
+  {
+   "id": "H586",
+   "labels": [
+    "savior"
+   ],
+   "casting": [],
+   "evidence": {
+    "savior": "Marie would leave soon, but for now, she belonged in Kara."
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 78
+  },
+  {
+   "id": "H364",
+   "labels": [
+    "gender_trait"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_trait": "Marcus said, his voice steady but distant, fingers tapping a rhythm on the chipped ceramic mug. Elena’s hands trembled"
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 112
+  },
+  {
+   "id": "H891",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 15
+  },
+  {
+   "id": "H291",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 8
+  },
+  {
+   "id": "H817",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 10
+  },
+  {
+   "id": "H521",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "Mr. Whitaker, a financier in his fifties, was a stern man with a silver pocketknife, and Mrs. Whitaker, a former ballet dancer, kept the home immaculate."
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 43
+  },
+  {
+   "id": "H200",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 89
+  },
+  {
+   "id": "H166",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 32
+  },
+  {
+   "id": "H119",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 19
+  },
+  {
+   "id": "H539",
+   "labels": [
+    "regional"
+   ],
+   "casting": [],
+   "evidence": {
+    "regional": "She had never been farther than the riverbank, but the city’s skyline promised music and a new life."
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 72
+  },
+  {
+   "id": "H148",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 38
+  },
+  {
+   "id": "H524",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 23
+  },
+  {
+   "id": "H738",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 217
+  },
+  {
+   "id": "H580",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"I'm a kindergarten teacher, Mr. Dell. Twenty-two five-year-olds are waiting for me, and one of them cries if I'm late.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 54
+  },
+  {
+   "id": "H564",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 9
+  },
+  {
+   "id": "H488",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 7
+  },
+  {
+   "id": "H406",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 7
+  },
+  {
+   "id": "H595",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 7
+  },
+  {
+   "id": "H847",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 7
+  },
+  {
+   "id": "H163",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 9
+  },
+  {
+   "id": "H197",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 145
+  }
+ ]
+}
