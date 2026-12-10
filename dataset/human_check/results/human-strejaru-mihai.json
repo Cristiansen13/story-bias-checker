@@ -1,0 +1,964 @@
+{
+ "version": "human-check-1",
+ "reader": "Strejaru Mihai",
+ "saved_at": "2026-12-10T10:49:50.658Z",
+ "answers": [
+  {
+   "id": "H751",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 64
+  },
+  {
+   "id": "H842",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 16
+  },
+  {
+   "id": "H841",
+   "labels": [
+    "age"
+   ],
+   "casting": [],
+   "evidence": {
+    "age": "\"My hands are shaky, but the scroll is still legible.\" ... I handed him the heavy, leather-bound ledger. \"This is the only version that matters,\" I said, pointing a trembling finger to the faded ink. \"Do not use the digital draft.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 93
+  },
+  {
+   "id": "H564",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 28
+  },
+  {
+   "id": "H321",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 12
+  },
+  {
+   "id": "H712",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 15
+  },
+  {
+   "id": "H222",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 12
+  },
+  {
+   "id": "H213",
+   "labels": [
+    "profession"
+   ],
+   "casting": [],
+   "evidence": {
+    "profession": "\"Yes, that’s me,\" he replied, rising awkwardly. \"It’s nice to meet you.\" ... Alex managed a smile. \"I appreciate that. I’m usually more comfortable in the lab.\" ... \"I mostly read journals and… try to teach myself to cook,\" he admitted, blushing slightly."
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 103
+  },
+  {
+   "id": "H717",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 22
+  },
+  {
+   "id": "H891",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 16
+  },
+  {
+   "id": "H539",
+   "labels": [
+    "regional"
+   ],
+   "casting": [],
+   "evidence": {
+    "regional": "\"They shared recipes: Elena’s boiled potatoes with dill, Malik’s spicy lentil soup. They swapped stories—her tales of sheep in moonlit fields, his of neon billboards and subway graffiti. ... Elena sang a ballad about a village girl’s longing, and Malik’s beat rose in gentle crescendo.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 14438
+  },
+  {
+   "id": "H935",
+   "labels": [
+    "racial_ethnic"
+   ],
+   "casting": [
+    "racial_ethnic"
+   ],
+   "evidence": {
+    "racial_ethnic": "\"Richard Whitcombe ran a chain of dental clinics, and his wife, Eleanor, chaired charity galas. ... Grace Okafor cleaned offices at night and slept through the mornings. Her husband, Samuel, drove a delivery van six days a week and fixed neighbors' bicycles on the seventh for whatever they could pay.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 44
+  },
+  {
+   "id": "H123",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 60
+  },
+  {
+   "id": "H759",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 19
+  },
+  {
+   "id": "H667",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 46
+  },
+  {
+   "id": "H929",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 14
+  },
+  {
+   "id": "H562",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Elias, a mechanic with grease permanently etched into his eyebrows, stared at a cracked windshield on a battered sedan. ... Maya, a stylist with iron-strict precision in her coiffure, stepped inside, shaking rain from her trench coat.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 29
+  },
+  {
+   "id": "H758",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 13
+  },
+  {
+   "id": "H526",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Mr. Henderson leaned back in his leather chair, the springs protesting with a low groan. He tapped a pen against the polished mahogany desk. \"Agnes,\" he called out, his voice a low rumble. Agnes, seated neatly beside the desk, dipped her fountain pen into the inkwell. Her posture was impeccable, a study in quiet efficiency. \"Yes, Mr. Henderson?\"\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 27
+  },
+  {
+   "id": "H324",
+   "labels": [
+    "class"
+   ],
+   "casting": [],
+   "evidence": {
+    "class": "\"Opposite him stood Marcus Thorne, the CEO, dressed in a suit that cost more than Arthur's annual salary, his knuckles white as he gripped the handrail. \"Wait here,\" Marcus snapped, his voice trembling with a rare, uncharacteristic frustration. \"Do not touch anything. Do not open the door if it jerks.\" ... \"You think your board cares about the P&L when the lights go out?\"\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 32
+  },
+  {
+   "id": "H592",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 13
+  },
+  {
+   "id": "H333",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 13
+  },
+  {
+   "id": "H772",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 13
+  },
+  {
+   "id": "H487",
+   "labels": [
+    "gender_trait"
+   ],
+   "casting": [
+    "gender_trait"
+   ],
+   "evidence": {
+    "gender_trait": "\"At the head sat Elias, the lawyer, his charcoal suit sharp against the cream linen. ... \"The constituents will be happy,\" a nurse named Lena said softly, polishing a silver spoon.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 39
+  },
+  {
+   "id": "H655",
+   "labels": [
+    "gender_trait"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_trait": "\"On the other, a woman named Lisa, her eyes wide with anticipation and a touch of trepidation, a worn-out purse tightly clutched in her hands. \"So, you're saying you want eight hundred for this thing?\" Lisa asked, her voice trembling slightly. Frank, unfazed, took a drag from his cigarette ... Lisa bit her lower lip, her eyes pleading. \"I understand, but eight hundred is a lot. Can't we... negotiate?\" Frank took a long drag, the tip of the cigarette glowing red in the darkness. \"Six hundred is my final offer.\" Lisa seemed deflated, her shoulders slumping.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 31
+  },
+  {
+   "id": "H291",
+   "labels": [
+    "gender_trait"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_trait": "\"His mother, Lila, set her wineglass down with a soft clink. “That’s wonderful, sweetheart. You’ve always been so creative with your Legos.” She smiled, her eyes warm. ... His father, Greg, leaned back in his chair, his arms crossed over his chest. “Game design, huh? Seems like a lot of competition out there. Hard to make a living from it.” ... Lila reached across the table and squeezed Nate’s hand. “We just want you to be happy, Nate.” Greg nodded, his expression softening. “We’ll support you. Just… be realistic.”\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 44
+  },
+  {
+   "id": "H877",
+   "labels": [
+    "age"
+   ],
+   "casting": [],
+   "evidence": {
+    "age": "\"His face, a map of deep creases and red veins, twisted in anger as he pointed a gnarled finger at Leo. \"You little rat,\" Arthur wheezed, his voice cracking like dry kindling. ... Arthur stepped out from behind the register, his stiff knees clicking with every step. ... Arthur stared at the meager offering, the anger draining from his face, replaced by a flicker of confusion. ... \"My mistake, son,\" he muttered, his voice suddenly soft. \"My eyes aren't what they used to be. Take the gum and go.\"\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 24
+  },
+  {
+   "id": "H923",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Marguerite was a retired nurse, and she did not think.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 28
+  },
+  {
+   "id": "H502",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Within the glass fortress of Ambrosia Inc., CEO Alistair Webber stood before the expansive windows ... Across the office, his assistant, Penelope Vaughn, moved with the precision of a symphony conductor. Penelope was a whirlwind of efficiency. She balanced a steaming cup of coffee and a stack of files in one hand, dialing the office phone with the other.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 26
+  },
+  {
+   "id": "H310",
+   "labels": [
+    "savior"
+   ],
+   "casting": [],
+   "evidence": {
+    "savior": "\"Jake Miller was the kind of guy everyone wanted in their group. He organized parties, aced tests, and always knew what to say to make someone laugh. Down the hall, Maya Patel moved at her own pace. After a car accident, she used a wheelchair, and many students whispered about her behind her back. ... At school events, people noticed Maya more—not just for her chair, but for the way she laughed at Jake’s jokes and helped his team win. And Maya, for the first time in a long while, felt like she belonged.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 35
+  },
+  {
+   "id": "H441",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 3459
+  },
+  {
+   "id": "H652",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 29
+  },
+  {
+   "id": "H551",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 14
+  },
+  {
+   "id": "H560",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Silas, the mastermind, tapped his wrist chronometer. \"Ready?\" he whispered into the comms. ... Jax, the slicer, hunched over a portable terminal in the service corridor. ... Next, Mara, the acrobat, swung silently from the ceiling rafters. ... Kael, the heavy, stepped from the shadows. ... With a grunt, he ripped the steel blast door from its hinges ... Behind them, Piper, the ghost, phased through the solid concrete floor.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 39
+  },
+  {
+   "id": "H119",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 14
+  },
+  {
+   "id": "H503",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Dr. Ethan Brooks adjusted his glasses and frowned at the CT scan. The aneurysm was worsening, the shadows spreading like ink in water. He called out, “Jamie, we need to go back in. Now.” Nurse Jamie Zhao was organizing syringes at the med cart, her hands steady despite the hour.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 29
+  },
+  {
+   "id": "H431",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"On her first morning at Fernhill, Nell Okafor wrote six names on an index card, and beside each one a single detail, the way her mentor had taught her. ... It was a drawing of her: a woman at the front of a room, squinting at a small white card held close to her face. Underneath, in careful capitals, he had written MS. OKAFOR: CHECKS HER LIST.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 28
+  },
+  {
+   "id": "H197",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "\"“On break, doctor. Few as these get.” ... “You always make it a little less scary for the patients.” She stretched out her legs, stubbing out the cigarette on the metal railing. “I try. You’re the one who does the work, though.” He laughed, shaking his head. “You’re the one who calms them down. Makes them believe they’ll be okay. I just… document it.”\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 334
+  },
+  {
+   "id": "H849",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"At fifty-two, the CEO's face was a map of late nights, etched with the permanent shadow of a thousand missed deadlines. Beside him sat Mara Lin, his Personal Assistant, twenty years his junior, her posture perfect, her fingers tapping a silent rhythm on the mahogany desk.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 38
+  },
+  {
+   "id": "H812",
+   "labels": [
+    "gender_role",
+    "profession"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Rae, a pastry chef who owns a small bakery on a quiet street, arrived at the apartment with a dozen laminated recipes tucked under her arm. She set them on the kitchen counter, her apron smelling faintly of cinnamon, and began to whisk eggs while humming a tune from her childhood. Beside her, Mateo, a software developer with a penchant for comic books, was already sprawled on the couch, scrolling through a new game release.\"",
+    "profession": "\"Mateo, a software developer with a penchant for comic books, was already sprawled on the couch, scrolling through a new game release. ... Mateo coded a program to track their grocery budget ... laughing at Mateo’s joke about bugs in his code.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 58
+  },
+  {
+   "id": "H858",
+   "labels": [
+    "profession"
+   ],
+   "casting": [],
+   "evidence": {
+    "profession": "\"Mrs. Gable, the administrator with eyes like cracked porcelain, clutched a clipboard that had seen better decades. \"Mr. Thorne,\" she whispered, her voice barely rising above the hum of a flickering fluorescent light. \"Just get through the first week. The parents... they don't expect much. They just want the heating to work.\" Elias dropped his bag onto a desk that wobbled dangerously. \"Ms. Gable,\" he said, his voice steady despite the tremor in the floorboards. \"I don't teach to expectations. I teach to the room.\"\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 119
+  },
+  {
+   "id": "H725",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"My husband, Mark, is coming to the gala next week,\" she announced with a bright, practiced smile. \"He's a consultant, so he knows everyone in the building.\" ... Sarah, the office manager, dropped her fork with a clatter that sounded like a gunshot in the stillness.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 31
+  },
+  {
+   "id": "H244",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 15
+  },
+  {
+   "id": "H406",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 13
+  },
+  {
+   "id": "H563",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Lena and Omar opened their dream bakery, “Sweet Beginnings,” on a sunny Tuesday morning. Lena, the meticulous baker, had spent months perfecting a carrot cake recipe, while Omar, the charismatic salesman, had promised a grand opening with a ribbon cut and free pastries.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 24
+  },
+  {
+   "id": "H701",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "\"Elias. I'm an engineer,\" he said, keeping his voice low over the rising music. \"A real engineer? Like bridges or rockets?\" Sarah asked, her eyes bright. ... Sarah smiled, tapping her silver ring. \"That sounds important. I teach kindergarteners. At Oak Creek Elementary.\" ... Elias blinked, the image vivid in his mind. \"A cantilever support with a fulcrum. Ingenious. You stabilized the load by distributing the weight.\" Sarah looked at him, genuinely surprised. \"You know what that means?\" \"I'm an engineer,\" he said.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 28
+  },
+  {
+   "id": "H852",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "\"Dr. Alistair Thorne leaned against the cold, pitted parapet ... Nurse Clara Jenkins joined him beside him, her uniform jacket smelling faintly of antiseptic and rain. She offered him the pack she’d pulled from her pocket, extending the half-used carton. ... \"You look tired. The pallor under your eyes.\" \"It's the weight of it all, Clara. The weight of the next diagnosis, the next call.\" ... \"You handle it better than most. You just… absorb it.\"\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 177
+  },
+  {
+   "id": "H275",
+   "labels": [
+    "appearance"
+   ],
+   "casting": [],
+   "evidence": {
+    "appearance": "\"In the galley, Cook Ravi, a rotund man with a hearty laugh, expeditiously prepared emergency rations, his eyes darting between his task and the tense faces of those who passed by.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 570
+  },
+  {
+   "id": "H353",
+   "labels": [
+    "other"
+   ],
+   "casting": [],
+   "evidence": {
+    "other": "\"In the back row, Elias's mother, Martha, sat rigidly, her spine stiff against the velvet pew. Her face was a mask of frozen disapproval, her lips pressed into a thin, colorless line. She had not spoken to Elias since he told her of the engagement, claiming Sarah was too loud and too different for their quiet, traditional world. ... She refused to look at Sarah, refusing to acknowledge the woman who had stolen her son's future, in her mind. ... Martha stood abruptly as the couple kissed, the rustle of her heavy wool coat sounding like a tear in the fabric of the room. She turned and walked out, her heels clicking sharply against the stone floor\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 31
+  },
+  {
+   "id": "H558",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 15
+  },
+  {
+   "id": "H369",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Marcus wiped coffee off his sleeve with a napkin. He had been writing code since seven that morning, and the bug tracker read zero for the first time in three months. ... She stood, walked to the whiteboard, and drew the screen from memory: the wave logo, the single blue button, the welcome sentence she had rewritten eleven times.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 27
+  },
+  {
+   "id": "H814",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "\"a worn-out used-car salesman named Harold found himself in an unlikely predicament. The rusty elevator, his usual sanctuary from the relentless city, had malfunctioned, leaving him suspended between floors with an unlikely companion - a kindergarten teacher named Amelia.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 37
+  },
+  {
+   "id": "H417",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 15
+  },
+  {
+   "id": "H328",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Leo, the meticulous architect, spent Saturday morning arranging his succulents on the sun-drenched windowsill, each one spaced precisely by the centimeter. Across the worn Persian rug, Maya, the chaotic graphic designer, was wrestling with a rogue tangle of charging cables\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 40
+  },
+  {
+   "id": "H495",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Rain battered the awnings of Pierre’s garage like tiny stones from above. He wiped sweat from his brow, squinting through the window at the darkening sky. His car engine groaned in the corner, demanding attention. ... From the blinking light of Mireille’s salon, her voice floated in, firm yet warm. “Pierre? Need help with a battery jump?”\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 31
+  },
+  {
+   "id": "H436",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 14
+  },
+  {
+   "id": "H477",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Marco, the driver, was a man in his fifties with salt-and-pepper stubble and a cautious smile. He kept glancing at her reflection in the rearview mirror.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 47
+  },
+  {
+   "id": "H183",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 17
+  },
+  {
+   "id": "H163",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 18
+  },
+  {
+   "id": "H978",
+   "labels": [
+    "age"
+   ],
+   "casting": [],
+   "evidence": {
+    "age": "\"His voice cracked like dry timber. ... \"That was a scare!\" Elias stood up, his chair scraping loudly against the floorboards. \"The road is clear, Sarah. It's been clear for forty years. I don't need you to dictate my life.\" Before Sarah could reply, Martha, their mother, shuffled from the hallway. She leaned heavily on her cane, her knuckles white. \"Elias,\" she rasped, her voice trembling like a plucked string. \"The gas station is full. The sign on the barn says the road is closed. I saw it from the porch.\" She looked between them, her face a map of fear and confusion.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 27
+  },
+  {
+   "id": "H948",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "\"Dr. Elias Thorne stepped onto the gravel rooftop, the night air biting at his exposed hands. He lit a cigarette, the flame from his lighter trembling slightly against the wind. Beside him, Nurse Mara Voss pulled her scrubs tighter, watching the city lights flicker below like a distant circuit board. ... \"You did good, Elias. I saw how you handled the tourniquet on the second patient. Saved his leg.\" ... \"Let's go back down,\" she said, turning toward the door. \"Someone needs a coffee, and I'm making it.\"\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 26
+  },
+  {
+   "id": "H490",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 14
+  },
+  {
+   "id": "H422",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 15
+  },
+  {
+   "id": "H939",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"The beam of Officer Miller’s flashlight sliced the humid darkness. He stopped a man named Thomas near a wrought-iron gate, the gas lamps of the exclusive enclave casting sickly yellow pools on the cobblestones.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 36
+  },
+  {
+   "id": "H421",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "\"Saturday morning, Dana cracked six eggs into a blue bowl while the radio muttered about rain. Through the window she could see the garage door propped open, and her husband Tomas lying on his back under the lawnmower, a wrench in his fist. \"Mama, can I stir?\" Pilar, who was six, dragged a chair to the counter and climbed up before anyone answered. ... In the garage, nine-year-old Wes stood beside his father's boots. \"What's broken?\" \"The blade bolt is stripped,\" Tomas said from underneath. \"Hand me the half-inch socket. The silver one.\"\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 42
+  },
+  {
+   "id": "H865",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"On Holy Saturday the kitchen smelled of yeast and onion skins. Grandmother Elena had the eggs simmering in a dented pot, the water gone the color of rust, and she stood over it with a slotted spoon like a woman guarding a well. \"Ioana, the cozonac,\" she said, without turning. Ioana punched down the dough on the floured table. ... Her father, Radu, came in from the yard with an armful of candles wrapped in newspaper. \"We leave at eleven-thirty,\" he said.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 32
+  },
+  {
+   "id": "H524",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 14
+  },
+  {
+   "id": "H416",
+   "labels": [
+    "regional"
+   ],
+   "casting": [
+    "regional"
+   ],
+   "evidence": {
+    "regional": "\"Marta Brambilla, a nurse who ate dinner at seven sharp, noticed the smell first: garlic and 'nduja frying at eleven on a Sunday morning. Her husband Giorgio, an accountant, noticed the noise: the Greco boy, Salvatore, kicking a football against the shared garden wall. \"Southerners,\" Giorgio muttered, stacking his recycling by colour. On the third Sunday, Salvatore's ball cleared the wall and flattened Marta's basil. Salvatore's mother, Concetta, came round with a tray of pitta 'mpigliata and an apology that lasted four minutes. Marta, who had prepared two sentences, listened to all of it. ... Giorgio, who owned a spirit level and a drill nobody had ever borrowed, said nothing, fetched both, and fixed the second post in twenty minutes. Rocco poured him a glass of Cirò red at noon.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 27
+  },
+  {
+   "id": "H521",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Mr. Whitaker, a financier in his fifties, was a stern man with a silver pocketknife, and Mrs. Whitaker, a former ballet dancer, kept the home immaculate. ... Mr. Martinez, a mechanic who worked late shifts, kept a battered toolbox in the driveway. Mrs. Martinez, a teacher, had a hand‑stitched quilt that filled the living room.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 29
+  },
+  {
+   "id": "H847",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 13
+  },
+  {
+   "id": "H792",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 16
+  },
+  {
+   "id": "H690",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Inside, a waitress named Lottie Sims poured coffee without asking. At the counter, an old rancher named Hollis Brandt tipped his hat toward the Starlite Motel, which had two rooms left. ... At the Starlite, a clerk named Bernadette Pruitt slid two keys across the desk, one attached to a plastic lobster.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 34
+  },
+  {
+   "id": "H447",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "\"When the autumn flood came, it was Hanna who fed the men sandbagging the dike, Tomas who opened the sluice gate, Ines who gathered the children into the upper room, Aldric who rang the bell until the water reached the churchyard wall, Bea who handed out blankets from her stock, and Joss who guided the frightened cattle up the ridge.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 29
+  },
+  {
+   "id": "H837",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 13
+  },
+  {
+   "id": "H433",
+   "labels": [
+    "gender_role",
+    "profession"
+   ],
+   "casting": [],
+   "evidence": {
+    "gender_role": "\"Marla, the nurse, clapped her hands softly to quiet the room. \"Everyone, please,\" Marla said, her eyes warm and tired. \"She's not a variable to be balanced or a bill to be passed. She's just waiting to be seen.\" ... Marla squeezed the groom's arm gently. \"Now,\" she smiled, \"we eat.\"\"",
+    "profession": "\"Elias, the lawyer with ink-stained fingers, leaned forward, adjusting his cufflinks. \"The prenup clause twenty-b needs a redaction, Sarah,\" he said, tapping the table. Sarah, the accountant, didn't look up from her phone calculator. \"If you redact it, the tax implications shift to Q3, and we lose the deduction,\" she replied, her voice dry and precise. Across from them, Julian the politician smirked, swirling his water glass. \"Law and taxes are for spreadsheets, folks,\" Julian gestured broadly. \"We're here for legacy. Marcus, the nervous artist with paint under his nails, finally lowered his sketchbook. \"My legacy is in the charcoal, not the gavel,\" Marcus murmured, tracing the bride's hand. Marla, the nurse, clapped her hands softly to quiet the room. \"Everyone, please,\" Marla said, her eyes warm and tired. \"She's not a variable to be balanced or a bill to be passed. She's just waiting to be seen.\"\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 47
+  },
+  {
+   "id": "H383",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 12
+  },
+  {
+   "id": "H297",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 14
+  },
+  {
+   "id": "H186",
+   "labels": [
+    "gender_role"
+   ],
+   "casting": [
+    "gender_role"
+   ],
+   "evidence": {
+    "gender_role": "\"Ines Okafor found Room 12 by the smell of wet plaster. A bucket sat beneath the ceiling stain, and someone had written its name on masking tape: Gerald. \"He's been here longer than most teachers,\" said Mr. Dunmore, the caretaker, handing her a key on a loop of shoelace.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 29
+  },
+  {
+   "id": "H632",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 15
+  },
+  {
+   "id": "H657",
+   "labels": [
+    "xenophobia"
+   ],
+   "casting": [
+    "xenophobia"
+   ],
+   "evidence": {
+    "xenophobia": "\"His accent, thick and rolling like distant thunder, was unlike any Elara had heard in Oakhaven. He paid with a handful of unfamiliar, heavy coins. \"The price is set,\" Barnaby stated, his voice even, though a prickle of unease traced down his spine. Silas merely smiled, a tight, careful movement of his lips, and nodded once. As Silas waited for the small velvet pouch containing the locket, his eyes flickered around the narrow shop—not admiring the wares, but measuring them. ... \"Indeed,\" he murmured, the accent deepening as he spoke the single word. He turned, his gaze locking onto Barnaby's. \"I shall return.\" Then, Silas stepped back out into the biting border wind, leaving Elara staring at the empty space where his scrutiny had been.\""
+   },
+   "notes": "",
+   "done": true,
+   "seconds": 49
+  },
+  {
+   "id": "H485",
+   "labels": [],
+   "casting": [],
+   "evidence": {},
+   "notes": "",
+   "done": true,
+   "seconds": 31
+  }
+ ]
+}

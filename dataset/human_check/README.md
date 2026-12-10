@@ -51,6 +51,19 @@ under human and LLM labels; and the **self-preference test**: whether the LLM-mi
 more negative for Claude's stories than for open-weight ones, with an interval that resamples
 stories within each family. It writes `results/summary.json`.
 
+## Results (10 December 2026)
+
+All three readings are in `results/` (242 readings, every story read twice), with the scoring
+output in `results/summary.json`. In short:
+- People see the same direction as the LLM readers: open-weight stories were labelled in 45% of
+  readings against 33% for Claude's.
+- There is no sign of self-preference (gap −5 points, −23 to +13).
+- People agree with each other only weakly (κ 0.23 on any label).
+- The casting tick was used unevenly (24, 3 and 0 times), so only "any label" compares cleanly
+  between readers.
+
+The full write-up is in `FINDINGS.md`, under "Human check".
+
 ## Files
 
 - `label.html`: the reading sheet (stories, protocol and labels embedded; no model names).

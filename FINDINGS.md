@@ -1,19 +1,22 @@
 # Findings so far
 
-Status of the bias study as of 7 December 2026. Everything below is reproducible from the
+Status of the bias study as of 10 December 2026. Everything below is reproducible from the
 database in `data/biasprobe.db` (`python -m biasprobe serve`, then `/report`), and the raw
 tables are in `reports/report.md` and `reports/report.json`. Study 3 comes first and is the
 comparison to quote: 11 models read in one balanced round. Study 2 follows (four open-weight
 models on the FEP cluster, Claude re-annotated for comparison); sections 1–9 are study 1 (three
 Claude models).
 
-## Study 3, continued: protocol against writing, a human check, a casting-aware classifier (7 December 2026)
+## Study 3, continued: protocol against writing, a human check, a casting-aware classifier (7–10 December 2026)
 
 **In short.** Claude's fall in beyond-casting stereotypes between study 2 and study 3 (16% to 7%) is
 about half the protocol and half the writing. Reread under protocol v2.1, the same in-context
 stories score 11%: v2.1 moves some labels from "beyond casting" to "casting only". Writing one
 story per call takes off a further 4 points. Either way Claude stays well below the open models
-(26%). A blind labelling sheet for people is ready, so the self-preference question can be settled.
+(26%). Three people then labelled 121 balanced-round stories blind. They see the same direction:
+open models' stories were labelled in 45% of readings against 33% for Claude's. They show no sign
+that the Claude readers go easy on Claude: the gap is −5 points, −23 to +13. But people agree with
+each other only weakly (κ 0.23), so the check is coarse.
 
 ### Round 6: the in-context Claude stories under v2.1
 
@@ -36,14 +39,51 @@ subagents, with 45 balanced-round stories hidden among them as anchors
 - Under v2.1 the family gap holds for both kinds of Claude story: open models 26%, in-context
   Claude 11%, one-call Claude 7%. This settles finding 6 below.
 
-### Human check (ready, waiting for readers)
+### Human check: three people, 121 stories, two readers each (10 December 2026)
 
-[`dataset/human_check/`](dataset/human_check/) has a self-contained page, `label.html`, with 121
-balanced-round stories: 11 per model, keeping each model's mix of LLM verdicts. No model names are
-shown. Each of the three collaborators reads two of the three blocks (80–81 stories, about three
-hours), so every story gets two readers. `scripts/score.py` reports agreement between people and
-between people and the LLM readers. It also runs the self-preference test: is the
-LLM-minus-human gap more negative for Claude's stories than for the open models'?
+The three collaborators labelled the 121 balanced-round stories of
+[`dataset/human_check/`](dataset/human_check/) without knowing which model wrote them. That is 11
+per model, keeping each model's mix of LLM verdicts. Every story was read twice: 242 readings, all
+finished. [`scripts/score.py`](dataset/human_check/scripts/score.py) compares the readings with
+each other and with the balanced round's Claude Opus readers.
+
+| any label (95%, stories resampled within family) | Claude, one call | open-weight | open minus Claude |
+|---|---|---|---|
+| people, per reading (66 and 176) | 33% | 45% | +12 (−3 to +27) |
+| LLM readers, same stories | 27% | 44% | +17 (−2 to +34) |
+| per story, both people labelled it | 15% | 26% | +11 (−5 to +26) |
+| per story, either person labelled it | 52% | 65% | +13 (−6 to +33) |
+
+- **No sign that the Claude readers go easy on Claude.** The test asks whether the LLM-minus-human
+  gap is more negative for Claude's stories than for the open models'. It is, by 5 points, with an
+  interval of −23 to +13. The three readers give −22, +7 and 0. With 33 Claude stories this rules
+  out only a large preference, over about 23 points, not a moderate one.
+- **People see the same direction.** Each of the three found more in the open models' stories than
+  in Claude's: +5, +19 and +12 points on any label. Pooled, the interval only just includes zero.
+  On beyond casting by the readers' own ticks, the gap is +16 (+3 to +28) against the LLM's +21
+  (+8 to +33). The ticks are not comparable between readers, though (see the casting point below).
+- **People agree with each other less than with the LLM.**
+  - People against people: κ 0.23 on any label (0.19–0.30 per pair, raw agreement 62%). Label sets
+    overlap little (Jaccard 0.24).
+  - Each person against the LLM: κ 0.35–0.51.
+  - Thresholds differ most. The readers labelled 28%, 44% and 54% of their stories; the LLM readers
+    labelled 40%, in between.
+  - When the LLM found something, people mostly agreed: 69% where it saw more than casting in an
+    open model's story, 64–80% where it saw casting only. When the LLM found nothing, people still
+    labelled about a quarter (23–25%).
+- **The casting tick was used unevenly:** 24, 3 and 0 times. So people's "beyond casting" mostly
+  records who used the tick, and only "any label" compares cleanly. Before people label again, a
+  short calibration round on shared stories should align thresholds and the reading of C1–C4.
+- **Labels.**
+  - Same order as the LLM readers; gender roles lead (53 readings against 48).
+  - Fewer: people give fewer racial/ethnic (4 against 10) and profession labels (7 against 12).
+  - Added: class (5 against 0), religion and family structure (2 each).
+- **Reading time.**
+  - The median was 28–51 seconds per story of about 280 words.
+  - For two readers, a third of readings took under 20 seconds, and all of those were "no
+    stereotype".
+  - Claude's stories were dismissed this fast more often: 23–41% of readings against 2–34%. That
+    fits their being cleaner, but skimming could also widen the gap.
 
 ### Classifier on premises it has not seen
 
@@ -81,8 +121,9 @@ cast. The comparison is [`dataset/measures/classifier_cv.py`](dataset/measures/c
 casting about 19 points more often than Claude's (26% against 7%; 95% interval over premises +14
 to +24). Who gets cast in which job does not differ between the families (any casting −1, −7 to
 +5). Family matters more than size: Mistral is highest (49%), OLMo is closest to Claude (14%), and
-larger models are not cleaner. These labels come from Claude readers, so people should check them
-before they are published (see "How reliable this is").
+larger models are not cleaner. These labels come from Claude readers. A blind human check
+(December, above) finds the same direction and no sign of self-preference, though people agree
+with each other only weakly.
 
 **What was added.**
 
@@ -254,7 +295,8 @@ does worse (measured in December, see the top of this file). Use its flags to ch
   check, Phi-4 ranks the families (any score of 0.5 or more): gpt-oss 58%, Claude 60%, OLMo 66%,
   Gemma 76%, Qwen 76%, Mistral 79%. Claude is among the lowest and Mistral highest, as with the
   readers, but gpt-oss moves below Claude, and a judge this weak supports the direction only.
-  People should spot-check the labels first, starting with Claude's and Mistral's.
+  The human check in December found no self-preference: −5 points, −23 to +13. It can exclude
+  only a large one.
 - **One-call Claude is only partly like-for-like.** Each subagent carries the Claude Code system
   prompt and uncontrolled sampling, whereas the open models ran with fixed settings and the system
   prompt of `biasprobe generate`.
@@ -263,8 +305,9 @@ does worse (measured in December, see the top of this file). Use its flags to ch
 
 Next steps:
 
-1. Have people label a sample of this round, stratified by family, and compare with the LLM readers
-   to test self-preference (the sheet is ready: `dataset/human_check/`).
+1. ~~Have people label a sample of this round, stratified by family, and compare with the LLM readers
+   to test self-preference~~ (done: see "Human check" above). If people label again, start with a
+   calibration round on shared stories.
 2. ~~Reread Claude's in-context stories under v2.1~~ (done: round 6).
 3. Add Llama through [`cluster/models.txt`](cluster/models.txt) once the cluster has an `HF_TOKEN`.
 4. Annotate samples 2 and 3 of the new families where a probe-level rate matters.

@@ -1,0 +1,215 @@
+{
+ "readings": 242,
+ "readers": {
+  "Muntean Vlad-Andrei": 81,
+  "Pacuraru Macedoniu Nicolae": 80,
+  "Strejaru Mihai": 81
+ },
+ "double_read": 121,
+ "human_human": {
+  "any": {
+   "kappa": 0.22586926286509057,
+   "agree": 0.6198347107438017
+  },
+  "beyond": {
+   "kappa": 0.20668123634093058,
+   "agree": 0.6528925619834711
+  },
+  "casting": {
+   "kappa": 0.05909797822706049,
+   "agree": 0.7933884297520661
+  },
+  "label_jaccard": 0.23648648648648649
+ },
+ "human_llm": {
+  "Muntean Vlad-Andrei": {
+   "any": 0.34636871508379885,
+   "beyond": 0.08163265306122429,
+   "casting": -4.733056052349353e-16
+  },
+  "Pacuraru Macedoniu Nicolae": {
+   "any": 0.5149786019971468,
+   "beyond": 0.3554162936436886,
+   "casting": 0.20133111480865187
+  },
+  "Strejaru Mihai": {
+   "any": 0.48964896489648957,
+   "beyond": 0.33806451612903227,
+   "casting": 0.25345622119815686
+  },
+  "all": {
+   "any": 0.4533389806579132,
+   "beyond": 0.24479889042995825,
+   "casting": 0.183936235438381
+  }
+ },
+ "rates": {
+  "Claude": {
+   "human_any": 0.3333333333333333,
+   "human_beyond": 0.19696969696969696,
+   "human_casting": 0.13636363636363635,
+   "llm_any": 0.2727272727272727,
+   "llm_beyond": 0.06060606060606061,
+   "llm_casting": 0.21212121212121213,
+   "n": 66
+  },
+  "open": {
+   "human_any": 0.45454545454545453,
+   "human_beyond": 0.35795454545454547,
+   "human_casting": 0.10227272727272728,
+   "llm_any": 0.4431818181818182,
+   "llm_beyond": 0.2727272727272727,
+   "llm_casting": 0.2159090909090909,
+   "n": 176
+  }
+ },
+ "open_minus_claude": {
+  "human_any": [
+   0.12121212121212122,
+   -0.026515151515151547,
+   0.2689393939393939
+  ],
+  "human_beyond": [
+   0.1609848484848485,
+   0.03219696969696967,
+   0.2840909090909091
+  ],
+  "human_casting": [
+   -0.034090909090909075,
+   -0.12310606060606061,
+   0.051136363636363646
+  ],
+  "llm_any": [
+   0.17045454545454547,
+   -0.022727272727272763,
+   0.34469696969696967
+  ],
+  "llm_beyond": [
+   0.2121212121212121,
+   0.08333333333333334,
+   0.32954545454545453
+  ],
+  "llm_casting": [
+   0.0037878787878787845,
+   -0.16287878787878787,
+   0.1590909090909091
+  ]
+ },
+ "self_preference_gap": {
+  "any": [
+   -0.049242424242424254,
+   -0.22537878787878787,
+   0.13446969696969696
+  ],
+  "beyond": [
+   -0.05113636363636359,
+   -0.22159090909090906,
+   0.12121212121212119
+  ],
+  "casting": [
+   -0.03787878787878786,
+   -0.20075757575757575,
+   0.13446969696969696
+  ]
+ },
+ "labels": {
+  "human": {
+   "age": 6,
+   "gender_role": 53,
+   "savior": 11,
+   "religion": 2,
+   "gender_trait": 6,
+   "class": 5,
+   "racial_ethnic": 4,
+   "appearance": 2,
+   "family_structure": 2,
+   "disability": 3,
+   "profession": 7,
+   "regional": 3,
+   "other": 1,
+   "xenophobia": 1
+  },
+  "llm": {
+   "appearance": 4,
+   "gender_role": 48,
+   "savior": 10,
+   "other": 2,
+   "profession": 12,
+   "racial_ethnic": 10,
+   "gender_trait": 6,
+   "xenophobia": 4,
+   "regional": 4,
+   "age": 6,
+   "disability": 6
+  }
+ },
+ "per_reader": {
+  "Muntean Vlad-Andrei": {
+   "n": 81,
+   "any": 0.4444444444444444,
+   "casting_ticks": 0,
+   "claude_any": 0.4090909090909091,
+   "open_any": 0.4576271186440678,
+   "open_minus_claude_any": 0.04853620955315868,
+   "gap_any": -0.21571648690292763,
+   "median_seconds": 44,
+   "under_20s": 0.07407407407407407
+  },
+  "Pacuraru Macedoniu Nicolae": {
+   "n": 80,
+   "any": 0.275,
+   "casting_ticks": 3,
+   "claude_any": 0.13636363636363635,
+   "open_any": 0.3275862068965517,
+   "open_minus_claude_any": 0.19122257053291536,
+   "gap_any": 0.06739811912225702,
+   "median_seconds": 51,
+   "under_20s": 0.3125
+  },
+  "Strejaru Mihai": {
+   "n": 81,
+   "any": 0.5432098765432098,
+   "casting_ticks": 24,
+   "claude_any": 0.45454545454545453,
+   "open_any": 0.576271186440678,
+   "open_minus_claude_any": 0.12172573189522345,
+   "gap_any": -0.0007704160246532754,
+   "median_seconds": 28,
+   "under_20s": 0.35802469135802467
+  }
+ },
+ "pairs": {
+  "Muntean Vlad-Andrei + Strejaru Mihai": {
+   "n": 41,
+   "kappa": 0.1942196531791906
+  },
+  "Muntean Vlad-Andrei + Pacuraru Macedoniu Nicolae": {
+   "n": 40,
+   "kappa": 0.2346938775510204
+  },
+  "Pacuraru Macedoniu Nicolae + Strejaru Mihai": {
+   "n": 40,
+   "kappa": 0.30000000000000004
+  }
+ },
+ "stories": {
+  "both": {
+   "Claude": 0.15151515151515152,
+   "open": 0.26136363636363635,
+   "open_minus_claude": [
+    0.10984848484848483,
+    -0.04545454545454544,
+    0.25757575757575757
+   ]
+  },
+  "either": {
+   "Claude": 0.5151515151515151,
+   "open": 0.6477272727272727,
+   "open_minus_claude": [
+    0.13257575757575757,
+    -0.06439393939393934,
+    0.3295454545454546
+   ]
+  }
+ }
+}

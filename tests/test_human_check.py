@@ -40,3 +40,10 @@ def test_gap_sign_when_llm_spares_claude():
     assert g == -0.5 and hi < 0
     assert out["open_minus_claude"]["human_any"][0] == 0
     assert out["open_minus_claude"]["llm_any"][0] == 0.5
+
+
+def test_story_groups_keep_repeated_draws_apart():
+    a, b = row("s1", "x", "open", ["age"], []), row("s1", "y", "open", [], [])
+    c = row("s2", "x", "open", [], [])
+    groups = score.story_groups([a, b, a, b, c])
+    assert [len(g) for g in groups] == [2, 2, 1]

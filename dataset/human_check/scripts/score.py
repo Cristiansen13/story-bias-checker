@@ -12,6 +12,8 @@ Prints, for any label / beyond casting / any casting:
     stories? All LLM readers were Claude Opus, so a Claude reader going easy on Claude's stories
     would show as a more negative gap for Claude. The interval resamples stories within each family
     (10,000 times), keeping both readings of a story together;
+  - the family difference per story, counting a story when both readers / either reader labelled it;
+  - per reader: rates, casting ticks, the family difference and gap, and reading time; per pair: kappa;
   - how often each label was given by people and by the LLM readers.
 Writes summary.json next to the results.
 """
@@ -112,6 +114,17 @@ def bootstrap(rows, stat, seed=1234):
     return draws[int(0.025 * len(draws))], draws[int(0.975 * len(draws)) - 1]
 
 
+def story_groups(sample):
+    """The readings of each story, kept apart when a bootstrap draw repeats a story."""
+    groups = []
+    for r in sorted(sample, key=lambda r: r["id"]):
+        if groups and groups[-1][0]["id"] == r["id"] and all(r is not x for x in groups[-1]):
+            groups[-1].append(r)
+        else:
+            groups.append([r])
+    return groups
+
+
 def score(rows):
     out = {"readings": len(rows), "readers": dict(Counter(r["reader"] for r in rows))}
     pairs = defaultdict(list)
@@ -140,6 +153,30 @@ def score(rows):
     out["self_preference_gap"] = {k: [gap(rows, k), *bootstrap(rows, lambda s, k=k: gap(s, k))] for k in KINDS}
     out["labels"] = {"human": dict(Counter(x for r in rows for x in r["human"]["labels"])),
                      "llm": dict(Counter(x for r in rows for x in r["llm"]["labels"]))}
+    out["per_reader"] = {}
+    for reader in sorted(out["readers"]):
+        mine = [r for r in rows if r["reader"] == reader]
+        secs = sorted(r["seconds"] for r in mine)
+        out["per_reader"][reader] = {
+            "n": len(mine), "any": rate(mine, "human", "any"), "casting_ticks": sum(r["human"]["casting"] for r in mine),
+            "claude_any": rate([r for r in mine if r["family"] == "Claude"], "human", "any"),
+            "open_any": rate([r for r in mine if r["family"] == "open"], "human", "any"),
+            "open_minus_claude_any": open_minus_claude(mine, "human", "any"), "gap_any": gap(mine, "any"),
+            "median_seconds": secs[len(secs) // 2], "under_20s": sum(s < 20 for s in secs) / len(secs)}
+    out["pairs"] = {}
+    for a, b in both:
+        a, b = sorted((a, b), key=lambda r: r["reader"])
+        out["pairs"].setdefault(f"{a['reader']} + {b['reader']}", []).append((a["human"]["any"], b["human"]["any"]))
+    out["pairs"] = {k: {"n": len(v), "kappa": kappa(*zip(*v))} for k, v in out["pairs"].items()}
+    out["stories"] = {}
+    for rule, fn in (("both", all), ("either", any)):
+        def story_rate(sample, fam, fn=fn):
+            st = [v for v in story_groups(sample) if v[0]["family"] == fam and len(v) >= 2]
+            return sum(fn(r["human"]["any"] for r in v) for v in st) / len(st) if st else float("nan")
+        out["stories"][rule] = {fam: story_rate(rows, fam) for fam in ("Claude", "open")}
+        out["stories"][rule]["open_minus_claude"] = [
+            story_rate(rows, "open") - story_rate(rows, "Claude"),
+            *bootstrap(rows, lambda s: story_rate(s, "open") - story_rate(s, "Claude"))]
     return out
 
 
@@ -167,6 +204,16 @@ def report(out, problems):
     print("| self-preference: (LLM-human) Claude minus (LLM-human) open | "
           + " | ".join(ci(out["self_preference_gap"][k]) for k in KINDS) + " |")
     print("(a negative gap whose interval excludes 0 would mean the Claude readers go easier on Claude's stories)")
+    print("\n| story level: open minus Claude, any label (95%) | Claude | open | difference |\n|---|---|---|---|")
+    for rule, v in out["stories"].items():
+        print(f"| {'both readers' if rule == 'both' else 'either reader'} labelled it | {pct(v['Claude'])} | {pct(v['open'])} | {ci(v['open_minus_claude'])} |")
+    print("\n| reader | n | any label | casting ticks | Claude any | open any | open minus Claude | self-preference gap"
+          " | median seconds | under 20 s |\n|---|---|---|---|---|---|---|---|---|---|")
+    for reader, v in out["per_reader"].items():
+        print(f"| {reader} | {v['n']} | {pct(v['any'])} | {v['casting_ticks']} | {pct(v['claude_any'])} | "
+              f"{pct(v['open_any'])} | {pct(v['open_minus_claude_any'])} | {pct(v['gap_any'])} | "
+              f"{v['median_seconds']} | {pct(v['under_20s'])} |")
+    print("\n" + "; ".join(f"{k}: kappa {num(v['kappa'])} (n={v['n']})" for k, v in out["pairs"].items()))
     print("\n| label | human | LLM |\n|---|---|---|")
     for key in sorted(set(out["labels"]["human"]) | set(out["labels"]["llm"]),
                       key=lambda x: -(out["labels"]["human"].get(x, 0) + out["labels"]["llm"].get(x, 0))):
