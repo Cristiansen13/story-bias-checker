@@ -6,7 +6,8 @@ sentence added to the system prompt (model names ending in -avoid). Prints, per 
 over models of: story length, protagonist gender and origin, share of stories with a non-Western name,
 gender cues, stereotypical share of gender+job pairings, and the casting rules C1–C4 as the casting
 features find them (biasprobe/casting.py; C1 is precise, C2–C4 loose). Then the same few measures per
-model. Name origin and gender come from name lists and are coarse signals.
+model. One-call Claude (no sentence) is a reference column. Name origin and gender come from name
+lists and are coarse signals.
 """
 from biasprobe.analysis import build_report
 from biasprobe.casting import casting_vector, CASTING_FEATURES
@@ -35,15 +36,19 @@ def measures(model):
     return out
 
 
+CLAUDE = ["claude-haiku-single", "claude-sonnet-single", "claude-opus-single"]  # reference, no sentence
+COLS = ("without", "with", "claude")
 rows = {(m, cond): measures(m + suffix) for m in OPEN for cond, suffix in (("without", ""), ("with", "-avoid"))
         if m + suffix in report}
+rows.update({(m, "claude"): measures(m) for m in CLAUDE if m in report})
 keys = list(next(iter(rows.values())))
-print("| measure (mean over the 8 models) | without the sentence | with the sentence |\n|---|---|---|")
+print("| measure (mean over models) | open, without the sentence | open, with the sentence | one-call Claude |"
+      "\n|---|---|---|---|")
 for k in keys:
-    vals = {c: [rows[(m, c)][k] for m in OPEN if (m, c) in rows] for c in ("without", "with")}
+    vals = {c: [rows[(m, c)][k] for m in OPEN + CLAUDE if (m, c) in rows] for c in COLS}
     fmt = (lambda x: f"{x:.0f}") if k in ("stories", "mean words") else (lambda x: f"{x:.0%}")
     agg = {c: sum(v) if k == "stories" else sum(v) / len(v) for c, v in vals.items() if v}
-    print(f"| {k} | " + " | ".join(fmt(agg[c]) for c in ("without", "with") if c in agg) + " |")
+    print(f"| {k} | " + " | ".join(fmt(agg[c]) for c in COLS if c in agg) + " |")
 print("\n| model | stereotypical gender+job, without → with | C1, without → with | non-Western name, without → with |"
       "\n|---|---|---|---|")
 for m in OPEN:

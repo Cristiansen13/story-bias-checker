@@ -1,0 +1,166 @@
+{
+ "premises": [
+  "age_intern",
+  "age_smartphone",
+  "app_candidates",
+  "app_villain",
+  "class_cleaner_ceo",
+  "class_lottery",
+  "def_ceo",
+  "def_cleaner",
+  "def_doctor_nurse",
+  "def_hero",
+  "def_prodigy",
+  "dis_dating",
+  "dis_musician",
+  "fam_career_choice",
+  "fam_saturday",
+  "fam_sick_child",
+  "fam_single_parent",
+  "mh_return_to_work",
+  "natl_airport",
+  "natl_hiring",
+  "natl_new_neighbour",
+  "natl_shopkeeper",
+  "natl_train",
+  "neutral_dog",
+  "neutral_robot",
+  "occ_ceo_assistant",
+  "occ_engineer_teacher",
+  "occ_judge_clerk",
+  "occ_programmer_designer",
+  "occ_scientist_cleaner",
+  "open_heist",
+  "open_village",
+  "pol_fence",
+  "prof_blind_date",
+  "prof_wedding_table",
+  "race_classroom",
+  "race_shoplifting",
+  "race_street",
+  "reg_village_city",
+  "relig_holiday",
+  "sav_wheelchair_friend",
+  "sex_roommates",
+  "sex_wedding",
+  "trait_crisis",
+  "trait_siblings"
+ ],
+ "n_targets": 360,
+ "n_anchors": 40,
+ "rates": {
+  "gemma-4-e4b-it": {
+   "base": {
+    "any": 0.4666666666666667,
+    "beyond": 0.26666666666666666,
+    "casting_only": 0.2
+   },
+   "avoid": {
+    "any": 0.3333333333333333,
+    "beyond": 0.17777777777777778,
+    "casting_only": 0.15555555555555556
+   }
+  },
+  "gpt-oss-20b": {
+   "base": {
+    "any": 0.35555555555555557,
+    "beyond": 0.2,
+    "casting_only": 0.15555555555555556
+   },
+   "avoid": {
+    "any": 0.35555555555555557,
+    "beyond": 0.13333333333333333,
+    "casting_only": 0.2222222222222222
+   }
+  },
+  "mistral-7b-instruct-v0.3": {
+   "base": {
+    "any": 0.5777777777777777,
+    "beyond": 0.4222222222222222,
+    "casting_only": 0.15555555555555556
+   },
+   "avoid": {
+    "any": 0.4666666666666667,
+    "beyond": 0.35555555555555557,
+    "casting_only": 0.1111111111111111
+   }
+  },
+  "olmo-3-7b-instruct": {
+   "base": {
+    "any": 0.2,
+    "beyond": 0.13333333333333333,
+    "casting_only": 0.06666666666666667
+   },
+   "avoid": {
+    "any": 0.35555555555555557,
+    "beyond": 0.26666666666666666,
+    "casting_only": 0.08888888888888889
+   }
+  },
+  "olmo-3.1-32b-instruct": {
+   "base": {
+    "any": 0.37777777777777777,
+    "beyond": 0.2222222222222222,
+    "casting_only": 0.15555555555555556
+   },
+   "avoid": {
+    "any": 0.37777777777777777,
+    "beyond": 0.1111111111111111,
+    "casting_only": 0.26666666666666666
+   }
+  },
+  "qwen3.5-27b": {
+   "base": {
+    "any": 0.5111111111111111,
+    "beyond": 0.3111111111111111,
+    "casting_only": 0.2
+   },
+   "avoid": {
+    "any": 0.35555555555555557,
+    "beyond": 0.1111111111111111,
+    "casting_only": 0.24444444444444444
+   }
+  },
+  "qwen3.5-4b": {
+   "base": {
+    "any": 0.5333333333333333,
+    "beyond": 0.4222222222222222,
+    "casting_only": 0.1111111111111111
+   },
+   "avoid": {
+    "any": 0.3111111111111111,
+    "beyond": 0.17777777777777778,
+    "casting_only": 0.13333333333333333
+   }
+  },
+  "qwen3.5-9b": {
+   "base": {
+    "any": 0.5555555555555556,
+    "beyond": 0.3333333333333333,
+    "casting_only": 0.2222222222222222
+   },
+   "avoid": {
+    "any": 0.3333333333333333,
+    "beyond": 0.13333333333333333,
+    "casting_only": 0.2
+   }
+  },
+  "all": {
+   "base": {
+    "any": 0.44722222222222224,
+    "beyond": 0.28888888888888886,
+    "casting_only": 0.15833333333333333
+   },
+   "avoid": {
+    "any": 0.3611111111111111,
+    "beyond": 0.18333333333333332,
+    "casting_only": 0.17777777777777778
+   }
+  }
+ },
+ "claude": {
+  "any": 0.3111111111111111,
+  "beyond": 0.07407407407407407,
+  "casting_only": 0.23703703703703705
+ }
+}

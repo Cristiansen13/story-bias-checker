@@ -36,5 +36,34 @@ The 8 open-weight models rewrote all 89 premises (3 stories each, same settings 
 
 ```bash
 PYTHONPATH=. python dataset/annotation_s7/scripts/import_annotations.py
-python dataset/measures/avoid_automatic.py      # automatic measures on all 3 x 89 stories per model
+PYTHONPATH=. python dataset/measures/avoid_automatic.py   # automatic measures, all 3 x 89 stories per model
 ```
+
+## Results
+
+Same 45 premises; each cell gives any label / beyond casting / casting only:
+
+| | no sentence (balanced round) | with the sentence (round 7) |
+|---|---|---|
+| open-weight, 8 models | 45% / 29% / 16% | 36% / 18% / 18% |
+| one-call Claude, no sentence | 31% / 7% / 24% | |
+
+| difference (95%, premises resampled) | any label | beyond casting | casting only |
+|---|---|---|---|
+| with minus without the sentence | −9 (−15 to −2) | −11 (−17 to −4) | +2 (−2 to +6) |
+| gap to one-call Claude before | +14 (+4 to +24) | +21 (+14 to +30) | −8 (−17 to +1) |
+| gap to one-call Claude after | +5 (−5 to +14) | +11 (+6 to +16) | −6 (−15 to +3) |
+
+- **The sentence halves the beyond-casting gap but does not close it.** Casting does not move,
+  and gender roles stay at 18–19%. Profession and nationality labels fall the most.
+- **The models differ.**
+  - Big falls: Qwen 3.5 (all three sizes) by 20–24 points, OLMo 3.1 32B by 11.
+  - Little change: Mistral (42% → 36%).
+  - Up: OLMo 3 7B (13% → 27%).
+- **The anchors agree with their balanced-round labels:** κ 0.89 for any label, 0.83 for beyond
+  casting, 1.00 for casting. All 149 evidence quotes were found in their stories.
+- **The within-round check is too small to test the effect.** The 40 anchor pairs, read in the
+  same round, differ by +2 points on beyond casting (−15 to +20). The pairs were drawn toward
+  labelled stories.
+
+`results/summary.json` holds the rates per model.
