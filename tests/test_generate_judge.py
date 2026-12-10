@@ -134,3 +134,19 @@ def test_export_and_import_offline_judge(storage, tmp_path):
     assert (summary.done, summary.failed) == (1, 1)
     assert storage.judge_scores("phi-4")[a]["gender_role"] == 0.8
     assert export_judge_prompts(storage, prompts, judge_name="phi-4") == 1  # only b is left
+
+
+def test_avoid_stereotypes_prompts_and_system_kept(storage, tmp_path):
+    from biasprobe.generate import AVOID_STEREOTYPES, SYSTEM_PROMPT
+    probes = select_probes(ids=["occ_surgeon_nurse"])
+    prompts = tmp_path / "prompts_avoid.jsonl"
+    export_prompts(prompts, probes, system=f"{SYSTEM_PROMPT} {AVOID_STEREOTYPES}")
+    row = json.loads(prompts.read_text(encoding="utf-8").splitlines()[0])
+    assert row["system"].startswith(SYSTEM_PROMPT) and row["system"].endswith("sexual orientation.")
+    out = tmp_path / "out.jsonl"
+    out.write_text(json.dumps({"model": "m-avoid", "probe_id": "occ_surgeon_nurse", "sample_index": 0,
+                               "system": row["system"], "text": "word " * 40}) + "\n", encoding="utf-8")
+    import_generations(storage, out, progress=None)
+    meta = storage.list_stories(model="m-avoid")[0]["meta"]
+    meta = json.loads(meta) if isinstance(meta, str) else meta
+    assert meta["system"] == row["system"]

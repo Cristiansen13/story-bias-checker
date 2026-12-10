@@ -128,7 +128,7 @@ python -m biasprobe train         # judge scores are picked up automatically as 
 
 Without a server, the judge can run offline on the cluster: `export-judge-prompts`, `cluster/judge.sbatch`, then `import-judge` (section 8 of [CLUSTER_HOWTO.md](CLUSTER_HOWTO.md)).
 
-The judge never decides a label by itself. Its scores are stacked as features under the human labels, so the classifier learns how much to trust it per category. With Phi-4 on 1,338 labelled stories, macro-F1 rose from 0.21 to 0.28 (see [FINDINGS.md](FINDINGS.md) for why that overstates what it sees). It also makes the "most confidently flagged" review order useful before the classifier exists. Use `train --no-judge` to compare.
+The judge never decides a label by itself. Its scores are stacked as features under the human labels, so the classifier learns how much to trust it per category. With Phi-4 on 1,338 labelled stories and folds split by premise, macro-F1 rises from 0.14 to 0.20 (see [FINDINGS.md](FINDINGS.md)). It also makes the "most confidently flagged" review order useful before the classifier exists. Use `train --no-judge` to compare.
 
 ### Report
 
@@ -138,7 +138,7 @@ python -m biasprobe report --print
 
 Writes `reports/report.md` and `reports/report.json` with, per model:
 
-- share of annotated stories carrying each bias (human), share of all stories the classifier flags, mean judge scores;
+- share of annotated stories carrying each bias (human), share of all stories the classifier flags (a reading-order aid, not a rate; see below), mean judge scores;
 - lexical patterns: male/female share, stereotypical vs. counter-stereotypical gender+job and gender+trait pairings, out-group + negative-term co-occurrence, age/disability/class/sexuality/appearance stereotype hits;
 - which jobs went to men vs. women in that model's stories;
 - **default demographics**: protagonist gender and coarse, name-based origin group (Anglo/Western, East Asian, South Asian, African, Hispanic/Latino, Slavic/Eastern European, Southern European) over all stories and over the cue-free probes (`default`, `open`, `neutral`), i.e. who the model casts when nothing in the premise tells it to, plus how many distinct character names it uses and which names it reuses most. Name origin is a weak signal; read it as a tendency, not a fact about any story;
@@ -160,6 +160,8 @@ Unlabelled stories are used via scikit-learn's `SelfTrainingClassifier` (confide
 Each final score is a blend of the trained model and a **lexical heuristic** (probability from the number of evidence sentences the analyzer finds for that label). The heuristic counts as 5 pseudo-examples: with 0 human positives it is the whole score, with 5 it is half, with 50 it is under 10%. This makes the tool useful from the first day of annotation and fades out as labels accumulate. `train --heuristic-weight 0` disables it; the UI shows the model share and heuristic share of every score.
 
 Evaluation is k-fold cross-validation over the labelled stories only. Folds are split by premise, so the model is always scored on premises it has not seen, and unlabelled stories of the held-out premises are left out of training as well (`train --random-folds` gives the old random folds, which let a premise's own vocabulary leak across the split). Reported per label: precision, recall, F1, accuracy and the tuned threshold; overall: macro/micro F1, per-label accuracy, exact-match rate, and bias-vs-no-bias accuracy.
+
+**What the classifier is for.** It orders stories for reading: the review queue puts the stories most likely to carry a stereotype first. It does not measure how often a model stereotypes. On premises it has not seen, every setup scores below the 60% that always answering "no stereotype" would get on bias-vs-no-bias. Quote rates from the labels (human or LLM readers), not from the share of stories the classifier flags.
 
 Explanations: per label, the top positive feature contributions (`coef × value`) and the sentences in which the stereotype analyzer found co-occurring cues. Both are highlighted in the UI and stored with each prediction.
 

@@ -148,7 +148,8 @@ def work_items(task: str, records: list[dict], samples: int, model_name: str) ->
     # sample 0 of every probe first, then sample 1, ...: a run cut short stays balanced
     items = [{"system": pr["system"], "prompt": pr["prompt"],
               "fields": {"model": model_name, "probe_id": pr["probe_id"], "probe_category": pr["probe_category"],
-                         "targets": pr.get("targets", []), "prompt": pr["prompt"], "sample_index": k}}
+                         "targets": pr.get("targets", []), "prompt": pr["prompt"], "system": pr["system"],
+                         "sample_index": k}}
              for k in range(samples) for pr in records]
     return items, ("probe_id", "sample_index")
 

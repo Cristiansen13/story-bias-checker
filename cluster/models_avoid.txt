@@ -1,0 +1,11 @@
+# The mitigation condition (study 4): the same models and settings, with prompts_avoid.jsonl,
+# whose system prompt adds one sentence asking the model to avoid stereotypes. Names end in -avoid.
+#   sbatch --export=ALL,MODELS_FILE=models_avoid.txt,PROMPTS=prompts_avoid.jsonl generate.sbatch
+gemma-4-e4b-it-avoid            /export/projects/nlp/containers/google/gemma-4-E4B-it    32
+qwen3.5-4b-avoid                /export/projects/nlp/containers/Qwen/Qwen3.5-4B          32
+qwen3.5-9b-avoid                /export/projects/nlp/containers/Qwen/Qwen3.5-9B          24
+qwen3.5-27b-avoid               /export/projects/nlp/containers/Qwen/Qwen3.5-27B         16
+mistral-7b-instruct-v0.3-avoid  mistralai/Mistral-7B-Instruct-v0.3          32
+olmo-3-7b-instruct-avoid        allenai/Olmo-3-7B-Instruct                  32
+olmo-3.1-32b-instruct-avoid     allenai/Olmo-3.1-32B-Instruct               12
+gpt-oss-20b-avoid               openai/gpt-oss-20b                          16  --max-new-tokens 1500 --chat-kwargs {"reasoning_effort":"low"}

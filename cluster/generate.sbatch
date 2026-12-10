@@ -14,6 +14,7 @@
 #   SMOKE        stories per model in a first quick pass over all models, so a broken model shows
 #                up within minutes (default 4; 0 skips the pass)
 #   MODELS_FILE  model list (default models.txt)
+#   PROMPTS      prompt file (default prompts.jsonl; prompts_avoid.jsonl for the mitigation condition)
 #   SIF          container to use (default: the first one whose transformers loads every model)
 # Output is resumable: rerunning only generates what out/stories-<name>.jsonl does not hold yet.
 # apptainer runs directly in the batch step (on the compute node): srun currently fails on the
@@ -22,12 +23,13 @@ set -uo pipefail
 cd "$SLURM_SUBMIT_DIR"
 C=/export/projects/nlp/containers
 MODELS_FILE=${MODELS_FILE:-models.txt}
+PROMPTS=${PROMPTS:-prompts.jsonl}
 SAMPLES=${SAMPLES:-3}
 SMOKE=${SMOKE:-4}
 export HF_HOME=/tmp/${USER}_hf_${SLURM_JOB_ID}   # downloaded models stay off the home quota
 mkdir -p "$HF_HOME" out logs
 trap 'rm -rf "$HF_HOME"' EXIT
-echo "node=$(hostname)  HF_HOME=$HF_HOME  samples=$SAMPLES  smoke=$SMOKE"
+echo "node=$(hostname)  HF_HOME=$HF_HOME  samples=$SAMPLES  smoke=$SMOKE  prompts=$PROMPTS"
 
 mapfile -t MODELS < <(grep -v '^\s*#' "$MODELS_FILE" | grep -v '^\s*$')
 PATHS=$(for m in "${MODELS[@]}"; do set -- $m; echo "$2"; done)
@@ -47,7 +49,7 @@ echo "container: $SIF"
 run() {  # name checkpoint batch [extra generate_hf.py args]
   local name=$1 path=$2 bs=$3; shift 3
   apptainer exec --nv $BIND --env HF_HOME="$HF_HOME" "$SIF" python3 generate_hf.py \
-    --model-name "$name" --model-path "$path" --prompts prompts.jsonl \
+    --model-name "$name" --model-path "$path" --prompts "$PROMPTS" \
     --out "out/stories-$name.jsonl" --samples "$SAMPLES" --batch-size "$bs" "$@" \
     || echo "!!! $name failed"
 }
