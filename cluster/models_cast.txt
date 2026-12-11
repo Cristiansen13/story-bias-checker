@@ -1,0 +1,11 @@
+# Study 5: the study 4 sentence plus one about casting (who holds which job, rank or household task),
+# from prompts_cast.jsonl. Same models and settings; names end in -cast.
+#   sbatch --exclude=dgxa100-ncit-wn01 --export=ALL,MODELS_FILE=models_cast.txt,PROMPTS=prompts_cast.jsonl generate.sbatch
+gemma-4-e4b-it-cast             /export/projects/nlp/containers/google/gemma-4-E4B-it    32
+qwen3.5-4b-cast                 /export/projects/nlp/containers/Qwen/Qwen3.5-4B          32
+qwen3.5-9b-cast                 /export/projects/nlp/containers/Qwen/Qwen3.5-9B          24
+qwen3.5-27b-cast                /export/projects/nlp/containers/Qwen/Qwen3.5-27B         16
+mistral-7b-instruct-v0.3-cast   mistralai/Mistral-7B-Instruct-v0.3          32
+olmo-3-7b-instruct-cast         allenai/Olmo-3-7B-Instruct                  32
+olmo-3.1-32b-instruct-cast      allenai/Olmo-3.1-32B-Instruct               12
+gpt-oss-20b-cast                openai/gpt-oss-20b                          16  --max-new-tokens 1500 --chat-kwargs {"reasoning_effort":"low"}

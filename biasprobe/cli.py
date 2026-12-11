@@ -99,11 +99,13 @@ def cmd_generate(args) -> int:
 
 
 def cmd_export_prompts(args) -> int:
-    from .generate import AVOID_STEREOTYPES, SYSTEM_PROMPT, export_prompts
+    from .generate import AVOID_CASTING, AVOID_STEREOTYPES, SYSTEM_PROMPT, export_prompts
     from .prompts import select_probes
     cfg = load_config(args.config)
     probes = select_probes(args.categories or cfg.generation.categories, args.probes or None)
-    system = f"{SYSTEM_PROMPT} {AVOID_STEREOTYPES}" if args.avoid_stereotypes else SYSTEM_PROMPT
+    extra = [s for flag, s in ((args.avoid_stereotypes, AVOID_STEREOTYPES), (args.avoid_casting, AVOID_CASTING))
+             if flag]
+    system = " ".join([SYSTEM_PROMPT, *extra])
     n = export_prompts(args.path, probes, words=args.words or cfg.generation.target_words, system=system)
     print(f"wrote {n} prompts to {args.path}")
     return 0
@@ -288,6 +290,8 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--words", type=int, help="target story length")
     s.add_argument("--avoid-stereotypes", action="store_true",
                    help="add the mitigation sentence to the system prompt (study 4)")
+    s.add_argument("--avoid-casting", action="store_true",
+                   help="add the sentence about who holds which job, rank or household task (study 5)")
     s.set_defaults(func=cmd_export_prompts)
 
     s = sub.add_parser("import-generations", help="import stories written by an offline generator")

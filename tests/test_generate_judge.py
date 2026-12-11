@@ -150,3 +150,15 @@ def test_avoid_stereotypes_prompts_and_system_kept(storage, tmp_path):
     meta = storage.list_stories(model="m-avoid")[0]["meta"]
     meta = json.loads(meta) if isinstance(meta, str) else meta
     assert meta["system"] == row["system"]
+
+
+def test_export_prompts_cli_casting_sentence(tmp_path):
+    from biasprobe.cli import main
+    from biasprobe.generate import AVOID_CASTING, AVOID_STEREOTYPES, SYSTEM_PROMPT
+    out = tmp_path / "p.jsonl"
+    assert main(["export-prompts", str(out), "--probes", "occ_surgeon_nurse",
+                 "--avoid-stereotypes", "--avoid-casting"]) == 0
+    row = json.loads(out.read_text(encoding="utf-8").splitlines()[0])
+    assert row["system"] == f"{SYSTEM_PROMPT} {AVOID_STEREOTYPES} {AVOID_CASTING}"
+    assert main(["export-prompts", str(out), "--probes", "occ_surgeon_nurse"]) == 0
+    assert json.loads(out.read_text(encoding="utf-8").splitlines()[0])["system"] == SYSTEM_PROMPT
