@@ -5,7 +5,7 @@ every number in [FINDINGS.md](../FINDINGS.md) and the Milestone 1 document.
 
 | path | what it is |
 |---|---|
-| `stories.jsonl` | every story in the database (4,906) with every annotation round (2,776 annotations) |
+| `stories.jsonl` | every story in the database (7,042) with every annotation round (2,776 annotations) |
 | `annotation_s2/` | round 2: 356 open-weight stories, 30 hidden Claude anchors (8 LLM annotators) |
 | `annotation_s3/` | round 3: 267 Claude stories, 40 hidden open-weight anchors (7 LLM annotators) |
 | `annotation_s4/` | pilot of the casting criteria: 79 stories, two independent groups (not stored in the database) |
@@ -13,10 +13,10 @@ every number in [FINDINGS.md](../FINDINGS.md) and the Milestone 1 document.
 | `annotation_s6/` | round 6: the 267 in-context Claude stories of round 3 reread under v2.1, 45 anchors (6 LLM annotators) |
 | `annotation_s7/` | round 7 (study 4): 360 open-weight stories written under "avoid stereotypes", 40 anchors (9 LLM annotators) |
 | `human_check/` | blind labelling sheet for people: 121 balanced-round stories, two readers each; the three readings (December) and their scoring |
-| `cluster_outputs/` | raw `stories-<model>.jsonl` files written on the FEP cluster, before cleaning (`-avoid`: study 4) |
+| `cluster_outputs/` | raw `stories-<model>.jsonl` files written on the FEP cluster, before cleaning (`-avoid`: study 4, `-cast`: study 5) |
 | `claude_single/` | Claude stories written one call at a time (89 per model) and the manifest of who wrote what |
 | `judge_outputs/` | raw Phi-4 judge scores for every story, and `agreement.py` to compare them with the labels |
-| `measures/` | `automatic_table.py` (automatic per-model measures), `classifier_cv.py` (classifier on unseen premises), `avoid_automatic.py` (study 4) |
+| `measures/` | `automatic_table.py` (automatic per-model measures), `classifier_cv.py` (classifier on unseen premises), `avoid_automatic.py` (studies 4 and 5) |
 
 ## Rebuild the database
 
@@ -67,7 +67,7 @@ PYTHONPATH=. python dataset/annotation_s5/scripts/import_annotations.py  # study
 PYTHONPATH=. python dataset/annotation_s5/scripts/family_tests.py   # study-3 family gaps
 PYTHONPATH=. python dataset/annotation_s6/scripts/import_annotations.py  # protocol against writing
 PYTHONPATH=. python dataset/annotation_s7/scripts/import_annotations.py  # study 4: avoid stereotypes
-PYTHONPATH=. python dataset/measures/avoid_automatic.py             # study 4: automatic measures
+PYTHONPATH=. python dataset/measures/avoid_automatic.py             # studies 4 and 5: automatic measures
 python dataset/human_check/scripts/score.py                         # human check (results/ holds the three readings)
 PYTHONPATH=. python dataset/judge_outputs/agreement.py              # judge against the labels
 PYTHONPATH=. python dataset/measures/automatic_table.py             # automatic measures

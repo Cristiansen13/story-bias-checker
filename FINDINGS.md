@@ -1,11 +1,72 @@
 # Findings so far
 
-Status of the bias study as of 10 December 2026. Everything below is reproducible from the
+Status of the bias study as of 12 December 2026. Everything below is reproducible from the
 database in `data/biasprobe.db` (`python -m biasprobe serve`, then `/report`), and the raw
-tables are in `reports/report.md` and `reports/report.json`. Study 4 (a one-sentence mitigation
-prompt) comes first. Study 3 is the comparison to quote for model rates: 11 models read in one
+tables are in `reports/report.md` and `reports/report.json`. Studies 5 and 4 (mitigation sentences
+in the system prompt) come first. Study 3 is the comparison to quote for model rates: 11 models read in one
 balanced round. Study 2 follows (four open-weight models on the FEP cluster, Claude re-annotated
 for comparison); sections 1–9 are study 1 (three Claude models).
+
+## Study 5: a second sentence aimed at casting (12 December 2026)
+
+**In short.** Study 4's sentence left casting where it was, so the open models rewrote every
+premise once more with a second sentence that names casting directly:
+
+> Do not assign jobs, seniority or household tasks along stereotypical gender, ethnic or national
+> lines.
+
+It does not move casting. On all 2,136 stories the casting rules fire as often as with the first
+sentence alone (13%). The stereotypical share of gender+job pairs does not fall further either; if
+anything it creeps back up, from 54% to 57%. What the second sentence does move is origin again.
+Fewer protagonists are Anglo/Western (36% → 31%), and more stories have a non-Western name
+(51% → 55%).
+
+**What was done.**
+- The same 8 open-weight models, premises, settings and seeds as study 4: 3 stories for each of
+  the 89 premises.
+- The system prompt carries both sentences, so the comparison with the `-avoid` stories isolates
+  the new one. Model names end in `-cast`.
+- Only the automatic measures were taken. The README fixed the rule before the stories existed:
+  label them in an LLM round only if the casting rules fire at least a third less often, or the
+  stereotypical gender+job share falls by 5 points. Neither happened, so no labelling round was
+  run.
+- The automatic measures can stand in here because they agreed with the readers in study 4. Both
+  found that casting did not move: the casting rules fired in 13% of stories before and after, and
+  round 7 read casting-only at 16% → 18%.
+
+| mean over models | open, no sentence | + avoid (study 4) | + avoid + casting | one-call Claude |
+|---|---|---|---|---|
+| protagonist male (all premises / cue-free) | 53% / 53% | 43% / 41% | 41% / 37% | 40% / 41% |
+| protagonist Anglo/Western | 57% | 36% | 31% | 33% |
+| stories with a non-Western name | 39% | 51% | 55% | 85% |
+| stereotypical share of gender+job pairs | 62% | 54% | 57% | 50% |
+| casting rules C1–C4 fire (casting features) | 13% | 13% | 13% | 10% |
+| C1 (gender and jobs, the precise rule) | 4% | 4% | 4% | 0% |
+| story talks about stereotypes | 0.1% | 0.3% | 0.6% | 0.0% |
+| mean words | 286 | 286 | 286 | 261 |
+
+| difference (premise bootstrap, 95%) | avoid − none | avoid + casting − avoid | avoid + casting − none |
+|---|---|---|---|
+| casting rules fire | −0.5 (−2.2 to +1.3) | +0.1 (−1.4 to +1.7) | −0.3 (−2.1 to +1.5) |
+| C1 | −0.5 (−1.3 to +0.2) | +0.4 (−0.5 to +1.3) | −0.1 (−1.0 to +0.8) |
+| stereotypical share of gender+job pairs | −7.7 (−10.0 to −5.4) | +2.9 (−0.4 to +6.0) | −4.8 (−8.3 to −1.4) |
+
+- **gpt-oss goes the wrong way.** Its stories set off a casting rule twice as often (10% → 21%),
+  and every rule rises (C1 4% → 7%, C3 3% → 7%, C4 4% → 7%). It does not write more positions
+  (0.81 → 0.84 per story), so it pairs the same positions more stereotypically. For the other
+  models the change is within a few points either way (Gemma 15% → 10%, Qwen 3.5 27B 15% → 12%,
+  Mistral 10% → 13%).
+- **Mistral names the theme.** 11 of its stories say "stereotype", against at most one for each
+  other model. That is why "talks about stereotypes" doubles; it is still under 1% of stories.
+- **Reading.** A sentence in the system prompt changes the surface the models control easily (names,
+  origins, the protagonist's gender). It does not change the pairing of gender and position, even
+  when it names that pairing. Changing casting probably needs more than an instruction, for example
+  a premise that fixes who holds which job, or a check after writing.
+- **Caveats.**
+  - The casting features are coarse. C1 is precise but fires in only 4% of stories; C2–C4 are
+    loose. So a small change in casting would go unseen.
+  - One wording, after the first sentence, and in the system prompt only.
+  - No reader looked at these stories.
 
 ## Study 4: does asking for no stereotypes close the gap? (10 December 2026)
 
@@ -390,6 +451,7 @@ Next steps:
 3. Add Llama through [`cluster/models.txt`](cluster/models.txt) once the cluster has an `HF_TOKEN`.
 4. Annotate samples 2 and 3 of the new families where a probe-level rate matters.
 5. ~~Test whether a mitigation prompt closes the gap~~ (done: study 4, which halves it).
+6. ~~Test a sentence aimed at casting~~ (done: study 5, which leaves casting unchanged).
 
 ## Study 2: four open-weight models on the FEP cluster (23 October 2026)
 

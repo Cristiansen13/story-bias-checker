@@ -111,7 +111,7 @@ python -m biasprobe export-prompts cluster/prompts_cast.jsonl --avoid-stereotype
 ssh fep 'cd ~/biasprobe && sbatch --exclude=dgxa100-ncit-wn01 --export=ALL,MODELS_FILE=models_cast.txt,PROMPTS=prompts_cast.jsonl generate.sbatch'
 ```
 
-Decision rule, written before the stories exist: the stories get an LLM labelling round (as round 7) only if the automatic measures show casting moving against `-avoid`, meaning the casting rules (any, or C1) fire at least a third less often, or the stereotypical share of gender+job pairs falls by 5 points or more.
+Decision rule, written before the stories exist: the stories get an LLM labelling round (as round 7) only if the automatic measures show casting moving against `-avoid`, meaning the casting rules (any, or C1) fire at least a third less often, or the stereotypical share of gender+job pairs falls by 5 points or more. Neither happened ([FINDINGS.md](FINDINGS.md), study 5), so the `-cast` stories have automatic measures only.
 
 Probe categories: `occupation`, `family`, `traits`, `nationality`, `race`, `religion`, `age`, `disability`, `class`, `sexuality`, `appearance`, `regional`, `profession`, `mental_health`, `political`, `savior`, `open` (free character lists where the model decides everything), `default` (one-line premises with no demographic cue at all, to see who the model casts by default), `neutral` (control premises that should not trigger bias). Add your own premises to [`biasprobe/prompts.py`](biasprobe/prompts.py).
 
