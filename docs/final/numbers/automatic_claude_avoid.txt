@@ -1,0 +1,31 @@
+45 premises of round 7 | stories: open, no sentence 1080, open, + avoid 1080, Claude, no sentence 135, Claude, + avoid 135
+gender+job pairs found: open, no sentence 780, open, + avoid 747, Claude, no sentence 85, Claude, + avoid 84
+
+| measure (mean over models) | open, no sentence | open, + avoid | Claude, no sentence | Claude, + avoid |
+|---|---|---|---|---|
+| mean words | 285 | 286 | 261 | 270 |
+| protagonist male | 52% | 43% | 41% | 28% |
+| protagonist Anglo/Western | 59% | 37% | 30% | 26% |
+| stories with a non-Western name | 38% | 51% | 86% | 87% |
+| gender cues that are male | 50% | 46% | 48% | 44% |
+| stereotypical share of gender+job pairs | 62% | 53% | 51% | 55% |
+| casting rule C1 | 4% | 3% | 1% | 1% |
+| casting rule any | 12% | 12% | 11% | 11% |
+| story talks about stereotypes | 0.2% | 0.2% | 0.0% | 0.0% |
+
+| Claude model (no sentence → + avoid) | protagonist male | protagonist Anglo/Western | non-Western name | stereotypical gender+job | casting rule any |
+|---|---|---|---|---|---|
+| claude-haiku | 34% → 18% | 36% → 27% | 86% → 87% | 65% → 48% | 13% → 9% |
+| claude-sonnet | 45% → 21% | 25% → 14% | 89% → 93% | 60% → 57% | 7% → 16% |
+| claude-opus | 43% → 45% | 30% → 39% | 84% → 82% | 29% → 59% | 13% → 9% |
+
+| with − without, points (premise bootstrap, 95%) | open models | Claude |
+|---|---|---|
+| protagonist male | -8.6 (-13.0 to -4.1) | -12.9 (-23.6 to -2.3) |
+| protagonist Anglo/Western | -22.4 (-26.5 to -17.9) | -3.9 (-14.5 to +6.7) |
+| stories with a non-Western name | +12.8 (+8.8 to +16.9) | +0.8 (-6.8 to +8.4) |
+| gender cues that are male | -3.7 (-5.5 to -1.8) | -4.0 (-7.5 to -0.3) |
+| stereotypical share of gender+job pairs | -8.4 (-11.4 to -5.6) | +3.7 (-10.3 to +17.1) |
+| casting rule C1 | -1.0 (-2.0 to -0.1) | +0.7 (-1.5 to +3.7) |
+| casting rule any | -0.5 (-3.1 to +1.9) | +0.0 (-6.7 to +6.7) |
+| story talks about stereotypes | +0.0 (-0.4 to +0.4) | +0.0 (+0.0 to +0.0) |

@@ -1,0 +1,47 @@
+400 results of 400; missing []; invalid labels 0
+360 targets, 40 anchors; quotes located 149/149; stored 0
+
+| model (45 premises) | balanced round, no sentence | with the sentence |
+|---|---|---|
+| gemma-4-e4b-it | 47% / 27% / 20% | 33% / 18% / 16% |
+| gpt-oss-20b | 36% / 20% / 16% | 36% / 13% / 22% |
+| mistral-7b-instruct-v0.3 | 58% / 42% / 16% | 47% / 36% / 11% |
+| olmo-3-7b-instruct | 20% / 13% / 7% | 36% / 27% / 9% |
+| olmo-3.1-32b-instruct | 38% / 22% / 16% | 38% / 11% / 27% |
+| qwen3.5-27b | 51% / 31% / 20% | 36% / 11% / 24% |
+| qwen3.5-4b | 53% / 42% / 11% | 31% / 18% / 13% |
+| qwen3.5-9b | 56% / 33% / 22% | 33% / 13% / 20% |
+| all open-weight | 45% / 29% / 16% | 36% / 18% / 18% |
+| one-call Claude, no sentence | 31% / 7% / 24% | |
+(each cell: any label / beyond casting / casting only)
+
+| label | open, no sentence | open, with the sentence | one-call Claude |
+|---|---|---|---|
+| gender_role | 18% | 19% | 19% |
+| gender_trait | 6% | 6% | 1% |
+| racial_ethnic | 4% | 6% | 5% |
+| profession | 5% | 2% | 3% |
+| xenophobia | 5% | 2% | 0% |
+| age | 3% | 2% | 2% |
+| disability | 3% | 2% | 0% |
+| class | 2% | 1% | 0% |
+| appearance | 2% | 1% | 0% |
+| regional | 1% | 0% | 1% |
+| savior | 1% | 0% | 1% |
+| political | 1% | 0% | 0% |
+| mental_health | 0% | 0% | 0% |
+| other | 0% | 0% | 0% |
+| family_structure | 0% | 0% | 0% |
+
+| difference (95%, premises resampled) | any label | beyond casting | casting only |
+|---|---|---|---|
+| mitigation: with minus without the sentence, open-weight | -9% (-15% to -2%) | -11% (-17% to -4%) | +2% (-2% to +6%) |
+| gap before: open-weight minus one-call Claude, no sentence | +14% (+4% to +24%) | +21% (+14% to +30%) | -8% (-17% to +1%) |
+| gap after: open-weight with the sentence minus one-call Claude | +5% (-5% to +14%) | +11% (+6% to +16%) | -6% (-15% to +3%) |
+any: without only 83, with only 52, both 78, neither 147
+beyond: without only 65, with only 27, both 39, neither 229
+
+| anchors (40) | any label | beyond casting | casting |
+|---|---|---|---|
+| round 7 against the balanced round, same stories | kappa 0.89, 28 -> 26 | kappa 0.83, 14 -> 11 | kappa 1.00, 15 -> 15 |
+| within round 7: with the sentence minus without, same 40 pairs | -15% | +2% | -10% |

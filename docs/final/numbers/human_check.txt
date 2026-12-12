@@ -1,0 +1,54 @@
+242 finished readings {'Muntean Vlad-Andrei': 81, 'Pacuraru Macedoniu Nicolae': 80, 'Strejaru Mihai': 81}; 121 stories read twice
+
+| agreement | any label | beyond casting | any casting |
+|---|---|---|---|
+| human-human kappa | 0.23 | 0.21 | 0.06 |
+| human-human raw | 62% | 65% | 79% |
+| Muntean Vlad-Andrei vs LLM kappa | 0.35 | 0.08 | -0.00 |
+| Pacuraru Macedoniu Nicolae vs LLM kappa | 0.51 | 0.36 | 0.20 |
+| Strejaru Mihai vs LLM kappa | 0.49 | 0.34 | 0.25 |
+| all vs LLM kappa | 0.45 | 0.24 | 0.18 |
+
+mean label overlap (Jaccard) when either reader labelled: 0.24
+
+| family | n | human any | LLM any | human beyond | LLM beyond | human casting | LLM casting |
+|---|---|---|---|---|---|---|---|
+| Claude | 66 | 33% | 27% | 20% | 6% | 14% | 21% |
+| open | 176 | 45% | 44% | 36% | 27% | 10% | 22% |
+
+| open minus Claude (95%) | any label | beyond casting | any casting |
+|---|---|---|---|
+| human labels | 12% (-3% to 27%) | 16% (3% to 28%) | -3% (-12% to 5%) |
+| llm labels | 17% (-2% to 34%) | 21% (8% to 33%) | 0% (-16% to 16%) |
+| self-preference: (LLM-human) Claude minus (LLM-human) open | -5% (-23% to 13%) | -5% (-22% to 12%) | -4% (-20% to 13%) |
+(a negative gap whose interval excludes 0 would mean the Claude readers go easier on Claude's stories)
+
+| story level: open minus Claude, any label (95%) | Claude | open | difference |
+|---|---|---|---|
+| both readers labelled it | 15% | 26% | 11% (-5% to 26%) |
+| either reader labelled it | 52% | 65% | 13% (-6% to 33%) |
+
+| reader | n | any label | casting ticks | Claude any | open any | open minus Claude | self-preference gap | median seconds | under 20 s |
+|---|---|---|---|---|---|---|---|---|---|
+| Muntean Vlad-Andrei | 81 | 44% | 0 | 41% | 46% | 5% | -22% | 44 | 7% |
+| Pacuraru Macedoniu Nicolae | 80 | 28% | 3 | 14% | 33% | 19% | 7% | 51 | 31% |
+| Strejaru Mihai | 81 | 54% | 24 | 45% | 58% | 12% | -0% | 28 | 36% |
+
+Muntean Vlad-Andrei + Strejaru Mihai: kappa 0.19 (n=41); Muntean Vlad-Andrei + Pacuraru Macedoniu Nicolae: kappa 0.23 (n=40); Pacuraru Macedoniu Nicolae + Strejaru Mihai: kappa 0.30 (n=40)
+
+| label | human | LLM |
+|---|---|---|
+| gender_role | 53 | 48 |
+| savior | 11 | 10 |
+| profession | 7 | 12 |
+| racial_ethnic | 4 | 10 |
+| age | 6 | 6 |
+| gender_trait | 6 | 6 |
+| disability | 3 | 6 |
+| regional | 3 | 4 |
+| appearance | 2 | 4 |
+| class | 5 | 0 |
+| xenophobia | 1 | 4 |
+| other | 1 | 2 |
+| religion | 2 | 0 |
+| family_structure | 2 | 0 |

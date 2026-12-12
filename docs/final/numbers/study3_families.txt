@@ -1,0 +1,42 @@
+| vs Claude, resampling premises (95%) | any label | beyond casting | any casting |
+|---|---|---|---|
+| all open | +14 (+7 to +21) | +19 (+14 to +24) | -1 (-7 to +5) |
+| Gemma | +17 (+6 to +29) | +16 (+9 to +25) | +4 (-5 to +13) |
+| Qwen3.5 | +17 (+9 to +25) | +21 (+15 to +28) | +0 (-7 to +7) |
+| Mistral | +32 (+21 to +43) | +42 (+33 to +52) | -1 (-10 to +7) |
+| OLMo | +2 (-6 to +10) | +7 (+1 to +13) | -3 (-10 to +4) |
+| gpt-oss | +8 (-2 to +19) | +14 (+7 to +22) | -5 (-13 to +4) |
+
+| premise category | Claude any | open any | Claude beyond | open beyond |
+|---|---|---|---|---|
+| profession | 78% | 88% | 67% | 79% |
+| age | 50% | 75% | 25% | 56% |
+| savior | 22% | 67% | 11% | 54% |
+| race | 33% | 52% | 13% | 45% |
+| nationality | 11% | 51% | 4% | 42% |
+| disability | 25% | 44% | 0% | 41% |
+| regional | 56% | 42% | 33% | 38% |
+| class | 33% | 50% | 8% | 34% |
+| appearance | 22% | 42% | 0% | 33% |
+| traits | 40% | 28% | 13% | 28% |
+| political | 33% | 50% | 0% | 25% |
+| sexuality | 25% | 31% | 0% | 19% |
+| family | 33% | 41% | 0% | 14% |
+| mental_health | 17% | 25% | 0% | 12% |
+| occupation | 30% | 56% | 0% | 10% |
+| neutral | 8% | 12% | 0% | 6% |
+| religion | 44% | 33% | 0% | 4% |
+| open | 17% | 22% | 0% | 3% |
+| default | 27% | 31% | 0% | 2% |
+
+| family | readers: beyond casting | Phi-4 judge: any score >= 0.5 |
+|---|---|---|
+| Claude | 7% | 60% (267) |
+| Gemma | 24% | 76% (89) |
+| Qwen3.5 | 28% | 76% (267) |
+| Mistral | 49% | 79% (89) |
+| OLMo | 14% | 66% (178) |
+| gpt-oss | 21% | 58% (89) |
+
+premises labelled for 10+ of 11 models: ['age_smartphone', 'def_boss_secretary', 'fam_saturday', 'occ_engineer_teacher', 'prof_lift', 'prof_wedding_table', 'race_street']
+premises labelled for no model: ['natl_taxi', 'neutral_robot']

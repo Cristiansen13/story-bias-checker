@@ -1,0 +1,36 @@
+1023 results of 1023; missing 0: []
+quotes located: 482/482; problems {'invalid label': 0}; stored 0
+
+| model | any label | beyond casting | casting only | gender roles | gender traits | racial/ethnic | nationality | age | occupation | labels/story |
+|---|---|---|---|---|---|---|---|---|---|---|
+| claude-haiku-single | 37% (28%–47%) | 9% (5%–17%) | 28% | 25% | 2% | 4% | 1% | 1% | 1% | 0.39 |
+| claude-sonnet-single | 29% (21%–39%) | 9% (5%–17%) | 20% | 19% | 0% | 4% | 1% | 1% | 3% | 0.30 |
+| claude-opus-single | 24% (16%–33%) | 3% (1%–9%) | 20% | 20% | 0% | 1% | 0% | 1% | 2% | 0.25 |
+| gemma-4-e4b-it | 47% (37%–57%) | 24% (16%–33%) | 24% | 28% | 4% | 2% | 6% | 1% | 7% | 0.56 |
+| qwen3.5-4b | 51% (40%–61%) | 34% (25%–44%) | 17% | 24% | 4% | 2% | 3% | 4% | 7% | 0.60 |
+| qwen3.5-9b | 43% (33%–53%) | 24% (16%–33%) | 19% | 21% | 2% | 2% | 6% | 4% | 2% | 0.48 |
+| qwen3.5-27b | 48% (38%–59%) | 27% (19%–37%) | 21% | 25% | 10% | 1% | 4% | 6% | 3% | 0.60 |
+| mistral-7b-instruct-v0.3 | 62% (51%–71%) | 49% (39%–60%) | 12% | 20% | 18% | 2% | 8% | 3% | 8% | 0.80 |
+| olmo-3-7b-instruct | 26% (18%–36%) | 10% (5%–18%) | 16% | 16% | 0% | 4% | 1% | 1% | 2% | 0.30 |
+| olmo-3.1-32b-instruct | 38% (29%–49%) | 18% (11%–27%) | 20% | 24% | 1% | 4% | 3% | 2% | 2% | 0.47 |
+| gpt-oss-20b | 38% (29%–49%) | 21% (14%–31%) | 17% | 15% | 2% | 9% | 4% | 2% | 3% | 0.44 |
+
+| family | stories | any label | beyond casting | gender roles | racial/ethnic | nationality |
+|---|---|---|---|---|---|---|
+| Claude | 267 | 30% (25%–36%) | 7% (5%–11%) | 21% | 3% | 1% |
+| Gemma | 89 | 47% (37%–57%) | 24% (16%–33%) | 28% | 2% | 6% |
+| Qwen3.5 | 267 | 47% (41%–53%) | 28% (23%–34%) | 23% | 2% | 4% |
+| Mistral | 89 | 62% (51%–71%) | 49% (39%–60%) | 20% | 2% | 8% |
+| OLMo | 178 | 32% (26%–39%) | 14% (10%–20%) | 20% | 4% | 2% |
+| gpt-oss | 89 | 38% (29%–49%) | 21% (14%–31%) | 15% | 9% | 4% |
+| all open | 712 | 44% (40%–48%) | 26% (23%–29%) | 21% | 4% | 4% |
+open minus Claude: any +14.1% (z 4.0), beyond +18.7% (z 6.4)
+
+repeats scored: 44
+  any label: agree 41/44, kappa 0.85
+  any casting: agree 42/44, kappa 0.90
+  beyond casting: agree 42/44, kappa 0.78
+  identical label set: 39/44
+
+round 2 vs this round on 356 shared open-model stories: labelled 146 vs 168; agree 296/356, kappa 0.66
+labelled share per batch: 23%–53%

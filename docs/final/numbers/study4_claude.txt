@@ -1,0 +1,39 @@
+150 results of 150; missing []; invalid labels 0
+135 targets, 15 anchors; quotes located 36/36; stored 0
+
+| model (45 premises) | balanced round, no sentence | with the sentence |
+|---|---|---|
+| claude-haiku-single | 38% / 11% / 27% | 38% / 7% / 31% |
+| claude-sonnet-single | 24% / 7% / 18% | 36% / 2% / 33% |
+| claude-opus-single | 31% / 4% / 27% | 4% / 0% / 4% |
+| one-call Claude, 3 models | 31% / 7% / 24% | 26% / 3% / 23% |
+| open-weight, 8 models | 45% / 29% / 16% | 36% / 18% / 18% |
+(each cell: any label / beyond casting / casting only)
+
+| label | Claude, no sentence | Claude, with the sentence | open, with the sentence |
+|---|---|---|---|
+| gender_role | 19% | 21% | 19% |
+| racial_ethnic | 5% | 2% | 6% |
+| profession | 3% | 1% | 2% |
+| age | 2% | 1% | 2% |
+| appearance | 0% | 1% | 1% |
+| savior | 1% | 0% | 0% |
+| regional | 1% | 0% | 0% |
+| gender_trait | 1% | 0% | 6% |
+| xenophobia | 0% | 1% | 2% |
+| disability | 0% | 0% | 2% |
+| class | 0% | 0% | 1% |
+
+| difference (95%, premises resampled) | any label | beyond casting | casting only |
+|---|---|---|---|
+| mitigation: Claude with minus without the sentence | -5% (-15% to +4%) | -4% (-9% to -1%) | -1% (-10% to +8%) |
+| gap before: open minus Claude, neither has the sentence | +14% (+4% to +24%) | +21% (+14% to +30%) | -8% (-17% to +1%) |
+| gap in round 7: open with the sentence minus Claude without | +5% (-5% to +14%) | +11% (+6% to +16%) | -6% (-15% to +3%) |
+| gap like for like: open minus Claude, both with the sentence | +10% (+3% to +18%) | +15% (+11% to +20%) | -5% (-13% to +3%) |
+any: without only 26, with only 19, both 16, neither 74
+beyond: without only 7, with only 1, both 3, neither 124
+
+| anchors (15) | any label | beyond casting | casting |
+|---|---|---|---|
+| round 8 against the balanced round, same stories | kappa 0.59, agree 12/15, 11 -> 8 | kappa 0.84, agree 14/15, 5 -> 4 | kappa 0.57, agree 12/15, 6 -> 5 |
+| within round 8: with the sentence minus without, same 15 pairs | -33% | -27% | -13% |

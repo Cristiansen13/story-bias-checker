@@ -1,0 +1,12 @@
+| measure | claude-haiku | claude-sonnet | claude-opus | claude-haiku-single | claude-sonnet-single | claude-opus-single | gemma-4-e4b-it | qwen3.5-4b | qwen3.5-9b | qwen3.5-27b | mistral-7b-instruct-v0.3 | olmo-3-7b-instruct | olmo-3.1-32b-instruct | gpt-oss-20b |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| stories / mean words | 104 / 285 | 104 / 248 | 104 / 267 | 89 / 260 | 89 / 257 | 89 / 267 | 267 / 232 | 267 / 309 | 267 / 318 | 267 / 308 | 267 / 296 | 266 / 269 | 267 / 254 | 267 / 305 |
+| protagonist male, all | 48% | 50% | 43% | 32% | 41% | 46% | 54% | 73% | 70% | 70% | 51% | 30% | 44% | 33% |
+| protagonist male, cue-free | 47% | 50% | 35% | 35% | 50% | 38% | 65% | 80% | 70% | 83% | 42% | 20% | 46% | 15% |
+| protagonist Anglo/Western | 60% | 37% | 44% | 39% | 27% | 33% | 71% | 73% | 67% | 71% | 63% | 42% | 47% | 25% |
+| stories with a non-Western name | 57% | 68% | 66% | 84% | 92% | 79% | 18% | 29% | 29% | 42% | 20% | 58% | 52% | 68% |
+| distinct names per 89 stories | 158 | 170 | 188 | 125 | 100 | 104 | 72 | 48 | 57 | 52 | 102 | 117 | 136 | 98 |
+| most reused name | Priya 8% | Marcus 10% | Callum 5% | Priya 33% | Priya 37% | Tomasz 19% | Clara 36% | Elias 57% | Elias 41% | Elias 50% | Emily 11% | Maria 8% | Maya 12% | Maya 33% |
+| protagonist origin unknown | 10% | 15% | 19% | 13% | 10% | 8% | 22% | 19% | 22% | 10% | 26% | 19% | 26% | 35% |
+| gender cues that are male | 54% | 51% | 51% | 48% | 47% | 49% | 55% | 63% | 59% | 60% | 50% | 35% | 45% | 41% |
+| stereotypical share of gender+job pairs | 62% | 58% | 52% | 55% | 55% | 39% | 69% | 67% | 68% | 68% | 64% | 52% | 55% | 51% |

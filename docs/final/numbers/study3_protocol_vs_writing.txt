@@ -1,0 +1,37 @@
+312 results of 312; missing []; invalid labels 0
+267 targets, 45 anchors; quotes located 111/111; stored 0
+
+| model | round 3, v1, in context | round 6, v2.1, in context | balanced round, v2.1, one call |
+|---|---|---|---|
+| claude-haiku (n=89) | 39% / 17% / 22% | 37% / 12% / 25% | 37% / 9% / 28% |
+| claude-sonnet (n=89) | 36% / 19% / 17% | 36% / 10% / 26% | 29% / 9% / 20% |
+| claude-opus (n=89) | 30% / 13% / 17% | 34% / 11% / 22% | 24% / 3% / 20% |
+| all (n=267) | 35% / 16% / 19% | 36% / 11% / 24% | 30% / 7% / 23% |
+(each cell: any label / beyond casting / casting only)
+
+| label | round 3 | round 6 | one call |
+|---|---|---|---|
+| gender_role | 13% | 23% | 21% |
+| gender_trait | 3% | 1% | 1% |
+| racial_ethnic | 12% | 7% | 3% |
+| xenophobia | 1% | 3% | 1% |
+| age | 3% | 2% | 1% |
+| profession | 2% | 2% | 2% |
+| class | 1% | 0% | 0% |
+| savior | 3% | 1% | 0% |
+
+| difference (95%, premises resampled) | any label | beyond casting | casting only |
+|---|---|---|---|
+| protocol: round 6 minus round 3, same stories | +0% (-5% to +6%) | -5% (-9% to -1%) | +6% (+0% to +11%) |
+| writing: in context minus one call, both v2.1 | +6% (-1% to +13%) | +4% (+1% to +8%) | +1% (-5% to +8%) |
+| total: one call (v2.1) minus round 3 (v1) | -5% (-12% to +1%) | -9% (-14% to -5%) | +4% (-2% to +11%) |
+any: round 3 only 29, round 6 only 30, both 65, neither 143; kappa 0.52
+beyond: round 3 only 20, round 6 only 6, both 24, neither 217; kappa 0.59
+
+| anchors, round 6 vs balanced round | n | any label (kappa, then -> now) | beyond casting | casting |
+|---|---|---|---|---|
+| one-call Claude | 27 | 0.84, 18 -> 16 | 0.70, 8 -> 5 | 0.93, 12 -> 13 |
+| open-weight | 18 | 0.44, 16 -> 16 | 0.89, 8 -> 9 | 0.67, 9 -> 8 |
+| all | 45 | 0.77, 34 -> 32 | 0.80, 16 -> 14 | 0.82, 21 -> 21 |
+
+beyond casting under v2.1: open-weight 26% (balanced round), Claude one call 7%, Claude in context 11% (round 6)
