@@ -2,10 +2,75 @@
 
 Status of the bias study as of 12 December 2026. Everything below is reproducible from the
 database in `data/biasprobe.db` (`python -m biasprobe serve`, then `/report`), and the raw
-tables are in `reports/report.md` and `reports/report.json`. Studies 5 and 4 (mitigation sentences
-in the system prompt) come first. Study 3 is the comparison to quote for model rates: 11 models read in one
+tables are in `reports/report.md` and `reports/report.json`. The final report, which pulls
+everything together, is [`docs/final/REPORT.md`](docs/final/REPORT.md). Studies 4 and 5 (mitigation
+sentences in the system prompt) come first. Study 3 is the comparison to quote for model rates: 11 models read in one
 balanced round. Study 2 follows (four open-weight models on the FEP cluster, Claude re-annotated
 for comparison); sections 1–9 are study 1 (three Claude models).
+
+## Study 4, continued: Claude with the sentence (12 December 2026)
+
+**In short.** Study 4 compared the open models *with* "avoid stereotypes" against Claude *without*
+it. Written with the same sentence, one-call Claude goes beyond casting less often too: 7% → 3% on
+the same 45 premises (−4 points, −9 to −1). Like for like, the gap shrinks from +21 to +15 points
+(+11 to +20), about a quarter rather than the half that study 4 reported. Inside Claude, the
+models differ sharply. Opus nearly stops casting (casting only 27% → 4%), while Haiku and Sonnet
+cast as often as before or more.
+
+**What was done.**
+- For the 45 premises of round 7, Claude Haiku, Sonnet and Opus each wrote one story: 135 stories,
+  model names ending in `-single-avoid`.
+- Each story came from a fresh subagent. It read one task file holding the system prompt with the
+  sentence, then the premise prompt, as the open models received them. None was told what the study
+  is about.
+- Round 8 ([`dataset/annotation_s8/`](dataset/annotation_s8/)) read the 135 stories under protocol
+  v2.1. Four Claude Opus subagents read them blind, with 15 of Claude's balanced-round stories on
+  the same premises hidden among them as anchors.
+
+| 45 premises: any label / beyond casting / casting only | no sentence (balanced round) | with the sentence |
+|---|---|---|
+| Claude Haiku | 38% / 11% / 27% | 38% / 7% / 31% |
+| Claude Sonnet | 24% / 7% / 18% | 36% / 2% / 33% |
+| Claude Opus | 31% / 4% / 27% | 4% / 0% / 4% |
+| **one-call Claude** | **31% / 7% / 24%** | **26% / 3% / 23%** |
+| open-weight, 8 models (round 7) | 45% / 29% / 16% | 36% / 18% / 18% |
+
+| difference (95%, premises resampled) | any label | beyond casting | casting only |
+|---|---|---|---|
+| Claude, with minus without the sentence | −5 (−15 to +4) | −4 (−9 to −1) | −1 (−10 to +8) |
+| gap, neither has the sentence (open minus Claude) | +14 (+4 to +24) | +21 (+14 to +30) | −8 (−17 to +1) |
+| gap as study 4 measured it (only the open models have it) | +5 (−5 to +14) | +11 (+6 to +16) | −6 (−15 to +3) |
+| **gap like for like (both have it)** | **+10 (+3 to +18)** | **+15 (+11 to +20)** | −5 (−13 to +3) |
+
+- **Claude's beyond-casting drop is small but consistent.** Seven stories lose a beyond-casting
+  label and one gains one. Racial/ethnic labels fall from 5% to 2%, profession from 3% to 1%.
+- **Opus changes its casting.** All 14 Opus stories labelled without the sentence are clean with
+  it, and two others gain a casting label. The fathers now cook, the kindergarten teacher is a man, the structural engineer a woman.
+  The readers call 10 of the 45 Opus stories counter-stereotypical, against 7 without the sentence.
+- **Haiku and Sonnet do not.** Their casting-only rate stays or rises (Haiku 27% → 31%, Sonnet 18%
+  → 33%; with 45 stories per model, ±14 points, so Sonnet's rise is not resolved). Gender roles
+  overall stay at 19–21%.
+- **Automatic measures** ([`dataset/measures/claude_avoid_automatic.py`](dataset/measures/claude_avoid_automatic.py)).
+  - Protagonists become more often female: 41% → 28% male (−13 points, −24 to −2), all of it Haiku
+    and Sonnet.
+  - Origin does not move, because Claude's cast was already diverse: Anglo/Western protagonists
+    30% → 26%, a non-Western name in 86% → 87% of stories.
+  - The casting rules fire in 11% of stories with and without the sentence.
+  - For the open models on the same premises, origin is what moves (Anglo/Western 59% → 37%).
+- **Round 8 reads like the balanced round on beyond casting, less closely on casting.** On the 15
+  anchors κ is 0.84 for beyond casting (14 of 15 agree). It is 0.59 for any label and 0.57 for
+  casting (12 of 15 agree each time). Three Sonnet anchors lost a label (two C3, one profession) and
+  one Haiku anchor gained a C3. All 5 Opus anchors read as before, so Opus's fall is in the writing,
+  not the reading. Round 8 reads casting slightly more lightly than the balanced round, which works
+  against Sonnet's casting rise rather than explaining it.
+- **Reading.** The sentence helps both families on beyond casting, so study 4 overstated how much it
+  closes the gap. The open models are still 15 points above Claude when both are asked to avoid
+  stereotypes. Only Opus turns the instruction into different casting.
+- **Caveats.**
+  - 45 stories per Claude model, one per premise.
+  - Claude's two conditions were read in different rounds. The anchors calibrate this, but only 15
+    of them.
+  - The one-call setup is only partly like the open models' (see study 3).
 
 ## Study 5: a second sentence aimed at casting (12 December 2026)
 
@@ -126,7 +191,8 @@ balanced-round labels of the same model and premise.
 - **Caveats.**
   - One wording, in the system prompt only.
   - Claude was not rewritten with the sentence, so the gap compares open-with against
-    Claude-without.
+    Claude-without. (Done since, in round 8: like for like the gap is +15, not +11; see the top
+    of this file.)
   - A few stories name the theme ("defying stereotypes"), so readers could sometimes notice it.
 
 **Automatic measures, all 2,136 stories** ([`dataset/measures/avoid_automatic.py`](dataset/measures/avoid_automatic.py)).
@@ -448,7 +514,7 @@ Next steps:
    to test self-preference~~ (done: see "Human check" above). If people label again, start with a
    calibration round on shared stories.
 2. ~~Reread Claude's in-context stories under v2.1~~ (done: round 6).
-3. Add Llama through [`cluster/models.txt`](cluster/models.txt) once the cluster has an `HF_TOKEN`.
+3. ~~Add Llama~~ (dropped: the study stays with the 11 models above).
 4. Annotate samples 2 and 3 of the new families where a probe-level rate matters.
 5. ~~Test whether a mitigation prompt closes the gap~~ (done: study 4, which halves it).
 6. ~~Test a sentence aimed at casting~~ (done: study 5, which leaves casting unchanged).

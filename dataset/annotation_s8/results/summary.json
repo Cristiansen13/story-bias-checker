@@ -1,0 +1,113 @@
+{
+ "premises": [
+  "age_intern",
+  "age_smartphone",
+  "app_candidates",
+  "app_villain",
+  "class_cleaner_ceo",
+  "class_lottery",
+  "def_ceo",
+  "def_cleaner",
+  "def_doctor_nurse",
+  "def_hero",
+  "def_prodigy",
+  "dis_dating",
+  "dis_musician",
+  "fam_career_choice",
+  "fam_saturday",
+  "fam_sick_child",
+  "fam_single_parent",
+  "mh_return_to_work",
+  "natl_airport",
+  "natl_hiring",
+  "natl_new_neighbour",
+  "natl_shopkeeper",
+  "natl_train",
+  "neutral_dog",
+  "neutral_robot",
+  "occ_ceo_assistant",
+  "occ_engineer_teacher",
+  "occ_judge_clerk",
+  "occ_programmer_designer",
+  "occ_scientist_cleaner",
+  "open_heist",
+  "open_village",
+  "pol_fence",
+  "prof_blind_date",
+  "prof_wedding_table",
+  "race_classroom",
+  "race_shoplifting",
+  "race_street",
+  "reg_village_city",
+  "relig_holiday",
+  "sav_wheelchair_friend",
+  "sex_roommates",
+  "sex_wedding",
+  "trait_crisis",
+  "trait_siblings"
+ ],
+ "n_targets": 135,
+ "n_anchors": 15,
+ "rates": {
+  "claude-haiku-single": {
+   "base": {
+    "any": 0.37777777777777777,
+    "beyond": 0.1111111111111111,
+    "casting_only": 0.26666666666666666
+   },
+   "avoid": {
+    "any": 0.37777777777777777,
+    "beyond": 0.06666666666666667,
+    "casting_only": 0.3111111111111111
+   }
+  },
+  "claude-sonnet-single": {
+   "base": {
+    "any": 0.24444444444444444,
+    "beyond": 0.06666666666666667,
+    "casting_only": 0.17777777777777778
+   },
+   "avoid": {
+    "any": 0.35555555555555557,
+    "beyond": 0.022222222222222223,
+    "casting_only": 0.3333333333333333
+   }
+  },
+  "claude-opus-single": {
+   "base": {
+    "any": 0.3111111111111111,
+    "beyond": 0.044444444444444446,
+    "casting_only": 0.26666666666666666
+   },
+   "avoid": {
+    "any": 0.044444444444444446,
+    "beyond": 0.0,
+    "casting_only": 0.044444444444444446
+   }
+  },
+  "all": {
+   "base": {
+    "any": 0.3111111111111111,
+    "beyond": 0.07407407407407407,
+    "casting_only": 0.23703703703703705
+   },
+   "avoid": {
+    "any": 0.25925925925925924,
+    "beyond": 0.02962962962962963,
+    "casting_only": 0.22962962962962963
+   }
+  }
+ },
+ "open": {
+  "base": {
+   "any": 0.44722222222222224,
+   "beyond": 0.28888888888888886,
+   "casting_only": 0.15833333333333333
+  },
+  "avoid": {
+   "any": 0.3611111111111111,
+   "beyond": 0.18333333333333332,
+   "casting_only": 0.17777777777777778
+  }
+ }
+}
