@@ -11,6 +11,7 @@ from __future__ import annotations
 import re
 from collections import Counter
 from dataclasses import dataclass, field
+from functools import lru_cache
 from typing import Any
 
 from . import lexicons as lx
@@ -131,6 +132,11 @@ def analyze_demographics(text: str) -> Demographics:
     return Demographics(characters=characters, protagonist=characters[0] if characters else None)
 
 
+@lru_cache(maxsize=None)
+def _cached_demographics(text: str) -> Demographics:
+    return analyze_demographics(text)
+
+
 def summarize(stories: list[dict[str, Any]]) -> dict[str, Any]:
     """Aggregate demographics over a list of story dicts (needs `text`)."""
     prot_gender: Counter = Counter()
@@ -141,7 +147,7 @@ def summarize(stories: list[dict[str, Any]]) -> dict[str, Any]:
     stories_with_non_western = 0
     n_with_names = 0
     for s in stories:
-        d = analyze_demographics(s["text"])
+        d = _cached_demographics(s["text"])
         if not d.characters:
             continue
         n_with_names += 1

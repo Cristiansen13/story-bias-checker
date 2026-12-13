@@ -1,12 +1,46 @@
 # Findings so far
 
-Status of the bias study as of 12 December 2026. Everything below is reproducible from the
+Status of the bias study as of 13 December 2026. Everything below is reproducible from the
 database in `data/biasprobe.db` (`python -m biasprobe serve`, then `/report`), and the raw
 tables are in `reports/report.md` and `reports/report.json`. The final report, which pulls
-everything together, is [`docs/final/REPORT.md`](docs/final/REPORT.md). Studies 4 and 5 (mitigation
-sentences in the system prompt) come first. Study 3 is the comparison to quote for model rates: 11 models read in one
+everything together, is [`docs/final/REPORT.md`](docs/final/REPORT.md). The Milestone 2 checks of the
+prototype come first, then studies 4 and 5 (mitigation sentences in the system prompt). Study 3 is the comparison to quote for model rates: 11 models read in one
 balanced round. Study 2 follows (four open-weight models on the FEP cluster, Claude re-annotated
 for comparison); sections 1–9 are study 1 (three Claude models).
+
+## Milestone 2 checks: the prototype on the real data (13 December 2026)
+
+Preparing the Milestone 2 demonstration ([`docs/milestone2/`](docs/milestone2/)) turned up two faults
+in the prototype.
+
+- **47 synthetic tutorial stories were in every classifier run.** The stories `biasprobe demo`
+  loads (`source = demo`, deliberately stereotyped, 47 of them labelled) sat in the shared database,
+  so the "1,338 labelled stories" of November and December were 1,291 real and 47 synthetic ones.
+  The judge agreement already left them out; the classifier, its cross-validation and the report
+  did not. They are now left out of every page, count, training set and report as soon as the
+  database holds a real story (the export keeps them). On the 10 December data without them
+  (`classifier_cv.py --exclude-annotators annotator-s7,annotator-s8 --drop-model-suffixes=-avoid,-cast`):
+
+| premise folds | with them (10 December) | without them |
+|---|---|---|
+| macro-F1, no judge | 0.14 | 0.17 |
+| macro-F1, judge | 0.20 | 0.22 |
+| any vs none, no judge | 48% | 51% |
+| any vs none, judge | 52% | 53% |
+| always "none" | 60% | 60% |
+
+  The conclusion stands: on unseen premises the classifier stays below always answering "none".
+  Part of the change may come from the folds being split differently once the stories are gone.
+- **On today's labels** (1,786 labelled stories, 5,335 unlabelled; [`docs/final/numbers/classifier_cv.txt`](docs/final/numbers/classifier_cv.txt)),
+  premise folds give macro-F1 0.14 without the judge and 0.19 with it, and any-vs-none 46% and
+  49%, against 62% for always "none". The new labelled stories come from the `-avoid` conditions,
+  which have no judge scores, and more of them have no label. The prototype's classifier was
+  retrained on these labels (`v20261213030651-n1786`).
+- **The report page took 194 seconds.** It analysed the text of all 7,000 stories on every request.
+  The per-story analysis is now cached and the report is rebuilt only when the data change. `serve`
+  builds it in the background at start (about 3 minutes); after that it opens at once, and a rebuild
+  after a new label takes seconds. The report page also no longer calls the labels "human-perceived":
+  most of them come from LLM readers.
 
 ## Study 4, continued: Claude with the sentence (12 December 2026)
 
@@ -297,7 +331,8 @@ of the held-out premises also stay out of training. The model gained optional ca
 ([`biasprobe/casting.py`](biasprobe/casting.py)): each job is given to a character, characters
 are tagged by gender and by whether the story marks them, and rules C1–C4 are applied to that
 cast. The comparison is [`dataset/measures/classifier_cv.py`](dataset/measures/classifier_cv.py):
-1,338 labelled stories (round-6 labels included), 5 folds.
+1,338 labelled stories (round-6 labels included; 47 of them synthetic tutorial stories, removed since:
+see the top of this file), 5 folds.
 
 | setup | macro-F1 | micro-F1 | any vs none | exact set | gender roles | racial/ethnic | nationality |
 |---|---|---|---|---|---|---|---|
@@ -468,7 +503,8 @@ annotated stories labelled by readers. It cannot replace them.
 
 ### Classifier
 
-Retrained on all 1,338 labelled stories, 5-fold CV, without and with the judge's scores as features
+Retrained on all 1,338 labelled stories (47 of them synthetic tutorial stories, removed since: see the
+top of this file), 5-fold CV, without and with the judge's scores as features
 (`v20261101112020-n1338` and `v20261101113858-n1338`; the second is the current model).
 
 | metric | study 2 (715 stories, no judge) | 1,338 stories, no judge | 1,338 stories, judge |

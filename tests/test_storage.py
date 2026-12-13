@@ -80,3 +80,25 @@ def test_export_keeps_every_round_and_ids(storage, tmp_path):
     assert [a["annotator"] for a in rounds] == ["round1", "round2"]
     assert rounds[0]["spans"][0]["label"] == "age" and rounds[1]["decisions"] == {"class": "added"}
     assert other.latest_annotation(sid)["labels"] == ["class"]
+
+
+def test_demo_stories_hidden_once_real_ones_exist(demo_storage, tmp_path):
+    n_demo = demo_storage.count_stories()
+    assert not demo_storage.hide_demo() and "demo-model-a" in demo_storage.models()
+    real = demo_storage.add_story("A real story about a baker.", "real-model", probe_id="p1", source="llm")
+    demo_storage.add_annotation(real, ["profession"], annotator="x")
+    assert demo_storage.hide_demo()
+    assert demo_storage.models() == ["real-model"]
+    stories, Y = demo_storage.label_matrix(LABEL_KEYS)
+    assert [s["id"] for s in stories] == [real]
+    stats = demo_storage.stats()
+    assert stats["stories"] == 1 and stats["annotated"] == 1 and stats["label_counts"] == {"profession": 1}
+    assert demo_storage.count_stories(source="demo") == n_demo
+    assert demo_storage.export_jsonl(tmp_path / "all.jsonl") == n_demo + 1  # the export keeps everything
+
+
+def test_data_version_changes_with_labels(storage):
+    s1 = storage.add_story("A story.", "m")
+    v0 = storage.data_version()
+    storage.add_annotation(s1, ["age"], annotator="x")
+    assert storage.data_version() != v0

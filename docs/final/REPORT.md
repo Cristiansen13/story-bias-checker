@@ -249,9 +249,10 @@ pairing.
 - **Neither the judge nor the classifier can replace readers.** The Phi-4 judge mostly recognises
   the topic: its AUC falls from 0.78 to 0.59 once only stories of the same premise
   are compared *(judge_agreement)*. The classifier, on premises it has not seen, scores macro-F1
-  0.14 and stays below the 60% that always answering "none" gets on any-vs-none (cross-validation
-  of 10 December on 1,338 labelled stories; `--with-classifier` reruns it on today's labels). It
-  can rank stories for reading, not measure rates.
+  0.14 (0.19 with the judge's scores) on the 1,786 labelled stories, and on any-vs-none it gets 46%
+  where always answering "none" gets 62% *(classifier_cv)*. It can rank stories for reading, not
+  measure rates. (An earlier run counted 47 synthetic tutorial stories among the labelled ones;
+  without them the 10 December data give 0.17 instead of 0.14, with the same conclusion.)
 
 ## 4. Limitations
 
@@ -300,6 +301,7 @@ python docs/final/numbers.py          # about 10 minutes; writes docs/final/numb
 | `automatic_studies4_5.txt` | `dataset/measures/avoid_automatic.py` | 2.4, 2.5 |
 | `automatic_claude_avoid.txt` | `dataset/measures/claude_avoid_automatic.py` | 2.4 |
 | `judge_agreement.txt` | `dataset/judge_outputs/agreement.py` | 3 |
+| `classifier_cv.txt` | `dataset/measures/classifier_cv.py` (only with `--with-classifier`) | 3 |
 
 ## Appendix: studies 1 and 2
 

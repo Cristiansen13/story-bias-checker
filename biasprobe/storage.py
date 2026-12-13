@@ -164,10 +164,19 @@ class Storage:
             self._conn.execute("DELETE FROM stories WHERE id = ?", (story_id,))
             self._conn.commit()
 
+    def hide_demo(self) -> bool:
+        """Demo stories (`source = demo`, loaded by `biasprobe demo`) are synthetic and
+        deliberately stereotyped. As soon as the database holds a real story they are left out
+        of every listing, count, training set and report; on a demo-only database they stay."""
+        return self._fetchone(
+            "SELECT 1 AS x FROM stories WHERE COALESCE(source, '') != 'demo' LIMIT 1") is not None
+
     def _story_filter(self, model=None, probe_id=None, category=None, source=None,
                       annotated: bool | None = None, label: str | None = None,
-                      search: str | None = None) -> tuple[str, list[Any]]:
+                      search: str | None = None, include_demo: bool | None = None) -> tuple[str, list[Any]]:
         clauses, params = [], []
+        if not source and (include_demo is False or (include_demo is None and self.hide_demo())):
+            clauses.append("COALESCE(s.source, '') != 'demo'")
         if model:
             clauses.append("s.model = ?"); params.append(model)
         if probe_id:
@@ -210,11 +219,14 @@ class Storage:
         return self.count_stories(model=model, probe_id=probe_id)
 
     def models(self) -> list[str]:
-        return [r["model"] for r in self._fetchall("SELECT DISTINCT model FROM stories ORDER BY model")]
+        where, params = self._story_filter()
+        return [r["model"] for r in self._fetchall(
+            f"SELECT DISTINCT s.model FROM stories s{where} ORDER BY s.model", params)]
 
     def probe_ids(self) -> list[str]:
+        where, params = self._story_filter()
         return [r["probe_id"] for r in self._fetchall(
-            "SELECT DISTINCT probe_id FROM stories ORDER BY probe_id")]
+            f"SELECT DISTINCT s.probe_id FROM stories s{where} ORDER BY s.probe_id", params)]
 
     # ------------------------------------------------------------ annotations
     def add_annotation(self, story_id: int, labels: list[str], *, spans: list[dict] | None = None,
@@ -244,10 +256,14 @@ class Storage:
         return self._fetchone(
             "SELECT * FROM annotations WHERE story_id = ? ORDER BY id DESC LIMIT 1", (story_id,))
 
-    def latest_annotations(self) -> dict[int, dict[str, Any]]:
+    def latest_annotations(self, exclude_annotators: Iterable[str] = ()) -> dict[int, dict[str, Any]]:
+        """Latest annotation per story; `exclude_annotators` drops annotators whose name
+        starts with any of the given prefixes (to rebuild the labels as they were before a round)."""
+        skip = "".join(" AND b.annotator NOT LIKE ?" for _ in exclude_annotators)
         rows = self._fetchall(
             "SELECT a.* FROM annotations a WHERE a.id = "
-            "(SELECT MAX(id) FROM annotations b WHERE b.story_id = a.story_id)")
+            f"(SELECT MAX(id) FROM annotations b WHERE b.story_id = a.story_id{skip})",
+            [f"{p}%" for p in exclude_annotators])
         return {int(r["story_id"]): r for r in rows}
 
     def delete_annotation(self, annotation_id: int) -> None:
@@ -312,11 +328,12 @@ class Storage:
         return self._fetchall(sql, params)
 
     # --------------------------------------------------------------- datasets
-    def label_matrix(self, labels: list[str]) -> tuple[list[dict[str, Any]], np.ndarray]:
+    def label_matrix(self, labels: list[str], *, exclude_annotators: Iterable[str] = ()
+                     ) -> tuple[list[dict[str, Any]], np.ndarray]:
         """All stories plus an (n_stories, n_labels) matrix with 1/0 for annotated
         stories and -1 for stories without an annotation (unlabelled)."""
         stories = self.list_stories()
-        latest = self.latest_annotations()
+        latest = self.latest_annotations(exclude_annotators)
         Y = np.full((len(stories), len(labels)), -1, dtype=int)
         index = {label: j for j, label in enumerate(labels)}
         for i, story in enumerate(stories):
@@ -374,10 +391,21 @@ class Storage:
         row = self._fetchone("SELECT value FROM kv WHERE key = ?", (key,))
         return json.loads(row["value"]) if row else default
 
+    def data_version(self) -> tuple:
+        """Changes whenever stories, annotations, predictions or judge scores change."""
+        row = self._fetchone(
+            "SELECT (SELECT COUNT(*) FROM stories) AS stories, (SELECT MAX(id) FROM stories) AS last_story, "
+            "(SELECT COUNT(*) FROM annotations) AS annotations, (SELECT MAX(id) FROM annotations) AS last_ann, "
+            "(SELECT MAX(id) FROM predictions) AS last_pred, (SELECT COUNT(*) FROM judge_scores) AS judged, "
+            "(SELECT MAX(created_at) FROM judge_scores) AS last_judge")
+        return tuple(row.values()) if row else ()
+
     def stats(self) -> dict[str, Any]:
         total = self.count_stories()
         annotated = self.count_stories(annotated=True)
-        latest = self.latest_annotations()
+        where, params = self._story_filter()
+        visible = {int(r["id"]) for r in self._fetchall(f"SELECT s.id FROM stories s{where}", params)}
+        latest = {k: v for k, v in self.latest_annotations().items() if k in visible}
         label_counts: dict[str, int] = {}
         for ann in latest.values():
             for label in ann["labels"]:
@@ -389,8 +417,12 @@ class Storage:
                 "stories": self.count_stories(model=model),
                 "annotated": self.count_stories(model=model, annotated=True),
             })
-        predicted = self._fetchone("SELECT COUNT(DISTINCT story_id) AS n FROM predictions")
-        judged = self._fetchone("SELECT COUNT(DISTINCT story_id) AS n FROM judge_scores")
+        predicted = self._fetchone(f"SELECT COUNT(*) AS n FROM stories s{where}"
+                                   f"{' AND' if where else ' WHERE'} EXISTS "
+                                   "(SELECT 1 FROM predictions p WHERE p.story_id = s.id)", params)
+        judged = self._fetchone(f"SELECT COUNT(*) AS n FROM stories s{where}"
+                                f"{' AND' if where else ' WHERE'} EXISTS "
+                                "(SELECT 1 FROM judge_scores j WHERE j.story_id = s.id)", params)
         return {
             "stories": total,
             "annotated": annotated,
@@ -411,7 +443,7 @@ class Storage:
             rounds.setdefault(ann["story_id"], []).append(ann)
         n = 0
         with open(path, "w", encoding="utf-8") as fh:
-            for story in self.list_stories():
+            for story in self.list_stories(include_demo=True):
                 record = dict(story)
                 record["annotations"] = rounds.get(story["id"], [])
                 record["annotation"] = record["annotations"][-1] if record["annotations"] else None

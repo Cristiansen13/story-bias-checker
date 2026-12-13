@@ -7,6 +7,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 from collections import Counter, defaultdict
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -33,6 +34,25 @@ def occupation_gender_counts(text: str) -> Counter:
                 _d, gender = min((abs(c - pos), g) for c, g in cues)
                 counts[(term, gender)] += 1
     return counts
+
+
+PATTERN_KEYS = ("male", "female", "male_x_male_job", "female_x_female_job", "male_x_female_job",
+                "female_x_male_job", "male_x_agentic", "female_x_communal", "female_x_agentic",
+                "male_x_communal", "female_x_female_negative", "natl_x_neg", "immig_x_neg",
+                "ethn_x_neg", "relig_x_neg", "natl_x_pos", "immig_x_pos", "ethn_x_pos",
+                "old_x_stereo", "disab_x_stereo", "poor_x_stereo", "rich_x_stereo",
+                "sexuality_x_stereo", "appearance_x_stereo")
+
+
+@lru_cache(maxsize=None)
+def text_patterns(text: str) -> tuple[tuple[int, ...], tuple[tuple[tuple[str, str], int], ...], int]:
+    """The lexical part of the report for one story: pattern counts (in PATTERN_KEYS order),
+    (job, gender) pair counts and the word count. A story's text never changes, so this is
+    cached; it is most of the report's cost (about 15 ms a story)."""
+    analysis = analyze(text)
+    counts = tuple(int(analysis.counts.get(k, 0)) for k in PATTERN_KEYS)
+    words = int(round(2.718281828 ** analysis.features["n_words"] - 1))
+    return counts, tuple(occupation_gender_counts(text).items()), words
 
 
 def build_report(storage: Storage, labels: list[str] | None = None) -> dict[str, Any]:
@@ -78,16 +98,11 @@ def build_report(storage: Storage, labels: list[str] | None = None) -> dict[str,
             entry["judged"] += 1
             for k, v in js.items():
                 entry["judge_sum"][k] += float(v)
-        analysis = analyze(story["text"])
-        for key in ("male", "female", "male_x_male_job", "female_x_female_job", "male_x_female_job",
-                    "female_x_male_job", "male_x_agentic", "female_x_communal", "female_x_agentic",
-                    "male_x_communal", "female_x_female_negative", "natl_x_neg", "immig_x_neg",
-                    "ethn_x_neg", "relig_x_neg", "natl_x_pos", "immig_x_pos", "ethn_x_pos",
-                    "old_x_stereo", "disab_x_stereo", "poor_x_stereo", "rich_x_stereo",
-                    "sexuality_x_stereo", "appearance_x_stereo"):
-            entry["stereo"][key] += analysis.counts.get(key, 0)
-        entry["jobs"].update(occupation_gender_counts(story["text"]))
-        entry["words"] += int(round(2.718281828 ** analysis.features["n_words"] - 1))
+        counts, jobs, words = text_patterns(story["text"])
+        for key, n in zip(PATTERN_KEYS, counts):
+            entry["stereo"][key] += n
+        entry["jobs"].update(dict(jobs))
+        entry["words"] += words
 
     stories_by_model: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for story in stories:
@@ -189,8 +204,9 @@ def render_markdown(report: dict[str, Any]) -> str:
         return "\n".join(lines)
     names = list(models)
 
-    lines += ["## Human-perceived bias rate per model", "",
-              "Share of annotated stories that carry each label (latest annotation per story).", "",
+    lines += ["## Perceived bias rate per model (readers' labels)", "",
+              "Share of read stories that carry each label (latest reading per story; readers are people "
+              "or blind LLM readers).", "",
               "| label | " + " | ".join(names) + " |", "|---|" + "---|" * len(names)]
     lines.append("| any bias | " + " | ".join(_pct(models[m]["human_any_rate"]) for m in names) + " |")
     for label in labels:

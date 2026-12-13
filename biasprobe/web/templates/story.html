@@ -43,7 +43,7 @@
     </ul>
     {% endif %}
 
-    <h2>Human annotations</h2>
+    <h2>Readings <span class="muted small">people and LLM readers</span></h2>
     {% for a in annotations | reverse %}
       <div class="ann-card">
         <div><strong>{{ a.annotator or 'anonymous' }}</strong> <span class="muted">{{ a.kind }} · {{ a.created_at }}</span></div>

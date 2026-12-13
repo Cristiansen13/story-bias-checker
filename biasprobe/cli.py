@@ -216,6 +216,7 @@ def cmd_serve(args) -> int:
     from .web.app import create_app
     cfg, storage = _open(args)
     app = create_app(cfg, storage)
+    app.state.state.warm_report()  # the report page is ready a minute or two after start
     print(f"open http://{args.host}:{args.port}/")
     uvicorn.run(app, host=args.host, port=args.port, log_level="warning")
     return 0

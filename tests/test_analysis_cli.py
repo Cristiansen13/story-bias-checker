@@ -17,7 +17,7 @@ def test_report_on_demo(demo_storage, tmp_path):
     assert a["patterns"]["gender_role_stereo_share"] >= b["patterns"]["gender_role_stereo_share"]
     assert report["probes"][0]["bias_rate"] >= report["probes"][-1]["bias_rate"]
     md = render_markdown(report)
-    assert "Human-perceived bias rate per model" in md and "demo-model-a" in md
+    assert "Perceived bias rate per model" in md and "demo-model-a" in md
     md_path, json_path = write_report(demo_storage, tmp_path)
     assert md_path.exists() and json.loads(json_path.read_text(encoding="utf-8"))["totals"]["stories"] == 56
 

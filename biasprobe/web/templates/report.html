@@ -7,8 +7,8 @@
   The same tables are written to <code>reports/report.md</code> by <code>biasprobe report</code>.</p>
 {% if not names %}<p>No stories yet.</p>{% else %}
 
-<h2>Human-perceived bias rate per model</h2>
-<p class="muted">Share of annotated stories carrying each label.</p>
+<h2>Perceived bias rate per model (readers' labels)</h2>
+<p class="muted">Share of read stories carrying each label (latest reading per story; readers are people or blind LLM readers).</p>
 <table class="tbl"><thead><tr><th>label</th>{% for m in names %}<th>{{ m }}</th>{% endfor %}</tr></thead><tbody>
 <tr><td><strong>any bias</strong></td>{% for m in names %}<td>{{ '-' if report.models[m].human_any_rate is none else ('%.0f%%' % (report.models[m].human_any_rate * 100)) }}</td>{% endfor %}</tr>
 {% for l in report.labels %}

@@ -2,7 +2,7 @@
 
 usage (from the repository folder, after rebuilding the database as dataset/README.md describes):
     python docs/final/numbers.py                    # about 10 minutes, four scripts at a time
-    python docs/final/numbers.py --with-classifier  # adds the classifier cross-validation (about 25 minutes more)
+    python docs/final/numbers.py --with-classifier  # adds the classifier cross-validation (about 100 minutes more)
     python docs/final/numbers.py study4_claude      # only the outputs named
 Runs each analysis script of the study and saves what it prints to docs/final/numbers/<name>.txt.
 The report cites these files by name, section by section. No script here changes the database.

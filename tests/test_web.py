@@ -83,3 +83,12 @@ def test_train_review_and_confirm_flow(client, demo_storage, cfg):
                                              "model": "gpt-test"}).json()["story_id"] == sid2
     assert client.get("/").status_code == 200 and client.get("/report").status_code == 200
     assert client.get(f"/story/{sid2}").status_code == 200
+
+
+def test_report_is_cached_until_labels_change(client, demo_storage):
+    state = client.app.state.state
+    first = state.report()
+    assert state.report() is first
+    sid = demo_storage.list_stories(annotated=False)[0]["id"]
+    client.post("/api/annotations", json={"story_id": sid, "labels": ["age"]})
+    assert state.report() is not first

@@ -40,7 +40,7 @@ python -m biasprobe serve     # http://127.0.0.1:8765
 python -m biasprobe report    # writes reports/report.md + report.json
 ```
 
-The demo stories are synthetic and deliberately stereotyped (two fake models, one biased and one not), so that the whole loop can be exercised. Replace them with real generations as soon as your server is configured; the demo rows are tagged `source = demo` and can be deleted from the database at any time.
+The demo stories are synthetic and deliberately stereotyped (two fake models, one biased and one not), so that the whole loop can be exercised. Replace them with real generations as soon as your server is configured. The demo rows are tagged `source = demo`; as soon as the database holds a real story they are left out of every page, count, training set and report (the export keeps them), and they can be deleted at any time.
 
 ### Connect your LLM server
 
@@ -144,7 +144,7 @@ python -m biasprobe train         # judge scores are picked up automatically as 
 
 Without a server, the judge can run offline on the cluster: `export-judge-prompts`, `cluster/judge.sbatch`, then `import-judge` (section 8 of [CLUSTER_HOWTO.md](CLUSTER_HOWTO.md)).
 
-The judge never decides a label by itself. Its scores are stacked as features under the human labels, so the classifier learns how much to trust it per category. With Phi-4 on 1,338 labelled stories and folds split by premise, macro-F1 rises from 0.14 to 0.20 (see [FINDINGS.md](FINDINGS.md)). It also makes the "most confidently flagged" review order useful before the classifier exists. Use `train --no-judge` to compare.
+The judge never decides a label by itself. Its scores are stacked as features under the human labels, so the classifier learns how much to trust it per category. With Phi-4 on the 1,786 labelled stories and folds split by premise, macro-F1 rises from 0.14 to 0.19 (see [FINDINGS.md](FINDINGS.md)). It also makes the "most confidently flagged" review order useful before the classifier exists. Use `train --no-judge` to compare.
 
 ### Report
 

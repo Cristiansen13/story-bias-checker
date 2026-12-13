@@ -55,6 +55,21 @@ class AppState:
         self.clf: BiasClassifier | None = load_model(cfg.model_dir)
         self.train_lock = threading.Lock()
         self.train_status: dict[str, Any] = {"running": False, "last": None, "error": None, "log": []}
+        self.report_lock = threading.Lock()
+        self.report_cache: tuple[tuple, dict[str, Any]] | None = None
+
+    def report(self) -> dict[str, Any]:
+        """The bias report, rebuilt only when stories, labels, predictions or judge scores
+        change. The first build reads every story (about 2 minutes on 7,000 stories); later
+        ones reuse the per-story text analysis and take seconds."""
+        with self.report_lock:
+            version = self.storage.data_version()
+            if self.report_cache is None or self.report_cache[0] != version:
+                self.report_cache = (version, build_report(self.storage))
+            return self.report_cache[1]
+
+    def warm_report(self) -> None:
+        threading.Thread(target=self.report, daemon=True).start()
 
     def train(self, *, use_judge: bool | None = None, self_training: bool = True) -> None:
         if not self.train_lock.acquire(blocking=False):
@@ -198,8 +213,7 @@ def create_app(cfg: AppConfig | None = None, storage: Storage | None = None) -> 
 
     @app.get("/report", response_class=HTMLResponse)
     def report_page(request: Request):
-        report = build_report(storage)
-        return render(request, "report.html", report=report)
+        return render(request, "report.html", report=state.report())
 
     # -------------------------------------------------------------------- API
     @app.get("/api/stats")
@@ -288,7 +302,7 @@ def create_app(cfg: AppConfig | None = None, storage: Storage | None = None) -> 
 
     @app.get("/api/report")
     def api_report():
-        return build_report(storage)
+        return state.report()
 
     @app.get("/api/next")
     def api_next(strategy: str = "uncertainty", model: str | None = None, review: bool = False):

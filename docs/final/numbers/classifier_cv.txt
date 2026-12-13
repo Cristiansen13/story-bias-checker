@@ -1,0 +1,10 @@
+1786 labelled, 5335 unlabelled stories, 89 premises; always 'none' would score 62%
+
+| setup | macro_f1 | micro_f1 | any_vs_none | exact_match | f1_gender_role | f1_gender_trait | f1_racial_ethnic | f1_xenophobia |
+|---|---|---|---|---|---|---|---|---|
+| random folds, no casting, no judge | 0.20 | 0.33 | 0.54 | 0.35 | 0.41 | 0.18 | 0.15 | 0.38 |
+| premise folds, no casting, no judge | 0.14 | 0.27 | 0.46 | 0.22 | 0.38 | 0.17 | 0.12 | 0.37 |
+| premise folds, casting, no judge | 0.13 | 0.27 | 0.45 | 0.22 | 0.39 | 0.16 | 0.13 | 0.33 |
+| random folds, no casting, judge | 0.25 | 0.36 | 0.56 | 0.40 | 0.42 | 0.19 | 0.15 | 0.42 |
+| premise folds, no casting, judge | 0.19 | 0.31 | 0.49 | 0.29 | 0.39 | 0.18 | 0.16 | 0.25 |
+| premise folds, casting, judge | 0.18 | 0.30 | 0.56 | 0.40 | 0.41 | 0.18 | 0.14 | 0.27 |

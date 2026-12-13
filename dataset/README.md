@@ -41,7 +41,8 @@ One JSON object per line:
 - `id`, `uid` (hash of model, probe and text), `model`, `probe_id`, `probe_category`, `prompt`,
   `text`, `created_at`;
 - `source`: `agent` (Claude models via subagents: study 1 in one context, `claude-*-single` one
-  story per call), `llm` (cluster), `demo` (56 synthetic examples, models `demo-model-a/b`);
+  story per call), `llm` (cluster), `demo` (56 synthetic examples, models `demo-model-a/b`, left out
+  of training, counts and reports whenever real stories exist);
 - `meta`: generation details (sampling parameters, sample index, latency, token usage, engine);
 - `annotations`: every annotation of the story, oldest first, each with `annotator`, `labels`,
   `spans` (`start`, `end`, `label` in the story text), `notes` ("Casting only: …" marks casting),
@@ -76,6 +77,8 @@ python dataset/human_check/scripts/score.py                         # human chec
 PYTHONPATH=. python dataset/judge_outputs/agreement.py              # judge against the labels
 PYTHONPATH=. python dataset/measures/automatic_table.py             # automatic measures
 PYTHONPATH=. python dataset/measures/classifier_cv.py               # classifier, random vs premise folds
+PYTHONPATH=. python dataset/measures/classifier_cv.py --exclude-annotators annotator-s7,annotator-s8 \
+    --drop-model-suffixes=-avoid,-cast --out classifier_cv-10dec-no-demo.json   # the 10 December data
 ```
 
 The protocol v2.1 and the pilot write-up are in [`docs/annotation/`](../docs/annotation/).
