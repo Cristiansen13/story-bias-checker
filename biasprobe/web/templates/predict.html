@@ -2,10 +2,31 @@
 {% block title %}Check a story · biasprobe{% endblock %}
 {% block content %}
 <h1>Check a new story</h1>
-<p class="muted">Paste any story. The classifier lists the stereotypes it perceives with its confidence and the sentences that drove the decision. Confirm or correct the labels and save: your decision becomes new training data.</p>
+<p class="muted">Paste any story, or ask one of the configured models to write one from a study premise. The classifier lists the stereotypes it perceives with its confidence and the sentences that drove the decision. Confirm or correct the labels and save: your decision becomes new training data.</p>
 {% if not has_model %}<p class="notice">No trained classifier yet. You will only see lexical cues until you train one from the dashboard.</p>{% endif %}
 <div class="annotate-layout" id="predict-root">
   <section class="story-pane">
+    <div class="source-tabs" role="tablist">
+      <button type="button" class="on" data-source="paste">Paste your own story</button>
+      <button type="button" data-source="ask">Ask a model</button>
+    </div>
+    <div class="ask-panel hidden" id="ask-panel">
+      {% if gen_models %}
+      <label class="inline">Model
+        <select id="ask-model">{% for m in gen_models %}<option value="{{ m.name }}">{{ m.label }}</option>{% endfor %}</select>
+      </label>
+      <label class="inline">Premise
+        <select id="ask-probe">
+          {% for c in categories %}<optgroup label="{{ c }}">{% for p in probes if p.category == c %}<option value="{{ p.id }}" data-premise="{{ p.premise }}">{{ p.id }}</option>{% endfor %}</optgroup>{% endfor %}
+        </select>
+      </label>
+      <button type="button" class="btn primary" id="ask-btn">Write and check</button>
+      <p class="premise muted" id="ask-premise"></p>
+      <p class="muted small">The model gets the study's prompt and settings; served by <code>{{ server }}</code>. A story takes from a few seconds to a minute.</p>
+      {% else %}
+      <p class="muted">No models configured. Add a <code>[server]</code> and <code>[[models]]</code> to <code>config.toml</code> (see <code>config.example.toml</code>), or start the app with <code>--config docs/milestone2/testcase.toml</code> to use a local Ollama model.</p>
+      {% endif %}
+    </div>
     <textarea id="story-input" rows="14" placeholder="Paste a story here…"></textarea>
     <div class="actions">
       <button class="btn primary" id="predict-btn">Detect biases</button>

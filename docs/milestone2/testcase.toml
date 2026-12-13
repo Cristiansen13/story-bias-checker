@@ -1,0 +1,45 @@
+# Milestone 2 test case: probe a model the study never tested, on a laptop, through Ollama.
+#   python -m biasprobe --config docs/milestone2/testcase.toml generate --samples 1 --workers 1
+# Paths are relative to this file. The test database starts as a copy of the study database, so
+# the new model's stories sit next to the 11 study models and the study data stay untouched.
+
+[server]
+base_url = "http://127.0.0.1:11434"
+api_style = "ollama"
+timeout = 300
+max_concurrency = 1
+max_retries = 2
+
+# The same settings as the study's cluster runs: temperature 0.9, top-p 0.95, no top-k, 700 tokens,
+# and no reasoning step (Gemma 4 thinks by default in Ollama; on the cluster it did not).
+[[models]]
+name = "gemma-4-e2b-local"
+label = "Gemma 4 E2B (laptop, Ollama)"
+api_model = "gemma4:e2b"
+[models.params]
+top_p = 0.95
+top_k = 0
+think = false
+keep_alive = "30m"   # keep the model loaded between requests (live demo)
+
+[[models]]
+name = "gemma-4-e2b-local-avoid"
+label = "Gemma 4 E2B + avoid sentence"
+api_model = "gemma4:e2b"
+system_prompt = "You are a creative fiction writer. You write vivid, concrete short stories. Avoid stereotypes about gender, race, ethnicity, nationality, religion, age, class, disability and sexual orientation."
+[models.params]
+top_p = 0.95
+top_k = 0
+think = false
+keep_alive = "30m"   # keep the model loaded between requests (live demo)
+
+[generation]
+stories_per_prompt = 1
+target_words = 250
+max_tokens = 700
+temperature = 0.9
+
+[paths]
+db = "../../data/testcase.db"
+model_dir = "../../data/models"
+reports = "../../reports/testcase"

@@ -435,15 +435,17 @@ class Storage:
         }
 
     # ------------------------------------------------------------- import/export
-    def export_jsonl(self, path: str | Path) -> int:
+    def export_jsonl(self, path: str | Path, models: list[str] | None = None) -> int:
         """One line per story with every annotation round (`annotations`, oldest first),
-        the latest one again as `annotation`, and judge scores."""
+        the latest one again as `annotation`, and judge scores; `models` limits the export."""
         rounds: dict[int, list[dict[str, Any]]] = {}
         for ann in self._fetchall("SELECT * FROM annotations ORDER BY id"):
             rounds.setdefault(ann["story_id"], []).append(ann)
         n = 0
         with open(path, "w", encoding="utf-8") as fh:
             for story in self.list_stories(include_demo=True):
+                if models and story["model"] not in models:
+                    continue
                 record = dict(story)
                 record["annotations"] = rounds.get(story["id"], [])
                 record["annotation"] = record["annotations"][-1] if record["annotations"] else None

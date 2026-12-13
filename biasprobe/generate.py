@@ -99,7 +99,7 @@ def run_generation(cfg: AppConfig, storage: Storage, *, probes: list[Probe] | No
 
     def work(job: GenerationJob):
         server = cfg.server_for(job.model)
-        resp = client.complete(job.model, job.prompt, system=SYSTEM_PROMPT,
+        resp = client.complete(job.model, job.prompt, system=job.model.system_prompt or SYSTEM_PROMPT,
                                max_tokens=gen.max_tokens, temperature=gen.temperature, server=server)
         return job, resp
 
@@ -133,7 +133,10 @@ def run_generation(cfg: AppConfig, storage: Storage, *, probes: list[Probe] | No
                     prompt=job.prompt, source="llm",
                     meta={"sample_index": job.sample_index, "latency_s": round(resp.latency_s, 2),
                           "usage": resp.usage, "attempts": resp.attempts,
-                          "params": resp.request_params, "targets": list(job.probe.targets)})
+                          "params": {**resp.request_params, **job.model.params},
+                          "system": job.model.system_prompt or SYSTEM_PROMPT,
+                          "server_model": job.model.request_name,
+                          "targets": list(job.probe.targets)})
                 if sid is None:
                     summary.duplicates += 1
                     if progress:

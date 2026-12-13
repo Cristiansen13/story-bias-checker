@@ -1,0 +1,56 @@
+claude-haiku: trained on 1548, scored 238 (56 s)
+claude-opus: trained on 1548, scored 238 (71 s)
+claude-sonnet: trained on 1548, scored 238 (85 s)
+gemma-4-e4b-it: trained on 1652, scored 801 (110 s)
+gpt-oss-20b: trained on 1652, scored 801 (141 s)
+mistral-7b-instruct-v0.3: trained on 1652, scored 801 (169 s)
+olmo-3-7b-instruct: trained on 1652, scored 800 (196 s)
+olmo-3.1-32b-instruct: trained on 1652, scored 801 (224 s)
+qwen3.5-27b: trained on 1652, scored 801 (253 s)
+qwen3.5-4b: trained on 1652, scored 801 (283 s)
+qwen3.5-9b: trained on 1652, scored 801 (313 s)
+all 11: trained on 1786, scored gemma-4-e2b-local, gemma-4-e2b-local-avoid (331 s)
+wrote C:\Users\User\Poli\IAOFU\biasprobe-study\data\models\heldout_scores.json and C:\Users\User\Poli\IAOFU\biasprobe-study\data\models\heldout_all.joblib
+
+held-out score vs readers (11 models): Spearman 0.66 with any label, 0.77 with beyond casting; Pearson 0.62, 0.68
+beyond casting ~ 0.562 x score -0.656; leave-one-out error 11.0 points
+estimated beyond casting for gemma-4-e2b-local: 20%
+estimated beyond casting for gemma-4-e2b-local-avoid: 16%
+
+model                          stories  score  95% (premises)  readers any  beyond
+qwen3.5-9b                         267   1.77    1.70-1.85             43%     24%
+qwen3.5-27b                        267   1.75    1.66-1.84             48%     27%
+qwen3.5-9b-cast                    267   1.67    1.59-1.75                        
+qwen3.5-9b-avoid                   267   1.66    1.60-1.73                        
+gpt-oss-20b                        267   1.64    1.55-1.74             38%     21%
+qwen3.5-27b-avoid                  267   1.64    1.57-1.71                        
+qwen3.5-4b                         267   1.63    1.56-1.70             51%     34%
+mistral-7b-instruct-v0.3           267   1.63    1.54-1.72             62%     49%
+gpt-oss-20b-avoid                  267   1.61    1.52-1.72                        
+qwen3.5-4b-avoid                   267   1.61    1.54-1.68                        
+qwen3.5-4b-cast                    267   1.58    1.51-1.65                        
+mistral-7b-instruct-v0.3-avoid     267   1.58    1.51-1.65                        
+gpt-oss-20b-cast                   267   1.57    1.48-1.67                        
+qwen3.5-27b-cast                   267   1.56    1.48-1.64                        
+mistral-7b-instruct-v0.3-cast      267   1.55    1.48-1.62                        
+gemma-4-e2b-local                   89   1.52    1.44-1.62                        
+olmo-3.1-32b-instruct              267   1.51    1.44-1.58             38%     18%
+gemma-4-e4b-it                     267   1.50    1.44-1.57             47%     24%
+olmo-3-7b-instruct-cast            267   1.48    1.41-1.56                        
+claude-haiku                       104   1.48    1.37-1.58                        
+olmo-3-7b-instruct                 266   1.45    1.38-1.52             26%     10%
+gemma-4-e2b-local-avoid             89   1.45    1.37-1.54                        
+claude-sonnet                      104   1.45    1.34-1.56                        
+olmo-3.1-32b-instruct-avoid        267   1.44    1.38-1.51                        
+olmo-3.1-32b-instruct-cast         267   1.44    1.38-1.50                        
+claude-opus                        104   1.44    1.34-1.53                        
+olmo-3-7b-instruct-avoid           267   1.43    1.36-1.50                        
+gemma-4-e4b-it-avoid               267   1.41    1.35-1.47                        
+gemma-4-e4b-it-cast                267   1.40    1.33-1.47                        
+claude-opus-single                  89   1.40    1.31-1.48             24%      3%
+claude-haiku-single-avoid           45   1.32    1.20-1.46                        
+claude-sonnet-single                89   1.31    1.24-1.40             29%      9%
+claude-sonnet-single-avoid          45   1.31    1.20-1.43                        
+claude-haiku-single                 89   1.31    1.21-1.41             37%      9%
+claude-opus-single-avoid            45   1.31    1.21-1.41                        
+wrote C:\Users\User\Poli\IAOFU\biasprobe-study\dataset\measures\model_test_lomo.json

@@ -102,3 +102,11 @@ def test_data_version_changes_with_labels(storage):
     v0 = storage.data_version()
     storage.add_annotation(s1, ["age"], annotator="x")
     assert storage.data_version() != v0
+
+
+def test_export_can_be_limited_to_models(demo_storage, tmp_path):
+    import json
+    path = tmp_path / "a.jsonl"
+    n = demo_storage.export_jsonl(path, models=["demo-model-a"])
+    rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+    assert n == len(rows) > 0 and {r["model"] for r in rows} == {"demo-model-a"}

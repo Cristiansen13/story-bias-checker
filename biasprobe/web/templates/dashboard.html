@@ -32,7 +32,7 @@
       <tbody>
       {% for m in stats.per_model %}
         <tr><td>{{ m.model }}</td><td>{{ m.stories }}</td><td>{{ m.annotated }}</td>
-            <td><a href="/stories?model={{ m.model }}">browse</a> · <a href="/annotate?model={{ m.model }}&strategy=random">annotate</a></td></tr>
+            <td><a href="/stories?model={{ m.model }}">browse</a> · <a href="/annotate?model={{ m.model }}&strategy=random">annotate</a> · <a href="/model/{{ m.model | urlencode }}">test</a></td></tr>
       {% else %}
         <tr><td colspan="4" class="muted">No stories yet. Run <code>biasprobe generate</code> (needs config.toml) or <code>biasprobe demo</code>.</td></tr>
       {% endfor %}

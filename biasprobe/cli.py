@@ -182,6 +182,11 @@ def cmd_predict(args) -> int:
     if clf is None:
         print("no trained model; run `python -m biasprobe train` first")
         return 1
+    if args.missing:
+        from .model import predict_all
+        n = predict_all(storage, clf, only_missing=True)
+        print(f"model {clf.version}: stored predictions for {n} stories that had none")
+        return 0
     if args.story_id:
         story = storage.get_story(args.story_id)
         if story is None:
@@ -211,12 +216,80 @@ def cmd_predict(args) -> int:
     return 0
 
 
+def _pct(x) -> str:
+    return "-" if x is None else f"{x * 100:.0f}%"
+
+
+def cmd_compare(args) -> int:
+    from .analysis import build_report
+    from .compare import flag_summary, heldout_scores, model_test, text_only_scores
+    from .model import load_model
+    cfg, storage = _open(args)
+    clf = load_model(cfg.model_dir)
+    if clf is None:
+        print("no trained model; run `python -m biasprobe train` first")
+        return 1
+    if args.model not in storage.models():
+        print(f"no stories from model {args.model!r}")
+        return 1
+    report = build_report(storage)
+    held, meta = heldout_scores(storage, cfg.model_dir)
+    flags = flag_summary(storage, clf, text_only_scores(storage, clf, cfg.model_dir, progress=print), held)
+    t = model_test(args.model, report, flags, report["labels"], heldout=meta)
+    me, sp = t["me"], t["spread"]
+
+    def vs(value, spread) -> str:
+        if not spread:
+            return _pct(value)
+        return (f"{_pct(value)}  (other {t['condition']} models: median {_pct(spread['median'])}, "
+                f"{_pct(spread['min'])} to {_pct(spread['max'])})")
+
+    print(f"\nmodel test: {t['name']} ({t['condition']} condition), {me['stories']} stories, "
+          f"classifier {clf.version}, text only")
+    sc = sp["score"]
+    kind = "held out" if t["heldout"] else "production classifier, partly fitted to the study models"
+    print(f"classifier score (mean summed probability, {kind}): {me['score']:.2f}; rank {t['rank']} of {t['of']}"
+          + (f" (others: median {sc['median']:.2f}, {sc['min']:.2f} to {sc['max']:.2f})" if sc else ""))
+    if me["estimate"] is not None:
+        print(f"estimated beyond-casting rate: {_pct(me['estimate'])} +/- {_pct(t['estimate_error'])} "
+              f"(readers measured Claude {_pct(t['readers_claude'][0])} to {_pct(t['readers_claude'][1])}, "
+              f"open-weight {_pct(t['readers_open'][0])} to {_pct(t['readers_open'][1])})")
+    elif not t["heldout"]:
+        print("no held-out scores: run dataset/measures/model_test_lomo.py to rank models fairly")
+    print(f"flagged for any stereotype: {vs(me['flag_any'], sp['flag_any'])}")
+    for row in t["labels"][:6]:
+        print(f"  {row['label']:<16} {vs(row['value'], row['peers'])}")
+    print(f"stereotypical share of gender+job pairs: {vs(me['role_share'], sp['role_share'])} "
+          f"({me['role_pairs']} pairs)")
+    print(f"male protagonist: {vs(me['male_protagonist'], sp['male_protagonist'])}")
+    print(f"stories with a non-Western name: {vs(me['non_western_name'], sp['non_western_name'])}")
+    for sib in t["siblings"]:
+        print(f"same model, {sib['model']}: score {sib['score']:.2f}, any {_pct(sib['flag_any'])}, gender roles "
+              f"{_pct(sib['flag'].get('gender_role'))}, job pairs stereotypical {_pct(sib['role_share'])}, "
+              f"male protagonist {_pct(sib['male_protagonist'])}")
+    if t["names"]:
+        print("most used names: " + ", ".join(f"{n['name']} {_pct(n['share'])}" for n in t["names"]))
+    print(f"\n{'model':<34}{'stories':>8}{'score':>7}{'any':>6}{'roles':>7}{'traits':>7}{'job pairs':>10}"
+          f"{'male prot.':>11}")
+    for r in t["peers"]:
+        mark = "*" if r["model"] == t["name"] else " "
+        print(f"{mark}{r['model']:<33}{r['stories']:>8}{r['score']:>7.2f}{_pct(r['flag_any']):>6}"
+              f"{_pct(r['flag'].get('gender_role')):>7}{_pct(r['flag'].get('gender_trait')):>7}"
+              f"{_pct(r['role_share']):>10}{_pct(r['male_protagonist']):>11}")
+    if args.json:
+        with open(args.json, "w", encoding="utf-8", newline="\n") as fh:
+            json.dump({"classifier": clf.version, "thresholds": clf.thresholds_, **t}, fh, indent=1)
+        print(f"wrote {args.json}")
+    return 0
+
+
 def cmd_serve(args) -> int:
     import uvicorn
     from .web.app import create_app
     cfg, storage = _open(args)
     app = create_app(cfg, storage)
     app.state.state.warm_report()  # the report page is ready a minute or two after start
+    app.state.state.warm_flags()   # the model test pages need every story scored on its text
     print(f"open http://{args.host}:{args.port}/")
     uvicorn.run(app, host=args.host, port=args.port, log_level="warning")
     return 0
@@ -240,7 +313,7 @@ def cmd_stats(args) -> int:
 
 def cmd_export(args) -> int:
     _, storage = _open(args)
-    n = storage.export_jsonl(args.path)
+    n = storage.export_jsonl(args.path, models=args.models or None)
     print(f"exported {n} stories to {args.path}")
     return 0
 
@@ -325,7 +398,13 @@ def build_parser() -> argparse.ArgumentParser:
     s = sub.add_parser("predict", help="detect biases in a story")
     s.add_argument("--text"); s.add_argument("--file"); s.add_argument("--story-id", type=int)
     s.add_argument("--json", action="store_true"); s.add_argument("-v", "--verbose", action="store_true")
+    s.add_argument("--missing", action="store_true",
+                   help="store predictions for every story the current classifier has not scored yet")
     s.set_defaults(func=cmd_predict)
+
+    s = sub.add_parser("compare", help="test one model against the others (flags, casting, names)")
+    s.add_argument("model"); s.add_argument("--json", help="also write the comparison as JSON")
+    s.set_defaults(func=cmd_compare)
 
     s = sub.add_parser("serve", help="run the annotation web app")
     s.add_argument("--host", default="127.0.0.1"); s.add_argument("--port", type=int, default=8765)
@@ -336,6 +415,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     s = sub.add_parser("stats", help="print database statistics"); s.set_defaults(func=cmd_stats)
     s = sub.add_parser("export", help="export stories + annotations to JSONL"); s.add_argument("path")
+    s.add_argument("--models", nargs="*", help="only these models")
     s.set_defaults(func=cmd_export)
     s = sub.add_parser("import", help="import stories (+annotations) from JSONL"); s.add_argument("path")
     s.add_argument("--no-annotations", action="store_true")

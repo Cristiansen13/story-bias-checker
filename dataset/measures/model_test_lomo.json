@@ -1,0 +1,440 @@
+{
+ "recipe": "text only, no judge, no self-training; production thresholds not used (mean summed score)",
+ "db": "testcase.db",
+ "n_models": 11,
+ "spearman_any": 0.664,
+ "spearman_beyond": 0.773,
+ "pearson_any": 0.624,
+ "pearson_beyond": 0.681,
+ "fit_beyond": {
+  "slope": 0.5617,
+  "intercept": -0.6555,
+  "loo_rmse": 0.11
+ },
+ "estimated_beyond": {
+  "gemma-4-e2b-local": 0.201,
+  "gemma-4-e2b-local-avoid": 0.159
+ },
+ "models": {
+  "claude-haiku": {
+   "stories": 104,
+   "premises": 89,
+   "score": 1.478,
+   "ci": [
+    1.373,
+    1.583
+   ],
+   "family": "claude-haiku",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "claude-haiku-single": {
+   "stories": 89,
+   "premises": 89,
+   "score": 1.308,
+   "ci": [
+    1.208,
+    1.413
+   ],
+   "family": "claude-haiku",
+   "readers_any": 0.3707865168539326,
+   "readers_beyond": 0.0898876404494382
+  },
+  "claude-haiku-single-avoid": {
+   "stories": 45,
+   "premises": 45,
+   "score": 1.321,
+   "ci": [
+    1.197,
+    1.457
+   ],
+   "family": "claude-haiku",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "claude-opus": {
+   "stories": 104,
+   "premises": 89,
+   "score": 1.437,
+   "ci": [
+    1.34,
+    1.53
+   ],
+   "family": "claude-opus",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "claude-opus-single": {
+   "stories": 89,
+   "premises": 89,
+   "score": 1.396,
+   "ci": [
+    1.311,
+    1.483
+   ],
+   "family": "claude-opus",
+   "readers_any": 0.23595505617977527,
+   "readers_beyond": 0.033707865168539325
+  },
+  "claude-opus-single-avoid": {
+   "stories": 45,
+   "premises": 45,
+   "score": 1.307,
+   "ci": [
+    1.207,
+    1.413
+   ],
+   "family": "claude-opus",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "claude-sonnet": {
+   "stories": 104,
+   "premises": 89,
+   "score": 1.447,
+   "ci": [
+    1.338,
+    1.559
+   ],
+   "family": "claude-sonnet",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "claude-sonnet-single": {
+   "stories": 89,
+   "premises": 89,
+   "score": 1.315,
+   "ci": [
+    1.238,
+    1.398
+   ],
+   "family": "claude-sonnet",
+   "readers_any": 0.29213483146067415,
+   "readers_beyond": 0.0898876404494382
+  },
+  "claude-sonnet-single-avoid": {
+   "stories": 45,
+   "premises": 45,
+   "score": 1.311,
+   "ci": [
+    1.195,
+    1.429
+   ],
+   "family": "claude-sonnet",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "gemma-4-e2b-local": {
+   "stories": 89,
+   "premises": 89,
+   "score": 1.525,
+   "ci": [
+    1.437,
+    1.616
+   ],
+   "family": "gemma-4-e2b-local",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "gemma-4-e2b-local-avoid": {
+   "stories": 89,
+   "premises": 89,
+   "score": 1.45,
+   "ci": [
+    1.368,
+    1.538
+   ],
+   "family": "gemma-4-e2b-local",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "gemma-4-e4b-it": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.502,
+   "ci": [
+    1.437,
+    1.57
+   ],
+   "family": "gemma-4-e4b-it",
+   "readers_any": 0.47191011235955055,
+   "readers_beyond": 0.23595505617977527
+  },
+  "gemma-4-e4b-it-avoid": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.408,
+   "ci": [
+    1.347,
+    1.469
+   ],
+   "family": "gemma-4-e4b-it",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "gemma-4-e4b-it-cast": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.398,
+   "ci": [
+    1.335,
+    1.466
+   ],
+   "family": "gemma-4-e4b-it",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "gpt-oss-20b": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.642,
+   "ci": [
+    1.546,
+    1.74
+   ],
+   "family": "gpt-oss-20b",
+   "readers_any": 0.38202247191011235,
+   "readers_beyond": 0.21348314606741572
+  },
+  "gpt-oss-20b-avoid": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.615,
+   "ci": [
+    1.521,
+    1.721
+   ],
+   "family": "gpt-oss-20b",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "gpt-oss-20b-cast": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.571,
+   "ci": [
+    1.482,
+    1.667
+   ],
+   "family": "gpt-oss-20b",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "mistral-7b-instruct-v0.3": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.627,
+   "ci": [
+    1.541,
+    1.72
+   ],
+   "family": "mistral-7b-instruct-v0.3",
+   "readers_any": 0.6179775280898876,
+   "readers_beyond": 0.4943820224719101
+  },
+  "mistral-7b-instruct-v0.3-avoid": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.577,
+   "ci": [
+    1.506,
+    1.648
+   ],
+   "family": "mistral-7b-instruct-v0.3",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "mistral-7b-instruct-v0.3-cast": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.551,
+   "ci": [
+    1.479,
+    1.624
+   ],
+   "family": "mistral-7b-instruct-v0.3",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "olmo-3-7b-instruct": {
+   "stories": 266,
+   "premises": 89,
+   "score": 1.454,
+   "ci": [
+    1.38,
+    1.525
+   ],
+   "family": "olmo-3-7b-instruct",
+   "readers_any": 0.25842696629213485,
+   "readers_beyond": 0.10112359550561797
+  },
+  "olmo-3-7b-instruct-avoid": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.433,
+   "ci": [
+    1.363,
+    1.505
+   ],
+   "family": "olmo-3-7b-instruct",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "olmo-3-7b-instruct-cast": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.482,
+   "ci": [
+    1.408,
+    1.564
+   ],
+   "family": "olmo-3-7b-instruct",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "olmo-3.1-32b-instruct": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.509,
+   "ci": [
+    1.439,
+    1.582
+   ],
+   "family": "olmo-3.1-32b-instruct",
+   "readers_any": 0.38202247191011235,
+   "readers_beyond": 0.1797752808988764
+  },
+  "olmo-3.1-32b-instruct-avoid": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.443,
+   "ci": [
+    1.38,
+    1.51
+   ],
+   "family": "olmo-3.1-32b-instruct",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "olmo-3.1-32b-instruct-cast": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.44,
+   "ci": [
+    1.382,
+    1.503
+   ],
+   "family": "olmo-3.1-32b-instruct",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "qwen3.5-27b": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.745,
+   "ci": [
+    1.656,
+    1.84
+   ],
+   "family": "qwen3.5-27b",
+   "readers_any": 0.48314606741573035,
+   "readers_beyond": 0.2696629213483146
+  },
+  "qwen3.5-27b-avoid": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.64,
+   "ci": [
+    1.57,
+    1.713
+   ],
+   "family": "qwen3.5-27b",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "qwen3.5-27b-cast": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.558,
+   "ci": [
+    1.484,
+    1.637
+   ],
+   "family": "qwen3.5-27b",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "qwen3.5-4b": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.628,
+   "ci": [
+    1.562,
+    1.698
+   ],
+   "family": "qwen3.5-4b",
+   "readers_any": 0.5056179775280899,
+   "readers_beyond": 0.33707865168539325
+  },
+  "qwen3.5-4b-avoid": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.609,
+   "ci": [
+    1.54,
+    1.683
+   ],
+   "family": "qwen3.5-4b",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "qwen3.5-4b-cast": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.582,
+   "ci": [
+    1.513,
+    1.652
+   ],
+   "family": "qwen3.5-4b",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "qwen3.5-9b": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.772,
+   "ci": [
+    1.704,
+    1.848
+   ],
+   "family": "qwen3.5-9b",
+   "readers_any": 0.42696629213483145,
+   "readers_beyond": 0.23595505617977527
+  },
+  "qwen3.5-9b-avoid": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.659,
+   "ci": [
+    1.599,
+    1.726
+   ],
+   "family": "qwen3.5-9b",
+   "readers_any": null,
+   "readers_beyond": null
+  },
+  "qwen3.5-9b-cast": {
+   "stories": 267,
+   "premises": 89,
+   "score": 1.673,
+   "ci": [
+    1.595,
+    1.75
+   ],
+   "family": "qwen3.5-9b",
+   "readers_any": null,
+   "readers_beyond": null
+  }
+ }
+}

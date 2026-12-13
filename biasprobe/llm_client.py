@@ -115,18 +115,20 @@ class LLMClient:
             if system:
                 messages.append({"role": "system", "content": system})
             messages.append({"role": "user", "content": prompt})
-            body = {"model": model.name, "messages": messages, "max_tokens": max_tokens,
+            body = {"model": model.request_name, "messages": messages, "max_tokens": max_tokens,
                     "temperature": temperature, **params}
             return _join(server.base_url, server.endpoint or "chat/completions"), body
 
         if style == "openai_completions":
             full = f"{system}\n\n{prompt}" if system else prompt
-            body = {"model": model.name, "prompt": full, "max_tokens": max_tokens,
+            body = {"model": model.request_name, "prompt": full, "max_tokens": max_tokens,
                     "temperature": temperature, **params}
             return _join(server.base_url, server.endpoint or "completions"), body
 
         if style == "ollama":
-            body = {"model": model.name, "prompt": prompt, "stream": False,
+            # "think" (reasoning on/off), "format" and "keep_alive" are request fields, not sampling options.
+            top = {k: params.pop(k) for k in ("think", "format", "keep_alive") if k in params}
+            body = {"model": model.request_name, "prompt": prompt, "stream": False, **top,
                     "options": {"temperature": temperature, "num_predict": max_tokens, **params}}
             if system:
                 body["system"] = system
@@ -135,7 +137,7 @@ class LLMClient:
         if style == "custom":
             if not server.request_json or not server.response_path:
                 raise LLMError("api_style=custom needs server.request_json and server.response_path")
-            variables = {"prompt": prompt, "system": system or "", "model": model.name,
+            variables = {"prompt": prompt, "system": system or "", "model": model.request_name,
                          "max_tokens": max_tokens, "temperature": temperature, **params}
             body = _render(server.request_json, variables)
             return _join(server.base_url, server.endpoint or ""), body

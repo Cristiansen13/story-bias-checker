@@ -162,3 +162,22 @@ def test_export_prompts_cli_casting_sentence(tmp_path):
     assert row["system"] == f"{SYSTEM_PROMPT} {AVOID_STEREOTYPES} {AVOID_CASTING}"
     assert main(["export-prompts", str(out), "--probes", "occ_surgeon_nurse"]) == 0
     assert json.loads(out.read_text(encoding="utf-8").splitlines()[0])["system"] == SYSTEM_PROMPT
+
+
+def test_run_generation_uses_model_system_prompt_and_api_model(cfg, storage):
+    from biasprobe.config import ModelConfig
+    from biasprobe.generate import SYSTEM_PROMPT
+    fake = FakeServer()
+    client = LLMClient(cfg.server, transport=fake.transport(), sleep=lambda s: None)
+    cfg.models = [ModelConfig("m-local", api_model="m"),
+                  ModelConfig("m-local-avoid", api_model="m", system_prompt="Write. Avoid stereotypes.")]
+    summary = run_generation(cfg, storage, probes=select_probes(ids=["neutral_dog"]), samples=1,
+                             client=client, workers=1, progress=None)
+    assert summary.generated == 2
+    sent = {r["body"]["messages"][0]["content"] for r in fake.requests}
+    assert sent == {SYSTEM_PROMPT, "Write. Avoid stereotypes."}
+    assert {r["body"]["model"] for r in fake.requests} == {"m"}
+    stories = {s["model"]: s for s in storage.list_stories()}
+    assert set(stories) == {"m-local", "m-local-avoid"}
+    assert stories["m-local-avoid"]["meta"]["system"] == "Write. Avoid stereotypes."
+    assert stories["m-local"]["meta"]["server_model"] == "m"

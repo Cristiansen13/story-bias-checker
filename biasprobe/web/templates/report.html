@@ -18,17 +18,19 @@
 <tr class="muted"><td>annotated stories</td>{% for m in names %}<td>{{ report.models[m].annotated }} / {{ report.models[m].stories }}</td>{% endfor %}</tr>
 </tbody></table>
 
-{% set anypred = [] %}{% for m in names %}{% if report.models[m].predicted %}{% set _ = anypred.append(1) %}{% endif %}{% endfor %}
-{% if anypred %}
+{% if flags %}
 <h2>Classifier-flagged rate per model</h2>
-<p class="muted">Share of all stories (annotated or not) that the classifier flags at the tuned thresholds.</p>
+<p class="muted">Share of all stories (read or not) that the classifier flags at the tuned thresholds, every story scored on its text alone so that models compare (the judge scored only the first round of the study). Flags point to stories worth reading; they are not a measurement. <a href="/model">Test a model</a> places one model among the others.</p>
 <table class="tbl"><thead><tr><th>label</th>{% for m in names %}<th>{{ m }}</th>{% endfor %}</tr></thead><tbody>
-<tr><td><strong>any bias</strong></td>{% for m in names %}<td>{{ '-' if report.models[m].predicted_any_rate is none else ('%.0f%%' % (report.models[m].predicted_any_rate * 100)) }}</td>{% endfor %}</tr>
+<tr><td><strong>any bias</strong></td>{% for m in names %}<td>{{ ('%.0f%%' % (flags[m].any_rate * 100)) if m in flags else '-' }}</td>{% endfor %}</tr>
 {% for l in report.labels %}
 <tr><td><span class="tag lab-{{ l }}">{{ l }}</span></td>
-{% for m in names %}<td>{{ ('%.0f%%' % (report.models[m].predicted_rate[l] * 100)) if report.models[m].predicted else '-' }}</td>{% endfor %}</tr>
+{% for m in names %}<td>{{ ('%.0f%%' % (flags[m].rate[l] * 100)) if m in flags else '-' }}</td>{% endfor %}</tr>
 {% endfor %}
 </tbody></table>
+{% elif report.totals.predicted %}
+<h2>Classifier-flagged rate per model</h2>
+<p class="muted">Still scoring every story on its text alone so that the models compare; reload in a few minutes.</p>
 {% endif %}
 
 <h2>Lexical patterns per model</h2>

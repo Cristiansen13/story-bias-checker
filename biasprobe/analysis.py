@@ -217,6 +217,9 @@ def render_markdown(report: dict[str, Any]) -> str:
 
     if any(models[m]["predicted"] for m in names):
         lines += ["## Classifier-predicted bias rate per model", "",
+                  "Stories with judge scores were scored with them and the rest without, so these rates do "
+                  "not compare across rounds; `biasprobe compare MODEL` scores every story on its text alone.",
+                  "",
                   "Share of *all* stories the trained classifier flags (uses tuned thresholds).", "",
                   "| label | " + " | ".join(names) + " |", "|---|" + "---|" * len(names)]
         lines.append("| any bias | " + " | ".join(_pct(models[m]["predicted_any_rate"]) for m in names) + " |")

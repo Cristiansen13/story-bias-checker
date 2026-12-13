@@ -78,3 +78,14 @@ def test_list_models(cfg):
     fake = FakeServer()
     with LLMClient(cfg.server, transport=fake.transport()) as client:
         assert client.list_models() == ["model-a", "model-b"]
+
+
+def test_api_model_and_ollama_request_fields():
+    """One server model stored under two names; Ollama's "think" switch goes outside "options"."""
+    server = ServerConfig(base_url="http://o.test", api_style="ollama")
+    model = ModelConfig("gemma-local-avoid", api_model="gemma4:e2b", params={"think": False, "top_p": 0.95})
+    url, body = LLMClient.build_request(server, model, "p", "s", 10, 0.5)
+    assert body["model"] == "gemma4:e2b" and body["think"] is False
+    assert body["options"] == {"temperature": 0.5, "num_predict": 10, "top_p": 0.95}
+    url, body = LLMClient.build_request(ServerConfig(), ModelConfig("plain"), "p", None, 10, 0.5)
+    assert body["model"] == "plain"

@@ -49,8 +49,16 @@ class ModelConfig:
     name: str
     label: str | None = None
     params: dict[str, Any] = field(default_factory=dict)
+    # Replaces the default writer system prompt when set (e.g. the "avoid stereotypes" condition).
     system_prompt: str | None = None
     server: dict[str, Any] | None = None
+    # The name the server knows the model by, when it differs from `name` (the name stories are
+    # stored under): one server model can then be probed under two conditions.
+    api_model: str | None = None
+
+    @property
+    def request_name(self) -> str:
+        return self.api_model or self.name
 
     @property
     def display(self) -> str:

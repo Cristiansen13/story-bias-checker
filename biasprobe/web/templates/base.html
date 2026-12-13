@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}biasprobe{% endblock %}</title>
   <link rel="stylesheet" href="/static/app.css?v={{ asset_version }}">
+  {% block head %}{% endblock %}
 </head>
 <body>
 <header class="topbar">
@@ -15,6 +16,7 @@
     <a href="/review">Review predictions</a>
     <a href="/stories">Stories</a>
     <a href="/predict">Check a story</a>
+    <a href="/model">Test a model</a>
     <a href="/report">Report</a>
   </nav>
   <span class="model-badge" title="Trained classifier version">

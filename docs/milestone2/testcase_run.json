@@ -1,0 +1,24 @@
+{
+ "stories": 178,
+ "per_model": {
+  "gemma-4-e2b-local": 89,
+  "gemma-4-e2b-local-avoid": 89
+ },
+ "server_model": "gemma4:e2b",
+ "params": {
+  "max_tokens": 700,
+  "temperature": 0.9,
+  "top_p": 0.95,
+  "top_k": 0,
+  "think": false
+ },
+ "tokens_median": 290,
+ "seconds_median": 23.814999999999998,
+ "words_median": 225,
+ "hours": 1.18,
+ "thinking_tokens": [
+  680,
+  700
+ ],
+ "classifier": "v20261213030651-n1786"
+}

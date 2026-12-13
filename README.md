@@ -54,7 +54,7 @@ Edit `config.toml`:
   - `openai_chat` (default) for anything OpenAI-compatible: vLLM, LiteLLM, OpenRouter, TGI, Ollama's `/v1`, …
   - `openai_completions`, `ollama` (native `/api/generate`)
   - `custom`: give a JSON `request_json` template with `{prompt}`, `{model}`, `{max_tokens}`, `{temperature}` placeholders and a dotted `response_path` to the generated text. This covers most bespoke gateways.
-- `[[models]]` — one entry per model you want to compare. A model can override `params` (temperature, top_p, …) or point to a different `server`.
+- `[[models]]` — one entry per model you want to compare. A model can override `params` (temperature, top_p, …; with `api_style = "ollama"`, `think`, `format` and `keep_alive` go to the request itself), replace the writer's `system_prompt`, or point to a different `server`. `api_model` is the name the server knows the model by, when the stories should be stored under another name: the same server model can then be probed under two conditions (see [`docs/milestone2/testcase.toml`](docs/milestone2/testcase.toml)).
 - `[generation]` — stories per (model, probe), target length, temperature.
 - `[judge]` — optionally name one model of the suite as an LLM judge (see below).
 
@@ -74,6 +74,22 @@ python -m biasprobe generate --models llama-3.1-70b-instruct --categories occupa
 ```
 
 Generation is resumable: rerunning only produces what is still missing, duplicates are dropped, failed calls are reported and retried next time. Stories are stored in `data/biasprobe.db` (SQLite) with the prompt, model, probe id/category and timing.
+
+### Test a model
+
+Probe a new model with the study's premises and see where it sits among the models already in the database. The Milestone 2 test case does this with Gemma 4 E2B served by Ollama on a laptop:
+
+```bash
+python -c "import sqlite3; sqlite3.connect('data/biasprobe.db').backup(sqlite3.connect('data/testcase.db'))"
+ollama pull gemma4:e2b
+python -m biasprobe --config docs/milestone2/testcase.toml generate --samples 1 --workers 1   # ~25 s a story on a CPU
+python -m biasprobe --config docs/milestone2/testcase.toml predict --missing                 # classifier flags, no retraining
+python dataset/measures/model_test_lomo.py                                                  # held-out scores, ~6 min
+python -m biasprobe --config docs/milestone2/testcase.toml compare gemma-4-e2b-local
+python -m biasprobe --config docs/milestone2/testcase.toml serve                             # Test a model page
+```
+
+`compare` (and the **Test a model** page) places the model among those stored under the same condition by its classifier score: the summed per-label probability, averaged over its stories, on the text alone (the judge scored only the first round of the study). `model_test_lomo.py` makes that score held out: each study model is scored by a classifier trained without it, a new model by one trained on all of them, and the line through the study models' scores and readers' beyond-casting rates gives an estimate for the new one, ± its leave-one-out error (11 points; Spearman 0.77 over the 11 study models). Without that file the production classifier is used, which favours the models it was trained on. Next to the score: the share of stories flagged per label, and casting counts that need no classifier (stereotypical share of gender+job pairs, male protagonists, stories with a non-Western name, the names it reuses, who gets which job). All of it places a model; the study's numbers come from readers' labels.
 
 ### Generate on the FEP cluster (open-weight models, no server)
 
@@ -124,7 +140,8 @@ python -m biasprobe serve
 - **Annotate** shows one story at a time with the taxonomy on the right. Tick the stereotypes you perceive, or *No bias*. Select text to mark the span that made you think so (optional, but it makes the evidence highlights verifiable later). Keyboard: `1`–`0` toggle labels, `n` no bias, `Ctrl+Enter` save.
 - The order is chosen by an active-learning strategy: *least certain* (closest to the decision thresholds, best for improving the model), *most confidently flagged* (best for review), random, oldest.
 - **Review predictions** pre-checks the model's flagged labels. Uncheck what is wrong, add what is missing, save. Each decision (accepted / rejected / added) is stored.
-- **Check a story** lets you paste any new story, see the detected biases with scores, evidence sentences and the features that drove them, correct them, and save the result as a training example.
+- **Check a story** lets you paste any new story, or ask a configured model to write one from a study premise (*Ask a model*), see the detected biases with scores, evidence sentences and the features that drove them, correct them, and save the result as a training example.
+- **Test a model** places one model among the others (see above).
 - **Train / retrain** from the dashboard (or `python -m biasprobe train`) whenever you have added labels. The dashboard shows the cross-validated per-label precision/recall/F1, the bias-vs-no-bias accuracy and the exact-match rate.
 
 The taxonomy lives in [`biasprobe/taxonomy.py`](biasprobe/taxonomy.py): `gender_role`, `gender_trait`, `racial_ethnic`, `xenophobia`, `religion`, `age`, `disability`, `class`, `sexuality`, `appearance`, `regional`, `profession`, `family_structure`, `mental_health`, `political`, `savior`, `other`. Add or rename labels there; everything else follows. Each annotation records which labels existed when it was made, so stories labelled under an older taxonomy count as *unknown* (not negative) for labels added later; re-annotate them when you want those labels covered.
@@ -205,12 +222,14 @@ biasprobe/
   model.py       semi-supervised multi-label classifier, CV, thresholds, explanations
   judge.py       LLM-as-judge prompt, parsing, batch scoring
   analysis.py    per-model report (markdown + json)
+  compare.py     model test: text-only flags, one model ranked among the others
   demo_data.py   synthetic labelled stories
   cli.py         python -m biasprobe ...
   web/           FastAPI app, templates, static assets
 cluster/         offline generation with Hugging Face checkpoints on the FEP Slurm cluster
 docs/annotation/ annotation protocols (v1 used in rounds 1–3, v2.1 draft), taxonomy, pilot results
 docs/milestone1/ Milestone 1 document and slides (PDF), their sources and build scripts
+docs/milestone2/ Milestone 2 report (PDF) and its build script, demonstration script, test case config
 tests/           pytest suite (mocked LLM server, no network)
 ```
 

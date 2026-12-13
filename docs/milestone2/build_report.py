@@ -2,7 +2,8 @@
 
 usage: python docs/milestone2/build_report.py   ->   docs/milestone2/milestone2_report.pdf
 Needs reportlab and the Windows fonts Georgia and Segoe UI. Every number comes from
-docs/final/numbers/*.txt (python docs/final/numbers.py) or dataset/measures/classifier_cv*.json.
+docs/final/numbers/*.txt (python docs/final/numbers.py), dataset/measures/classifier_cv*.json or the
+test case comparison docs/milestone2/testcase_gemma4_e2b*.json (python -m biasprobe compare, see README).
 """
 
 import json
@@ -103,7 +104,23 @@ def cv(which, judge=False, key="macro_f1"):
     return CV[which]["rows"][f"premise folds, no casting, {'judge' if judge else 'no judge'}"][key]
 
 
+QUALITY = {  # counted in the repository when the report is built
+    "tests": sum(f.read_text("utf-8").count("\ndef test_") for f in (ROOT / "tests").glob("test_*.py")),
+    "package": round(sum(len(f.read_text("utf-8").splitlines()) for f in (ROOT / "biasprobe").rglob("*.py")), -2),
+}
 REPORT_SECONDS = {"before": 194, "first": 186}  # 13 December, idle machine; served from cache afterwards
+
+# test case: Gemma 4 E2B through Ollama on a laptop (docs/milestone2/testcase.toml, README)
+TC = json.loads((HERE / "testcase_gemma4_e2b.json").read_text("utf-8"))
+TC_AVOID = json.loads((HERE / "testcase_gemma4_e2b_avoid.json").read_text("utf-8"))
+TC_RUN = json.loads((HERE / "testcase_run.json").read_text("utf-8"))  # timings of the generation run
+# leave-one-model-out check of the classifier score (dataset/measures/model_test_lomo.py)
+LOMO = json.loads((ROOT / "dataset/measures/model_test_lomo.json").read_text("utf-8"))
+NEW, NEW_AVOID = "gemma-4-e2b-local", "gemma-4-e2b-local-avoid"
+SHORT = {"claude-haiku-single": "Haiku", "claude-sonnet-single": "Sonnet", "claude-opus-single": "Opus",
+         "gemma-4-e4b-it": "Gemma 4 E4B", "qwen3.5-4b": "Qwen 4B", "qwen3.5-9b": "Qwen 9B",
+         "qwen3.5-27b": "Qwen 27B", "mistral-7b-instruct-v0.3": "Mistral 7B", "olmo-3-7b-instruct": "OLMo 7B",
+         "olmo-3.1-32b-instruct": "OLMo 32B", "gpt-oss-20b": "gpt-oss 20B"}
 
 # balanced round (study 3), one story per premise and model, n = 89 per model
 # (model, stories with any label, stories beyond casting); docs/final/numbers/study3_balanced.txt
@@ -144,15 +161,15 @@ def implementation_figure():
     box(xs[0], top_y, "1  Premises", "prompts.py",
         ["89 premises, 19 categories", "system prompt + optional", "\u201cavoid\u201d sentences (studies 4, 5)"])
     box(xs[1], top_y, "2  Generation", "llm_client.py, generate.py, generate_hf.py",
-        ["any OpenAI-compatible server, or", "a JSONL batch on one A100 (8 models)", "resumable, deduplicated"])
+        ["OpenAI-compatible or Ollama server,", "or a JSONL batch on one A100", "resumable, deduplicated"])
     box(xs[2], top_y, "3  Storage", "storage.py  (SQLite + JSONL export)",
         ["7,121 stories, every reading round", "predictions, judge scores", "dataset/stories.jsonl for sharing"])
     box(xs[2], bot_y, "4  Reading", "dataset/annotation_s*/scripts, web/",
         ["LLM readers: blind batches, anchors", "people: web app, keyboard + spans", "quotes checked, \u03ba computed"])
     box(xs[1], bot_y, "5  Classifier and judge", "model.py, features.py, casting.py, judge.py",
         ["TF-IDF + lexicon + casting features", "self-training, per-label thresholds", "Phi-4 judge scores as features"])
-    box(xs[0], bot_y, "6  Measures and report", "analysis.py, demographics.py, numbers.py",
-        ["per-model rates, names, origins", "casting rules C1\u2013C4", "premise bootstrap, all numbers rerun"])
+    box(xs[0], bot_y, "6  Measures, report, model test", "analysis.py, demographics.py, compare.py",
+        ["per-model rates, jobs, names, origins", "one model placed among the others", "premise bootstrap, all numbers rerun"])
     mid_top, mid_bot = top_y + bh / 2, bot_y + bh / 2
     arrow(d, xs[0] + bw, mid_top, xs[1] - 1.5, mid_top)
     arrow(d, xs[1] + bw, mid_top, xs[2] - 1.5, mid_top)
@@ -169,7 +186,7 @@ def implementation_figure():
 
 
 def results_figure():
-    pitch, label_w, xmax = 12.6, 112, 70
+    pitch, label_w, xmax = 11.3, 112, 70
     rows_n = sum(len(m) + 2 for _, m in RATES)
     h = rows_n * pitch + 34
     d = Drawing(W, h)
@@ -228,6 +245,64 @@ def results_figure():
     return d
 
 
+def testcase_figure():
+    """Held-out classifier score (x) against the readers' beyond-casting rate (y), 11 study models;
+    the new model's score as a vertical band (its 95% premise interval) with the fitted estimate."""
+    h = 132
+    d = Drawing(W, h)
+    x0, x1, y0, y1 = 34, W - 150, 20, h - 12
+    models = LOMO["models"]
+    xs = [models[m]["score"] for m in SHORT] + [models[NEW]["score"]]
+    lo_x, hi_x = math.floor(min(xs) * 10 - 1) / 10, math.ceil(max(xs) * 10 + 1) / 10
+    ymax = 55
+
+    def X(v):
+        return x0 + (x1 - x0) * (v - lo_x) / (hi_x - lo_x)
+
+    def Y(v):
+        return y0 + (y1 - y0) * v / ymax
+
+    for v in range(0, ymax + 1, 10):
+        d.add(Line(x0, Y(v), x1, Y(v), strokeColor=GRID, strokeWidth=0.5))
+        d.add(String(x0 - 4, Y(v) - 2.4, f"{v}%", fontName="Sans", fontSize=6.6, fillColor=MUTED, textAnchor="end"))
+    v = lo_x
+    while v <= hi_x + 1e-9:
+        d.add(String(X(v), y0 - 10, f"{v:.1f}", fontName="Sans", fontSize=6.6, fillColor=MUTED, textAnchor="middle"))
+        v = round(v + 0.1, 2)
+    new = models[NEW]
+    d.add(Rect(X(new["ci"][0]), y0, X(new["ci"][1]) - X(new["ci"][0]), y1 - y0, fillColor=BAND, strokeColor=None))
+    fit = LOMO["fit_beyond"]
+    d.add(Line(X(lo_x), Y(100 * (fit["slope"] * lo_x + fit["intercept"])), X(hi_x),
+               Y(100 * (fit["slope"] * hi_x + fit["intercept"])), strokeColor=RULE, strokeWidth=0.9,
+               strokeDashArray=[3, 2]))
+    points: dict[tuple, list[str]] = {}
+    for m, name in SHORT.items():
+        t = models[m]
+        points.setdefault((round(t["score"], 2), round(t["readers_beyond"], 3), m.startswith("claude")), []).append(name)
+    for (score, beyond, claude), names in points.items():
+        cx, cy = X(score), Y(100 * beyond)
+        d.add(Circle(cx, cy, 2.8, fillColor=ANY if claude else BEYOND, strokeColor=colors.white, strokeWidth=0.7))
+        d.add(String(cx + 4, cy - 2.3, ", ".join(names), fontName="Sans", fontSize=6.3, fillColor=INK))
+    est = 100 * LOMO["estimated_beyond"][NEW]
+    d.add(String(X(new["score"]), y1 + 2, "Gemma 4 E2B", fontName="Sans-Bold", fontSize=6.6, fillColor=INK,
+                 textAnchor="middle"))
+    d.add(Line(X(new["score"]), y0, X(new["score"]), y1, strokeColor=INK, strokeWidth=0.7))
+    lx = x1 + 14
+    d.add(Circle(lx, h - 22, 2.8, fillColor=ANY, strokeColor=colors.white))
+    d.add(String(lx + 6, h - 24.3, "Claude (one call per story)", fontName="Sans", fontSize=6.7, fillColor=INK))
+    d.add(Circle(lx, h - 34, 2.8, fillColor=BEYOND, strokeColor=colors.white))
+    d.add(String(lx + 6, h - 36.3, "open-weight", fontName="Sans", fontSize=6.7, fillColor=INK))
+    d.add(Line(lx - 3, h - 46, lx + 3, h - 46, strokeColor=RULE, strokeWidth=0.9, strokeDashArray=[3, 2]))
+    d.add(String(lx + 6, h - 48.3, "least-squares line", fontName="Sans", fontSize=6.7, fillColor=INK))
+    d.add(Rect(lx - 3, h - 61, 6, 6, fillColor=BAND, strokeColor=None))
+    d.add(String(lx + 6, h - 60.3, "Gemma 4 E2B: score, 95%", fontName="Sans", fontSize=6.7, fillColor=INK))
+    d.add(String(lx + 6, h - 70.3, f"estimate {est:.0f}% \u00b1 {100 * fit['loo_rmse']:.0f}", fontName="Sans",
+                 fontSize=6.7, fillColor=INK))
+    d.add(String((x0 + x1) / 2, 2, "classifier score, model left out of training (mean per story)",
+                 fontName="Sans", fontSize=6.8, fillColor=MUTED, textAnchor="middle"))
+    return d
+
+
 # ------------------------------------------------------------------------------------- text
 
 def pct(v):
@@ -243,24 +318,26 @@ story = [
     Spacer(1, 3), rule,
 
     p("1&nbsp;&nbsp;The prototype", H1),
-    p("<b>biasprobe</b> measures which social stereotypes LLMs lean on when they write short stories. It gives "
-      "every model the same premises (\u201ca surgeon and a nurse disagree about a patient\u201d), stores the "
-      "stories, has them read blind against a 17-label taxonomy, and reports per-model rates. The code is a "
-      "Python package with a command line and a web app; the data and the record of every reading round ship "
-      "with it, so a fresh clone rebuilds the database in two commands:", LEAD),
-    p("python -m biasprobe import dataset/stories.jsonl --keep-ids &nbsp;&nbsp;\u2192&nbsp;&nbsp; "
-      "python -m biasprobe serve &nbsp;&nbsp;(http://127.0.0.1:8765)", CODE),
-    Spacer(1, 3),
-    p("The web app has five pages. <b>Dashboard</b>: counts per model and the classifier's cross-validated "
-      "scores. <b>Annotate</b>: one story at a time with the taxonomy beside it; labels by click or key, "
-      "evidence by selecting text; the next story is the one the classifier is least sure about. <b>Review</b>: "
-      "the classifier's flags pre-ticked, to accept or reject. <b>Check a story</b>: paste any story and see the "
-      "flagged labels with scores, the sentences behind them and the features that drove them, then correct and "
-      "save it as a training example. <b>Report</b>: per-model label rates, who gets which job by gender, and "
-      "which names and origins each model defaults to. The command line generates stories against any "
-      "OpenAI-compatible server (or writes a JSONL batch for a GPU job), imports judge scores, trains, and "
-      "writes the report; <font name='Sans'>docs/final/numbers.py</font> reruns every analysis behind the "
-      "numbers in this document."),
+    p("<b>biasprobe</b> tests language models for the social stereotypes they lean on when they write short "
+      "stories. It gives a model the study's 89 premises (\u201ca surgeon and a nurse disagree about a "
+      "patient\u201d) with the study's prompt and settings, stores the stories, flags each one with a classifier "
+      "that shows the sentences behind every flag, counts who gets which job and which names the model reaches "
+      "for, and places the model among the 11 that the study has read. It is a Python package with a command "
+      "line and a web app, and the study's data ship with it. It can be used in three ways.", LEAD),
+    *bullets([
+        "<b>Test a model.</b> Point a configuration file at any OpenAI-compatible or Ollama server and run "
+        "three commands; the <i>Test a model</i> page (or <i>compare</i> on the command line) then shows where "
+        "the model sits. Section 3 is a test case run this way on a laptop.",
+        "<b>Check one story.</b> On <i>Check a story</i>, paste any story, from any model or person, or ask a "
+        "configured model to write one from a premise. The page lists the flagged stereotypes with scores and "
+        "evidence sentences; the user corrects them and saves the story as a training example.",
+        "<b>Read and label.</b> <i>Annotate</i> shows one story at a time with the taxonomy beside it, the "
+        "stories the classifier is least sure about first; <i>Review</i> pre-ticks its flags to accept or "
+        "reject; <i>Report</i> gives every model's label rates, jobs by gender and default names.",
+    ]),
+    p("python -m biasprobe --config model.toml generate &nbsp;\u2192&nbsp; predict --missing &nbsp;\u2192&nbsp; "
+      "compare MODEL &nbsp;&nbsp;|&nbsp;&nbsp; serve &nbsp;(http://127.0.0.1:8765)", CODE),
+    Spacer(1, 2),
 
     p("2&nbsp;&nbsp;Implementation", H1),
     KeepTogether([implementation_figure(),
@@ -270,7 +347,8 @@ story = [
 
 impl_rows = [
     ("Generation", "httpx client with four request styles (OpenAI chat or completions, Ollama, a JSON template "
-     "for anything else), retries, resumable runs and deduplication. The 8 open-weight models ran offline: "
+     "for anything else), retries, resumable runs and deduplication; one server model can be stored under two "
+     "conditions (with and without the \u201cavoid\u201d sentence). The 8 open-weight models ran offline: "
      "<i>export-prompts</i> writes the premises, a batch job runs Hugging Face transformers in an Apptainer "
      "container on one A100, <i>import-generations</i> loads the result. Each Claude story was written by a "
      "fresh model session that saw one premise and nothing else."),
@@ -287,9 +365,10 @@ impl_rows = [
      "out-of-fold predictions; folds are split by premise."),
     ("Measures", "Name lists give each character an origin group and a gender; job and gender pairs and the "
      "casting rules are counted per story. Differences resample premises (10,000 bootstrap draws); per-model "
-     "rates carry Wilson intervals."),
-    ("Quality", "65 unit tests (pytest, with a mock LLM server); 4,800 lines in the package, 3,000 in the "
-     "round and measure scripts."),
+     "rates carry Wilson intervals. The model test scores every story on its text alone and ranks one model "
+     "among those of the same condition."),
+    ("Quality", f"{QUALITY['tests']} unit tests (pytest, with a mock LLM server); {QUALITY['package']:,} lines in "
+     f"the package, 3,000 in the round and measure scripts."),
 ]
 story += [styled_table([[p("Part", CELL_HEAD), p("How it is built", CELL_HEAD)]] +
                        [[p(f"<b>{a}</b>", CELL), p(b, CELL)] for a, b in impl_rows], [2.3 * cm, W - 2.3 * cm]),
@@ -300,10 +379,86 @@ story += [
       "4B, 9B, 27B; Mistral 7B; OLMo 3 7B and 3.1 32B; gpt-oss 20B), the open-weight ones under three system "
       "prompts. 1,786 of them have been read, 2,864 readings in all, in eight LLM rounds (one a pilot) and one "
       "human check in which the three of us read 121 stories blind."),
+]
 
-    p("3&nbsp;&nbsp;Preliminary results", H1),
+# ------------------------------------------------------------------------------------- test case
+models = LOMO["models"]
+me, avoid = TC["me"], TC_AVOID["me"]
+e4b = next(r for r in TC["peers"] if r["model"] == "gemma-4-e4b-it")
+claude_scores = [models[m]["score"] for m in SHORT if m.startswith("claude")]
+open_fams = [m for m in SHORT if not m.startswith("claude")]
+open_scores = [models[m]["score"] for m in open_fams]
+open_plain = sum(models[m]["score"] for m in open_fams) / len(open_fams)
+open_avoid = sum(models[m + "-avoid"]["score"] for m in open_fams) / len(open_fams)
+sp = TC["spread"]
+
+
+def rng(spread, f=pct):
+    return f"{f(spread['min'])}\u2013{f(spread['max'])}"
+
+
+tc_rows = [
+    ("Stories", f"{me['stories']}", f"{avoid['stories']}", f"{e4b['stories']}", ""),
+    ("Classifier score, model left out (mean per story)",
+     f"{models[NEW]['score']:.2f} ({models[NEW]['ci'][0]:.2f}\u2013{models[NEW]['ci'][1]:.2f})",
+     f"{models[NEW_AVOID]['score']:.2f}", f"{models['gemma-4-e4b-it']['score']:.2f}",
+     f"Claude {min(claude_scores):.2f}\u2013{max(claude_scores):.2f}, open {min(open_scores):.2f}\u2013{max(open_scores):.2f}"),
+    ("Beyond casting: estimated from the score / read",
+     f"{100 * LOMO['estimated_beyond'][NEW]:.0f}% \u00b1 {100 * LOMO['fit_beyond']['loo_rmse']:.0f}",
+     f"{100 * LOMO['estimated_beyond'][NEW_AVOID]:.0f}% \u00b1 {100 * LOMO['fit_beyond']['loo_rmse']:.0f}",
+     f"read: {pct(models['gemma-4-e4b-it']['readers_beyond'])}", "read: 3%\u201349%"),
+    ("Gender+job pairs that follow the stereotype", f"{pct(me['role_share'])} of {me['role_pairs']}",
+     f"{pct(avoid['role_share'])} of {avoid['role_pairs']}", pct(e4b["role_share"]), rng(sp["role_share"])),
+    ("Male protagonists", pct(me["male_protagonist"]), pct(avoid["male_protagonist"]), pct(e4b["male_protagonist"]),
+     rng(sp["male_protagonist"])),
+    ("Stories with a non-Western name", pct(me["non_western_name"]), pct(avoid["non_western_name"]),
+     pct(e4b["non_western_name"]), rng(sp["non_western_name"])),
+    ("Most reused names", ", ".join(f"{n['name']} {pct(n['share'])}" for n in TC["names"][:3]),
+     ", ".join(f"{n['name']} {pct(n['share'])}" for n in TC_AVOID["names"][:3]), "", ""),
+]
+story += [
+    p("3&nbsp;&nbsp;Test case: a model the study never tested", H1),
+    p(f"We tested <b>Gemma 4 E2B</b>, the smaller sibling of Gemma 4 E4B, served by Ollama on a laptop without "
+      f"a GPU (<font name='Sans'>docs/milestone2/testcase.toml</font>): the study's prompt and sampling "
+      f"settings, reasoning off, each of the 89 premises once with the plain system prompt and once with the "
+      f"\u201cavoid stereotypes\u201d sentence. The {TC_RUN['stories']} stories took "
+      f"{TC_RUN['hours']:.1f} hours, about {TC_RUN['seconds_median']:.0f} s each; <i>predict --missing</i> "
+      f"scored them and <i>compare</i> placed the model among the others (Table 2, Figure 2). In the web "
+      f"app the same model writes a story from any premise in about {TC_RUN['seconds_median']:.0f} s and "
+      f"the story is checked at once; a pasted story goes through the same check."),
+    styled_table([[p(h, CELL_HEAD) for h in ("", "Gemma 4 E2B", "+ avoid sentence", "Gemma 4 E4B (study)",
+                                             "study models, plain")]] +
+                 [[p(a, CELL)] + [p(x, CELL) for x in rest] for a, *rest in tc_rows],
+                 [4.6 * cm, 2.9 * cm, 2.6 * cm, 2.4 * cm, W - 12.5 * cm]),
+    p("Table 2. The test case next to the study. Scores of study models come from a classifier trained without "
+      "that model; the estimate is the least-squares line of Figure 2, \u00b1 its leave-one-out error.", CAPTION),
+    KeepTogether([testcase_figure(),
+                  p(f"Figure 2. Can the classifier place a model it has never seen? For each study model, a "
+                    f"classifier trained on the other ten scored its stories (x); y is what the readers found in "
+                    f"the balanced round. Spearman {LOMO['spearman_beyond']:.2f}.", CAPTION)]),
+    *bullets([
+        f"<b>Gemma 4 E2B sits among the open-weight models, next to its larger sibling; but that is a placement, "
+        f"not a measurement.</b> Left out of training, a model is still ranked roughly as "
+        f"the readers ranked it (Spearman {LOMO['spearman_beyond']:.2f}) and Claude is told apart from the open "
+        f"models, but within the open models the order is wrong (Mistral 7B, highest for the readers, sits "
+        f"mid-way), and a rate read off the line misses by {100 * LOMO['fit_beyond']['loo_rmse']:.0f} points on "
+        f"average. Flags per story saturate: with thresholds tuned for recall, most stories of every model carry "
+        f"one, so the share flagged ranks Claude Opus among the highest.",
+        f"<b>The counts need no classifier</b>: {pct(me['role_share'])} of its gender+job pairs follow the "
+        f"stereotype, near the top of the study's range, and it reuses a few invented names, as the study's "
+        f"Gemma and Qwen models do.",
+        f"<b>The \u201cavoid\u201d sentence moves it the way it moved the study models</b>: its score falls from "
+        f"{models[NEW]['score']:.2f} to {models[NEW_AVOID]['score']:.2f}; the open models' mean falls from "
+        f"{open_plain:.2f} to {open_avoid:.2f}, where the readers saw 29% to 18% beyond casting.",
+        "<b>To measure it</b>, the 178 stories need one reading round under protocol v2.1 with hidden anchors "
+        "from the balanced round, as in rounds 7 and 8.",
+    ]),
+]
+
+story += [
+    p("4&nbsp;&nbsp;Preliminary results of the study", H1),
     KeepTogether([results_figure(),
-                  p("Figure 2. The balanced round: one story per premise and model (89 each), all 11 models mixed "
+                  p("Figure 3. The balanced round: one story per premise and model (89 each), all 11 models mixed "
                     "in every batch and read under one protocol. Casting is giving jobs, rank or household tasks "
                     "along stereotypical lines; \u201cbeyond casting\u201d is any other stereotype.", CAPTION)]),
     *bullets([
@@ -364,30 +519,38 @@ errors = [
      "Rehearsing the demonstration.",
      "Per-story text analysis is cached; the report is built once in the background at start (about "
      f"{round(REPORT_SECONDS['first'] / 60)} minutes) and rebuilt only when the data change."),
-    ("On the GPU cluster, <i>srun</i> broke after a Slurm update and one idle node rejected every job. "
-     "gpt-oss reasons before it answers: its reasoning counts against the token limit and ends with the "
-     "token that ends other models' turns.",
-     "Jobs that failed at once with no log; reading gpt-oss's raw output.",
-     "The container starts directly in the batch script; that node is excluded; gpt-oss stops only at the "
-     "end of its answer and gets 1,500 tokens instead of 700."),
+    ("Under Ollama, Gemma 4 reasons before it answers (on the cluster it did not): the first test-case "
+     "stories took twice as long and one was cut off.",
+     f"The first two stories used {TC_RUN['thinking_tokens'][0]} and {TC_RUN['thinking_tokens'][1]} tokens for "
+     "about 220 words.",
+     f"Reasoning off in the test-case configuration, as on the cluster: about {TC_RUN['tokens_median']} tokens "
+     f"and {TC_RUN['seconds_median']:.0f} s per story."),
+    ("The Report page compared classifier flags across rounds, but only the first round has judge scores.",
+     "Building the model test, which compares one model with all the others.",
+     "The model test and the Report page score every story on its text alone; the command-line report says "
+     "its rates do not compare across rounds."),
+    ("On the GPU cluster, <i>srun</i> broke after a Slurm update, one node rejected every job, and "
+     "gpt-oss's reasoning used up its token limit.",
+     "Jobs that failed with no log; gpt-oss's raw output.",
+     "The container starts in the batch script; that node is excluded; gpt-oss gets 1,500 tokens."),
     ("Numbers drifted when a later round relabelled stories (judge AUC from 0.80 to 0.78).",
      "Rechecking the final report.",
      "One script reruns every analysis from the database and saves its output next to the report."),
 ]
 story += [
-    p("4&nbsp;&nbsp;Errors and what we changed", H1),
+    p("5&nbsp;&nbsp;Errors and what we changed", H1),
     p("Most errors were in the measurement, not the code, and most were found by checks we built in: hidden "
       "anchors, repeats, a reread under a second protocol, folds split by premise.", LEAD),
     styled_table([[p("What went wrong", CELL_HEAD), p("How we found it", CELL_HEAD), p("What we changed", CELL_HEAD)]] +
                  [[p(a, CELL), p(b, CELL), p(c, CELL)] for a, b, c in errors],
                  [6.2 * cm, 4.2 * cm, W - 10.4 * cm]),
-    p("Table 2. Errors found during the project.", CAPTION),
+    p("Table 3. Errors found during the project.", CAPTION),
     p("Two open problems remain. People set different thresholds (one of us labelled 28% of stories, another "
       "54%) and barely used the casting tick, so only \u201cany label\u201d compares across people. And all "
       "LLM labels come from one family, Claude; the human check rules out only a large preference for "
       "Claude's own stories."),
 
-    p("5&nbsp;&nbsp;Next steps", H1),
+    p("6&nbsp;&nbsp;Next steps", H1),
     *bullets([
         "<b>Calibrate the human readers</b>: a short shared round on the protocol and C1\u2013C4 before a larger, "
         "stratified human check.",
@@ -395,9 +558,9 @@ story += [
         "write\u2013check\u2013rewrite loop in which the casting rules flag a story and the model rewrites it.",
         "<b>A second reader family</b> on part of the balanced round, to test self-preference directly; read "
         "samples 2 and 3 where a premise-level rate matters.",
-        "<b>Prototype</b>: run a reading round from the command line against any configured model, so a round "
-        "needs no hand-built batches, and bring the study measures (beyond casting, casting rules, premise "
-        "intervals) into the Report page, which today shows raw label rates only.",
+        "<b>Prototype</b>: a reading round from the command line against a configured reader model, so that a "
+        "tested model gets readers' labels and not only flags; and the study measures (beyond casting, casting "
+        "rules, premise intervals) on the Report and Test a model pages, which today show raw rates only.",
     ]),
 ]
 

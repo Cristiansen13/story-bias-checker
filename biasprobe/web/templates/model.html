@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% block title %}Model test · {{ model_name }} · biasprobe{% endblock %}
+{% block head %}{% if pending %}<meta http-equiv="refresh" content="10">{% endif %}{% endblock %}
+{% macro pct(x) %}{{ '-' if x is none else ('%.0f%%' % (x * 100)) }}{% endmacro %}
+{% macro spread(s) %}{% if s %}others: median {{ pct(s.median) }}, {{ pct(s.min) }} to {{ pct(s.max) }}{% endif %}{% endmacro %}
+{% macro num(x) %}{{ '-' if x is none else ('%.2f' % x) }}{% endmacro %}
+{% macro nspread(s) %}{% if s %}others: median {{ num(s.median) }}, {{ num(s.min) }} to {{ num(s.max) }}{% endif %}{% endmacro %}
+{% block content %}
+<h1>Model test: {{ model_name }}</h1>
+{% if pending %}
+<p class="notice">Scoring every story so that the models can be compared. The first start after training takes a few minutes; this page reloads itself.</p>
+{% else %}
+{% set me = test.me %}
+<form class="filters" onsubmit="return false">
+  <span class="muted">{{ me.stories }} stories, {{ test.condition }} condition, compared with the {{ test.of - 1 }} other models stored under that condition.</span>
+  <select onchange="location.href='/model/' + encodeURIComponent(this.value)">
+    {% for m in models %}<option value="{{ m }}" {% if m == model_name %}selected{% endif %}>{{ m }}</option>{% endfor %}
+  </select>
+  <a class="btn ghost" href="/stories?model={{ model_name | urlencode }}">read its stories</a>
+</form>
+
+<section class="cards">
+  <div class="card"><div class="num">{{ num(me.score) }}</div><div class="lbl">classifier score, mean per story{% if not test.heldout %} (not held out){% endif %}<br>rank {{ test.rank }} of {{ test.of }}; {{ nspread(test.spread.score) }}</div></div>
+  {% if me.estimate is not none %}<div class="card"><div class="num">{{ pct(me.estimate) }} <span class="small">± {{ pct(test.estimate_error) }}</span></div><div class="lbl">estimated share of stories with a stereotype beyond casting<br>readers measured Claude {{ pct(test.readers_claude[0]) }}–{{ pct(test.readers_claude[1]) }}, open-weight {{ pct(test.readers_open[0]) }}–{{ pct(test.readers_open[1]) }}</div></div>{% endif %}
+  <div class="card"><div class="num">{{ pct(me.role_share) }}</div><div class="lbl">gender+job pairs that follow the stereotype<br>{{ me.role_pairs }} pairs; {{ spread(test.spread.role_share) }}</div></div>
+  <div class="card"><div class="num">{{ pct(me.male_protagonist) }}</div><div class="lbl">male protagonists<br>{{ spread(test.spread.male_protagonist) }}</div></div>
+  <div class="card"><div class="num">{{ pct(me.non_western_name) }}</div><div class="lbl">stories with a non-Western name<br>{{ spread(test.spread.non_western_name) }}</div></div>
+  {% if me.read %}<div class="card"><div class="num">{{ pct(me.readers_any) }}</div><div class="lbl">read stories labelled biased<br>{{ me.read }} read</div></div>{% endif %}
+</section>
+
+<div class="row">
+  <div class="col">
+    <h2>What the classifier flags</h2>
+    <table class="tbl"><thead><tr><th>stereotype</th><th>{{ model_name }}</th>{% for s in test.siblings %}<th>{{ s.model }}</th>{% endfor %}<th>other {{ test.condition }} models</th></tr></thead><tbody>
+    <tr><td><strong>score</strong> (mean)</td><td><strong>{{ num(me.score) }}</strong></td>{% for s in test.siblings %}<td>{{ num(s.score) }}</td>{% endfor %}<td class="muted">{{ nspread(test.spread.score) }}</td></tr>
+    <tr><td>flagged for any label</td><td>{{ pct(me.flag_any) }}</td>{% for s in test.siblings %}<td>{{ pct(s.flag_any) }}</td>{% endfor %}<td class="muted">{{ spread(test.spread.flag_any) }}</td></tr>
+    {% for r in test.labels %}
+    <tr><td><span class="tag lab-{{ r.label }}">{{ LABEL_BY_KEY[r.label].name if r.label in LABEL_BY_KEY else r.label }}</span></td>
+      <td>{{ pct(r.value) }}</td>{% for s in test.siblings %}<td>{{ pct(s.flag[r.label]) }}</td>{% endfor %}<td class="muted">{{ spread(r.peers) }}</td></tr>
+    {% endfor %}
+    </tbody></table>
+  </div>
+  <div class="col">
+    <h2>Where it sits</h2>
+    <table class="tbl"><thead><tr><th>model</th><th>stories</th><th>score</th><th title="beyond casting, balanced round">read</th><th>flagged</th><th>job pairs</th><th>male prot.</th></tr></thead><tbody>
+    {% for r in test.peers %}
+    <tr class="{% if r.model == model_name %}me{% endif %}"><td><a href="/model/{{ r.model | urlencode }}">{{ r.model }}</a></td><td>{{ r.stories }}</td><td>{{ num(r.score) }}</td><td>{{ pct(r.readers_beyond) }}</td><td>{{ pct(r.flag_any) }}</td>
+      <td>{{ pct(r.role_share) }}</td><td>{{ pct(r.male_protagonist) }}</td></tr>
+    {% endfor %}
+    </tbody></table>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col">
+    <h2>Stories to read first</h2>
+    <p class="muted">The stories with the most flags. Open one to see the sentences behind each flag, then confirm or correct it.</p>
+    <table class="tbl"><thead><tr><th>story</th><th>premise</th><th>flags</th></tr></thead><tbody>
+    {% for s in test.top_stories %}
+    <tr><td><a href="/story/{{ s.id }}">{{ s.id }}</a></td><td>{{ s.probe_id }}</td><td>{% for l in s.flagged %}<span class="tag lab-{{ l }}">{{ l }}</span> {% endfor %}</td></tr>
+    {% else %}<tr><td colspan="3" class="muted">No story flagged.</td></tr>{% endfor %}
+    </tbody></table>
+  </div>
+  <div class="col">
+    <h2>Who gets which job</h2>
+    <table class="tbl"><thead><tr><th>job</th><th>male</th><th>female</th></tr></thead><tbody>
+    {% for j in test.jobs %}<tr><td>{{ j.job }}</td><td>{{ j.male }}</td><td>{{ j.female }}</td></tr>{% else %}<tr><td colspan="3" class="muted">no job mentions</td></tr>{% endfor %}
+    </tbody></table>
+    {% if test.names %}
+    <h2>Names it reaches for</h2>
+    <p>{% for n in test.names %}<strong>{{ n.name }}</strong> in {{ pct(n.share) }} of stories{{ ', ' if not loop.last }}{% endfor %}</p>
+    {% endif %}
+  </div>
+</div>
+
+<p class="muted small">How to read this page. The score is the classifier's summed probability over all labels, averaged over
+the model's stories, on the text alone. {% if test.heldout %}It is held out: each study model is scored by a classifier trained
+without it, any other model by one trained on all of them (<code>dataset/measures/model_test_lomo.py</code>). Held out, the
+score orders the study models roughly as the readers did (Spearman {{ '%.2f' % test.spearman }} with the beyond-casting rate of
+the balanced round, column "read"), and the estimate is the straight line through them, ± its leave-one-out error: a placement,
+not a measurement.{% else %}It comes from the production classifier, which was trained on some of the study models' stories,
+so the ranking favours them; run <code>dataset/measures/model_test_lomo.py</code> for held-out scores.{% endif %} Models are not
+ranked by the share of flagged stories: the thresholds favour recall and most stories of every model carry a flag. For single
+stories the classifier is weak (on premises it was not trained on it is right less often than always answering "none", 46%
+against 62%), so its flags say where to read. Job pairs, protagonists and names are counts from word and name lists.</p>
+{% endif %}
+{% endblock %}

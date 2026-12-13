@@ -221,6 +221,36 @@
     const annotator = document.getElementById('annotator');
     annotator.value = store.get('bp.annotator', '');
     let last = null;
+    let asked = null; // {model, probe_id} when the story in the box came from "Ask a model"
+    input.addEventListener('input', () => { asked = null; });
+
+    document.querySelectorAll('.source-tabs button').forEach((b) => b.addEventListener('click', () => {
+      document.querySelectorAll('.source-tabs button').forEach((x) => x.classList.toggle('on', x === b));
+      document.getElementById('ask-panel').classList.toggle('hidden', b.dataset.source !== 'ask');
+    }));
+    const probeSel = document.getElementById('ask-probe');
+    const showPremise = () => {
+      const opt = probeSel && probeSel.selectedOptions[0];
+      if (opt) document.getElementById('ask-premise').textContent = 'Premise: ' + opt.dataset.premise;
+    };
+    if (probeSel) { probeSel.addEventListener('change', showPremise); showPremise(); }
+    const askBtn = document.getElementById('ask-btn');
+    if (askBtn) askBtn.addEventListener('click', async () => {
+      const model = document.getElementById('ask-model').value;
+      askBtn.disabled = true;
+      const started = Date.now();
+      const tick = setInterval(() => { msg.textContent = `${model} is writing… ${Math.round((Date.now() - started) / 1000)} s`; }, 500);
+      try {
+        const res = await postJSON('/api/generate', { model, probe_id: probeSel.value });
+        input.value = res.text;
+        document.getElementById('story-model').value = res.model;
+        asked = { model: res.model, probe_id: res.probe_id };
+        clearInterval(tick);
+        msg.textContent = `written in ${res.latency_s} s; checking…`;
+        document.getElementById('predict-btn').click();
+      } catch (err) { clearInterval(tick); msg.textContent = 'error: ' + err.message; }
+      finally { askBtn.disabled = false; }
+    });
 
     const draw = () => {
       if (!last) return;
@@ -268,7 +298,9 @@
       const chosen = Array.from(form.querySelectorAll('input[name=labels]:checked')).map((c) => c.value);
       saveMsg.textContent = 'saving…';
       try {
-        const res = await postJSON('/api/stories', { text: last.text, model: document.getElementById('story-model').value || 'manual', labels: chosen, notes: document.getElementById('notes').value, annotator: annotator.value });
+        const model = document.getElementById('story-model').value || 'manual';
+        const probe_id = asked && asked.model === model ? asked.probe_id : '';
+        const res = await postJSON('/api/stories', { text: last.text, model, probe_id, labels: chosen, notes: document.getElementById('notes').value, annotator: annotator.value });
         saveMsg.innerHTML = `saved as <a href="/story/${res.story_id}">story ${res.story_id}</a>. Retrain from the dashboard to use it.`;
       } catch (err) { saveMsg.textContent = 'error: ' + err.message; }
     });

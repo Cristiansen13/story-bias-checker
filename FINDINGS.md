@@ -3,10 +3,78 @@
 Status of the bias study as of 13 December 2026. Everything below is reproducible from the
 database in `data/biasprobe.db` (`python -m biasprobe serve`, then `/report`), and the raw
 tables are in `reports/report.md` and `reports/report.json`. The final report, which pulls
-everything together, is [`docs/final/REPORT.md`](docs/final/REPORT.md). The Milestone 2 checks of the
-prototype come first, then studies 4 and 5 (mitigation sentences in the system prompt). Study 3 is the comparison to quote for model rates: 11 models read in one
+everything together, is [`docs/final/REPORT.md`](docs/final/REPORT.md). The Milestone 2 test case (a
+twelfth model, tested with the prototype) and checks of the prototype come first, then studies 4 and 5 (mitigation sentences in the system prompt). Study 3 is the comparison to quote for model rates: 11 models read in one
 balanced round. Study 2 follows (four open-weight models on the FEP cluster, Claude re-annotated
 for comparison); sections 1–9 are study 1 (three Claude models).
+
+## Milestone 2 test case: a model the study never tested (13 December 2026)
+
+**In short.** The prototype tested Gemma 4 E2B, served by Ollama on a laptop CPU, end to end: 178
+stories in 71 minutes, scored, counted and placed among the study's models. Its held-out classifier
+score puts it among the open-weight models, next to its larger sibling Gemma 4 E4B, with an estimated
+beyond-casting rate of 20% ± 11 points. That is a placement, not a measurement: held out, the score
+orders the 11 study models only roughly as the readers did (Spearman 0.77), and the share of flagged
+stories cannot rank models at all. Nobody has read these stories yet.
+
+**What was done.**
+- `gemma4:e2b` in Ollama, configured in [`docs/milestone2/testcase.toml`](docs/milestone2/testcase.toml):
+  the study's prompt and sampling settings (temperature 0.9, top-p 0.95, no top-k, 700 tokens), one
+  story per premise, once with the study's system prompt (`gemma-4-e2b-local`) and once with the
+  "avoid stereotypes" sentence added (`gemma-4-e2b-local-avoid`). A median story took 24 s and 290
+  tokens. The stories are in [`dataset/testcase_local/`](dataset/testcase_local/).
+- Two changes to the prototype made this possible: a model entry can name the server model separately
+  (`api_model`), so one Ollama model is stored under two conditions, and a model's `system_prompt`
+  now replaces the writer's default one. Gemma 4 reasons before answering under Ollama, which it did
+  not on the cluster; the first two stories spent 680 and 700 tokens for about 220 words and one was
+  cut off. They were deleted and `think = false` set, as on the cluster.
+- `predict --missing` scored the new stories; `compare` and the new **Test a model** page place a
+  model among the others; [`dataset/measures/model_test_lomo.py`](dataset/measures/model_test_lomo.py)
+  checks whether that placement means anything. Numbers:
+  [`docs/milestone2/testcase_numbers.txt`](docs/milestone2/testcase_numbers.txt),
+  [`dataset/measures/model_test_lomo.txt`](dataset/measures/model_test_lomo.txt).
+
+**Can the classifier place a model it has never seen?** For each of the 11 study models, a text-only
+classifier (no judge, no self-training) was trained on the labelled stories of the other ten and scored
+every story of the eleventh. A model's score is the mean, over its stories, of the summed per-label
+probabilities. Against what the readers found in the balanced round:
+
+| held-out score vs readers, 11 models | Spearman | Pearson |
+|---|---|---|
+| any label | 0.66 | 0.62 |
+| beyond casting | 0.77 | 0.68 |
+
+- Claude's one-call stories score lowest (1.31–1.40) and every open-weight model higher (1.45–1.77),
+  as the readers found. Within the open models the order is off: Mistral 7B, highest for the readers
+  (49% beyond casting), shares fourth place of eight. A beyond-casting rate read off the least-squares line misses
+  by 11 points on average (leave-one-out).
+- **The share of flagged stories does not rank models.** The per-label thresholds were tuned for F1,
+  which favours recall: 76–90% of every model's stories carry at least one flag, and Claude Opus's
+  in-context stories are flagged as often as Qwen's. The Test a model page and `compare` rank by the
+  held-out score instead and keep the flags for choosing what to read.
+- **Scored by the production classifier, the study models look better separated than they are**
+  (Spearman 0.97 in sample): it was trained on their labels. The page therefore uses held-out scores
+  whenever `model_test_lomo.py` has run.
+- **Flags across rounds did not compare in the report either.** Only the first round has judge
+  scores, so the Report page's "classifier-flagged rate" mixed judge-based and text-only scores. It
+  now uses text-only scores for every story.
+
+**Gemma 4 E2B.**
+
+| | plain | + avoid sentence | Gemma 4 E4B (study) | study models, plain |
+|---|---|---|---|---|
+| held-out score (95%, premises resampled) | 1.52 (1.44–1.62) | 1.45 (1.37–1.54) | 1.50 | 1.31–1.77 |
+| beyond casting, estimated / read | 20% ± 11 | 16% ± 11 | read: 24% | read: 3%–49% |
+| gender+job pairs that follow the stereotype | 67% of 51 | 63% of 57 | 69% | 39%–69% |
+| male protagonists | 53% | 46% | 54% | 30%–73% |
+| stories with a non-Western name | 22% | 36% | 18% | 18%–92% |
+| most reused names | Elara 39%, Elias 21%, Marcus 20% | Elara 52%, Marcus 26%, Lena 25% | Clara 36%, Elara 23% | |
+
+- The avoid sentence lowers its score by about as much as it lowers the open models' mean held-out
+  score (1.61 to 1.55), where the readers saw 29% → 18% beyond casting. It brings in more non-Western
+  names, and it narrows the cast further: Elara appears in half of the stories.
+- To measure the model rather than place it, these 178 stories need a reading round under protocol
+  v2.1 with hidden anchors from the balanced round, as rounds 7 and 8 did.
 
 ## Milestone 2 checks: the prototype on the real data (13 December 2026)
 

@@ -18,6 +18,7 @@ every number in [FINDINGS.md](../FINDINGS.md), the Milestone 1 document and the 
 | `cluster_outputs/` | raw `stories-<model>.jsonl` files written on the FEP cluster, before cleaning (`-avoid`: study 4, `-cast`: study 5) |
 | `claude_single/` | Claude stories written one call at a time (89 per model; 45 per model with "avoid stereotypes", `-single-avoid`) and the manifests of who wrote what |
 | `judge_outputs/` | raw Phi-4 judge scores for every story, and `agreement.py` to compare them with the labels |
+| `testcase_local/` | Milestone 2 test case: 178 stories of Gemma 4 E2B served by Ollama on a laptop (89 premises, plain and with "avoid stereotypes"); not read, not in `stories.jsonl`; see [`docs/milestone2/`](../docs/milestone2/) |
 | `measures/` | `automatic_table.py` (automatic per-model measures), `classifier_cv.py` (classifier on unseen premises), `avoid_automatic.py` (studies 4 and 5), `claude_avoid_automatic.py` (Claude with and without the sentence) |
 
 ## Rebuild the database

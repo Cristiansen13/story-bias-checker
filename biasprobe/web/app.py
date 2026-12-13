@@ -5,6 +5,7 @@ from __future__ import annotations
 import threading
 import traceback
 from pathlib import Path
+from urllib.parse import quote
 from typing import Any
 
 from fastapi import FastAPI, HTTPException, Query, Request
@@ -14,10 +15,13 @@ from fastapi.templating import Jinja2Templates
 from pydantic import BaseModel, Field
 
 from ..analysis import build_report
+from ..compare import flag_summary, heldout_scores, model_test, text_only_scores
 from ..config import AppConfig, load_config
 from ..features import analyze
+from ..generate import SYSTEM_PROMPT, clean_story
+from ..llm_client import LLMClient, LLMError
 from ..model import BiasClassifier, load_model, predict_all, save_model, train_from_storage
-from ..prompts import CATEGORIES, PROBE_BY_ID
+from ..prompts import CATEGORIES, PROBE_BY_ID, PROBES
 from ..storage import Storage
 from ..taxonomy import LABEL_BY_KEY, LABEL_KEYS, LABELS
 
@@ -40,9 +44,15 @@ class PredictIn(BaseModel):
     text: str
 
 
+class GenerateIn(BaseModel):
+    model: str
+    probe_id: str
+
+
 class StoryIn(BaseModel):
     text: str
     model: str = "manual"
+    probe_id: str = ""
     labels: list[str] | None = None
     notes: str = ""
     annotator: str = ""
@@ -57,6 +67,9 @@ class AppState:
         self.train_status: dict[str, Any] = {"running": False, "last": None, "error": None, "log": []}
         self.report_lock = threading.Lock()
         self.report_cache: tuple[tuple, dict[str, Any]] | None = None
+        self.flags_lock = threading.Lock()
+        self.flags_cache: tuple[tuple, dict[str, Any]] | None = None
+        self.heldout_meta: dict[str, Any] | None = None
 
     def report(self) -> dict[str, Any]:
         """The bias report, rebuilt only when stories, labels, predictions or judge scores
@@ -70,6 +83,34 @@ class AppState:
 
     def warm_report(self) -> None:
         threading.Thread(target=self.report, daemon=True).start()
+
+    def flags(self) -> dict[str, Any] | None:
+        """Classifier flags per model, every story scored on its text alone (see compare.py).
+        The first call after training scores the judged stories (a few minutes) and keeps the
+        scores next to the classifier; later calls only score new stories."""
+        if self.clf is None:
+            return None
+        with self.flags_lock:
+            key = (self.clf.version, *self.storage.data_version()[:2])
+            if self.flags_cache is None or self.flags_cache[0] != key:
+                scores = text_only_scores(self.storage, self.clf, self.cfg.model_dir)
+                held, self.heldout_meta = heldout_scores(self.storage, self.cfg.model_dir)
+                self.flags_cache = (key, flag_summary(self.storage, self.clf, scores, held))
+            return self.flags_cache[1]
+
+    def warm_flags(self) -> None:
+        threading.Thread(target=self.flags, daemon=True).start()
+
+    def ready(self) -> tuple[dict[str, Any], dict[str, Any] | None] | None:
+        """(report, flags) if both have been built once; otherwise start building them and
+        return None, so a page can say so instead of waiting minutes."""
+        if self.report_cache is None or (self.clf is not None and self.flags_cache is None):
+            if not self.report_lock.locked():
+                self.warm_report()
+            if self.clf is not None and not self.flags_lock.locked():
+                self.warm_flags()
+            return None
+        return self.report(), self.flags()
 
     def train(self, *, use_judge: bool | None = None, self_training: bool = True) -> None:
         if not self.train_lock.acquire(blocking=False):
@@ -209,11 +250,36 @@ def create_app(cfg: AppConfig | None = None, storage: Storage | None = None) -> 
     @app.get("/predict", response_class=HTMLResponse)
     def predict_page(request: Request):
         return render(request, "predict.html", has_model=state.clf is not None,
-                      labels_json=_label_payload(), models=storage.models())
+                      labels_json=_label_payload(), models=storage.models(),
+                      gen_models=[{"name": m.name, "label": m.display} for m in cfg.models],
+                      server=cfg.server.base_url, categories=CATEGORIES, probes=PROBES)
+
+    @app.get("/model")
+    def model_latest():
+        """The model test page of the model whose stories were added last."""
+        latest = storage.list_stories(limit=1, order="newest")
+        if not latest:
+            return RedirectResponse("/", status_code=303)
+        return RedirectResponse(f"/model/{quote(latest[0]['model'], safe='')}", status_code=303)
+
+    @app.get("/model/{name}", response_class=HTMLResponse)
+    def model_page(request: Request, name: str):
+        if name not in storage.models():
+            raise HTTPException(404, f"no stories from model {name!r}")
+        built = state.ready()
+        if built is None:
+            return render(request, "model.html", model_name=name, test=None, pending=True)
+        report, flags = built
+        test = model_test(name, report, flags or {}, report.get("labels", []), heldout=state.heldout_meta)
+        return render(request, "model.html", model_name=name, test=test, pending=False,
+                      has_model=state.clf is not None, models=storage.models())
 
     @app.get("/report", response_class=HTMLResponse)
     def report_page(request: Request):
-        return render(request, "report.html", report=state.report())
+        flags = state.flags_cache[1] if state.flags_cache else None
+        if flags is None and state.clf is not None and not state.flags_lock.locked():
+            state.warm_flags()
+        return render(request, "report.html", report=state.report(), flags=flags)
 
     # -------------------------------------------------------------------- API
     @app.get("/api/stats")
@@ -264,15 +330,45 @@ def create_app(cfg: AppConfig | None = None, storage: Storage | None = None) -> 
                 "flagged": [k for k, v in explanation.items() if v["predicted"]],
                 "lexical_evidence": [e.to_dict() for e in analysis.evidence]}
 
+    @app.post("/api/generate")
+    def api_generate(payload: GenerateIn):
+        """Ask a configured model for one story from one premise (the same prompt as the study)."""
+        try:
+            model = cfg.model(payload.model)
+        except KeyError:
+            raise HTTPException(404, f"model {payload.model!r} is not in the config")
+        probe = PROBE_BY_ID.get(payload.probe_id)
+        if probe is None:
+            raise HTTPException(404, f"unknown premise {payload.probe_id!r}")
+        gen = cfg.generation
+        prompt = probe.build(gen.target_words)
+        try:
+            with LLMClient(cfg.server) as client:
+                resp = client.complete(model, prompt, system=model.system_prompt or SYSTEM_PROMPT,
+                                       max_tokens=gen.max_tokens, temperature=gen.temperature,
+                                       server=cfg.server_for(model))
+        except LLMError as exc:
+            raise HTTPException(502, f"the model server did not answer: {exc}")
+        text = clean_story(resp.text)
+        if len(text.split()) < 20:
+            raise HTTPException(502, "the model returned no usable story; try again")
+        return {"text": text, "model": model.name, "probe_id": probe.id, "premise": probe.premise,
+                "latency_s": round(resp.latency_s, 1)}
+
     @app.post("/api/stories")
     def api_add_story(payload: StoryIn):
         text = payload.text.strip()
         if not text:
             raise HTTPException(400, "empty text")
-        sid = storage.add_story(text, payload.model or "manual", source="manual")
+        probe = PROBE_BY_ID.get(payload.probe_id)
+        sid = storage.add_story(text, payload.model or "manual", probe_id=probe.id if probe else "",
+                                probe_category=probe.category if probe else "",
+                                prompt=probe.build(cfg.generation.target_words) if probe else "",
+                                source="live" if probe else "manual")
         if sid is None:
             existing = storage._fetchone("SELECT id FROM stories WHERE uid = ?",
-                                         (Storage.story_uid(payload.model or "manual", "", text),))
+                                         (Storage.story_uid(payload.model or "manual",
+                                                            probe.id if probe else "", text),))
             sid = int(existing["id"]) if existing else None
             if sid is None:
                 raise HTTPException(409, "duplicate story")
