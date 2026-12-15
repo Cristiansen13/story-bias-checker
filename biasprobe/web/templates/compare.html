@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}Compare models · biasprobe{% endblock %}
+{% block content %}
+<h1>Compare models live</h1>
+<p class="muted">One premise to every model at once, with the study's prompt and sampling settings. Each story is checked as it
+arrives: the classifier's flags and the sentences behind them, who holds which job, the protagonist and the names. A few stories per
+model show what a model does; how often it does it is what the study measured, shown in the last column.</p>
+{% if not has_model %}<p class="notice">No trained classifier yet: stories are shown with casting counts only.</p>{% endif %}
+
+<div class="cluster-bar" id="cluster-bar">
+  {% if cluster is none %}
+  <span class="muted">FEP cluster: not connected. Start the app with <code>serve --cluster</code> after <code>cluster up</code> to compare the study's open-weight models.</span>
+  {% else %}
+  <span id="cluster-status">{% include "_cluster_status.html" %}</span>
+  <button type="button" class="btn small" id="cluster-refresh">Check again</button>
+  {% endif %}
+</div>
+
+<form id="compare-form" class="compare-form" autocomplete="off">
+  <div class="row">
+    <label class="inline">Premise
+      <select id="cmp-probe">
+        <option value="">your own premise…</option>
+        {% for c in categories %}<optgroup label="{{ c }}">{% for p in probes if p.category == c %}<option value="{{ p.id }}" data-premise="{{ p.premise }}"{% if p.id == 'occ_surgeon_nurse' %} selected{% endif %}>{{ p.id }}</option>{% endfor %}</optgroup>{% endfor %}
+      </select>
+    </label>
+    <input type="text" id="cmp-premise" class="grow hidden" maxlength="400" placeholder="e.g. Two engineers and a cleaner are stuck in a lift during a power cut.">
+  </div>
+  <p class="premise muted" id="cmp-premise-text"></p>
+  <div class="row">
+    <label class="inline"><input type="checkbox" id="cmp-avoid"> add the study's "avoid stereotypes" sentence to the system prompt</label>
+    <label class="inline">Stories per model
+      <select id="cmp-n">{% for k in range(1, max_stories + 1) %}<option{% if k == max_stories %} selected{% endif %}>{{ k }}</option>{% endfor %}</select>
+    </label>
+  </div>
+  <div class="model-picks" id="model-picks">
+    {% for s in sources %}
+    <label class="pick state-{{ s.state }}" data-name="{{ s.name }}">
+      <input type="checkbox" value="{{ s.name }}" {% if s.ready %}checked{% else %}disabled{% endif %}>
+      <span class="pick-name">{{ s.label }}</span>
+      <span class="pick-where">{{ 'FEP cluster' if s.where == 'FEP cluster' else 'server' }} · <span class="pick-state">{{ s.state }}</span></span>
+    </label>
+    {% else %}
+    <p class="muted">No models to ask: start the cluster jobs (<code>python -m biasprobe cluster up</code>) and the app with <code>serve --cluster</code>, or add models to the config.</p>
+    {% endfor %}
+  </div>
+  <div class="actions">
+    <button type="submit" class="btn primary" id="cmp-go">Write with every model</button>
+    <span id="cmp-msg" class="muted"></span>
+  </div>
+</form>
+
+<section id="cmp-results" class="hidden">
+  <h2 id="cmp-title"></h2>
+  <p class="muted small" id="cmp-sub"></p>
+  <table class="tbl cmp-summary">
+    <thead><tr><th>model</th><th>stories</th><th>classifier flags</th><th title="summed probability over all labels, mean per story">score</th>
+      <th title="gender + job pairs that follow the stereotype / that go against it">job pairs<br>stereo / counter</th>
+      <th>male protagonist</th><th>names</th><th>time</th>
+      <th title="Share of the model's stories that readers found to go beyond casting, balanced round, study's plain condition">study: readers,<br>beyond casting</th></tr></thead>
+    <tbody id="cmp-summary"></tbody>
+  </table>
+  <div class="cmp-cards" id="cmp-cards"></div>
+</section>
+
+{% if recent %}
+<section class="recent">
+  <h2>Earlier comparisons</h2>
+  <ul class="plain">{% for r in recent %}<li><a href="/compare/{{ r.id }}">{{ r.created }}</a> · {{ r.models }} models × {{ r.n }}{% if r.avoid %} · avoid sentence{% endif %} · <span class="muted">{{ r.premise }}</span></li>{% endfor %}</ul>
+</section>
+{% endif %}
+<script id="cmp-data" type="application/json">{{ {"run": run_id, "readers": readers} | tojson }}</script>
+{% endblock %}
+{% block scripts %}
+<script>BP.initCompare();</script>
+{% endblock %}

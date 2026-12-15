@@ -1,0 +1,9 @@
+# Models served by one live job (serve.sbatch): name, checkpoint, GPU index within the job, options.
+# Two lists of two A100 80GB GPUs each, so that the two jobs (the QOS allows two per user) fit where
+# a 4-GPU slot is not free. Sizes in bf16: Qwen 4B 8 GB, 9B 18 GB, Mistral and OLMo 7B 15 GB each,
+# OLMo 32B 64 GB; the names are the study's, so the app can show each model's measured rates.
+qwen3.5-4b                /export/projects/nlp/containers/Qwen/Qwen3.5-4B   0
+qwen3.5-9b                /export/projects/nlp/containers/Qwen/Qwen3.5-9B   0
+mistral-7b-instruct-v0.3  mistralai/Mistral-7B-Instruct-v0.3                0
+olmo-3-7b-instruct        allenai/Olmo-3-7B-Instruct                        0
+olmo-3.1-32b-instruct     allenai/Olmo-3.1-32B-Instruct                     1

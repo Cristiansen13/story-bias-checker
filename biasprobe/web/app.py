@@ -15,11 +15,13 @@ from fastapi.templating import Jinja2Templates
 from pydantic import BaseModel, Field
 
 from ..analysis import build_report
+from ..cluster import ClusterLink
 from ..compare import flag_summary, heldout_scores, model_test, text_only_scores
 from ..config import AppConfig, load_config
 from ..features import analyze
-from ..generate import SYSTEM_PROMPT, clean_story
-from ..llm_client import LLMClient, LLMError
+from ..generate import clean_story
+from ..live import LiveGenerator, study_readers
+from ..llm_client import LLMError
 from ..model import BiasClassifier, load_model, predict_all, save_model, train_from_storage
 from ..prompts import CATEGORIES, PROBE_BY_ID, PROBES
 from ..storage import Storage
@@ -49,6 +51,14 @@ class GenerateIn(BaseModel):
     probe_id: str
 
 
+class CompareIn(BaseModel):
+    models: list[str]
+    probe_id: str = ""
+    premise: str = ""
+    avoid: bool = False
+    n: int = 1
+
+
 class StoryIn(BaseModel):
     text: str
     model: str = "manual"
@@ -59,10 +69,13 @@ class StoryIn(BaseModel):
 
 
 class AppState:
-    def __init__(self, cfg: AppConfig, storage: Storage):
+    def __init__(self, cfg: AppConfig, storage: Storage, cluster: ClusterLink | None = None):
         self.cfg = cfg
         self.storage = storage
         self.clf: BiasClassifier | None = load_model(cfg.model_dir)
+        self.cluster = cluster
+        data_dir = Path(storage.path).parent if storage.path != ":memory:" else cfg.db_path.parent
+        self.live = LiveGenerator(cfg, cluster, lambda: self.clf, data_dir / "live_runs")
         self.train_lock = threading.Lock()
         self.train_status: dict[str, Any] = {"running": False, "last": None, "error": None, "log": []}
         self.report_lock = threading.Lock()
@@ -139,10 +152,12 @@ def _label_payload() -> list[dict[str, Any]]:
             for l in LABELS]
 
 
-def create_app(cfg: AppConfig | None = None, storage: Storage | None = None) -> FastAPI:
+def create_app(cfg: AppConfig | None = None, storage: Storage | None = None,
+               cluster: ClusterLink | None = None) -> FastAPI:
+    """`cluster`: live models on the FEP cluster (`serve --cluster`), for Compare models and Ask a model."""
     cfg = cfg or load_config()
     storage = storage or Storage(cfg.db_path)
-    state = AppState(cfg, storage)
+    state = AppState(cfg, storage, cluster)
     app = FastAPI(title="biasprobe")
     app.state.state = state
     app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")
@@ -251,8 +266,24 @@ def create_app(cfg: AppConfig | None = None, storage: Storage | None = None) -> 
     def predict_page(request: Request):
         return render(request, "predict.html", has_model=state.clf is not None,
                       labels_json=_label_payload(), models=storage.models(),
-                      gen_models=[{"name": m.name, "label": m.display} for m in cfg.models],
-                      server=cfg.server.base_url, categories=CATEGORIES, probes=PROBES)
+                      gen_models=state.live.sources(), cluster=cluster is not None,
+                      categories=CATEGORIES, probes=PROBES)
+
+    def compare_page(request: Request, run_id: str | None):
+        if run_id and state.live.get(run_id) is None:
+            raise HTTPException(404, f"no comparison {run_id!r}")
+        return render(request, "compare.html", sources=state.live.sources(compare=True), run_id=run_id,
+                      cluster=cluster.status() if cluster else None, has_model=state.clf is not None,
+                      recent=state.live.recent(), categories=CATEGORIES, probes=PROBES,
+                      readers=study_readers(cfg.model_dir), max_stories=3)
+
+    @app.get("/compare", response_class=HTMLResponse)
+    def compare_new(request: Request):
+        return compare_page(request, None)
+
+    @app.get("/compare/{run_id}", response_class=HTMLResponse)
+    def compare_run(request: Request, run_id: str):
+        return compare_page(request, run_id)
 
     @app.get("/model")
     def model_latest():
@@ -332,28 +363,51 @@ def create_app(cfg: AppConfig | None = None, storage: Storage | None = None) -> 
 
     @app.post("/api/generate")
     def api_generate(payload: GenerateIn):
-        """Ask a configured model for one story from one premise (the same prompt as the study)."""
-        try:
-            model = cfg.model(payload.model)
-        except KeyError:
-            raise HTTPException(404, f"model {payload.model!r} is not in the config")
+        """Ask one model (configured, or live on the cluster) for one story from one premise, with the
+        study's prompt and settings."""
+        source = next((s for s in state.live.sources() if s["name"] == payload.model), None)
+        if source is None:
+            raise HTTPException(404, f"model {payload.model!r} is not in the config or on the cluster")
+        if not source["ready"]:
+            raise HTTPException(503, f"{payload.model} is not ready on the cluster ({source['state']})")
         probe = PROBE_BY_ID.get(payload.probe_id)
         if probe is None:
             raise HTTPException(404, f"unknown premise {payload.probe_id!r}")
-        gen = cfg.generation
-        prompt = probe.build(gen.target_words)
+        model = next((m for m in cfg.models if m.name == payload.model), None)
         try:
-            with LLMClient(cfg.server) as client:
-                resp = client.complete(model, prompt, system=model.system_prompt or SYSTEM_PROMPT,
-                                       max_tokens=gen.max_tokens, temperature=gen.temperature,
-                                       server=cfg.server_for(model))
+            stories, seconds = state.live.generate(payload.model, probe.build(cfg.generation.target_words),
+                                                   state.live.system(False, model), 1)
         except LLMError as exc:
             raise HTTPException(502, f"the model server did not answer: {exc}")
-        text = clean_story(resp.text)
+        text = clean_story(stories[0]["text"]) if stories else ""
         if len(text.split()) < 20:
             raise HTTPException(502, "the model returned no usable story; try again")
-        return {"text": text, "model": model.name, "probe_id": probe.id, "premise": probe.premise,
-                "latency_s": round(resp.latency_s, 1)}
+        return {"text": text, "model": payload.model, "probe_id": probe.id, "premise": probe.premise,
+                "latency_s": round(seconds, 1), "where": source["where"]}
+
+    @app.post("/api/compare")
+    def api_compare(payload: CompareIn):
+        """Start a comparison: the same premise to every chosen model; poll GET /api/compare/{id}."""
+        try:
+            rid = state.live.start(payload.models, payload.probe_id, payload.premise, payload.avoid, payload.n)
+        except KeyError as exc:
+            raise HTTPException(404, str(exc).strip("'\""))
+        except ValueError as exc:
+            raise HTTPException(400, str(exc))
+        return {"run": rid}
+
+    @app.get("/api/compare/{run_id}")
+    def api_compare_run(run_id: str):
+        run = state.live.get(run_id)
+        if run is None:
+            raise HTTPException(404, f"no comparison {run_id!r}")
+        return run
+
+    @app.get("/api/cluster")
+    def api_cluster(refresh: bool = False):
+        if cluster is None:
+            return {"enabled": False}
+        return {"enabled": True, **cluster.status(force=refresh), "sources": state.live.sources(compare=True)}
 
     @app.post("/api/stories")
     def api_add_story(payload: StoryIn):

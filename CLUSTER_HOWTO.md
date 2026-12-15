@@ -111,6 +111,13 @@ with `os.environ` (keeps one sbatch reusable across runs).
   `--mem` ≤ 1.7 GB × CPUs.
 - `dgxa100-ncit-wn01` rejected jobs instantly on 30 Oct 2026 (ExitCode 0:53, no log, even though
   the node shows as idle). Resubmit with `sbatch --exclude=dgxa100-ncit-wn01 ...`.
+  It accepted jobs again on 15 Dec 2026.
+- A service inside a job cannot be reached from outside (seen 15 Dec 2026): the compute nodes'
+  ports are filtered from the login node and port 22 on them is closed, so an ssh tunnel to a
+  server in the job times out. Talk to the job through the shared home folder instead: write a
+  request file, let the job poll for it and write its answer next to it (the node sees a new file
+  in 0.1–0.2 s; the answer is readable from the login node 1.4–2 s after it is written). This is
+  how `biasprobe cluster` serves models live (`cluster/serve_hf.py`, `cluster/serve.sbatch`).
 
 ## 8. Scoring stories with an LLM judge (biasprobe)
 ```bash

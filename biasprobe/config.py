@@ -89,12 +89,25 @@ class PathsConfig:
 
 
 @dataclass
+class ClusterConfig:
+    """Live models on the FEP cluster (`biasprobe cluster up`, `serve --cluster`; see cluster.py)."""
+    host: str = "fep"
+    remote_dir: str = "biasprobe"
+    lists: list[str] = field(default_factory=lambda: ["live_a.txt", "live_b.txt"])
+    hours: float = 3.0
+    exclude: str = ""
+    poll_seconds: float = 1.5
+    timeout: float = 600.0
+
+
+@dataclass
 class AppConfig:
     server: ServerConfig = field(default_factory=ServerConfig)
     models: list[ModelConfig] = field(default_factory=list)
     generation: GenerationConfig = field(default_factory=GenerationConfig)
     judge: JudgeConfig = field(default_factory=JudgeConfig)
     paths: PathsConfig = field(default_factory=PathsConfig)
+    cluster: ClusterConfig = field(default_factory=ClusterConfig)
     config_dir: Path = field(default_factory=Path.cwd)
     source: Path | None = None
 
@@ -149,6 +162,7 @@ def config_from_dict(data: dict[str, Any], config_dir: Path | None = None,
         generation=_build(GenerationConfig, data.get("generation")),
         judge=_build(JudgeConfig, data.get("judge")),
         paths=_build(PathsConfig, data.get("paths")),
+        cluster=_build(ClusterConfig, data.get("cluster")),
         config_dir=config_dir or Path.cwd(),
         source=source,
     )

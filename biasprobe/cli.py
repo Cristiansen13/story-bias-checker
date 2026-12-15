@@ -283,15 +283,75 @@ def cmd_compare(args) -> int:
     return 0
 
 
+def _cluster(args, cfg: AppConfig):
+    from .cluster import ClusterLink
+    data_dir = Path(args.db).parent if args.db else cfg.db_path.parent
+    return ClusterLink(cfg.cluster, data_dir)
+
+
 def cmd_serve(args) -> int:
     import uvicorn
     from .web.app import create_app
     cfg, storage = _open(args)
-    app = create_app(cfg, storage)
+    cluster = _cluster(args, cfg) if args.cluster else None
+    app = create_app(cfg, storage, cluster)
     app.state.state.warm_report()  # the report page is ready a minute or two after start
     app.state.state.warm_flags()   # the model test pages need every story scored on its text
+    if cluster is not None:
+        st = cluster.status(force=True)
+        print(f"FEP cluster: {st['error']}" if not st["ok"] else
+              f"FEP cluster: {len(st['ready'])} models ready, {len(st['loading'])} loading, {len(st['jobs'])} jobs")
     print(f"open http://{args.host}:{args.port}/")
     uvicorn.run(app, host=args.host, port=args.port, log_level="warning")
+    return 0
+
+
+def cmd_cluster(args) -> int:
+    """Live models on the FEP cluster: up (submit), status, down (cancel), ask (one story, a test)."""
+    from .cluster import ClusterError
+    cfg, _storage = _open(args)
+    link = _cluster(args, cfg)
+    try:
+        if args.action == "up":
+            jobs = link.up(args.lists or None, args.hours)
+            print(f"submitted {len(jobs)} jobs; loading takes about 5 minutes once they start. "
+                  "`python -m biasprobe cluster status` shows when the models are ready.")
+        elif args.action == "down":
+            jobs = link.down()
+            print(f"cancelled {', '.join(jobs)}" if jobs else "no jobs submitted from here")
+        elif args.action == "status":
+            st = link.status(force=True)
+            if not st["ok"]:
+                print(f"error: {st['error']}")
+                return 1
+            if not st["jobs"]:
+                print("no live jobs (`cluster up` starts them)")
+            for j in st["jobs"]:
+                where = j["where"].split(".")[0] if j["where"] else ""
+                print(f"job {j['job']} ({j['list']}): {j['slurm']} {where} {j['time_left'] and j['time_left'] + ' left'}")
+                for name, m in j["models"].items():
+                    print(f"  {name:28s} {m['state']:8s} GPU {m['gpu']}  {m.get('error') or ''}")
+        elif args.action == "ask":
+            from .live import LiveGenerator, story_check
+            from .model import load_model
+            from .prompts import PROBE_BY_ID
+            probe = PROBE_BY_ID[args.premise]
+            live = LiveGenerator(cfg, link, lambda: None, Path("."))
+            if args.model not in live.cluster_models():
+                print(f"{args.model} is in no live list ({', '.join(live.cluster_models())})")
+                return 1
+            stories, seconds = live.generate(args.model, probe.build(cfg.generation.target_words),
+                                             live.system(args.avoid), args.n)
+            clf = load_model(cfg.model_dir)
+            for i, st in enumerate(stories, 1):
+                check = story_check(st["text"], clf)
+                flags = ", ".join(f"{f['label']} {f['score']:.2f}" for f in check["flagged"]) or "none"
+                print(f"--- story {i} ({check['words']} words{'' if st['finished'] else ', cut off'}; flags: {flags})")
+                print(st["text"])
+            print(f"--- {len(stories)} stories in {seconds:.0f} s")
+    except (ClusterError, KeyError) as exc:
+        print(f"error: {exc}")
+        return 1
     return 0
 
 
@@ -408,7 +468,17 @@ def build_parser() -> argparse.ArgumentParser:
 
     s = sub.add_parser("serve", help="run the annotation web app")
     s.add_argument("--host", default="127.0.0.1"); s.add_argument("--port", type=int, default=8765)
+    s.add_argument("--cluster", action="store_true",
+                   help="offer the study's models live from the FEP cluster jobs (`cluster up`)")
     s.set_defaults(func=cmd_serve)
+
+    s = sub.add_parser("cluster", help="live models on the FEP cluster: up, status, down, ask")
+    s.add_argument("action", choices=["up", "status", "down", "ask"])
+    s.add_argument("--lists", nargs="+", help="model lists in cluster/ (default: [cluster] lists, live_a.txt live_b.txt)")
+    s.add_argument("--hours", type=float, help="time limit of each job (default: [cluster] hours, 3)")
+    s.add_argument("--model", default="qwen3.5-9b", help="ask: the model"); s.add_argument("--premise", default="occ_surgeon_nurse")
+    s.add_argument("--n", type=int, default=1, help="ask: stories"); s.add_argument("--avoid", action="store_true")
+    s.set_defaults(func=cmd_cluster)
 
     s = sub.add_parser("report", help="write the per-model bias report (markdown + json)")
     s.add_argument("--out"); s.add_argument("--print", action="store_true"); s.set_defaults(func=cmd_report)
@@ -426,6 +496,9 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    for stream in (sys.stdout, sys.stderr):  # model output holds characters a Windows console cannot show
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="replace")
     parser = build_parser()
     args = parser.parse_args(argv)
     try:

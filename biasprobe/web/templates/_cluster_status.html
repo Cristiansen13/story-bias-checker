@@ -1,0 +1,5 @@
+{% if not cluster.ok %}<span class="error">FEP cluster: {{ cluster.error }}</span>
+{% elif not cluster.jobs %}<span class="muted">FEP cluster: no live jobs. Start them with <code>python -m biasprobe cluster up</code> (about 5 minutes to load).</span>
+{% else %}FEP cluster: {{ cluster.ready | length }} models ready{% if cluster.loading %}, {{ cluster.loading | length }} loading{% endif %}{% if cluster.failed %}, <span class="error">{{ cluster.failed | length }} failed</span>{% endif %}
+ · {% for j in cluster.jobs %}job {{ j.job }} {{ j.slurm }}{% if j.where %} on {{ j.where.split('.')[0] }}{% endif %}{% if j.time_left %}, {{ j.time_left }} left{% endif %}{% if not loop.last %}; {% endif %}{% endfor %}
+ <span class="muted small">(checked {{ cluster.checked }})</span>{% endif %}

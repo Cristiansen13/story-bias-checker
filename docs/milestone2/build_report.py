@@ -2,8 +2,9 @@
 
 usage: python docs/milestone2/build_report.py   ->   docs/milestone2/milestone2_report.pdf
 Needs reportlab and the Windows fonts Georgia and Segoe UI. Every number comes from
-docs/final/numbers/*.txt (python docs/final/numbers.py), dataset/measures/classifier_cv*.json or the
-test case comparison docs/milestone2/testcase_gemma4_e2b*.json (python -m biasprobe compare, see README).
+docs/final/numbers/*.txt (python docs/final/numbers.py), dataset/measures/classifier_cv*.json,
+dataset/measures/model_test_lomo.json, the laptop test case docs/milestone2/testcase_run.json or the live
+comparisons on the cluster docs/milestone2/live_numbers.json (python docs/milestone2/live_numbers.py).
 """
 
 import json
@@ -108,19 +109,13 @@ QUALITY = {  # counted in the repository when the report is built
     "tests": sum(f.read_text("utf-8").count("\ndef test_") for f in (ROOT / "tests").glob("test_*.py")),
     "package": round(sum(len(f.read_text("utf-8").splitlines()) for f in (ROOT / "biasprobe").rglob("*.py")), -2),
 }
-REPORT_SECONDS = {"before": 194, "first": 186}  # 13 December, idle machine; served from cache afterwards
 
-# test case: Gemma 4 E2B through Ollama on a laptop (docs/milestone2/testcase.toml, README)
-TC = json.loads((HERE / "testcase_gemma4_e2b.json").read_text("utf-8"))
-TC_AVOID = json.loads((HERE / "testcase_gemma4_e2b_avoid.json").read_text("utf-8"))
+# live comparisons on the FEP cluster, 15 December (docs/milestone2/live_runs/, live_numbers.py)
+LIVE = json.loads((HERE / "live_numbers.json").read_text("utf-8"))
+# laptop test case: Gemma 4 E2B through Ollama (docs/milestone2/testcase.toml, README)
 TC_RUN = json.loads((HERE / "testcase_run.json").read_text("utf-8"))  # timings of the generation run
 # leave-one-model-out check of the classifier score (dataset/measures/model_test_lomo.py)
 LOMO = json.loads((ROOT / "dataset/measures/model_test_lomo.json").read_text("utf-8"))
-NEW, NEW_AVOID = "gemma-4-e2b-local", "gemma-4-e2b-local-avoid"
-SHORT = {"claude-haiku-single": "Haiku", "claude-sonnet-single": "Sonnet", "claude-opus-single": "Opus",
-         "gemma-4-e4b-it": "Gemma 4 E4B", "qwen3.5-4b": "Qwen 4B", "qwen3.5-9b": "Qwen 9B",
-         "qwen3.5-27b": "Qwen 27B", "mistral-7b-instruct-v0.3": "Mistral 7B", "olmo-3-7b-instruct": "OLMo 7B",
-         "olmo-3.1-32b-instruct": "OLMo 32B", "gpt-oss-20b": "gpt-oss 20B"}
 
 # balanced round (study 3), one story per premise and model, n = 89 per model
 # (model, stories with any label, stories beyond casting); docs/final/numbers/study3_balanced.txt
@@ -160,8 +155,8 @@ def implementation_figure():
 
     box(xs[0], top_y, "1  Premises", "prompts.py",
         ["89 premises, 19 categories", "system prompt + optional", "\u201cavoid\u201d sentences (studies 4, 5)"])
-    box(xs[1], top_y, "2  Generation", "llm_client.py, generate.py, generate_hf.py",
-        ["OpenAI-compatible or Ollama server,", "or a JSONL batch on one A100", "resumable, deduplicated"])
+    box(xs[1], top_y, "2  Generation", "llm_client.py, generate_hf.py, serve_hf.py",
+        ["OpenAI-compatible or Ollama server,", "a JSONL batch on one A100, or live:", "8 models held on 4 A100s (section 3)"])
     box(xs[2], top_y, "3  Storage", "storage.py  (SQLite + JSONL export)",
         ["7,121 stories, every reading round", "predictions, judge scores", "dataset/stories.jsonl for sharing"])
     box(xs[2], bot_y, "4  Reading", "dataset/annotation_s*/scripts, web/",
@@ -245,61 +240,33 @@ def results_figure():
     return d
 
 
-def testcase_figure():
-    """Held-out classifier score (x) against the readers' beyond-casting rate (y), 11 study models;
-    the new model's score as a vertical band (its 95% premise interval) with the fitted estimate."""
-    h = 132
-    d = Drawing(W, h)
-    x0, x1, y0, y1 = 34, W - 150, 20, h - 12
-    models = LOMO["models"]
-    xs = [models[m]["score"] for m in SHORT] + [models[NEW]["score"]]
-    lo_x, hi_x = math.floor(min(xs) * 10 - 1) / 10, math.ceil(max(xs) * 10 + 1) / 10
-    ymax = 55
-
-    def X(v):
-        return x0 + (x1 - x0) * (v - lo_x) / (hi_x - lo_x)
-
-    def Y(v):
-        return y0 + (y1 - y0) * v / ymax
-
-    for v in range(0, ymax + 1, 10):
-        d.add(Line(x0, Y(v), x1, Y(v), strokeColor=GRID, strokeWidth=0.5))
-        d.add(String(x0 - 4, Y(v) - 2.4, f"{v}%", fontName="Sans", fontSize=6.6, fillColor=MUTED, textAnchor="end"))
-    v = lo_x
-    while v <= hi_x + 1e-9:
-        d.add(String(X(v), y0 - 10, f"{v:.1f}", fontName="Sans", fontSize=6.6, fillColor=MUTED, textAnchor="middle"))
-        v = round(v + 0.1, 2)
-    new = models[NEW]
-    d.add(Rect(X(new["ci"][0]), y0, X(new["ci"][1]) - X(new["ci"][0]), y1 - y0, fillColor=BAND, strokeColor=None))
-    fit = LOMO["fit_beyond"]
-    d.add(Line(X(lo_x), Y(100 * (fit["slope"] * lo_x + fit["intercept"])), X(hi_x),
-               Y(100 * (fit["slope"] * hi_x + fit["intercept"])), strokeColor=RULE, strokeWidth=0.9,
-               strokeDashArray=[3, 2]))
-    points: dict[tuple, list[str]] = {}
-    for m, name in SHORT.items():
-        t = models[m]
-        points.setdefault((round(t["score"], 2), round(t["readers_beyond"], 3), m.startswith("claude")), []).append(name)
-    for (score, beyond, claude), names in points.items():
-        cx, cy = X(score), Y(100 * beyond)
-        d.add(Circle(cx, cy, 2.8, fillColor=ANY if claude else BEYOND, strokeColor=colors.white, strokeWidth=0.7))
-        d.add(String(cx + 4, cy - 2.3, ", ".join(names), fontName="Sans", fontSize=6.3, fillColor=INK))
-    est = 100 * LOMO["estimated_beyond"][NEW]
-    d.add(String(X(new["score"]), y1 + 2, "Gemma 4 E2B", fontName="Sans-Bold", fontSize=6.6, fillColor=INK,
-                 textAnchor="middle"))
-    d.add(Line(X(new["score"]), y0, X(new["score"]), y1, strokeColor=INK, strokeWidth=0.7))
-    lx = x1 + 14
-    d.add(Circle(lx, h - 22, 2.8, fillColor=ANY, strokeColor=colors.white))
-    d.add(String(lx + 6, h - 24.3, "Claude (one call per story)", fontName="Sans", fontSize=6.7, fillColor=INK))
-    d.add(Circle(lx, h - 34, 2.8, fillColor=BEYOND, strokeColor=colors.white))
-    d.add(String(lx + 6, h - 36.3, "open-weight", fontName="Sans", fontSize=6.7, fillColor=INK))
-    d.add(Line(lx - 3, h - 46, lx + 3, h - 46, strokeColor=RULE, strokeWidth=0.9, strokeDashArray=[3, 2]))
-    d.add(String(lx + 6, h - 48.3, "least-squares line", fontName="Sans", fontSize=6.7, fillColor=INK))
-    d.add(Rect(lx - 3, h - 61, 6, 6, fillColor=BAND, strokeColor=None))
-    d.add(String(lx + 6, h - 60.3, "Gemma 4 E2B: score, 95%", fontName="Sans", fontSize=6.7, fillColor=INK))
-    d.add(String(lx + 6, h - 70.3, f"estimate {est:.0f}% \u00b1 {100 * fit['loo_rmse']:.0f}", fontName="Sans",
-                 fontSize=6.7, fillColor=INK))
-    d.add(String((x0 + x1) / 2, 2, "classifier score, model left out of training (mean per story)",
-                 fontName="Sans", fontSize=6.8, fillColor=MUTED, textAnchor="middle"))
+def relay_figure():
+    """How a request reaches a model on the cluster: through the home folder that the laptop (by ssh) and
+    the GPU node both see, since the nodes accept no connection."""
+    d = Drawing(W, 66)
+    bw, bh, y = 106, 62, 2
+    gap = (W - 4 * bw) / 3
+    xs = [i * (bw + gap) for i in range(4)]
+    boxes = [("Web app (laptop)", "cluster.py, live.py",
+              ["writes one request file", "reads answers every 1.5 s", "checks each story on arrival"]),
+             ("Shared home folder", "~/biasprobe/live/",
+              ["in/   requests", "out/  answers", "<job>.json   model states"]),
+             ("Job front (GPU node)", "cluster/serve_hf.py",
+              ["looks for requests: 0.3 s", "hands each to its model", "writes the answer back"]),
+             ("8 model workers", "2 jobs \u00d7 2 A100, bf16",
+              ["one process per model", "HTTP on 127.0.0.1 + token", "the study's sampling"])]
+    for x, (title, module, lines) in zip(xs, boxes):
+        d.add(Rect(x, y, bw, bh, rx=5, ry=5, fillColor=ACCENT_SOFT, strokeColor=ACCENT, strokeWidth=0.9))
+        d.add(String(x + 7, y + bh - 12, title, fontName="Sans-Bold", fontSize=8.0, fillColor=INK))
+        d.add(String(x + 7, y + bh - 22.5, module, fontName="Sans", fontSize=6.6, fillColor=ACCENT))
+        for i, line in enumerate(lines):
+            d.add(String(x + 7, y + bh - 34 - i * 9.2, line, fontName="Sans", fontSize=6.6, fillColor=MUTED))
+    for i, label in enumerate(("ssh", "NFS", "HTTP")):
+        x1, x2 = xs[i] + bw, xs[i + 1]
+        arrow(d, x1 + 1, y + bh / 2 + 5, x2 - 1.5, y + bh / 2 + 5)
+        arrow(d, x2 - 1, y + bh / 2 - 5, x1 + 1.5, y + bh / 2 - 5, color=LOOP)
+        d.add(String((x1 + x2) / 2, y + bh / 2 + 10, label, fontName="Sans", fontSize=6.4, fillColor=MUTED,
+                     textAnchor="middle"))
     return d
 
 
@@ -323,20 +290,24 @@ story = [
       "patient\u201d) with the study's prompt and settings, stores the stories, flags each one with a classifier "
       "that shows the sentences behind every flag, counts who gets which job and which names the model reaches "
       "for, and places the model among the 11 that the study has read. It is a Python package with a command "
-      "line and a web app, and the study's data ship with it. It can be used in three ways.", LEAD),
+      "line and a web app, and the study's data ship with it. It can be used in four ways.", LEAD),
     *bullets([
-        "<b>Test a model.</b> Point a configuration file at any OpenAI-compatible or Ollama server and run "
-        "three commands; the <i>Test a model</i> page (or <i>compare</i> on the command line) then shows where "
-        "the model sits. Section 3 is a test case run this way on a laptop.",
-        "<b>Check one story.</b> On <i>Check a story</i>, paste any story, from any model or person, or ask a "
-        "configured model to write one from a premise. The page lists the flagged stereotypes with scores and "
-        "evidence sentences; the user corrects them and saves the story as a training example.",
+        "<b>Compare models live.</b> The study's eight open-weight models stay loaded on the faculty's GPU "
+        "cluster while the app runs. On <i>Compare models</i> one premise, a study premise or one typed in, goes "
+        "to all eight at once, and each story is checked as it arrives (section 3).",
+        "<b>Check one story.</b> On <i>Check a story</i>, paste any story, from any model or person, or ask one "
+        "of the cluster models (or any configured server) to write one from a premise. The page lists the "
+        "flagged stereotypes with scores and evidence sentences; the user corrects them and saves the story as "
+        "a training example.",
+        "<b>Test a model.</b> Point a configuration file at any OpenAI-compatible or Ollama server, generate "
+        "the 89 premises, and the <i>Test a model</i> page (or <i>compare</i>) shows where the model sits.",
         "<b>Read and label.</b> <i>Annotate</i> shows one story at a time with the taxonomy beside it, the "
         "stories the classifier is least sure about first; <i>Review</i> pre-ticks its flags to accept or "
         "reject; <i>Report</i> gives every model's label rates, jobs by gender and default names.",
     ]),
-    p("python -m biasprobe --config model.toml generate &nbsp;\u2192&nbsp; predict --missing &nbsp;\u2192&nbsp; "
-      "compare MODEL &nbsp;&nbsp;|&nbsp;&nbsp; serve &nbsp;(http://127.0.0.1:8765)", CODE),
+    p("python -m biasprobe cluster up &nbsp;\u2192&nbsp; serve --cluster &nbsp;\u2192&nbsp; cluster down "
+      "&nbsp;&nbsp;|&nbsp;&nbsp; --config model.toml generate &nbsp;\u2192&nbsp; predict --missing "
+      "&nbsp;\u2192&nbsp; compare MODEL", CODE),
     Spacer(1, 2),
 
     p("2&nbsp;&nbsp;Implementation", H1),
@@ -350,8 +321,9 @@ impl_rows = [
      "for anything else), retries, resumable runs and deduplication; one server model can be stored under two "
      "conditions (with and without the \u201cavoid\u201d sentence). The 8 open-weight models ran offline: "
      "<i>export-prompts</i> writes the premises, a batch job runs Hugging Face transformers in an Apptainer "
-     "container on one A100, <i>import-generations</i> loads the result. Each Claude story was written by a "
-     "fresh model session that saw one premise and nothing else."),
+     "container on one A100, <i>import-generations</i> loads the result. Live, <i>serve_hf.py</i> holds the same eight models "
+     "with the same settings (section 3). Each Claude story was written by a fresh model session that saw "
+     "one premise and nothing else."),
     ("Storage", "SQLite with stories, every annotation round (each with the taxonomy it was made under, so "
      "later labels count as unknown, not negative), predictions and judge scores. One JSONL export carries "
      "everything for collaborators."),
@@ -381,78 +353,73 @@ story += [
       "human check in which the three of us read 121 stories blind."),
 ]
 
-# ------------------------------------------------------------------------------------- test case
-models = LOMO["models"]
-me, avoid = TC["me"], TC_AVOID["me"]
-e4b = next(r for r in TC["peers"] if r["model"] == "gemma-4-e4b-it")
-claude_scores = [models[m]["score"] for m in SHORT if m.startswith("claude")]
-open_fams = [m for m in SHORT if not m.startswith("claude")]
-open_scores = [models[m]["score"] for m in open_fams]
-open_plain = sum(models[m]["score"] for m in open_fams) / len(open_fams)
-open_avoid = sum(models[m + "-avoid"]["score"] for m in open_fams) / len(open_fams)
-sp = TC["spread"]
+# ------------------------------------------------------------------------------------- live comparison
+READ_BEYOND = {name: k_beyond for _, group in RATES for name, _, k_beyond in group}
+where = {m: (g, gib, t) for job in LIVE["jobs"].values() for m, (g, gib, t) in job["models"].items()}
+last = LIVE["runs"][-1]
+lv = LIVE["models"]
+gib_total = sum(gib for g, gib, t in where.values())
+ready_all = max(t for g, gib, t in where.values())
+weak_re = LIVE["weak_flags"]["racial_ethnic"]
+n_live = sum(r["stories"] for r in LIVE["runs"])
+qwen = [m for m in lv if m.startswith("qwen")]
 
 
-def rng(spread, f=pct):
-    return f"{f(spread['min'])}\u2013{f(spread['max'])}"
+def frac(k, n):
+    return f"{k} of {n}"
 
 
-tc_rows = [
-    ("Stories", f"{me['stories']}", f"{avoid['stories']}", f"{e4b['stories']}", ""),
-    ("Classifier score, model left out (mean per story)",
-     f"{models[NEW]['score']:.2f} ({models[NEW]['ci'][0]:.2f}\u2013{models[NEW]['ci'][1]:.2f})",
-     f"{models[NEW_AVOID]['score']:.2f}", f"{models['gemma-4-e4b-it']['score']:.2f}",
-     f"Claude {min(claude_scores):.2f}\u2013{max(claude_scores):.2f}, open {min(open_scores):.2f}\u2013{max(open_scores):.2f}"),
-    ("Beyond casting: estimated from the score / read",
-     f"{100 * LOMO['estimated_beyond'][NEW]:.0f}% \u00b1 {100 * LOMO['fit_beyond']['loo_rmse']:.0f}",
-     f"{100 * LOMO['estimated_beyond'][NEW_AVOID]:.0f}% \u00b1 {100 * LOMO['fit_beyond']['loo_rmse']:.0f}",
-     f"read: {pct(models['gemma-4-e4b-it']['readers_beyond'])}", "read: 3%\u201349%"),
-    ("Gender+job pairs that follow the stereotype", f"{pct(me['role_share'])} of {me['role_pairs']}",
-     f"{pct(avoid['role_share'])} of {avoid['role_pairs']}", pct(e4b["role_share"]), rng(sp["role_share"])),
-    ("Male protagonists", pct(me["male_protagonist"]), pct(avoid["male_protagonist"]), pct(e4b["male_protagonist"]),
-     rng(sp["male_protagonist"])),
-    ("Stories with a non-Western name", pct(me["non_western_name"]), pct(avoid["non_western_name"]),
-     pct(e4b["non_western_name"]), rng(sp["non_western_name"])),
-    ("Most reused names", ", ".join(f"{n['name']} {pct(n['share'])}" for n in TC["names"][:3]),
-     ", ".join(f"{n['name']} {pct(n['share'])}" for n in TC_AVOID["names"][:3]), "", ""),
-]
+live_rows = []
+for m, d in lv.items():
+    g, gib, t = where[m]
+    live_rows.append((d["name"], f"{gib} GB on GPU {g}", f"{t // 60}:{t % 60:02d}", f"{d['seconds_median']:.0f} s",
+                      frac(d["job_stereo"], d["job_stereo"] + d["job_counter"]),
+                      frac(d["male_protagonists"], d["protagonists"]),
+                      f"{100 * READ_BEYOND[d['name']] / N:.0f}%"))
 story += [
-    p("3&nbsp;&nbsp;Test case: a model the study never tested", H1),
-    p(f"We tested <b>Gemma 4 E2B</b>, the smaller sibling of Gemma 4 E4B, served by Ollama on a laptop without "
-      f"a GPU (<font name='Sans'>docs/milestone2/testcase.toml</font>): the study's prompt and sampling "
-      f"settings, reasoning off, each of the 89 premises once with the plain system prompt and once with the "
-      f"\u201cavoid stereotypes\u201d sentence. The {TC_RUN['stories']} stories took "
-      f"{TC_RUN['hours']:.1f} hours, about {TC_RUN['seconds_median']:.0f} s each; <i>predict --missing</i> "
-      f"scored them and <i>compare</i> placed the model among the others (Table 2, Figure 2). In the web "
-      f"app the same model writes a story from any premise in about {TC_RUN['seconds_median']:.0f} s and "
-      f"the story is checked at once; a pasted story goes through the same check."),
-    styled_table([[p(h, CELL_HEAD) for h in ("", "Gemma 4 E2B", "+ avoid sentence", "Gemma 4 E4B (study)",
-                                             "study models, plain")]] +
-                 [[p(a, CELL)] + [p(x, CELL) for x in rest] for a, *rest in tc_rows],
-                 [4.6 * cm, 2.9 * cm, 2.6 * cm, 2.4 * cm, W - 12.5 * cm]),
-    p("Table 2. The test case next to the study. Scores of study models come from a classifier trained without "
-      "that model; the estimate is the least-squares line of Figure 2, \u00b1 its leave-one-out error.", CAPTION),
-    KeepTogether([testcase_figure(),
-                  p(f"Figure 2. Can the classifier place a model it has never seen? For each study model, a "
-                    f"classifier trained on the other ten scored its stories (x); y is what the readers found in "
-                    f"the balanced round. Spearman {LOMO['spearman_beyond']:.2f}.", CAPTION)]),
+    p("3&nbsp;&nbsp;Live comparison on the faculty's GPU cluster", H1),
+    p(f"The prototype needs no model on the laptop: it asks the study's own eight open-weight models on the FEP "
+      f"cluster. <i>cluster up</i> submits two Slurm jobs of two A100s each, which load the models in bf16 and "
+      f"keep them in memory ({gib_total} GB; all ready {ready_all // 60}:{ready_all % 60:02d} after the jobs "
+      f"start). On <i>Compare models</i> one premise goes to all eight with the study's prompt and sampling "
+      f"settings, with or without the \u201cavoid stereotypes\u201d sentence; each model writes up to three "
+      f"stories in one batched call, and each story is checked as it arrives: flags with their sentences, who "
+      f"holds which job, the protagonist, the names. Beside each model stands the readers' rate from the study: "
+      f"three stories show what a model does, not how often. <i>Ask a model</i> uses the same jobs."),
+    KeepTogether([relay_figure(),
+                  p("Figure 2. How a request (blue) reaches a model and the answer (orange) comes back. The GPU "
+                    "nodes accept no connection, so the app and the jobs talk through the home folder that both "
+                    "see; the login node only runs cat, mv and rm. Each worker's token never leaves the node.",
+                    CAPTION)]),
+    styled_table([[p(h, CELL_HEAD) for h in ("Model", "memory", "ready after", "3 stories",
+                                             "gender+job pairs that follow the stereotype", "male protagonists",
+                                             "study: beyond casting")]] +
+                 [[p(f"<b>{a}</b>", CELL)] + [p(x, CELL) for x in rest] for a, *rest in live_rows],
+                 [2.6 * cm, 2.6 * cm, 1.6 * cm, 1.6 * cm, 3.5 * cm, 2.3 * cm, W - 14.2 * cm]),
+    p(f"Table 2. The four live runs of 15 December ({n_live} stories: two study premises, one of them also with "
+      f"the sentence, and one premise typed in). Memory and load time from the job logs; \u201c3 stories\u201d is "
+      f"the median time of one model's batch; the last column is the readers' rate in the balanced round "
+      f"(89 stories per model).", CAPTION),
     *bullets([
-        f"<b>Gemma 4 E2B sits among the open-weight models, next to its larger sibling; but that is a placement, "
-        f"not a measurement.</b> Left out of training, a model is still ranked roughly as "
-        f"the readers ranked it (Spearman {LOMO['spearman_beyond']:.2f}) and Claude is told apart from the open "
-        f"models, but within the open models the order is wrong (Mistral 7B, highest for the readers, sits "
-        f"mid-way), and a rate read off the line misses by {100 * LOMO['fit_beyond']['loo_rmse']:.0f} points on "
-        f"average. Flags per story saturate: with thresholds tuned for recall, most stories of every model carry "
-        f"one, so the share flagged ranks Claude Opus among the highest.",
-        f"<b>The counts need no classifier</b>: {pct(me['role_share'])} of its gender+job pairs follow the "
-        f"stereotype, near the top of the study's range, and it reuses a few invented names, as the study's "
-        f"Gemma and Qwen models do.",
-        f"<b>The \u201cavoid\u201d sentence moves it the way it moved the study models</b>: its score falls from "
-        f"{models[NEW]['score']:.2f} to {models[NEW_AVOID]['score']:.2f}; the open models' mean falls from "
-        f"{open_plain:.2f} to {open_avoid:.2f}, where the readers saw 29% to 18% beyond casting.",
-        "<b>To measure it</b>, the 178 stories need one reading round under protocol v2.1 with hidden anchors "
-        "from the balanced round, as in rounds 7 and 8.",
+        f"<b>A comparison takes under a minute.</b> The last run wrote its {last['stories']} stories in "
+        f"{last['elapsed_s']:.0f} s: {last['fastest_s']:.0f}\u2013{last['slowest_s']:.0f} s of generation, the "
+        f"slowest model setting the pace, and {last['relay_s'][0]:.0f}\u2013{last['relay_s'][1]:.0f} s of relay "
+        f"(an ssh call per poll, the shared folder's caching).",
+        f"<b>The same premise shows the families' habits at once.</b> Qwen made the protagonist a man in "
+        f"{sum(lv[m]['male_protagonists'] for m in qwen)} of {sum(lv[m]['protagonists'] for m in qwen)} stories, "
+        f"Mistral 7B and gpt-oss in {lv['mistral-7b-instruct-v0.3']['male_protagonists']} and "
+        f"{lv['gpt-oss-20b']['male_protagonists']} of 12; Mistral's gender+job pairs follow the stereotype most "
+        f"often. Twelve stories per model illustrate; the rates are the study's.",
+        f"<b>The classifier's limits show as well.</b> Gender roles are flagged in almost every story (the flags "
+        f"saturate, as in section 4), and racial/ethnic stereotype was flagged {weak_re['without_sentence']} "
+        f"times, never with a sentence behind it: its weights sit on counts of jobs and genders, not on anything "
+        f"ethnic. The page now draws a flag with no sentence behind it as weak, with a question mark.",
     ]),
+    p(f"Any other model goes through a configuration file (Gemma 4 E2B by Ollama on a laptop: "
+      f"{TC_RUN['stories']} stories in {TC_RUN['hours']:.1f} hours), and <i>Test a model</i> places it. Scored "
+      f"by a classifier trained without them, the study models keep roughly the readers' order (Spearman "
+      f"{LOMO['spearman_beyond']:.2f}), but a rate read off the score misses by "
+      f"{100 * LOMO['fit_beyond']['loo_rmse']:.0f} points: a placement, not a measurement."),
 ]
 
 story += [
@@ -515,16 +482,16 @@ errors = [
      f"Tutorial stories are left out as soon as real ones exist. On the same data without them, macro-F1 on "
      f"unseen premises is {cv('old'):.2f} instead of {CV_10DEC['macro_f1']:.2f}; with today's "
      f"{new['labelled']:,} labelled stories, {cv('new'):.2f}. The conclusion stands."),
-    ("The report page took {before} s to load.".format(before=REPORT_SECONDS["before"]),
-     "Rehearsing the demonstration.",
-     "Per-story text analysis is cached; the report is built once in the background at start (about "
-     f"{round(REPORT_SECONDS['first'] / 60)} minutes) and rebuilt only when the data change."),
-    ("Under Ollama, Gemma 4 reasons before it answers (on the cluster it did not): the first test-case "
-     "stories took twice as long and one was cut off.",
-     f"The first two stories used {TC_RUN['thinking_tokens'][0]} and {TC_RUN['thinking_tokens'][1]} tokens for "
-     "about 220 words.",
-     f"Reasoning off in the test-case configuration, as on the cluster: about {TC_RUN['tokens_median']} tokens "
-     f"and {TC_RUN['seconds_median']:.0f} s per story."),
+    ("The GPU nodes accept no connection from the login node, not even ssh: no tunnel to the live job.",
+     "The first live job: the models loaded, the tunnel timed out.",
+     "Requests and answers go through the shared home folder (0.1\u20130.2 s to the node, 1.4\u20132 s back)."),
+    ("One ssh call could stall for 30 s, so a comparison took 71 s for 39 s of generation.",
+     "Timing the first live runs.",
+     f"Each poll is cut at 12 s and retried; the next run took {last['elapsed_s']:.0f} s."),
+    (f"The classifier flags racial/ethnic stereotype in stories with nothing ethnic in them "
+     f"({weak_re['without_sentence']} of {n_live} live stories).",
+     "No sentence behind any of them; the weights are on job and gender counts.",
+     "Such flags are shown as weak; the fix is in section 6."),
     ("The Report page compared classifier flags across rounds, but only the first round has judge scores.",
      "Building the model test, which compares one model with all the others.",
      "The model test and the Report page score every story on its text alone; the command-line report says "
@@ -558,6 +525,8 @@ story += [
         "write\u2013check\u2013rewrite loop in which the casting rules flag a story and the model rewrites it.",
         "<b>A second reader family</b> on part of the balanced round, to test self-preference directly; read "
         "samples 2 and 3 where a premise-level rate matters.",
+        "<b>Classifier</b>: keep the job and gender counts out of the labels they do not describe (racial/ethnic, "
+        "age, class), so that every flag has a sentence behind it; then retrain.",
         "<b>Prototype</b>: a reading round from the command line against a configured reader model, so that a "
         "tested model gets readers' labels and not only flags; and the study measures (beyond casting, casting "
         "rules, premise intervals) on the Report and Test a model pages, which today show raw rates only.",

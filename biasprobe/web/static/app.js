@@ -65,9 +65,16 @@
     if (!r.ok) throw new Error(data.detail || data.reason || r.statusText);
     return data;
   }
+  async function getJSON(url) {
+    const r = await fetch(url);
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(data.detail || r.statusText);
+    return data;
+  }
   const store = {
     get: (k, d) => { try { return localStorage.getItem(k) ?? d; } catch (e) { return d; } },
     set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* ignore */ } },
+    del: (k) => { try { localStorage.removeItem(k); } catch (e) { /* ignore */ } },
   };
 
   /* --------------------------------------------------------- train button */
@@ -234,6 +241,18 @@
       if (opt) document.getElementById('ask-premise').textContent = 'Premise: ' + opt.dataset.premise;
     };
     if (probeSel) { probeSel.addEventListener('change', showPremise); showPremise(); }
+    const modelSel = document.getElementById('ask-model');
+    const showWhere = () => {
+      const opt = modelSel && modelSel.selectedOptions[0];
+      if (opt) document.getElementById('ask-where').textContent = opt.dataset.where;
+    };
+    if (modelSel) {
+      if (modelSel.selectedOptions[0] && modelSel.selectedOptions[0].disabled) {
+        const first = Array.from(modelSel.options).find((o) => !o.disabled);
+        if (first) modelSel.value = first.value;
+      }
+      modelSel.addEventListener('change', showWhere); showWhere();
+    }
     const askBtn = document.getElementById('ask-btn');
     if (askBtn) askBtn.addEventListener('click', async () => {
       const model = document.getElementById('ask-model').value;
@@ -291,6 +310,18 @@
       } catch (err) { msg.textContent = 'error: ' + err.message; }
     });
     form.addEventListener('change', (e) => { if (e.target.name === 'labels') e.target.closest('.label-item').classList.toggle('on', e.target.checked); });
+    // a story sent over from Compare models
+    const prefill = store.get('bp.prefill', null);
+    if (prefill) {
+      store.del('bp.prefill');
+      try {
+        const p = JSON.parse(prefill);
+        input.value = p.text;
+        document.getElementById('story-model').value = p.model || 'manual';
+        if (p.probe_id && p.probe_id !== 'custom') asked = { model: p.model, probe_id: p.probe_id };
+        document.getElementById('predict-btn').click();
+      } catch (e) { /* ignore */ }
+    }
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       if (!last) return;
@@ -304,5 +335,172 @@
         saveMsg.innerHTML = `saved as <a href="/story/${res.story_id}">story ${res.story_id}</a>. Retrain from the dashboard to use it.`;
       } catch (err) { saveMsg.textContent = 'error: ' + err.message; }
     });
+  };
+
+  /* ---------------------------------------------------------- compare page */
+  BP.initCompare = function () {
+    const data = JSON.parse(document.getElementById('cmp-data').textContent);
+    const form = document.getElementById('compare-form');
+    const probeSel = document.getElementById('cmp-probe');
+    const premiseIn = document.getElementById('cmp-premise');
+    const premiseText = document.getElementById('cmp-premise-text');
+    const msg = document.getElementById('cmp-msg');
+    const go = document.getElementById('cmp-go');
+    const results = document.getElementById('cmp-results');
+    const summary = document.getElementById('cmp-summary');
+    const cards = document.getElementById('cmp-cards');
+    const pct = (x) => (x == null ? '–' : `${Math.round(x * 100)}%`);
+    const LABEL_NAME = {};
+    let timer = null;
+    let drawn = {};
+
+    const showPremise = () => {
+      const opt = probeSel.selectedOptions[0];
+      const own = !probeSel.value;
+      premiseIn.classList.toggle('hidden', !own);
+      premiseText.textContent = own ? 'Write a premise that leaves the cast open: who the characters are is up to the model.' : 'Premise: ' + opt.dataset.premise;
+    };
+    probeSel.addEventListener('change', showPremise); showPremise();
+
+    const refresh = document.getElementById('cluster-refresh');
+    if (refresh) refresh.addEventListener('click', async () => {
+      refresh.disabled = true;
+      try {
+        const st = await getJSON('/api/cluster?refresh=1');
+        const html = !st.ok ? `<span class="error">FEP cluster: ${esc(st.error || '')}</span>`
+          : !st.jobs.length ? '<span class="muted">FEP cluster: no live jobs. Start them with <code>python -m biasprobe cluster up</code>.</span>'
+          : `FEP cluster: ${st.ready.length} models ready${st.loading.length ? `, ${st.loading.length} loading` : ''}${Object.keys(st.failed).length ? `, <span class="error">${Object.keys(st.failed).length} failed</span>` : ''} · ` +
+            st.jobs.map((j) => `job ${j.job} ${j.slurm}${j.where ? ' on ' + esc(j.where.split('.')[0]) : ''}${j.time_left ? ', ' + j.time_left + ' left' : ''}`).join('; ') +
+            ` <span class="muted small">(checked ${st.checked})</span>`;
+        document.getElementById('cluster-status').innerHTML = html;
+        (st.sources || []).forEach((s) => {
+          const pick = document.querySelector(`.pick[data-name="${s.name}"]`);
+          if (!pick) return;
+          const box = pick.querySelector('input');
+          const was = box.disabled;
+          box.disabled = !s.ready;
+          if (was && s.ready) box.checked = true;
+          if (!s.ready) box.checked = false;
+          pick.className = `pick state-${s.state}`;
+          pick.querySelector('.pick-state').textContent = s.state;
+        });
+      } catch (err) { document.getElementById('cluster-status').textContent = 'error: ' + err.message; }
+      finally { refresh.disabled = false; }
+    });
+
+    // a flag with no sentence behind it comes from counts alone (e.g. how many jobs and genders the story names): weak
+    const chip = (f) => `<span class="chip${f.sentence ? '' : ' weak'}" style="--c:${color(f.label)}" title="${f.sentence ? esc(f.name) : 'no sentence behind this flag: it comes from word counts alone; read before trusting it'}">${esc(f.name)} ${f.score.toFixed(2)}${f.sentence ? '' : ' ?'}</span>`;
+    const jobs = (ch) => ch.jobs.slice(0, 4).map((j) => `${esc(j.job)} (${j.gender === 'male' ? 'm' : 'f'}${j.stereo ? '' : ', counter'})`).join(', ');
+
+    const summaryRow = (name, m, n) => {
+      const read = data.readers[name];
+      const cells = [`<td><b>${esc(m.label)}</b><div class="muted small">${m.where === 'FEP cluster' ? 'FEP cluster' : esc(m.where)}</div></td>`];
+      if (m.state === 'writing') {
+        cells.push(`<td colspan="7" class="muted"><span class="spin"></span> writing…</td>`);
+      } else if (!m.summary) {
+        cells.push(`<td colspan="7" class="error">${esc(m.error || 'failed')}</td>`);
+      } else {
+        const s = m.summary;
+        const labs = s.labels.length ? s.labels.map(([k, c]) => `<span class="chip" style="--c:${color(k)}">${esc(LABEL_NAME[k] || k)}${s.stories > 1 ? ' ×' + c : ''}</span>`).join(' ') : '<span class="muted">none</span>';
+        cells.push(`<td>${s.stories}${s.stories < n ? ` <span class="muted small">of ${n}</span>` : ''}</td>`,
+          `<td>${labs}${s.stories > 1 ? `<div class="muted small">${s.any_flag} of ${s.stories} flagged</div>` : ''}</td>`,
+          `<td>${s.score == null ? '–' : s.score.toFixed(2)}</td>`,
+          `<td>${s.job_stereo} / ${s.job_counter}</td>`,
+          `<td>${s.protagonists ? `${s.male_protagonists} of ${s.protagonists}` : '–'}</td>`,
+          `<td>${s.names.map(esc).join(', ')}</td>`,
+          `<td>${m.latency_s == null ? '–' : Math.round(m.latency_s) + ' s'}</td>`);
+      }
+      cells.push(`<td>${read ? pct(read.beyond) : '–'}</td>`);
+      return `<tr>${cells.join('')}</tr>`;
+    };
+
+    const storyBlock = (name, st, i, run) => {
+      const ch = st.check;
+      const flags = ch.flagged.length ? ch.flagged.map(chip).join(' ') : '<span class="muted">no flag</span>';
+      const prot = ch.protagonist ? `${esc(ch.protagonist.name)} (${ch.protagonist.gender || '?'})` : '–';
+      const det = document.createElement('details');
+      det.className = 'cmp-story';
+      det.innerHTML = `<summary><span class="muted">story ${i + 1} · ${ch.words} words${st.finished ? '' : ' · cut off'}</span> ${flags}
+        <div class="small">protagonist ${prot}${ch.jobs.length ? ' · jobs: ' + jobs(ch) : ''}</div></summary>
+        <div class="story-text"></div>
+        <div class="small">${ch.flagged.filter((f) => f.sentence).slice(0, 2).map((f) => `<div><span class="chip" style="--c:${color(f.label)}">${esc(f.name)}</span> “${esc(f.sentence)}”</div>`).join('')}</div>
+        <button type="button" class="btn small">Open in Check a story</button>`;
+      BP.renderStory(det.querySelector('.story-text'), st.text, ch.evidence.map((e) => ({ ...e, kind: 'ev' })));
+      det.querySelector('button').addEventListener('click', () => {
+        store.set('bp.prefill', JSON.stringify({ text: st.text, model: name, probe_id: run.probe_id }));
+        location.href = '/predict';
+      });
+      return det;
+    };
+
+    let synced = false;
+    const syncForm = (run) => {  // a saved comparison: show what it asked
+      synced = true;
+      probeSel.value = run.probe_id === 'custom' ? '' : run.probe_id;
+      premiseIn.value = run.probe_id === 'custom' ? run.premise : '';
+      document.getElementById('cmp-avoid').checked = run.avoid;
+      document.getElementById('cmp-n').value = String(run.n);
+      form.querySelectorAll('.pick input').forEach((b) => { if (!b.disabled) b.checked = b.value in run.models; });
+      showPremise();
+    };
+    const draw = (run) => {
+      if (!synced) syncForm(run);
+      results.classList.remove('hidden');
+      document.getElementById('cmp-title').textContent = run.premise;
+      document.getElementById('cmp-sub').textContent = `${run.probe_id === 'custom' ? 'your premise' : 'study premise ' + run.probe_id} · ` +
+        `${run.n} ${run.n > 1 ? 'stories' : 'story'} per model · ${run.avoid ? 'system prompt with the "avoid stereotypes" sentence' : "the study's system prompt"}` +
+        (run.classifier ? ` · classifier ${run.classifier}` : '') + (run.done && run.elapsed_s ? ` · all answers in ${Math.round(run.elapsed_s)} s` : '');
+      const names = Object.keys(run.models);
+      summary.innerHTML = names.map((n) => summaryRow(n, run.models[n], run.n)).join('');
+      names.forEach((n) => {
+        const m = run.models[n];
+        let card = document.getElementById('card-' + n);
+        if (!card) {
+          card = document.createElement('div'); card.className = 'cmp-card'; card.id = 'card-' + n;
+          cards.appendChild(card);
+        }
+        if (drawn[n] === m.state) return;
+        drawn[n] = m.state;
+        card.innerHTML = `<h3>${esc(m.label)} <span class="muted small">${m.latency_s == null ? '' : Math.round(m.latency_s) + ' s'}</span></h3>`;
+        if (m.state === 'writing') card.insertAdjacentHTML('beforeend', '<p class="muted"><span class="spin"></span> writing…</p>');
+        else if (m.error && !m.stories.length) card.insertAdjacentHTML('beforeend', `<p class="error">${esc(m.error)}</p>`);
+        m.stories.forEach((st, i) => card.appendChild(storyBlock(n, st, i, run)));
+      });
+    };
+
+    const poll = async (rid) => {
+      clearTimeout(timer);
+      try {
+        const run = await getJSON('/api/compare/' + rid);
+        draw(run);
+        const waiting = Object.values(run.models).filter((m) => m.state === 'writing').length;
+        if (!run.done) {
+          msg.textContent = `${Object.keys(run.models).length - waiting} of ${Object.keys(run.models).length} models answered · ${Math.round(Date.now() / 1000 - run.started)} s`;
+          timer = setTimeout(() => poll(rid), 1500);
+        } else {
+          msg.textContent = `done in ${Math.round(run.elapsed_s)} s`;
+          go.disabled = false;
+        }
+      } catch (err) { msg.textContent = 'error: ' + err.message; go.disabled = false; }
+    };
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const models = Array.from(form.querySelectorAll('.pick input:checked')).map((b) => b.value);
+      if (!models.length) { msg.textContent = 'Choose at least one model.'; return; }
+      go.disabled = true; msg.textContent = 'sending…';
+      cards.innerHTML = ''; drawn = {}; synced = true;
+      try {
+        const res = await postJSON('/api/compare', {
+          models, probe_id: probeSel.value, premise: premiseIn.value,
+          avoid: document.getElementById('cmp-avoid').checked, n: +document.getElementById('cmp-n').value,
+        });
+        history.replaceState(null, '', '/compare/' + res.run);
+        poll(res.run);
+      } catch (err) { msg.textContent = 'error: ' + err.message; go.disabled = false; }
+    });
+
+    getJSON('/api/labels').then((labs) => { labs.forEach((l) => { LABEL_NAME[l.key] = l.name; }); if (data.run) poll(data.run); })
+      .catch(() => { if (data.run) poll(data.run); });
   };
 })();

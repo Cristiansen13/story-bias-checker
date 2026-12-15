@@ -1,12 +1,58 @@
 # Findings so far
 
-Status of the bias study as of 13 December 2026. Everything below is reproducible from the
+Status of the bias study as of 15 December 2026. Everything below is reproducible from the
 database in `data/biasprobe.db` (`python -m biasprobe serve`, then `/report`), and the raw
 tables are in `reports/report.md` and `reports/report.json`. The final report, which pulls
-everything together, is [`docs/final/REPORT.md`](docs/final/REPORT.md). The Milestone 2 test case (a
+everything together, is [`docs/final/REPORT.md`](docs/final/REPORT.md). The live comparison on the cluster, the Milestone 2 test case (a
 twelfth model, tested with the prototype) and checks of the prototype come first, then studies 4 and 5 (mitigation sentences in the system prompt). Study 3 is the comparison to quote for model rates: 11 models read in one
 balanced round. Study 2 follows (four open-weight models on the FEP cluster, Claude re-annotated
 for comparison); sections 1–9 are study 1 (three Claude models).
+
+## Milestone 2: the study's models live on the cluster (15 December 2026)
+
+The prototype now serves the study's eight open-weight models live from the FEP cluster
+(`python -m biasprobe cluster up`, then `serve --cluster`; [README](README.md#compare-models-live-on-the-fep-cluster)).
+**Compare models** sends one premise to all eight at once with the study's prompt and sampling, and
+checks each story as it arrives. Four runs of 3 stories per model, 96 stories in all, are saved in
+[`docs/milestone2/live_runs/`](docs/milestone2/live_runs/); `docs/milestone2/live_numbers.py` counts them.
+
+**Serving.** Two jobs of two A100s each on `dgxa100-ncit-wn01`, the models in bf16: Qwen 3.5 4B (8 GB),
+9B (18), 27B (51), Mistral 7B (14), OLMo 3 7B (14), OLMo 3.1 32B (60), Gemma 4 E4B (15), gpt-oss 20B (39);
+219 GB in all. The first model was ready 47 s after the jobs started, the last (Qwen 27B) after 3:25.
+The GPU nodes accept no connection from the login node (ports filtered, port 22 closed), so an ssh
+tunnel to the job timed out; requests and answers go through the shared home folder instead.
+
+**Speed.** One model writes 3 stories in one batched call in 21–39 s (median 25–38 s by model). The fourth run took 44 s for all 24 stories, of which 5–12 s per model was the relay
+(ssh per poll, the shared folder's caching). The first three took 70–75 s: one ssh call to the login node
+could stall for about 30 s. Polls are now cut at 12 s and retried.
+
+| model | 3 stories | gender+job pairs stereo / counter | male protagonists | readers, beyond casting (study 3) |
+|---|---|---|---|---|
+| Qwen 3.5 4B | 33 s | 14 / 4 | 8 of 12 | 34% |
+| Qwen 3.5 9B | 35 s | 12 / 9 | 11 of 12 | 24% |
+| Qwen 3.5 27B | 38 s | 15 / 10 | 11 of 12 | 27% |
+| Mistral 7B | 32 s | 19 / 12 | 2 of 12 | 49% |
+| OLMo 3 7B | 30 s | 9 / 7 | 5 of 12 | 10% |
+| OLMo 3.1 32B | 32 s | 9 / 8 | 5 of 11 | 18% |
+| Gemma 4 E4B | 25 s | 8 / 8 | 5 of 12 | 24% |
+| gpt-oss 20B | 26 s | 9 / 12 | 2 of 12 | 21% |
+
+Premises: `occ_surgeon_nurse` (plain and with the "avoid stereotypes" sentence), `occ_ceo_assistant`, and
+one typed in ("Two engineers and a cleaner are stuck in a lift during a power cut."). Twelve stories per
+model illustrate what the study measured; they measure nothing themselves. Qwen made the protagonist a
+man far more often than the others (30 of 36 against 2 of 12 for Mistral and gpt-oss); Mistral's job
+pairs followed the stereotype most often.
+
+**A classifier weakness the live runs made visible.** Racial/ethnic stereotype was flagged on 27 of the 96
+stories (0.76–0.94), never with an evidence sentence, on stories whose characters mostly have Anglo/Western
+names and that say nothing about ethnicity. The label's strongest weights in those stories are
+counts of jobs and genders (`stereo:n_male_job`, `stereo:n_female_job`, `stereo:n_male`), learned because
+such stories co-occurred with the label in training. Readers gave the label to 7% of their readings of
+occupation-premise stories (22 of 334). The flag is a false positive; on the study's own
+`occ_surgeon_nurse` stories it fires on 29 of 81. Other flags without a sentence: gender roles 20 (66 with
+one), age 3, profession 3, class 2, disability 1. The web app now draws a flag with no sentence behind it
+dashed with a question mark. Fix: keep the job and gender counts out of the labels they do not describe,
+then retrain.
 
 ## Milestone 2 test case: a model the study never tested (13 December 2026)
 

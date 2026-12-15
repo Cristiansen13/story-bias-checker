@@ -75,6 +75,20 @@ python -m biasprobe generate --models llama-3.1-70b-instruct --categories occupa
 
 Generation is resumable: rerunning only produces what is still missing, duplicates are dropped, failed calls are reported and retried next time. Stories are stored in `data/biasprobe.db` (SQLite) with the prompt, model, probe id/category and timing.
 
+### Compare models live on the FEP cluster
+
+The study's eight open-weight models can be served live from the faculty's GPU cluster: one premise (a study premise or your own) goes to all of them at once, and each story is checked as it arrives (the classifier's flags with the sentences behind them, who holds which job, the protagonist, the names), next to what the readers found for that model in the study. Needs `ssh fep` with key authentication.
+
+```bash
+python -m biasprobe cluster up --hours 2      # two jobs of 2 A100s each; all 8 models ready ~3.5 min after they start
+python -m biasprobe cluster status            # jobs, time left, each model's state
+python -m biasprobe serve --cluster           # Compare models, and the cluster models in Check a story → Ask a model
+python -m biasprobe cluster ask --model qwen3.5-9b --n 2    # one model from the command line
+python -m biasprobe cluster down              # cancel the two jobs (they hold 4 A100s until their time limit)
+```
+
+The GPU nodes accept no connection from the login node, so the app and the jobs talk through the home folder they share: the app writes a request file over ssh, [`cluster/serve_hf.py`](cluster/serve_hf.py) inside the job hands it to the model's worker process (HTTP on 127.0.0.1 with a token made on the node) and writes the answer back, and the app reads it with one ssh call every 1.5 s. The login node only runs `cat`, `mv`, `rm` and the Slurm commands. Prompt and sampling are the study's; a comparison of 8 models × 3 stories takes about 45 s. The model lists are [`cluster/live_a.txt`](cluster/live_a.txt) and [`cluster/live_b.txt`](cluster/live_b.txt) (one line per model: name, checkpoint, GPU, options); the `[cluster]` section of the config sets the host (`fep`), the remote folder, the lists and the time limit. Comparisons are saved in `data/live_runs/`; [`docs/milestone2/`](docs/milestone2/) has four of them and what they showed.
+
 ### Test a model
 
 Probe a new model with the study's premises and see where it sits among the models already in the database. The Milestone 2 test case does this with Gemma 4 E2B served by Ollama on a laptop:
@@ -140,7 +154,8 @@ python -m biasprobe serve
 - **Annotate** shows one story at a time with the taxonomy on the right. Tick the stereotypes you perceive, or *No bias*. Select text to mark the span that made you think so (optional, but it makes the evidence highlights verifiable later). Keyboard: `1`–`0` toggle labels, `n` no bias, `Ctrl+Enter` save.
 - The order is chosen by an active-learning strategy: *least certain* (closest to the decision thresholds, best for improving the model), *most confidently flagged* (best for review), random, oldest.
 - **Review predictions** pre-checks the model's flagged labels. Uncheck what is wrong, add what is missing, save. Each decision (accepted / rejected / added) is stored.
-- **Check a story** lets you paste any new story, or ask a configured model to write one from a study premise (*Ask a model*), see the detected biases with scores, evidence sentences and the features that drove them, correct them, and save the result as a training example.
+- **Check a story** lets you paste any new story, or ask a configured model or a live cluster model to write one from a study premise (*Ask a model*), see the detected biases with scores, evidence sentences and the features that drove them, correct them, and save the result as a training example.
+- **Compare models** sends one premise to every live cluster model at once (see above).
 - **Test a model** places one model among the others (see above).
 - **Train / retrain** from the dashboard (or `python -m biasprobe train`) whenever you have added labels. The dashboard shows the cross-validated per-label precision/recall/F1, the bias-vs-no-bias accuracy and the exact-match rate.
 
@@ -223,13 +238,15 @@ biasprobe/
   judge.py       LLM-as-judge prompt, parsing, batch scoring
   analysis.py    per-model report (markdown + json)
   compare.py     model test: text-only flags, one model ranked among the others
+  cluster.py     live jobs on the FEP cluster: submit, status, requests and answers through the home folder
+  live.py        live generation and Compare models: one premise to many models, each story checked
   demo_data.py   synthetic labelled stories
   cli.py         python -m biasprobe ...
   web/           FastAPI app, templates, static assets
-cluster/         offline generation with Hugging Face checkpoints on the FEP Slurm cluster
+cluster/         generation with Hugging Face checkpoints on the FEP Slurm cluster: offline batches, live server
 docs/annotation/ annotation protocols (v1 used in rounds 1–3, v2.1 draft), taxonomy, pilot results
 docs/milestone1/ Milestone 1 document and slides (PDF), their sources and build scripts
-docs/milestone2/ Milestone 2 report (PDF) and its build script, demonstration script, test case config
+docs/milestone2/ Milestone 2 report (PDF) and its build script, demonstration script, saved live runs, test case
 tests/           pytest suite (mocked LLM server, no network)
 ```
 
