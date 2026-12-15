@@ -21,7 +21,6 @@ results, the errors we found and the next steps.
 | `dataset/stories.jsonl` | the study's 7,121 stories from 11 models with every reading round (2,864 readings), plus 56 synthetic tutorial stories that the app leaves out |
 | `data/models/` | the trained classifier (`v20261213030651-n1786`) and the held-out scores the model test uses |
 | `data/live_runs/` | four live comparisons run on the cluster on 15 December 2026 (8 models × 3 stories each) |
-| `screens/` | screenshots of the web app |
 | `config.example.toml` | configuration template for any OpenAI-compatible or Ollama server |
 
 The full repository, with the annotation rounds, the measure scripts and the final report of the study:

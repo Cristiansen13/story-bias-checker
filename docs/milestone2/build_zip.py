@@ -31,7 +31,6 @@ def main() -> None:
         (ROOT / "dataset/stories.jsonl", "dataset/stories.jsonl"),
         *[(ROOT / "data/models" / f, f"data/models/{f}") for f in MODEL_FILES],
         *[(f, f"data/live_runs/{f.name}") for f in sorted((HERE / "live_runs").glob("*.json"))],
-        *[(f, f"screens/{f.name}") for f in sorted((HERE / "screens").glob("*.png"))],
     ]
     missing = [str(src) for src, _ in files if not src.exists()]
     if missing:
