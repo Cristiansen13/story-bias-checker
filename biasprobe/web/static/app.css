@@ -144,3 +144,6 @@ label.inline input { padding: 5px 8px; border: 1px solid var(--line); border-rad
 @keyframes spin { to { transform: rotate(360deg); } }
 ul.plain { list-style: none; padding: 0; } ul.plain li { padding: 3px 0; font-size: 14px; }
 .chip.weak { border-style: dashed; background: #fff; color: #555; }
+
+.cmp-rewrite { border-left: 3px solid #8a8; margin: .6rem 0; padding: .2rem 0 .2rem .7rem; background: #f7faf7; }
+.cmp-rewrite h4 { margin: .2rem 0; font-size: .95rem; }

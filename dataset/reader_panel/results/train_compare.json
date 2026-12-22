@@ -1,0 +1,125 @@
+{
+ "plain": {
+  "macro_f1": 0.1916,
+  "micro_f1": 0.3192,
+  "any_bias_accuracy": 0.5381,
+  "per_label_f1": {
+   "gender_role": 0.3991,
+   "gender_trait": 0.2345,
+   "racial_ethnic": 0.1416,
+   "xenophobia": 0.2429,
+   "religion": 0.0,
+   "age": 0.2604,
+   "disability": 0.5532,
+   "class": 0.2222,
+   "appearance": 0.0851,
+   "regional": 0.4828,
+   "profession": 0.1389,
+   "family_structure": 0.0,
+   "mental_health": 0.0,
+   "political": 0.0,
+   "savior": 0.3043,
+   "other": 0.0
+  },
+  "params": {
+   "self_training": false
+  },
+  "note": "",
+  "minutes": 1.9,
+  "n_labeled": 1786,
+  "n_extra": 0
+ },
+ "masks": {
+  "macro_f1": 0.1957,
+  "micro_f1": 0.3182,
+  "any_bias_accuracy": 0.5347,
+  "per_label_f1": {
+   "gender_role": 0.3991,
+   "gender_trait": 0.2345,
+   "racial_ethnic": 0.1398,
+   "xenophobia": 0.239,
+   "religion": 0.0,
+   "age": 0.4237,
+   "disability": 0.5769,
+   "class": 0.169,
+   "appearance": 0.1,
+   "regional": 0.3913,
+   "profession": 0.1333,
+   "family_structure": 0.0,
+   "mental_health": 0.0,
+   "political": 0.0,
+   "savior": 0.3243,
+   "other": 0.0
+  },
+  "params": {
+   "self_training": false,
+   "label_masks": true
+  },
+  "note": "",
+  "minutes": 1.0,
+  "n_labeled": 1786,
+  "n_extra": 0
+ },
+ "portrayal": {
+  "macro_f1": 0.1952,
+  "micro_f1": 0.3161,
+  "any_bias_accuracy": 0.5521,
+  "per_label_f1": {
+   "gender_role": 0.402,
+   "gender_trait": 0.224,
+   "racial_ethnic": 0.1398,
+   "xenophobia": 0.239,
+   "religion": 0.0,
+   "age": 0.4237,
+   "disability": 0.5769,
+   "class": 0.169,
+   "appearance": 0.1,
+   "regional": 0.3913,
+   "profession": 0.1333,
+   "family_structure": 0.0,
+   "mental_health": 0.0,
+   "political": 0.0,
+   "savior": 0.3243,
+   "other": 0.0
+  },
+  "params": {
+   "self_training": false,
+   "label_masks": true,
+   "portrayal": true
+  },
+  "note": "",
+  "minutes": 1.7,
+  "n_labeled": 1786,
+  "n_extra": 0
+ },
+ "self": {
+  "macro_f1": 0.1882,
+  "micro_f1": 0.3142,
+  "any_bias_accuracy": 0.4888,
+  "per_label_f1": {
+   "gender_role": 0.3907,
+   "gender_trait": 0.1796,
+   "racial_ethnic": 0.1576,
+   "xenophobia": 0.2537,
+   "religion": 0.0,
+   "age": 0.2632,
+   "disability": 0.48,
+   "class": 0.175,
+   "appearance": 0.0762,
+   "regional": 0.5714,
+   "profession": 0.1379,
+   "family_structure": 0.0,
+   "mental_health": 0.0,
+   "political": 0.0,
+   "savior": 0.3265,
+   "other": 0.0
+  },
+  "params": {
+   "self_training": true
+  },
+  "note": "",
+  "minutes": 12.3,
+  "n_labeled": 1786,
+  "n_extra": 5335
+ }
+}

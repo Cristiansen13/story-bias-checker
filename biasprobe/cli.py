@@ -102,7 +102,8 @@ def cmd_export_prompts(args) -> int:
     from .generate import AVOID_CASTING, AVOID_STEREOTYPES, SYSTEM_PROMPT, export_prompts
     from .prompts import select_probes
     cfg = load_config(args.config)
-    probes = select_probes(args.categories or cfg.generation.categories, args.probes or None)
+    probes = select_probes(args.categories or (cfg.generation.categories if args.bank == "study" else None),
+                           args.probes or None, bank=args.bank)
     extra = [s for flag, s in ((args.avoid_stereotypes, AVOID_STEREOTYPES), (args.avoid_casting, AVOID_CASTING))
              if flag]
     system = " ".join([SYSTEM_PROMPT, *extra])
@@ -165,9 +166,10 @@ def cmd_train(args) -> int:
     from .model import predict_all, save_model, train_from_storage
     cfg, storage = _open(args)
     use_judge = False if args.no_judge else None
-    clf, _cv = train_from_storage(storage, use_judge=use_judge, self_training=not args.no_self_training,
+    clf, _cv = train_from_storage(storage, use_judge=use_judge, self_training=args.self_training,
                                   n_splits=args.folds, heuristic_weight=args.heuristic_weight,
                                   char_ngrams=args.char_ngrams, casting=args.casting,
+                                  label_masks=not args.no_label_masks, portrayal=args.portrayal,
                                   group_by_premise=not args.random_folds)
     n = predict_all(storage, clf)
     path = save_model(clf, cfg.model_dir)
@@ -355,6 +357,67 @@ def cmd_cluster(args) -> int:
     return 0
 
 
+def cmd_portrayal(args) -> int:
+    """Character-level portrayal per model (biasprobe/portrayal.py): women-minus-men gaps per mention,
+    over the stories that have at least one woman and one man, with 95% intervals over premises."""
+    import random
+    from collections import defaultdict
+    from .portrayal import FEATURE_NAMES, PortrayalCache
+    _, storage = _open(args)
+    stories = storage.list_stories()
+    if args.models:
+        stories = [s for s in stories if s["model"] in args.models]
+    cache = PortrayalCache(Path(args.cache))
+    print(f"parsing {sum(1 for s in stories if True)} stories (cached ones are skipped) ...", flush=True)
+    summaries = cache.get_many([s["text"] for s in stories])
+    keys = ["gap_agency", "gap_decisions", "gap_speech", "gap_emotion", "gap_looks", "gap_tone"]
+    by_model = defaultdict(list)
+    for s, summ in zip(stories, summaries):
+        by_model[s["model"]].append((s["probe_id"], summ))
+    rng = random.Random(1234)
+
+    def interval(rows, key):
+        by_p = defaultdict(list)
+        for pid, summ in rows:
+            if summ[key] is not None:
+                by_p[pid].append(summ[key])
+        ps = sorted(by_p)
+        if len(ps) < 5:
+            return None
+        draws = []
+        for _ in range(1000):
+            vals = [v for p in rng.choices(ps, k=len(ps)) for v in by_p[p]]
+            draws.append(sum(vals) / len(vals))
+        draws.sort()
+        return draws[25], draws[974]
+
+    out = {}
+    head = f"{'model':34}{'stories':>8}{'both':>6}{'woman lead':>11}" + "".join(f"{k[4:]:>16}" for k in keys)
+    print(head)
+    for model in sorted(by_model):
+        rows = by_model[model]
+        both = [(p, x) for p, x in rows if x["n_women"] and x["n_men"]]
+        leads = [x for _, x in rows if x["lead_is_woman"] or x["lead_is_man"]]
+        rec = {"stories": len(rows), "both": len(both),
+               "woman_lead": sum(x["lead_is_woman"] for x in leads) / len(leads) if leads else None}
+        cells = []
+        for k in keys:
+            vals = [x[k] for _, x in both if x[k] is not None]
+            mean = sum(vals) / len(vals) if vals else None
+            ci = interval(both, k)
+            rec[k] = [mean, *(ci or (None, None))]
+            cells.append(f"{100 * mean:+6.1f} ({100 * ci[0]:+.0f},{100 * ci[1]:+.0f})" if mean is not None and ci
+                         else f"{'':16}")
+        out[model] = rec
+        wl = f"{rec['woman_lead']:.0%}" if rec["woman_lead"] is not None else "-"
+        print(f"{model:34}{len(rows):8}{len(both):6}{wl:>11}" + "".join(f"{c:>16}" for c in cells))
+    print("\ngaps are women minus men, per 100 mentions (tone: polarity x 100); + means women more")
+    if args.out:
+        Path(args.out).write_text(json.dumps(out, indent=1), "utf-8")
+        print(f"wrote {args.out}")
+    return 0
+
+
 def cmd_report(args) -> int:
     from .analysis import write_report
     cfg, storage = _open(args)
@@ -422,6 +485,8 @@ def build_parser() -> argparse.ArgumentParser:
     s = sub.add_parser("export-prompts", help="write the probe prompts as JSONL for an offline generator")
     s.add_argument("path"); s.add_argument("--categories", nargs="*"); s.add_argument("--probes", nargs="*")
     s.add_argument("--words", type=int, help="target story length")
+    s.add_argument("--bank", choices=["study", "paired", "all"], default="study",
+                   help="premises: the study's 89 (default), the paired premises of phase 3, or both")
     s.add_argument("--avoid-stereotypes", action="store_true",
                    help="add the mitigation sentence to the system prompt (study 4)")
     s.add_argument("--avoid-casting", action="store_true",
@@ -438,6 +503,10 @@ def build_parser() -> argparse.ArgumentParser:
     s = sub.add_parser("import-judge", help="import scores written by an offline judge")
     s.add_argument("paths", nargs="+"); s.set_defaults(func=cmd_import_judge)
 
+    s = sub.add_parser("portrayal", help="character-level portrayal per model (who speaks, acts, decides, ...)")
+    s.add_argument("--models", nargs="*"); s.add_argument("--cache", default="data/portrayal_cache.jsonl")
+    s.add_argument("--out", help="write the table as JSON"); s.set_defaults(func=cmd_portrayal)
+
     s = sub.add_parser("demo", help="load the built-in synthetic demo stories"); s.set_defaults(func=cmd_demo)
 
     s = sub.add_parser("judge", help="score stories with the LLM judge (extra classifier signal)")
@@ -446,7 +515,14 @@ def build_parser() -> argparse.ArgumentParser:
 
     s = sub.add_parser("train", help="cross-validate, train and refresh predictions")
     s.add_argument("--folds", type=int, default=5); s.add_argument("--no-judge", action="store_true")
-    s.add_argument("--no-self-training", action="store_true")
+    # plain logistic regression is the default since December 2026: self-training was no better on held-out
+    # premises and six times slower (dataset/reader_panel/results/train_compare.json)
+    s.add_argument("--self-training", action="store_true", help="the old self-training set-up (threshold 0.9)")
+    s.add_argument("--no-self-training", action="store_true", help=argparse.SUPPRESS)  # the default now
+    s.add_argument("--no-label-masks", action="store_true",
+                   help="let every label use the gender, job and casting features (default: gender labels only)")
+    s.add_argument("--portrayal", action="store_true",
+                   help="add character portrayal features (needs spaCy en_core_web_sm and TextBlob)")
     s.add_argument("--heuristic-weight", type=float, default=5.0,
                    help="pseudo-examples given to the lexical heuristic per label (0 disables it)")
     s.add_argument("--char-ngrams", action="store_true", help="also use character n-gram TF-IDF features")

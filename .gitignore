@@ -9,3 +9,5 @@ reports/
 config.toml
 .env
 cluster/judge_prompts.jsonl
+cluster/read_prompts_*.jsonl
+dataset/reader_panel/results/attempt2/

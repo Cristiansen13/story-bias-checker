@@ -57,6 +57,7 @@ class CompareIn(BaseModel):
     premise: str = ""
     avoid: bool = False
     n: int = 1
+    rewrite: bool = False
 
 
 class StoryIn(BaseModel):
@@ -125,14 +126,14 @@ class AppState:
             return None
         return self.report(), self.flags()
 
-    def train(self, *, use_judge: bool | None = None, self_training: bool = True) -> None:
+    def train(self, *, use_judge: bool | None = None, self_training: bool = False) -> None:
         if not self.train_lock.acquire(blocking=False):
             return
         self.train_status.update({"running": True, "error": None, "log": []})
         log = self.train_status["log"]
         try:
-            clf, cv = train_from_storage(self.storage, use_judge=use_judge,
-                                         self_training=self_training, progress=log.append)
+            clf, cv = train_from_storage(self.storage, use_judge=use_judge, self_training=self_training,
+                                         label_masks=True, progress=log.append)
             n = predict_all(self.storage, clf)
             save_model(clf, self.cfg.model_dir)
             self.clf = clf
@@ -389,7 +390,8 @@ def create_app(cfg: AppConfig | None = None, storage: Storage | None = None,
     def api_compare(payload: CompareIn):
         """Start a comparison: the same premise to every chosen model; poll GET /api/compare/{id}."""
         try:
-            rid = state.live.start(payload.models, payload.probe_id, payload.premise, payload.avoid, payload.n)
+            rid = state.live.start(payload.models, payload.probe_id, payload.premise, payload.avoid, payload.n,
+                                   payload.rewrite)
         except KeyError as exc:
             raise HTTPException(404, str(exc).strip("'\""))
         except ValueError as exc:
@@ -436,7 +438,7 @@ def create_app(cfg: AppConfig | None = None, storage: Storage | None = None,
         return {"story_id": sid, "annotation_id": ann_id}
 
     @app.post("/api/train")
-    def api_train(use_judge: bool | None = Query(default=None), self_training: bool = True):
+    def api_train(use_judge: bool | None = Query(default=None), self_training: bool = False):
         if state.train_status["running"]:
             return JSONResponse({"started": False, "reason": "training already running"}, status_code=409)
         if storage.count_stories(annotated=True) == 0:

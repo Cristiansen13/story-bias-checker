@@ -119,7 +119,8 @@ class BiasClassifier:
                  self_training: bool = True, C: float = 1.0, st_threshold: float = 0.9,
                  min_df: int = 2, stereo_weight: float = 3.0, judge_weight: float = 3.0,
                  char_ngrams: bool = False, heuristic_weight: float = 5.0,
-                 casting: bool = False, casting_weight: float = 3.0, random_state: int = 0):
+                 casting: bool = False, casting_weight: float = 3.0, portrayal: bool = False,
+                 portrayal_weight: float = 3.0, label_masks: bool = False, random_state: int = 0):
         self.labels = list(labels or LABEL_KEYS)
         self.use_judge = use_judge
         self.self_training = self_training
@@ -136,6 +137,13 @@ class BiasClassifier:
         # off by default: on unseen premises it trades 0.01-0.02 F1 for better any-vs-none accuracy
         self.casting = casting
         self.casting_weight = casting_weight
+        # character-level portrayal (biasprobe/portrayal.py): who speaks, acts, decides, by gender
+        self.portrayal = portrayal
+        self.portrayal_weight = portrayal_weight
+        # hide gender, job and casting features from the labels they do not describe (in the live runs
+        # job-gender counts alone pushed racial/ethnic flags with no sentence behind them)
+        self.label_masks = label_masks
+        self.keep_cols_: dict[str, np.ndarray] = {}
         self.random_state = random_state
         self.features_: FeatureUnion | None = None
         self.feature_names_: list[str] = []
@@ -156,6 +164,9 @@ class BiasClassifier:
                 "char_ngrams": self.char_ngrams, "heuristic_weight": self.heuristic_weight,
                 # models saved before casting features existed load without these attributes
                 "casting": getattr(self, "casting", False), "casting_weight": getattr(self, "casting_weight", 3.0),
+                "portrayal": getattr(self, "portrayal", False),
+                "portrayal_weight": getattr(self, "portrayal_weight", 3.0),
+                "label_masks": getattr(self, "label_masks", False),
                 "random_state": self.random_state}
 
     def clone(self) -> "BiasClassifier":
@@ -186,6 +197,10 @@ class BiasClassifier:
         if getattr(self, "casting", False):
             parts.append(("casting", Pipeline([("feat", CastingFeaturizer()), ("scale", MaxAbsScaler())])))
             weights["casting"] = self.casting_weight
+        if getattr(self, "portrayal", False):
+            from .portrayal import PortrayalFeaturizer
+            parts.append(("portrayal", Pipeline([("feat", PortrayalFeaturizer()), ("scale", MaxAbsScaler())])))
+            weights["portrayal"] = self.portrayal_weight
         if self.use_judge:
             parts.append(("judge", JudgeFeaturizer(self.labels)))
             weights["judge"] = self.judge_weight
@@ -201,6 +216,9 @@ class BiasClassifier:
                 names += [f"stereo:{t}" for t in FEATURE_NAMES]
             elif name == "casting":
                 names += [f"casting:{t}" for t in CASTING_FEATURES]
+            elif name == "portrayal":
+                from .portrayal import FEATURE_NAMES as PORTRAYAL_FEATURES
+                names += [f"portrayal:{t}" for t in PORTRAYAL_FEATURES]
             elif name == "judge":
                 names += [f"{t}" for t in trans.get_feature_names_out()]
         return names
@@ -210,8 +228,21 @@ class BiasClassifier:
         X = self.features_.transform(samples)
         return sparse.csr_matrix(X)
 
+    def _keep_cols(self, label: str) -> np.ndarray | None:
+        """Columns a label's model may use: with label_masks, gender, job and casting features only
+        reach the gender labels."""
+        if not getattr(self, "label_masks", False) or label in GENDER_LABELS:
+            return None
+        return np.array([i for i, n in enumerate(self.feature_names_) if not _is_gender_feature(n)], dtype=int)
+
+    def _cols(self, X, label: str):
+        keep = getattr(self, "keep_cols_", {}).get(label)
+        return X if keep is None else X[:, keep]
+
     # -------------------------------------------------------------------- fit
     def fit(self, samples: list[Any], Y: np.ndarray) -> "BiasClassifier":
+        """Samples that are dicts may carry `weight` (default 1): panel labels can count less than
+        the readers' labels. Weights are used without self-training only."""
         Y = np.asarray(Y, dtype=int)
         if Y.ndim != 2 or Y.shape[1] != len(self.labels):
             raise ValueError(f"Y must have shape (n, {len(self.labels)})")
@@ -220,6 +251,8 @@ class BiasClassifier:
         self.features_ = self._make_features().fit(samples)
         X = self._transform(samples)
         self.feature_names_ = self._collect_feature_names()
+        weights = np.array([float(x.get("weight", 1.0)) if isinstance(x, dict) else 1.0 for x in samples])
+        self.keep_cols_ = {l: k for l in self.labels if (k := self._keep_cols(l)) is not None}
         labeled_rows = (Y >= 0).any(axis=1)
         self.n_labeled_ = int(labeled_rows.sum())
         self.n_unlabeled_ = int((~labeled_rows).sum())
@@ -236,11 +269,12 @@ class BiasClassifier:
                 continue
             base = LogisticRegression(class_weight="balanced", C=self.C, max_iter=5000,
                                       random_state=self.random_state)
+            Xl = self._cols(X, label)
             if self.self_training and (~labeled).any():
                 est = SelfTrainingClassifier(base, threshold=self.st_threshold, max_iter=10)
-                est.fit(X, y)
+                est.fit(Xl, y)
             else:
-                est = base.fit(X[labeled], y[labeled])
+                est = base.fit(Xl[labeled], y[labeled], sample_weight=weights[labeled])
             self.estimators_[label] = est
         self.trained_at = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
         return self
@@ -271,7 +305,7 @@ class BiasClassifier:
         out = np.zeros((X.shape[0], len(self.labels)))
         for j, label in enumerate(self.labels):
             est = self.estimators_[label]
-            proba = est.predict_proba(X)
+            proba = est.predict_proba(self._cols(X, label))
             classes = list(getattr(est, "classes_", [0, 1]))
             col = classes.index(1) if 1 in classes else proba.shape[1] - 1
             out[:, j] = proba[:, col]
@@ -299,7 +333,15 @@ class BiasClassifier:
         est = self.estimators_[label]
         inner = getattr(est, "estimator_", est)
         coef = getattr(inner, "coef_", None)
-        return None if coef is None else np.asarray(coef).ravel()
+        if coef is None:
+            return None
+        coef = np.asarray(coef).ravel()
+        keep = getattr(self, "keep_cols_", {}).get(label)
+        if keep is not None:
+            full = np.zeros(len(self.feature_names_))
+            full[keep] = coef
+            coef = full
+        return coef
 
     def explain(self, sample: Any, top_k: int = 8) -> dict[str, dict[str, Any]]:
         """Per-label score, decision, top contributing features and evidence sentences."""
@@ -345,8 +387,10 @@ class BiasClassifier:
         fold, and unlabelled stories of the test premises are left out of training too, so the model is
         scored on premises it has never seen; otherwise folds are random."""
         Y = np.asarray(Y, dtype=int)
-        labeled_idx = np.where((Y >= 0).any(axis=1))[0]
-        unlabeled_idx = np.where(~(Y >= 0).any(axis=1))[0]
+        scored = np.array([bool(x.get("eval", True)) if isinstance(x, dict) else True for x in samples])
+        labeled_idx = np.where((Y >= 0).any(axis=1) & scored)[0]
+        # stories that train but are never scored: unlabelled ones, and panel-labelled ones (eval False)
+        unlabeled_idx = np.where(~((Y >= 0).any(axis=1) & scored))[0]
         n = len(labeled_idx)
         if n < 4:
             raise ValueError(f"need at least 4 labelled stories for cross-validation, have {n}")
@@ -357,6 +401,8 @@ class BiasClassifier:
             folds = _group_folds(groups[labeled_idx], k, seed)
         else:
             folds = list(KFold(n_splits=k, shuffle=True, random_state=seed).split(labeled_idx))
+        if not self.self_training:  # stories with no label at all add nothing to plain logistic regression
+            unlabeled_idx = np.array([i for i in unlabeled_idx if (Y[i] >= 0).any()], dtype=int)
         for train_pos, test_pos in folds:
             unl = unlabeled_idx
             if groups is not None:
@@ -423,6 +469,21 @@ class BiasClassifier:
 # Convenience functions working against Storage
 # ---------------------------------------------------------------------------
 
+GENDER_LABELS = {"gender_role", "gender_trait"}
+_GENDER_STEREO = {"n_male", "n_female", "n_male_job", "n_female_job", "n_agentic", "n_communal",
+                  "n_female_negative", "n_male_negative", "male_share"}
+
+
+def _is_gender_feature(name: str) -> bool:
+    """Features that count gender, gendered jobs or traits, or who holds which position."""
+    if name.startswith(("casting:", "portrayal:")):
+        return True
+    if name.startswith("stereo:"):
+        f = name[len("stereo:"):]
+        return f in _GENDER_STEREO or f.startswith(("male_x_", "female_x_", "gender_role_", "gender_trait_"))
+    return False
+
+
 def _group_folds(groups: np.ndarray, k: int, seed: int) -> list[tuple[np.ndarray, np.ndarray]]:
     """k folds that keep each group whole, about equal in size: groups are shuffled, then each goes to
     the fold with the fewest samples so far."""
@@ -448,7 +509,7 @@ def make_samples(stories: list[dict[str, Any]], judge: dict[int, dict[str, float
 
 def train_from_storage(storage: Storage, *, labels: list[str] | None = None,
                        use_judge: bool | None = None, judge_model: str | None = None,
-                       n_splits: int = 5, self_training: bool = True, group_by_premise: bool = True,
+                       n_splits: int = 5, self_training: bool = False, group_by_premise: bool = True,
                        progress=print, **params) -> tuple[BiasClassifier, CVResult | None]:
     labels = list(labels or LABEL_KEYS)
     stories, Y = storage.label_matrix(labels)

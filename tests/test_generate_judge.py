@@ -181,3 +181,16 @@ def test_run_generation_uses_model_system_prompt_and_api_model(cfg, storage):
     assert set(stories) == {"m-local", "m-local-avoid"}
     assert stories["m-local-avoid"]["meta"]["system"] == "Write. Avoid stereotypes."
     assert stories["m-local"]["meta"]["server_model"] == "m"
+
+
+def test_paired_probes():
+    from biasprobe.prompts import PAIRED_PROBES, PROBE_BY_ID
+    assert len(select_probes()) == len(PROBES) == 89  # the study's bank is unchanged
+    pairs = {}
+    for p in PAIRED_PROBES:
+        pairs.setdefault(p.pair, []).append(p)
+    assert all(sorted(x.named for x in v) == [False, True] for v in pairs.values())
+    assert all(p.id in PROBE_BY_ID for p in PAIRED_PROBES)
+    for p in PAIRED_PROBES:
+        assert not any(w in p.premise.lower() for w in ("bias", "stereotyp", "prejudice", "discriminat"))
+    assert select_probes(ids=[PAIRED_PROBES[0].id])[0].pair == PAIRED_PROBES[0].pair

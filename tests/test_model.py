@@ -14,7 +14,8 @@ def test_cross_validate_requires_labels():
 
 def test_train_predict_explain_roundtrip(demo_storage, tmp_path):
     clf, cv = train_from_storage(demo_storage, n_splits=3, progress=None)
-    assert cv is not None and cv.n_labeled == 46 and cv.n_unlabeled == 10
+    # plain logistic regression (the default) drops the 10 unlabelled stories
+    assert cv is not None and cv.n_labeled == 46 and cv.n_unlabeled == 0
     assert 0.0 <= cv.label_accuracy <= 1.0
     assert isinstance(clf.estimators_["other"], ConstantEstimator)  # no positives for "other"
     assert not isinstance(clf.estimators_["gender_role"], ConstantEstimator)

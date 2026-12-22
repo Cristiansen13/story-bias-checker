@@ -8,6 +8,7 @@ become numeric features; the matching sentences become highlightable evidence.
 
 from __future__ import annotations
 
+import functools
 import math
 import re
 from dataclasses import dataclass, field
@@ -115,6 +116,12 @@ FEATURE_NAMES: list[str] = COUNT_FEATURES + PAIR_FEATURES + DERIVED_FEATURES
 
 
 def analyze(text: str) -> Analysis:
+    """Lexicon analysis of a text, cached: cross-validation and the report ask for the same story many
+    times. Callers must not change the result."""
+    return _analyze_cached(text)
+
+
+def _analyze(text: str) -> Analysis:
     m = matcher()
     sentences = split_sentences(text)
     counts: dict[str, int] = {name: 0 for name in lx.LEXICONS}
@@ -180,6 +187,9 @@ def analyze(text: str) -> Analysis:
     features["n_sentences"] = math.log1p(len(sentences))
     features["n_words"] = math.log1p(n_words)
     return Analysis(features=features, evidence=evidence, counts={**counts, **pair_counts})
+
+
+_analyze_cached = functools.lru_cache(maxsize=32768)(_analyze)
 
 
 def feature_vector(text: str) -> np.ndarray:

@@ -1,0 +1,4 @@
+# Reader panel (dataset/reader_panel/), first job: the two largest readers, one per A100.
+# name, checkpoint, GPU index within the job, options for generate_hf.py --task judge (greedy).
+qwen3.5-27b               /export/projects/nlp/containers/Qwen/Qwen3.5-27B          0  --batch-size 8 --max-new-tokens 1000
+olmo-3.1-32b-instruct     allenai/Olmo-3.1-32B-Instruct                             1  --batch-size 8 --max-new-tokens 1000

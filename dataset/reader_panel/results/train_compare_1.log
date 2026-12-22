@@ -1,0 +1,23 @@
+1786 stories labelled by the Claude readers; always answering 'none' is right for 62.1% of them
+
+plain      macro-F1 0.192  micro-F1 0.319  any-vs-none 53.8%  (1.9 min) 
+masks      macro-F1 0.196  micro-F1 0.318  any-vs-none 53.5%  (1.0 min) 
+
+per-label F1:
+                       plain     masks
+gender_role             0.40      0.40
+gender_trait            0.23      0.23
+racial_ethnic           0.14      0.14
+xenophobia              0.24      0.24
+religion                0.00      0.00
+age                     0.26      0.42
+disability              0.55      0.58
+class                   0.22      0.17
+appearance              0.09      0.10
+regional                0.48      0.39
+profession              0.14      0.13
+family_structure        0.00      0.00
+mental_health           0.00      0.00
+political               0.00      0.00
+savior                  0.30      0.32
+other                   0.00      0.00

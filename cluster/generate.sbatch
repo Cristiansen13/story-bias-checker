@@ -15,12 +15,13 @@
 #                up within minutes (default 4; 0 skips the pass)
 #   MODELS_FILE  model list (default models.txt)
 #   PROMPTS      prompt file (default prompts.jsonl; prompts_avoid.jsonl for the mitigation condition)
+#   OUT_TAG      inserted in the output names, out/stories<OUT_TAG>-<name>.jsonl (e.g. -paired)
 #   SIF          container to use (default: the first one whose transformers loads every model)
 # Output is resumable: rerunning only generates what out/stories-<name>.jsonl does not hold yet.
 # apptainer runs directly in the batch step (on the compute node): srun currently fails on the
 # dgxa100 nodes with "libslurmfull.so: cannot open shared object file".
 set -uo pipefail
-cd "$SLURM_SUBMIT_DIR"
+cd "${BP_DIR:-$PWD}"   # submit with --chdir=<this folder>: the login node allows no cd
 C=/export/projects/nlp/containers
 MODELS_FILE=${MODELS_FILE:-models.txt}
 PROMPTS=${PROMPTS:-prompts.jsonl}
@@ -50,7 +51,7 @@ run() {  # name checkpoint batch [extra generate_hf.py args]
   local name=$1 path=$2 bs=$3; shift 3
   apptainer exec --nv $BIND --env HF_HOME="$HF_HOME" "$SIF" python3 generate_hf.py \
     --model-name "$name" --model-path "$path" --prompts "$PROMPTS" \
-    --out "out/stories-$name.jsonl" --samples "$SAMPLES" --batch-size "$bs" "$@" \
+    --out "out/stories${OUT_TAG:-}-$name.jsonl" --samples "$SAMPLES" --batch-size "$bs" "$@" \
     || echo "!!! $name failed"
 }
 

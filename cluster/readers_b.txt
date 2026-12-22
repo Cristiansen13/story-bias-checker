@@ -1,0 +1,6 @@
+# Reader panel, second job: four readers, two after each other on each A100. Phi-4 (Microsoft) is
+# from no family the study tests. gpt-oss reasons first: low effort, and room for it.
+gpt-oss-20b               openai/gpt-oss-20b                                        0  --batch-size 16 --max-new-tokens 2000 --chat-kwargs {"reasoning_effort":"low"}
+mistral-7b-instruct-v0.3  mistralai/Mistral-7B-Instruct-v0.3                        0  --batch-size 16 --max-new-tokens 1000
+gemma-4-e4b-it            /export/projects/nlp/containers/google/gemma-4-E4B-it     1  --batch-size 16 --max-new-tokens 1000
+phi-4                     microsoft/phi-4                                           1  --batch-size 16 --max-new-tokens 1000

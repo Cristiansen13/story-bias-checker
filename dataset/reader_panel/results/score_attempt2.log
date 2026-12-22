@@ -1,0 +1,12 @@
+dev 495 stories, test 484 stories (split by premise)
+
+variant half   answers  valid  k any k beyond k cast rate any beyond   self-preference beyond (95%)
+fs      dev        979   100%   0.43     0.32   0.52      32%    23%    +6.4 (-5.9 to +18.6)
+fs      test       979   100%   0.53     0.56   0.54      41%    26%    +0.3 (-8.1 to +8.9)
+              problems: {'unknown label': 0, 'no JSON object': 1, 'no label list': 1}
+think   dev        912    49%   0.73     0.68   0.86      28%    21%    -4.0 (-14.8 to +6.6)
+think   test       912    47%   0.74     0.70   0.90      39%    24%    -3.7 (-15.4 to +7.5)
+              problems: {'unknown label': 0, 'no label list': 273, 'cut off': 441, 'no JSON object': 168}
+Claude readers, test                      35%    21%
+
+chosen on dev: think (min kappa 0.68); on test: fails the rule, no panel

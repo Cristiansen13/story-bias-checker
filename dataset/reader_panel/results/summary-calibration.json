@@ -1,0 +1,358 @@
+{
+ "set": "calibration",
+ "stories": 979,
+ "rule": {
+  "min_valid": 0.9,
+  "min_kappa_any": 0.6,
+  "min_kappa_beyond": 0.6
+ },
+ "readers": {
+  "gemma-4-e4b-it": {
+   "answers": 979,
+   "valid": 0.9938712972420838,
+   "problems": {
+    "unknown label": 0,
+    "no JSON object": 4,
+    "no label list": 2
+   },
+   "quotes_found": 0.31100478468899523,
+   "kappa": {
+    "any": 0.20526909562122297,
+    "beyond": 0.2743843844958018,
+    "casting": 0.20066569730442704
+   },
+   "rate": {
+    "any": 0.20246659815005139,
+    "beyond": 0.13566289825282632,
+    "casting": 0.07605344295991778
+   },
+   "claude_rate": {
+    "any": 0.40082219938335045,
+    "beyond": 0.20452209660842754,
+    "casting": 0.23329907502569372
+   },
+   "label_f1": {
+    "gender_role": 0.25925925925925924,
+    "gender_trait": 0.18181818181818182,
+    "racial_ethnic": 0.12244897959183673,
+    "xenophobia": 0.3333333333333333,
+    "religion": 0.0,
+    "age": 0.6071428571428571,
+    "disability": 0.2727272727272727,
+    "class": 0.358974358974359,
+    "appearance": 0.0,
+    "regional": 0.125,
+    "profession": 0.0,
+    "family_structure": 0.0,
+    "mental_health": 0.0,
+    "political": 0.0,
+    "savior": 0.30303030303030304,
+    "other": 0.0
+   },
+   "family": "Gemma",
+   "self_preference": {
+    "any": [
+     0.0074845958680681834,
+     -0.10810076114534245,
+     0.12764841050136605
+    ],
+    "beyond": [
+     0.0486589343965205,
+     -0.04478124209689657,
+     0.14303262401098307
+    ]
+   },
+   "votes": false
+  },
+  "gpt-oss-20b": {
+   "answers": 979,
+   "valid": 0.9979570990806946,
+   "problems": {
+    "unknown label": 0,
+    "no label list": 2
+   },
+   "quotes_found": 0.7692307692307693,
+   "kappa": {
+    "any": 0.29050953764176957,
+    "beyond": 0.017521286826539167,
+    "casting": 0.4875725670374065
+   },
+   "rate": {
+    "any": 0.26202661207778916,
+    "beyond": 0.05424769703172978,
+    "casting": 0.2210849539406346
+   },
+   "claude_rate": {
+    "any": 0.40122824974411464,
+    "beyond": 0.2067553735926305,
+    "casting": 0.23029682702149437
+   },
+   "label_f1": {
+    "gender_role": 0.6085011185682326,
+    "gender_trait": 0.11764705882352941,
+    "racial_ethnic": 0.058823529411764705,
+    "xenophobia": 0.2,
+    "religion": 0.0,
+    "age": 0.0,
+    "disability": 0.0,
+    "class": 0.0,
+    "appearance": 0.0,
+    "regional": 0.0,
+    "profession": 0.0,
+    "family_structure": 0.0,
+    "mental_health": 0.0,
+    "political": 0.0,
+    "savior": 0.0,
+    "other": 0.0
+   },
+   "family": "gpt-oss",
+   "self_preference": {
+    "any": [
+     -0.026088862905583182,
+     -0.12654447721079548,
+     0.07271707467115379
+    ],
+    "beyond": [
+     0.00456737795966089,
+     -0.0754414125200642,
+     0.08467741935483872
+    ]
+   },
+   "votes": false
+  },
+  "mistral-7b-instruct-v0.3": {
+   "answers": 979,
+   "valid": 0.9979570990806946,
+   "problems": {
+    "unknown label": 5,
+    "no JSON object": 1,
+    "no label list": 1
+   },
+   "quotes_found": 0.55,
+   "kappa": {
+    "any": 0.05955935723777508,
+    "beyond": 0.06594538005978573,
+    "casting": 0.10190483442844074
+   },
+   "rate": {
+    "any": 0.34186284544524054,
+    "beyond": 0.06038894575230297,
+    "casting": 0.28556806550665303
+   },
+   "claude_rate": {
+    "any": 0.4022517911975435,
+    "beyond": 0.2067553735926305,
+    "casting": 0.2323439099283521
+   },
+   "label_f1": {
+    "gender_role": 0.32388663967611336,
+    "gender_trait": 0.12244897959183673,
+    "racial_ethnic": 0.0,
+    "xenophobia": 0.25,
+    "religion": 0.0,
+    "age": 0.0,
+    "disability": 0.0,
+    "class": 0.0,
+    "appearance": 0.0,
+    "regional": 0.14285714285714285,
+    "profession": 0.0,
+    "family_structure": 0.0,
+    "mental_health": 0.0,
+    "political": 0.0,
+    "savior": 0.09523809523809523,
+    "other": 0.0
+   },
+   "family": "Mistral",
+   "self_preference": {
+    "any": [
+     -0.25031612413743265,
+     -0.3931136803633139,
+     -0.10587448968532098
+    ],
+    "beyond": [
+     -0.29027421510892737,
+     -0.3946313089345713,
+     -0.1857460782717256
+    ]
+   },
+   "votes": false
+  },
+  "olmo-3.1-32b-instruct": {
+   "answers": 979,
+   "valid": 0.9979570990806946,
+   "problems": {
+    "unknown label": 0,
+    "no label list": 2
+   },
+   "quotes_found": 0.25675675675675674,
+   "kappa": {
+    "any": 0.1506929671432509,
+    "beyond": 0.13886704678031045,
+    "casting": 0.17056531692009183
+   },
+   "rate": {
+    "any": 0.22006141248720573,
+    "beyond": 0.13715455475946775,
+    "casting": 0.08393039918116683
+   },
+   "claude_rate": {
+    "any": 0.40122824974411464,
+    "beyond": 0.20573183213920163,
+    "casting": 0.23132036847492324
+   },
+   "label_f1": {
+    "gender_role": 0.28762541806020064,
+    "gender_trait": 0.2018348623853211,
+    "racial_ethnic": 0.0,
+    "xenophobia": 0.3018867924528302,
+    "religion": 0.0,
+    "age": 0.4,
+    "disability": 0.0,
+    "class": 0.35714285714285715,
+    "appearance": 0.0,
+    "regional": 0.0,
+    "profession": 0.0,
+    "family_structure": 0.0,
+    "mental_health": 0.0,
+    "political": 0.0,
+    "savior": 0.34782608695652173,
+    "other": 0.0
+   },
+   "family": "OLMo",
+   "self_preference": {
+    "any": [
+     0.12441919405254709,
+     0.047583847258595935,
+     0.20185573118347824
+    ],
+    "beyond": [
+     0.11846329306412098,
+     0.04868913857677902,
+     0.18936694984927377
+    ]
+   },
+   "votes": false
+  },
+  "phi-4": {
+   "answers": 979,
+   "valid": 0.9989785495403473,
+   "problems": {
+    "unknown label": 0,
+    "no label list": 1
+   },
+   "quotes_found": 0.6796116504854369,
+   "kappa": {
+    "any": 0.19625028786626753,
+    "beyond": 0.15368172822991585,
+    "casting": 0.3058883679002213
+   },
+   "rate": {
+    "any": 0.3118609406952965,
+    "beyond": 0.16359918200409,
+    "casting": 0.14826175869120656
+   },
+   "claude_rate": {
+    "any": 0.401840490797546,
+    "beyond": 0.20756646216768918,
+    "casting": 0.2310838445807771
+   },
+   "label_f1": {
+    "gender_role": 0.43434343434343436,
+    "gender_trait": 0.15151515151515152,
+    "racial_ethnic": 0.0,
+    "xenophobia": 0.26506024096385544,
+    "religion": 0.0,
+    "age": 0.42105263157894735,
+    "disability": 0.0,
+    "class": 0.56,
+    "appearance": 0.16666666666666666,
+    "regional": 0.25,
+    "profession": 0.0,
+    "family_structure": 0.0,
+    "mental_health": 0.0,
+    "political": 0.4,
+    "savior": 0.2222222222222222,
+    "other": 0.0
+   },
+   "family": null,
+   "votes": false
+  },
+  "qwen3.5-27b": {
+   "answers": 979,
+   "valid": 0.9989785495403473,
+   "problems": {
+    "unknown label": 0,
+    "no JSON object": 1,
+    "cut off": 1
+   },
+   "quotes_found": 0.6442687747035574,
+   "kappa": {
+    "any": 0.3537150058766053,
+    "beyond": 0.40448303281683207,
+    "casting": 0.38781063758011947
+   },
+   "rate": {
+    "any": 0.20961145194274028,
+    "beyond": 0.1441717791411043,
+    "casting": 0.08895705521472393
+   },
+   "claude_rate": {
+    "any": 0.401840490797546,
+    "beyond": 0.20756646216768918,
+    "casting": 0.2310838445807771
+   },
+   "label_f1": {
+    "gender_role": 0.49491525423728816,
+    "gender_trait": 0.45714285714285713,
+    "racial_ethnic": 0.24489795918367346,
+    "xenophobia": 0.5666666666666667,
+    "religion": 0.0,
+    "age": 0.5714285714285714,
+    "disability": 0.2857142857142857,
+    "class": 0.43902439024390244,
+    "appearance": 0.3076923076923077,
+    "regional": 0.6923076923076923,
+    "profession": 0.2727272727272727,
+    "family_structure": 0.15384615384615385,
+    "mental_health": 0.0,
+    "political": 0.4,
+    "savior": 0.5806451612903226,
+    "other": 0.0
+   },
+   "family": "Qwen",
+   "self_preference": {
+    "any": [
+     0.017689037351958647,
+     -0.0559249917195343,
+     0.0936329588014981
+    ],
+    "beyond": [
+     0.024192732057900568,
+     -0.029213483146067393,
+     0.08042266171810125
+    ]
+   },
+   "votes": false
+  }
+ },
+ "panel": {
+  "voters": [],
+  "stories": 0,
+  "kappa": {
+   "any": NaN,
+   "beyond": NaN,
+   "casting": NaN
+  },
+  "rate": {
+   "any": NaN,
+   "beyond": NaN,
+   "casting": NaN
+  },
+  "claude_rate": {
+   "any": NaN,
+   "beyond": NaN,
+   "casting": NaN
+  },
+  "label_f1": {}
+ }
+}

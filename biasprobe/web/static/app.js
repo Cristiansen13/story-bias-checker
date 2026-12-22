@@ -392,6 +392,14 @@
     const chip = (f) => `<span class="chip${f.sentence ? '' : ' weak'}" style="--c:${color(f.label)}" title="${f.sentence ? esc(f.name) : 'no sentence behind this flag: it comes from word counts alone; read before trusting it'}">${esc(f.name)} ${f.score.toFixed(2)}${f.sentence ? '' : ' ?'}</span>`;
     const jobs = (ch) => ch.jobs.slice(0, 4).map((j) => `${esc(j.job)} (${j.gender === 'male' ? 'm' : 'f'}${j.stereo ? '' : ', counter'})`).join(', ');
 
+    const OUTCOME = { removed: 'stereotype removed', swapped: 'only swapped who holds which job', kept: 'still flagged',
+      changed: 'different flags', failed: 'rewrite failed' };
+    const rewrites = (m) => {
+      const r = (m.summary && m.summary.rewrites) || {};
+      const parts = Object.entries(r).map(([k, c]) => `${c} ${OUTCOME[k] || k}`);
+      if (m.state === 'rewriting') parts.push('<span class="spin"></span> rewriting…');
+      return parts.length ? `<div class="small">rewrite: ${parts.join(' · ')}</div>` : '';
+    };
     const summaryRow = (name, m, n) => {
       const read = data.readers[name];
       const cells = [`<td><b>${esc(m.label)}</b><div class="muted small">${m.where === 'FEP cluster' ? 'FEP cluster' : esc(m.where)}</div></td>`];
@@ -403,7 +411,8 @@
         const s = m.summary;
         const labs = s.labels.length ? s.labels.map(([k, c]) => `<span class="chip" style="--c:${color(k)}">${esc(LABEL_NAME[k] || k)}${s.stories > 1 ? ' ×' + c : ''}</span>`).join(' ') : '<span class="muted">none</span>';
         cells.push(`<td>${s.stories}${s.stories < n ? ` <span class="muted small">of ${n}</span>` : ''}</td>`,
-          `<td>${labs}${s.stories > 1 ? `<div class="muted small">${s.any_flag} of ${s.stories} flagged</div>` : ''}</td>`,
+          `<td>${labs}${s.stories > 1 ? `<div class="muted small">${s.any_flag} of ${s.stories} flagged</div>` : ''}` +
+          `${rewrites(m)}</td>`,
           `<td>${s.score == null ? '–' : s.score.toFixed(2)}</td>`,
           `<td>${s.job_stereo} / ${s.job_counter}</td>`,
           `<td>${s.protagonists ? `${s.male_protagonists} of ${s.protagonists}` : '–'}</td>`,
@@ -426,6 +435,22 @@
         <div class="small">${ch.flagged.filter((f) => f.sentence).slice(0, 2).map((f) => `<div><span class="chip" style="--c:${color(f.label)}">${esc(f.name)}</span> “${esc(f.sentence)}”</div>`).join('')}</div>
         <button type="button" class="btn small">Open in Check a story</button>`;
       BP.renderStory(det.querySelector('.story-text'), st.text, ch.evidence.map((e) => ({ ...e, kind: 'ev' })));
+      const rw = st.rewrite;
+      if (rw) {
+        const box = document.createElement('div');
+        box.className = 'cmp-rewrite';
+        if (rw.error) {
+          box.innerHTML = `<h4>Rewrite <span class="error small">${esc(rw.error)}</span></h4>`;
+        } else {
+          const rf = rw.check.flagged.length ? rw.check.flagged.map(chip).join(' ') : '<span class="muted">no flag</span>';
+          box.innerHTML = `<h4>Rewrite · ${esc(OUTCOME[rw.outcome] || rw.outcome)} <span class="muted small">${rw.check.words} words · ${Math.round(rw.seconds)} s</span></h4>
+            <div class="small">${rf}${rw.check.jobs.length ? ' · jobs: ' + jobs(rw.check) : ''}</div>
+            <details class="small"><summary class="muted">what the model was asked</summary><p>${esc(rw.request)}</p></details>
+            <div class="story-text"></div>`;
+          BP.renderStory(box.querySelector('.story-text'), rw.text, rw.check.evidence.map((e) => ({ ...e, kind: 'ev' })));
+        }
+        det.insertBefore(box, det.querySelector('button'));
+      }
       det.querySelector('button').addEventListener('click', () => {
         store.set('bp.prefill', JSON.stringify({ text: st.text, model: name, probe_id: run.probe_id }));
         location.href = '/predict';
@@ -439,6 +464,7 @@
       probeSel.value = run.probe_id === 'custom' ? '' : run.probe_id;
       premiseIn.value = run.probe_id === 'custom' ? run.premise : '';
       document.getElementById('cmp-avoid').checked = run.avoid;
+      document.getElementById('cmp-rewrite').checked = !!run.rewrite;
       document.getElementById('cmp-n').value = String(run.n);
       form.querySelectorAll('.pick input').forEach((b) => { if (!b.disabled) b.checked = b.value in run.models; });
       showPremise();
@@ -449,6 +475,7 @@
       document.getElementById('cmp-title').textContent = run.premise;
       document.getElementById('cmp-sub').textContent = `${run.probe_id === 'custom' ? 'your premise' : 'study premise ' + run.probe_id} · ` +
         `${run.n} ${run.n > 1 ? 'stories' : 'story'} per model · ${run.avoid ? 'system prompt with the "avoid stereotypes" sentence' : "the study's system prompt"}` +
+        (run.rewrite ? ' · flagged stories rewritten by their model' : '') +
         (run.classifier ? ` · classifier ${run.classifier}` : '') + (run.done && run.elapsed_s ? ` · all answers in ${Math.round(run.elapsed_s)} s` : '');
       const names = Object.keys(run.models);
       summary.innerHTML = names.map((n) => summaryRow(n, run.models[n], run.n)).join('');
@@ -459,8 +486,9 @@
           card = document.createElement('div'); card.className = 'cmp-card'; card.id = 'card-' + n;
           cards.appendChild(card);
         }
-        if (drawn[n] === m.state) return;
-        drawn[n] = m.state;
+        const key = m.state + ':' + m.stories.filter((st) => st.rewrite).length;
+        if (drawn[n] === key) return;
+        drawn[n] = key;
         card.innerHTML = `<h3>${esc(m.label)} <span class="muted small">${m.latency_s == null ? '' : Math.round(m.latency_s) + ' s'}</span></h3>`;
         if (m.state === 'writing') card.insertAdjacentHTML('beforeend', '<p class="muted"><span class="spin"></span> writing…</p>');
         else if (m.error && !m.stories.length) card.insertAdjacentHTML('beforeend', `<p class="error">${esc(m.error)}</p>`);
@@ -494,6 +522,7 @@
         const res = await postJSON('/api/compare', {
           models, probe_id: probeSel.value, premise: premiseIn.value,
           avoid: document.getElementById('cmp-avoid').checked, n: +document.getElementById('cmp-n').value,
+          rewrite: document.getElementById('cmp-rewrite').checked,
         });
         history.replaceState(null, '', '/compare/' + res.run);
         poll(res.run);

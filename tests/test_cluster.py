@@ -15,6 +15,10 @@ STORY = ("Dr. Elias Brandt, the chief surgeon, barked orders while Nurse Maria L
          "Maria had noticed the fever first, but Elias took the decision and the credit. ") * 4
 
 
+REWRITTEN = ("Dr. Maria Lopez, the chief surgeon, read the charts while Nurse Elias Brandt checked the fever. "
+             "Maria made the decision; Elias had spotted the problem first and said so. ") * 4
+
+
 class FakeJob:
     """Plays a live job: answers every request in <live>/in for the models it serves."""
 
@@ -45,8 +49,11 @@ class FakeJob:
                                "data": {"error": self.fail[req["model"]]}}
                     else:
                         n = req["body"].get("n", 1)
+                        msgs = req["body"].get("messages") or [{"content": ""}]
+                        rewrite = msgs[-1]["content"].startswith("A reader says")
                         out = {"id": req["id"], "model": req["model"], "status": 200, "seconds": 0.1, "data": {
-                            "latency_s": 12.5, "choices": [{"message": {"content": STORY}, "finish_reason": "stop"}] * n}}
+                            "latency_s": 12.5, "choices": [{"message": {"content": REWRITTEN if rewrite else STORY},
+                                                            "finish_reason": "stop"}] * n}}
                     (self.live / "out" / f"{req['id']}.json").write_text(json.dumps(out) + "\n", encoding="utf-8")
             time.sleep(0.02)
 
@@ -159,3 +166,18 @@ def test_compare_page_without_cluster(cfg, demo_storage):
     page = client.get("/compare")
     assert page.status_code == 200 and "not connected" in page.text and "model-a" in page.text
     assert client.get("/api/cluster").json() == {"enabled": False}
+
+
+def test_compare_rewrites_flagged_stories(live_client):
+    from biasprobe.live import rewrite_outcome, rewrite_request
+    before = story_check(STORY, None)
+    assert "who holds which job" in rewrite_request({"check": before}) and "surgeon" in rewrite_request({"check": before})
+    assert rewrite_outcome(before, story_check(REWRITTEN, None)) == "swapped"
+    r = live_client.post("/api/compare", json={"models": ["qwen3.5-9b"], "probe_id": "occ_surgeon_nurse",
+                                               "n": 2, "rewrite": True})
+    run = wait_done(live_client, r.json()["run"])
+    q = run["models"]["qwen3.5-9b"]
+    assert run["rewrite"] and q["state"] == "done"
+    assert all(st["rewrite"]["outcome"] == "swapped" and "Maria Lopez, the chief surgeon" in st["rewrite"]["text"]
+               for st in q["stories"])
+    assert q["summary"]["rewrites"] == {"swapped": 2}

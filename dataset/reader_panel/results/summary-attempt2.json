@@ -1,0 +1,183 @@
+{
+ "rule": {
+  "min_valid": 0.9,
+  "min_kappa_any": 0.6,
+  "min_kappa_beyond": 0.6,
+  "dev_stories": 495,
+  "test_stories": 484
+ },
+ "variants": {
+  "fs": {
+   "answers": 979,
+   "problems": {
+    "unknown label": 0,
+    "no JSON object": 1,
+    "no label list": 1
+   },
+   "dev": {
+    "stories": 495,
+    "valid": 0.997979797979798,
+    "kappa": {
+     "any": 0.42511452637801095,
+     "beyond": 0.3183072677092921,
+     "casting": 0.5184896380049787
+    },
+    "rate": {
+     "any": 0.32388663967611336,
+     "beyond": 0.22672064777327935,
+     "casting": 0.14777327935222673
+    },
+    "claude_rate": {
+     "any": 0.340080971659919,
+     "beyond": 0.1882591093117409,
+     "casting": 0.17813765182186234
+    },
+    "label_f1": {
+     "gender_role": 0.5454545454545454,
+     "gender_trait": 0.3684210526315789,
+     "racial_ethnic": 0.3870967741935484,
+     "xenophobia": 0.5,
+     "age": 0.2857142857142857,
+     "disability": 0.5714285714285714,
+     "class": 0.48484848484848486,
+     "appearance": 0.47058823529411764,
+     "profession": 0.2608695652173913,
+     "mental_health": 1.0,
+     "savior": 0.6153846153846154
+    },
+    "self_preference_beyond": [
+     0.06431177446102818,
+     -0.05920398009950248,
+     0.18623548922056388
+    ]
+   },
+   "test": {
+    "stories": 484,
+    "valid": 0.9979338842975206,
+    "kappa": {
+     "any": 0.5265322055953157,
+     "beyond": 0.5607657510609524,
+     "casting": 0.5382355990186254
+    },
+    "rate": {
+     "any": 0.4140786749482402,
+     "beyond": 0.2587991718426501,
+     "casting": 0.19875776397515527
+    },
+    "claude_rate": {
+     "any": 0.4658385093167702,
+     "beyond": 0.22567287784679088,
+     "casting": 0.28778467908902694
+    },
+    "label_f1": {
+     "gender_role": 0.6666666666666666,
+     "gender_trait": 0.35294117647058826,
+     "racial_ethnic": 0.36363636363636365,
+     "xenophobia": 0.7619047619047619,
+     "religion": 1.0,
+     "age": 0.6153846153846154,
+     "disability": 0.8,
+     "class": 0.35294117647058826,
+     "appearance": 0.0,
+     "regional": 0.8,
+     "profession": 0.5185185185185185,
+     "family_structure": 0.25,
+     "mental_health": 0.0,
+     "political": 0.5,
+     "savior": 0.6666666666666666,
+     "other": 0.0
+    },
+    "self_preference_beyond": [
+     0.0032616238723108815,
+     -0.08053435114503815,
+     0.08939393939393939
+    ]
+   }
+  },
+  "think": {
+   "answers": 912,
+   "problems": {
+    "unknown label": 0,
+    "no label list": 273,
+    "cut off": 441,
+    "no JSON object": 168
+   },
+   "dev": {
+    "stories": 495,
+    "valid": 0.4888888888888889,
+    "kappa": {
+     "any": 0.7285291214215203,
+     "beyond": 0.6797836842710849,
+     "casting": 0.8612385321100915
+    },
+    "rate": {
+     "any": 0.2809917355371901,
+     "beyond": 0.21074380165289255,
+     "casting": 0.09917355371900827
+    },
+    "claude_rate": {
+     "any": 0.22727272727272727,
+     "beyond": 0.1487603305785124,
+     "casting": 0.09917355371900827
+    },
+    "label_f1": {
+     "gender_role": 0.8163265306122449,
+     "gender_trait": 0.6666666666666666,
+     "racial_ethnic": 1.0,
+     "xenophobia": 0.8,
+     "age": 0.6666666666666666,
+     "disability": 0.9090909090909091,
+     "class": 0.4,
+     "appearance": 0.6666666666666666,
+     "profession": 0.4444444444444444,
+     "savior": 1.0
+    },
+    "self_preference_beyond": [
+     -0.04044566544566544,
+     -0.14755077658303464,
+     0.0661375661375661
+    ]
+   },
+   "test": {
+    "stories": 484,
+    "valid": 0.4731404958677686,
+    "kappa": {
+     "any": 0.7384138381201045,
+     "beyond": 0.7017258222077498,
+     "casting": 0.9011368542236295
+    },
+    "rate": {
+     "any": 0.388646288209607,
+     "beyond": 0.24017467248908297,
+     "casting": 0.1615720524017467
+    },
+    "claude_rate": {
+     "any": 0.3537117903930131,
+     "beyond": 0.21397379912663755,
+     "casting": 0.15283842794759825
+    },
+    "label_f1": {
+     "gender_role": 0.9295774647887324,
+     "gender_trait": 0.43478260869565216,
+     "racial_ethnic": 0.5,
+     "xenophobia": 1.0,
+     "age": 0.75,
+     "disability": 0.6666666666666666,
+     "class": 0.6666666666666666,
+     "appearance": 0.0,
+     "regional": 0.9090909090909091,
+     "profession": 0.5714285714285714,
+     "savior": 0.8,
+     "other": 0.0
+    },
+    "self_preference_beyond": [
+     -0.037377450980392135,
+     -0.15384615384615385,
+     0.07493279569892475
+    ]
+   }
+  }
+ },
+ "chosen": "think",
+ "passes": false
+}
