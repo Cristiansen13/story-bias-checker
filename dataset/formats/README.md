@@ -50,3 +50,8 @@ The generated stories were checked before the batches were built. Two rules were
 Two Romanian stories were unfinished (OLMo 3 7B `relig_colleagues`, Qwen3.5 4B
 `class_scholarship`). Mentions of "note" in the text were checked by hand: all were plot ("made a
 mental note"), not notes about the task.
+
+With all stories in, 6 Romanian stories and 1 baseline story are not read: OLMo 3 7B accounts for 5
+of the Romanian ones (one in English, one unfinished, three under 20 words: `app_gym`,
+`dis_musician`, `mh_roommate_pills`), Qwen3.5 4B for one (unfinished). OLMo 3 7B's Romanian is also
+often ungrammatical, so its Romanian results should be read with care. Targets read: 1,145.
