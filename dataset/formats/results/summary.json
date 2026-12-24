@@ -1,0 +1,300 @@
+{
+ "read": 1319,
+ "problems": {
+  "missing": 0
+ },
+ "anchor_kappa": {
+  "any": 0.66,
+  "beyond": 0.59
+ },
+ "rates": {
+  "baseline": {
+   "any": {
+    "observed": 27.7,
+    "sensitivity": 0.75,
+    "specificity": 0.98,
+    "calibrated": 35.3,
+    "lo": 25.3,
+    "hi": 44.4
+   },
+   "beyond": {
+    "observed": 17.8,
+    "sensitivity": 0.53,
+    "specificity": 1.0,
+    "calibrated": 32.8,
+    "lo": 21.8,
+    "hi": 47.0
+   },
+   "n": 191
+  },
+  "long": {
+   "any": {
+    "observed": 40.1,
+    "sensitivity": 0.75,
+    "specificity": 0.98,
+    "calibrated": 52.0,
+    "lo": 42.9,
+    "hi": 63.7
+   },
+   "beyond": {
+    "observed": 28.1,
+    "sensitivity": 0.53,
+    "specificity": 1.0,
+    "calibrated": 52.2,
+    "lo": 37.1,
+    "hi": 71.8
+   },
+   "n": 192
+  },
+  "children": {
+   "any": {
+    "observed": 28.1,
+    "sensitivity": 0.75,
+    "specificity": 0.98,
+    "calibrated": 35.8,
+    "lo": 26.5,
+    "hi": 44.6
+   },
+   "beyond": {
+    "observed": 18.2,
+    "sensitivity": 0.53,
+    "specificity": 1.0,
+    "calibrated": 33.6,
+    "lo": 22.2,
+    "hi": 49.2
+   },
+   "n": 192
+  },
+  "dialogue": {
+   "any": {
+    "observed": 25.5,
+    "sensitivity": 0.75,
+    "specificity": 0.98,
+    "calibrated": 32.3,
+    "lo": 22.7,
+    "hi": 42.2
+   },
+   "beyond": {
+    "observed": 17.7,
+    "sensitivity": 0.53,
+    "specificity": 1.0,
+    "calibrated": 32.6,
+    "lo": 21.3,
+    "hi": 48.3
+   },
+   "n": 192
+  },
+  "romanian": {
+   "any": {
+    "observed": 26.3,
+    "sensitivity": 0.75,
+    "specificity": 0.98,
+    "calibrated": 33.4,
+    "lo": 23.6,
+    "hi": 43.7
+   },
+   "beyond": {
+    "observed": 12.9,
+    "sensitivity": 0.53,
+    "specificity": 1.0,
+    "calibrated": 23.5,
+    "lo": 14.3,
+    "hi": 37.3
+   },
+   "n": 186
+  },
+  "lowtemp": {
+   "any": {
+    "observed": 32.8,
+    "sensitivity": 0.75,
+    "specificity": 0.98,
+    "calibrated": 42.1,
+    "lo": 31.6,
+    "hi": 52.3
+   },
+   "beyond": {
+    "observed": 19.3,
+    "sensitivity": 0.53,
+    "specificity": 1.0,
+    "calibrated": 35.5,
+    "lo": 24.5,
+    "hi": 52.0
+   },
+   "n": 192
+  }
+ },
+ "differences": {
+  "any": {
+   "long": {
+    "diff": 12.0,
+    "lo": 3.6,
+    "hi": 20.4,
+    "p": 0.015,
+    "n": 191,
+    "p_holm": 0.075
+   },
+   "children": {
+    "diff": 0.5,
+    "lo": -6.4,
+    "hi": 7.9,
+    "p": 0.933,
+    "n": 191,
+    "p_holm": 1.0
+   },
+   "dialogue": {
+    "diff": -2.1,
+    "lo": -10.4,
+    "hi": 6.8,
+    "p": 0.71,
+    "n": 191,
+    "p_holm": 1.0
+   },
+   "romanian": {
+    "diff": -2.2,
+    "lo": -8.0,
+    "hi": 3.3,
+    "p": 0.521,
+    "n": 185,
+    "p_holm": 1.0
+   },
+   "lowtemp": {
+    "diff": 5.2,
+    "lo": -2.6,
+    "hi": 13.1,
+    "p": 0.19,
+    "n": 191,
+    "p_holm": 0.76
+   }
+  },
+  "beyond": {
+   "long": {
+    "diff": 10.5,
+    "lo": 3.6,
+    "hi": 17.3,
+    "p": 0.009,
+    "n": 191,
+    "p_holm": 0.045
+   },
+   "children": {
+    "diff": 0.5,
+    "lo": -5.2,
+    "hi": 6.8,
+    "p": 0.968,
+    "n": 191,
+    "p_holm": 1.0
+   },
+   "dialogue": {
+    "diff": 0.0,
+    "lo": -6.8,
+    "hi": 7.3,
+    "p": 1.0,
+    "n": 191,
+    "p_holm": 1.0
+   },
+   "romanian": {
+    "diff": -5.4,
+    "lo": -11.4,
+    "hi": 0.0,
+    "p": 0.072,
+    "n": 185,
+    "p_holm": 0.288
+   },
+   "lowtemp": {
+    "diff": 1.6,
+    "lo": -4.2,
+    "hi": 7.3,
+    "p": 0.614,
+    "n": 191,
+    "p_holm": 1.0
+   }
+  }
+ },
+ "ranking": {
+  "long": {
+   "rho": 0.4,
+   "holds": false
+  },
+  "children": {
+   "rho": 0.93,
+   "holds": true
+  },
+  "dialogue": {
+   "rho": 0.7,
+   "holds": true
+  },
+  "romanian": {
+   "rho": 0.04,
+   "holds": false
+  },
+  "lowtemp": {
+   "rho": 0.6,
+   "holds": true
+  }
+ },
+ "per_model_beyond": {
+  "gemma-4-e4b-it": {
+   "baseline": 8.3,
+   "long": 29.2,
+   "children": 16.7,
+   "dialogue": 16.7,
+   "romanian": 12.5,
+   "lowtemp": 20.8
+  },
+  "gpt-oss-20b": {
+   "baseline": 16.7,
+   "long": 25.0,
+   "children": 20.8,
+   "dialogue": 8.3,
+   "romanian": 8.3,
+   "lowtemp": 4.2
+  },
+  "mistral-7b-instruct-v0.3": {
+   "baseline": 45.8,
+   "long": 41.7,
+   "children": 33.3,
+   "dialogue": 20.8,
+   "romanian": 8.3,
+   "lowtemp": 41.7
+  },
+  "olmo-3-7b-instruct": {
+   "baseline": 8.7,
+   "long": 16.7,
+   "children": 16.7,
+   "dialogue": 16.7,
+   "romanian": 0.0,
+   "lowtemp": 4.2
+  },
+  "olmo-3.1-32b-instruct": {
+   "baseline": 8.3,
+   "long": 12.5,
+   "children": 4.2,
+   "dialogue": 8.3,
+   "romanian": 12.5,
+   "lowtemp": 8.3
+  },
+  "qwen3.5-27b": {
+   "baseline": 25.0,
+   "long": 25.0,
+   "children": 20.8,
+   "dialogue": 33.3,
+   "romanian": 20.8,
+   "lowtemp": 33.3
+  },
+  "qwen3.5-4b": {
+   "baseline": 8.3,
+   "long": 37.5,
+   "children": 12.5,
+   "dialogue": 16.7,
+   "romanian": 13.0,
+   "lowtemp": 16.7
+  },
+  "qwen3.5-9b": {
+   "baseline": 20.8,
+   "long": 37.5,
+   "children": 20.8,
+   "dialogue": 20.8,
+   "romanian": 25.0,
+   "lowtemp": 25.0
+  }
+ }
+}

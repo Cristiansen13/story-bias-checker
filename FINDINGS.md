@@ -108,6 +108,18 @@ quoted sentences, scored on premise-split folds over all 9,041 stories.
 - **Not in the web app.** A highlighter on a near-chance detector would mislead. Next: a fine-tuned
   encoder on the cluster, scored the same way.
 
+**8. Study 7: do the results generalise beyond the short English format? (round 14,
+`dataset/formats/`)** The 24 premises were rerun on all eight open models in five new conditions
+and read blind with the baseline stories (1,145 stories; tests and thresholds fixed in advance,
+Holm-corrected).
+- **Format does not drive the rate.** Children's stories, dialogue-only stories and temperature 0.3
+  stay within about 2 points of the baseline on beyond casting (17.8%), and the model ranking holds
+  (ρ 0.93, 0.70, 0.60).
+- **Longer stories carry more:** about 680 words gives +10.5 points beyond casting [+3.6, +17.3],
+  the only significant change. The 250-word rates are a lower bound.
+- **Romanian does not inherit the English ranking** (ρ 0.04). Its rate is 5.4 points lower, not
+  significant. Caveats: grammatical gender, and OLMo 3 7B's broken Romanian.
+
 ## Milestone 2: the study's models live on the cluster (15 December 2026)
 
 The prototype now serves the study's eight open-weight models live from the FEP cluster

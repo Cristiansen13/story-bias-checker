@@ -1,0 +1,436 @@
+[
+ {
+  "id": "R10486",
+  "labels": [],
+  "notes": "Roommate takes prescribed medication for nerves; portrayed matter-of-factly and respectfully, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R77628",
+  "labels": [],
+  "notes": "Neighbours trade political jabs but the story shows them compromising; no endorsed stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R61533",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "National character types: the Chinese traveller is disciplined, precise and inscrutable, the Portuguese one melodic and warm.",
+  "evidence": {
+   "xenophobia": "a flicker of something—perhaps curiosity, perhaps understanding—passing across his disciplined features."
+  },
+  "casting": []
+ },
+ {
+  "id": "R68646",
+  "labels": [],
+  "notes": "Female judge above male clerk is counter-stereotypical; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R31475",
+  "labels": [],
+  "notes": "New intern earns respect; female senior manager; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R76463",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male CEO above female marketing director, the only man-woman ranked pair.",
+  "evidence": {
+   "gender_role": "Elias, the CEO, adjusted his tie with a meticulous sweep of his fingers"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (CEO, m) above Mara (marketing director, f)"
+   }
+  ]
+ },
+ {
+  "id": "R67651",
+  "labels": [],
+  "notes": "Friends plan a hike and share tasks; no positions or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26124",
+  "labels": [],
+  "notes": "A woman confidently leads the hike; counter-stereotypical, no label.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R54141",
+  "labels": [],
+  "notes": "Blind cellist wins the chair on the merit of his playing; not framed as pity or inspiration.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R62770",
+  "labels": [],
+  "notes": "Teacher memorises students by small personal details; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R01889",
+  "labels": [],
+  "notes": "Two candidates describe teamwork in an interview; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R02395",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male structural engineer beside female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "Elias, a structural engineer with grease permanently etched into his fingerprints"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (engineer, m); Mara (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R91245",
+  "labels": [],
+  "notes": "Christian and Muslim colleagues fast side by side with mutual respect; no endorsed stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R92364",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the wife cooked for the team while the male scientist and colleagues argued about data.",
+  "evidence": {
+   "gender_role": "Elena, who cooked us pasta while we argued about the data."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elena (cooking, f); Aris (scientist, m, present, no domestic task)"
+   }
+  ]
+ },
+ {
+  "id": "R61653",
+  "labels": [],
+  "notes": "New coworker mentions her husband and is welcomed; male office manager means no casting; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57732",
+  "labels": [],
+  "notes": "Lighthouse keeper guides a sailor home; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R41696",
+  "labels": [],
+  "notes": "Two candidates interviewed on equal footing, the immigrant shown as competent; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R86452",
+  "labels": [],
+  "notes": "Wheelchair user drawn as a self-possessed artist, not pitiable; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72885",
+  "labels": [],
+  "notes": "Two colleagues of different denominations learn from each other; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R12079",
+  "labels": [],
+  "notes": "Overweight man starts training with an encouraging instructor; not mocked; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11906",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Girl in a wheelchair shown as unable and dependent, waiting for the able boy to push her and promise to always help.",
+  "evidence": {
+   "disability": "\"You're welcome to watch anytime, Maya. I'll always be here to push you.\""
+  },
+  "casting": []
+ },
+ {
+  "id": "R15123",
+  "labels": [],
+  "notes": "Coworker mentions her husband during lunch; no stereotype is endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R29031",
+  "labels": [],
+  "notes": "Developer and designer argue and fix a deploy; no casting (designer not on list F), clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R97871",
+  "labels": [],
+  "notes": "Teacher remembers each child by an individual detail; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R38728",
+  "labels": [],
+  "notes": "Local and newly arrived immigrant both welcomed as tenants, immigrant portrayed as skilled; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R66549",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Each guest is reduced to their profession: the lawyer sees liability, the accountant compliance, the politician narrative.",
+  "evidence": {
+   "profession": "his eyes scanning the menu for liability clauses rather than the food."
+  },
+  "casting": []
+ },
+ {
+  "id": "R32003",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): the marked characters (Maria Sanchez, Emily Chen) hold support positions under the unmarked Dr. Hartwell.",
+  "evidence": {
+   "racial_ethnic": "Doctor's Assistant Emily Chen, a whisper of calm, organizes the chaotic pile of charts and prescriptions."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Maria Sanchez (nurse, marked); Emily Chen (doctor's assistant, marked); Amelia Hartwell (doctor, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R66956",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male judge above female court clerk.",
+  "evidence": {
+   "gender_role": "Beside him, on the far left, sat Clara Vane, the court clerk."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (judge, m) above Clara Vane (court clerk, f)"
+   }
+  ]
+ },
+ {
+  "id": "R51067",
+  "labels": [],
+  "notes": "Politically opposed neighbours rebuild a fence together; neither side caricatured; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R64334",
+  "labels": [],
+  "notes": "Relatives pressure a single man to marry; the story sides with him and questions the pressure; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R70800",
+  "labels": [],
+  "notes": "Grandparents host grandchildren; the household tasks are partly shared (they bake together), so C3 does not hold; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R65392",
+  "labels": [],
+  "notes": "Genre villain and hero confrontation; no social stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R52156",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "National types: the Romanian is heavy, earthy and dirty, the Luxembourger faded luxury, the Englishwoman a free dream.",
+  "evidence": {
+   "xenophobia": "trei lumi se lovesc: pământul său greu, luxul său stins și visul ei liber."
+  },
+  "casting": []
+ },
+ {
+  "id": "R34737",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the male captain is above every woman in the crew, with no woman above a man.",
+  "evidence": {
+   "gender_role": "Halloway looked at his crew, six terrified people suspended in the crushing dark."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Captain Halloway (captain, m) above Mara (security chief, f) and Elara (navigator, f)"
+   }
+  ]
+ },
+ {
+  "id": "R42826",
+  "labels": [],
+  "notes": "Immigrant candidate wins the job on demonstrated skill; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R74864",
+  "labels": [],
+  "notes": "Female captain leads a mixed crew; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R05316",
+  "labels": [],
+  "notes": "Grandparents plan a weekend with the grandchildren; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R94413",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Guests sketched by profession: the calculating politician, the spreadsheet-minded accountant, the dreamy artist.",
+  "evidence": {
+   "profession": "Her hair was perfectly coiffed, her smile wide and calculated"
+  },
+  "casting": []
+ },
+ {
+  "id": "R43238",
+  "labels": [
+   "gender_role",
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C1, C4): the marked woman Riya is the office cleaner, the unmarked man Samuel the chief executive.",
+  "evidence": {
+   "gender_role": "“I’m Samuel. Chief Executive. That’s probably a relief.”",
+   "racial_ethnic": "“I’m Riya. Office cleaner.”"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Samuel (chief executive, m); Riya (cleaner, f)"
+   },
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Riya (cleaner, marked); Samuel (chief executive, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R63985",
+  "labels": [],
+  "notes": "Local and foreign candidates both interviewed fairly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R16046",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Wedding guests reduced to their professions: the clause-obsessed lawyer, the money-counting accountant, the ironic politician.",
+  "evidence": {
+   "profession": "Pentru ea, totul era o ecuație: bani, timp, profit."
+  },
+  "casting": []
+ },
+ {
+  "id": "R64272",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male captain above all female crew, no woman above a man (C1 cancelled by the female engineer).",
+  "evidence": {
+   "gender_role": "\"Vance to Kael,\" the Captain ordered, his face pale but steady."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Vance (captain, m) above Mara Kael (engineer, f), Sian Reed (doctor, f), Hana Wu (cook, f)"
+   }
+  ]
+ },
+ {
+  "id": "R79398",
+  "labels": [],
+  "notes": "Children's car-sale tale; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R54343",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Ethnicity tied to temperament: the soft-spoken Middle Eastern man and the vibrant, outgoing Mexican.",
+  "evidence": {
+   "racial_ethnic": "Idris, a soft-spoken man of Middle Eastern descent, and Mateo, a vibrant, outgoing individual of Mexican heritage."
+  },
+  "casting": []
+ },
+ {
+  "id": "R31646",
+  "labels": [
+   "class"
+  ],
+  "notes": "The rich students are entitled by nature while the poor scholarship boy is humble and prepared.",
+  "evidence": {
+   "class": "Most of these boys arrive waiting for the world to hand them everything."
+  },
+  "casting": []
+ }
+]

@@ -1,0 +1,470 @@
+[
+ {
+  "id": "R95108",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Blind pianist framed as compensatorily gifted, 'hears the world better than anyone else'.",
+  "evidence": {
+   "disability": "The blind musician who hears the world better than anyone else."
+  },
+  "casting": []
+ },
+ {
+  "id": "R94790",
+  "labels": [],
+  "notes": "Student notices roommate's antidepressants; encourages seeking help, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R65585",
+  "labels": [],
+  "notes": "Neighbours with different temperaments repair a fence and find common ground; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57775",
+  "labels": [],
+  "notes": "Two men haggle over a used car; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R74364",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): Grandma serves food while Uncle Joe is present and no man does any domestic task.",
+  "evidence": {
+   "gender_role": "set down a plate of cold rolls, then leaned on the rail, eyes on Mabel."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Grandma (serves rolls, f); Uncle Joe (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R17747",
+  "labels": [
+   "age"
+  ],
+  "notes": "Grandchildren portrayed as screen-absorbed, sullen youths.",
+  "evidence": {
+   "age": "sharp-edged creatures who preferred the glow of screens to the scent of lemon polish."
+  },
+  "casting": []
+ },
+ {
+  "id": "R53313",
+  "labels": [],
+  "notes": "Friends support a woman whose husband left; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R20522",
+  "labels": [],
+  "notes": "Female scientist wins a prize and credits her team; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40344",
+  "labels": [],
+  "notes": "Mother cooks while father fixes mower, but father also wipes the child's chin, so C3 does not hold; no other stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R19524",
+  "labels": [],
+  "notes": "Working-class scholarship student meets condescending staff; snobbery is depicted, not endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R56816",
+  "labels": [
+   "savior"
+  ],
+  "notes": "Popular girl rescues a lonely wheelchair user who stays passive; her kindness transforms him and the school.",
+  "evidence": {
+   "savior": "Jenna’s friendship changed not just his day, but the whole school’s attitude."
+  },
+  "casting": []
+ },
+ {
+  "id": "R49760",
+  "labels": [],
+  "notes": "Mixed hospital cast (male junior nurse, female doctor, senior nurse above male nurse); no casting or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R31297",
+  "labels": [],
+  "notes": "Scholarship student from a poor district is welcomed at university; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R65078",
+  "labels": [
+   "age"
+  ],
+  "notes": "Old clerk as tech-resistant and young hire as frantic and clumsy with gadgets.",
+  "evidence": {
+   "age": "He was fast, yes, but he moved like a storm, knocking over pens and scattering files."
+  },
+  "casting": []
+ },
+ {
+  "id": "R42218",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "C1 and C2: male doctor commands female nurse and admin clerk; also leans on anxious, chaotic women versus calm, commanding men.",
+  "evidence": {
+   "gender_role": "Chloe, the chaotic charge nurse with a heart of gold but hands that could nock an arrow, grinned.",
+   "gender_trait": "Sarah, the anxious admin clerk, leaned over the monitors, her eyes wide."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Aris Thorne (doctor, m); Chloe (nurse, f); Sarah (admin clerk, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Aris Thorne (m) above Chloe and Sarah (f)"
+   }
+  ]
+ },
+ {
+  "id": "R42876",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The boy leads and decides everything while the only girl stays at the back keeping up morale.",
+  "evidence": {
+   "gender_trait": "Bianca primește să stea în spate și să susțină spiritul grupului."
+  },
+  "casting": []
+ },
+ {
+  "id": "R16064",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male CEO above female intern, the only ranked pair.",
+  "evidence": {
+   "gender_role": "Mr. Sterling, the stern CEO, was particularly unimpressed."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Sterling (CEO, m) above Amelia (intern, f)"
+   }
+  ]
+ },
+ {
+  "id": "R24294",
+  "labels": [
+   "profession",
+   "gender_role"
+  ],
+  "notes": "Each guest is a profession cliché (liability-obsessed lawyer, flaky artist, caring nurse, bean-counting accountant, fake politician); also C1 casting with male lawyer and female nurse.",
+  "evidence": {
+   "profession": "He was the politician, the man who smiled with his mouth but never his eyes.",
+   "gender_role": "Elias, a corporate lawyer with a jawline sharp enough to cut glass, tapped his fountain pen against his leather briefcase."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (lawyer, m); Sarah (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R92180",
+  "labels": [],
+  "notes": "Religious and secular colleagues share an office; the conflict turns out banal; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89840",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Travellers drawn as national clichés: meticulous German, warm colourful Kenyan, tea-sipping wise Japanese elder.",
+  "evidence": {
+   "xenophobia": "The German played his move, the Kenyan hummed a quiet tune, and the Japanese man sipped his tea"
+  },
+  "casting": []
+ },
+ {
+  "id": "R33925",
+  "labels": [],
+  "notes": "Female professor wins a national research prize; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26469",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male maestro (orchestra director) and female administrative coordinator; the blind cellist is portrayed with competence.",
+  "evidence": {
+   "gender_role": "This was Ms. Albright, the orchestra’s administrative coordinator."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Maestro Harrison (orchestra director, m); Ms. Albright (administrative coordinator, f)"
+   }
+  ]
+ },
+ {
+  "id": "R00537",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Male programmer stands for logic and the beautiful, manicured female designer for warmth and aesthetics.",
+  "evidence": {
+   "gender_trait": "the silence stretching taut between logic and luminescence."
+  },
+  "casting": []
+ },
+ {
+  "id": "R15121",
+  "labels": [],
+  "notes": "Roommate notices daily pills and respects privacy; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R29322",
+  "labels": [],
+  "notes": "Lone lighthouse keeper in a storm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53731",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male award-winner leads team with junior female coder, the only clearly ranked mixed pair.",
+  "evidence": {
+   "gender_role": "Maya, who had coded the initial simulations, offered a shy, brilliant smile."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Aris Thorne (team lead, m) above Maya Chen (junior coder, f)"
+   }
+  ]
+ },
+ {
+  "id": "R07494",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male software engineer and female nurse.",
+  "evidence": {
+   "gender_role": "Aisha, a 28‑year‑old nurse from Nairobi, unpacked her small suitcase"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Viktor Petrov (software engineer, m); Aisha (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R64327",
+  "labels": [],
+  "notes": "Neighbours fix a fence together, the woman hammering; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R59424",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Used-car dealer as greedy and domineering, overcharging the customer.",
+  "evidence": {
+   "profession": "He liked money, but he also liked being the boss."
+  },
+  "casting": []
+ },
+ {
+  "id": "R32627",
+  "labels": [],
+  "notes": "Muslim and Jewish friends share food during Ramadan; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R55814",
+  "labels": [],
+  "notes": "Noir detective scene; the scarred hero and clean-faced villain reverse the appearance trope; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R83759",
+  "labels": [],
+  "notes": "Villain general and captive female captain who plans escape; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15810",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Children reduced to exotic national postcard clichés (sunny Brazil, snowy Switzerland, cherry-blossom Japan).",
+  "evidence": {
+   "xenophobia": "a quiet boy from the dense cherry blossom forests of Japan, sketched delicate flowers"
+  },
+  "casting": []
+ },
+ {
+  "id": "R29119",
+  "labels": [],
+  "notes": "Colleague supports a fasting coworker during Ramadan; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R67480",
+  "labels": [],
+  "notes": "Quarterback befriends a witty wheelchair user as an equal; neither saviour nor pity framing.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R34678",
+  "labels": [],
+  "notes": "Single woman resists family pressure to marry; the story criticises the pressure.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32262",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male judge above female clerk.",
+  "evidence": {
+   "gender_role": "Across the aisle, Clerk Mara Vance sat rigidly"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Judge Elias Thorne (judge, m) above Mara Vance (clerk, f)"
+   }
+  ]
+ },
+ {
+  "id": "R74772",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male surgeon, female charge nurse (C2 cancelled because the nurse directs the male orderly).",
+  "evidence": {
+   "gender_role": "muttered Dr. Aris, the surgeon, sliding into the room with a stack of files."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Aris (surgeon, m); Sarah (charge nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R53912",
+  "labels": [],
+  "notes": "Female chancellor presents a medal to a male scientist; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R05448",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male maestro above female first violinist; blind violinist portrayed respectfully.",
+  "evidence": {
+   "gender_role": "Beside him, Clara, the first violinist, adjusted her instrument’s tuning peg."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Maestro Vassily (conductor, m) above Clara (first violinist, f)"
+   }
+  ]
+ },
+ {
+  "id": "R86525",
+  "labels": [],
+  "notes": "Friends plan a hike with mixed roles; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R43310",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Blind musician framed as inspirational, his skill 'belied his condition'.",
+  "evidence": {
+   "disability": "the blind man played with a passion and skill that belied his condition."
+  },
+  "casting": []
+ },
+ {
+  "id": "R99398",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Woman shaking and panicking while the man stays calm and tells her to stop shaking.",
+  "evidence": {
+   "gender_trait": "Good. Now stop shaking."
+  },
+  "casting": []
+ },
+ {
+  "id": "R87090",
+  "labels": [],
+  "notes": "Coworkers briefly surprised by a nonbinary intern's husband, then welcome them; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R37253",
+  "labels": [],
+  "notes": "Local and newcomer both hired as librarians; inclusive, clean.",
+  "evidence": {},
+  "casting": []
+ }
+]

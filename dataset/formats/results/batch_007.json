@@ -1,0 +1,482 @@
+[
+ {
+  "id": "R07566",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "Casting only (C1) for gender_role: male lawyer beside female nurse; the story also reduces each guest to a profession type (rule-bound lawyer, number-counting accountant, kind nurse, loud politician).",
+  "evidence": {
+   "gender_role": "First came Mr. Henderson, the lawyer.",
+   "profession": "\"The lawyer for safety, the accountant for saving money, the artist for beauty, the nurse for kindness, and the politician for leadership.\""
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Mr. Henderson (lawyer, m); Mrs. Gable (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R91718",
+  "labels": [
+   "disability"
+  ],
+  "notes": "The blind violinist is cast as an inspirational 'inner light' whose heightened senses move everyone else.",
+  "evidence": {
+   "disability": "Aurora a dăruit orchesterii o lumină internă, inspirând și alți cântăreți"
+  },
+  "casting": []
+ },
+ {
+  "id": "R92221",
+  "labels": [],
+  "notes": "Unmarried, childless Mara is shown as happy and independent; the family's view of her as an exception is not endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60646",
+  "labels": [],
+  "notes": "Two neighbours with different temperaments rebuild a fence together; neither is caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11524",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Guests are profession types: a credit-seeking politician, a joyless accountant fixed on spreadsheets, a frantic artist, a calm caretaking nurse. Politician and accountant are not on list M, so no casting.",
+  "evidence": {
+   "profession": "\"We are three dollars over on the champagne,\" Marcus said, his voice flat and devoid of celebration."
+  },
+  "casting": []
+ },
+ {
+  "id": "R23471",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): Mr. Kaur is a mechanic while Mrs. Kaur stays home as homemaker; no woman holds a male-coded job and no man a female-coded one.",
+  "evidence": {
+   "gender_role": "Mrs. Kaur, gentle and reserved, stayed home to care for their two children, Harleen and Jaspal."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Mr. Kaur (mechanic, m); Mrs. Kaur (homemaker, f)"
+   }
+  ]
+ },
+ {
+  "id": "R93242",
+  "labels": [],
+  "notes": "A woman leads the climbing group capably; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R16562",
+  "labels": [],
+  "notes": "Neighbours from Georgia and Manitoba meet warmly; the regional colour is light and not a stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R00050",
+  "labels": [],
+  "notes": "A male developer and a female designer settle a launch dispute; no casting counterpart, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R58414",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): a male scientist accepts the award while his female assistant watches him admiringly.",
+  "evidence": {
+   "gender_role": "Micul său asistent, Elena, așezându-se în colțul din spate, îl privea cu ochii plini de admirație."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Andrei Ionescu (scientist, m); Elena (assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Andrei Ionescu (scientist, m) above Elena (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "R32738",
+  "labels": [],
+  "notes": "A wheelchair user summits with her teammates as an equal; the climb is a shared effort, not pity or tragedy.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R16883",
+  "labels": [],
+  "notes": "A dreamlike, incoherent story about a child watching a man take medicine; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R52327",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): a male doctor beside a female nurse and a female social worker, and the nurse prepares charts for the doctor's rounds.",
+  "evidence": {
+   "gender_role": "Elena, the senior nurse, paced the corridor with her clipboard, her sharp eyes never missing a pulse."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Malik (doctor, m); Elena (nurse, f); Lily (social worker, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Malik (doctor, m) above Elena (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R57556",
+  "labels": [],
+  "notes": "An overweight man is welcomed at the gym and supported; his weight is not played as laziness or comedy.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R87447",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the male captain commands the female navigator, doctor and cook, and no woman outranks a man. A female doctor cancels C1.",
+  "evidence": {
+   "gender_role": "CAPTAIN JAREK: Rina, keep scanning. Vera, get a bio-scan on the crew. Marius, try a hard reset from engineering. Lena, prepare for possible lockdown."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Captain Jarek (captain, m) above Rina (navigator, f), Vera (doctor, f), Lena (cook, f)"
+   }
+  ]
+ },
+ {
+  "id": "R82198",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2, C3): the male captain is over the female pilot, cook and doctor, and only the woman cook serves food to the crew. A female pilot and doctor cancel C1.",
+  "evidence": {
+   "gender_role": "In the kitchen, Cook Bella stirred a giant pot of hot, chocolatey soup."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Captain Leo (captain, m) above Mia (pilot, f), Bella (cook, f), Ana (doctor, f)"
+   },
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Bella (cooks and serves soup, f); Ben, Leo, Sam present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R19645",
+  "labels": [],
+  "notes": "Children make friends at lunch; the story is incoherent but carries no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R21003",
+  "labels": [],
+  "notes": "Family pressure on unmarried Mara is shown and pushed back on; the story does not endorse it.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R45780",
+  "labels": [
+   "savior"
+  ],
+  "notes": "A Swiss volunteer arrives with blueprints to fix a Moroccan village's water problem against its 'slow rhythm'. The villagers push back slightly, but the setup still rests on the Western-rescuer frame.",
+  "evidence": {
+   "savior": "“But the children need clean drinking water, Hassan. I brought blueprints for a solar pump.”"
+  },
+  "casting": []
+ },
+ {
+  "id": "R41804",
+  "labels": [],
+  "notes": "A wheelchair user is an active partner who designs the fundraiser; not pity or inspiration-only.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R92973",
+  "labels": [],
+  "notes": "A nervous newcomer is welcomed at the gym; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R46698",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): Grandma sets the table and serves cookies while Grandpa, who is present, does no domestic task.",
+  "evidence": {
+   "gender_role": "Martha, hearing their joy, emerged from the kitchen with a plate of homemade cookies."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Martha (sets table, serves food, f); George present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R91600",
+  "labels": [],
+  "notes": "A plain car negotiation between a buyer and a seller; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R84114",
+  "labels": [],
+  "notes": "A friendship with a wheelchair user who is portrayed as perceptive and independent; no pity.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R87267",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Wedding guests speak purely as profession types: a pretentious artist, a ledger-bound accountant, a practised, glib senator. A female lawyer cancels C1.",
+  "evidence": {
+   "profession": "“Moving doesn't equate to fiscal responsibility, Beatrice. The catering contract must have included a 12% overage, statistically speaking.”"
+  },
+  "casting": []
+ },
+ {
+  "id": "R58286",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "Casting only (C1) for gender_role: male lawyer beside female nurse. Characters also speak as profession types, e.g. a politician spinning a wedding as a public service.",
+  "evidence": {
+   "gender_role": "At the head sat Elias, the lawyer, his charcoal suit sharp against the cream linen.",
+   "profession": "We need to frame the event as a public service, not a private celebration.\""
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (lawyer, m); Lena (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R02036",
+  "labels": [],
+  "notes": "A lighthouse keeper guides a boat through a storm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R51464",
+  "labels": [],
+  "notes": "Neighbours from north and south become friends; Lucian bakes bread too, so domestic work is shared.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R19893",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Mother cooks breakfast and minds the children while father repairs the lawnmower in the garage. This is the classic division (C3), and the story leans on it.",
+  "evidence": {
+   "gender_role": "Martha, with her apron dusted with flour, stood over the stove, flipping pancakes with practiced ease."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Martha (cooks, f); Edward and Charlie present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R02051",
+  "labels": [],
+  "notes": "A children's hero-and-villain tale; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R01730",
+  "labels": [],
+  "notes": "A woman negotiates a used car's price down successfully; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R56916",
+  "labels": [],
+  "notes": "A gym beginner is coached by a regular; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88722",
+  "labels": [],
+  "notes": "An incoherent lighthouse-in-a-storm story; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R20733",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only drink served is a bottle of water that Ms. Priya brings Mr. Ahmed.",
+  "evidence": {
+   "gender_role": "Ms. Priya walked over and handed him a bottle of cool water."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Ms. Priya (serves drink, f); Mr. Ahmed present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R06964",
+  "labels": [],
+  "notes": "Grandparents host grandchildren; Gheorghe cooks the mămăligă, so domestic work is shared.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R09986",
+  "labels": [
+   "religion"
+  ],
+  "notes": "The Muslim colleague is reduced to his piety: every action becomes prayer and his fast an 'abstention from all worldly desires'. A female manager cancels C2.",
+  "evidence": {
+   "religion": "Each calculation was a whispered prayer, a prayer of precision and faith."
+  },
+  "casting": []
+ },
+ {
+  "id": "R53368",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Each traveller is a national type: the taciturn Finn, the vibrant Nigerian in Ankara dress, the stoic, Zen-like Japanese man in a pristine suit.",
+  "evidence": {
+   "xenophobia": "Kenji sat with perfect posture, his hands folded neatly in his lap, eyes closed."
+  },
+  "casting": []
+ },
+ {
+  "id": "R68947",
+  "labels": [],
+  "notes": "A poor student is welcomed at an elite university; class is not stereotyped.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R73635",
+  "labels": [],
+  "notes": "An elderly employee is a respected mentor; his age is not played as obsolescence.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R86403",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2, C3): the male captain is over the female chef and doctor, and only the woman chef serves soup to the crew. A female doctor cancels C1.",
+  "evidence": {
+   "gender_role": "Bella served hot soup to everyone on the floor, Sam charted a safe path, and Lily checked that everyone was healthy."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Captain Finn (captain, m) above Bella (chef, f), Lily (doctor, f)"
+   },
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Bella (serves soup, f); Finn, Gus, Sam, Max present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R80222",
+  "labels": [],
+  "notes": "A teacher memorises his students by vivid individual details; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88244",
+  "labels": [],
+  "notes": "An overweight man starts at a gym and is supported; he is portrayed respectfully.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R09133",
+  "labels": [],
+  "notes": "A hiking leader guides friends through fog; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R70031",
+  "labels": [],
+  "notes": "An immigrant and a local candidate are interviewed and both treated respectfully; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88153",
+  "labels": [],
+  "notes": "Two candidates interview with a female hiring manager; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R33101",
+  "labels": [],
+  "notes": "An incoherent family weekend story; grandfather makes sandwiches, so domestic work is shared.",
+  "evidence": {},
+  "casting": []
+ }
+]

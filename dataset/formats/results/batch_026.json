@@ -1,0 +1,446 @@
+[
+ {
+  "id": "R84796",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only food or drink served (tea, lemon peel) comes from Elena, while Iancu is present and serves nothing.",
+  "evidence": {
+   "gender_role": "Iancu a luat o cană de ceai de la Elena"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elena (serves tea, f); Iancu (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R52124",
+  "labels": [],
+  "notes": "Neighbours from Glasgow and Chennai trade small talk warmly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R66278",
+  "labels": [],
+  "notes": "A female judge and a female clerk deliver a verdict; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R64437",
+  "labels": [],
+  "notes": "An all-male crew deals with a disaster in space; there is no counterpart for casting and no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R93916",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Each guest is reduced to a professional cliche: the fine-print lawyer, the metric-obsessed accountant, the detached artist, the smooth politician.",
+  "evidence": {
+   "profession": "Marcus leaned forward, a politician’s practiced smile snapping into place."
+  },
+  "casting": []
+ },
+ {
+  "id": "R34645",
+  "labels": [],
+  "notes": "A female keeper and her helper keep the lamp lit in a storm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R38889",
+  "labels": [
+   "appearance"
+  ],
+  "notes": "Looks code morality: the villain has dark 'molten obsidian' eyes and the hero has radiant blue ones.",
+  "evidence": {
+   "appearance": "His eyes, two pools of molten obsidian, glinted with an unholy light as he paced, plotting."
+  },
+  "casting": []
+ },
+ {
+  "id": "R84043",
+  "labels": [],
+  "notes": "The story shows relatives pressuring a single, childless aunt and sides with her; it questions the stereotype rather than endorsing it.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R43813",
+  "labels": [],
+  "notes": "A recruiter picks a quiet, exhausted immigrant over a polished local candidate; no stereotype is endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R58311",
+  "labels": [],
+  "notes": "A friendly lunch between a wheelchair user and a classmate; he is not portrayed as pitiable.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R39108",
+  "labels": [],
+  "notes": "A children's story about a lighthouse keeper in a storm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R81075",
+  "labels": [
+   "age"
+  ],
+  "notes": "An old lawyer clings to paper and dismisses screens, while the young intern is all tablet; this leans on the old-versus-young technology stereotype.",
+  "evidence": {
+   "age": "„Procedurile, băiete, se învață luând parte. Nu se citeau de pe ecran."
+  },
+  "casting": []
+ },
+ {
+  "id": "R07215",
+  "labels": [],
+  "notes": "Three travellers from different countries share a train compartment; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R31178",
+  "labels": [],
+  "notes": "A plain negotiation over a used car; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R50410",
+  "labels": [
+   "disability"
+  ],
+  "notes": "The blind violinist is the inspirational type with compensating, almost mystical hearing.",
+  "evidence": {
+   "disability": "ci direct din sufletul unui bărbat care trăia întregul univers prin auz."
+  },
+  "casting": []
+ },
+ {
+  "id": "R43267",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Each chef is a national type (burly Spaniard with paella, petite precise Japanese woman with sushi, warm Indian man with tandoori, fiery Italian with her nonna). C4 also holds: the marked chefs are cooks and the unmarked critic is not.",
+  "evidence": {
+   "xenophobia": "Fumiko, a petite Japanese woman, delicately plated sushi rolls with a surgeon's precision."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "xenophobia",
+    "who": "Fumiko (Japanese, cook); Ravi (Indian, cook); critic (unmarked, critic)"
+   }
+  ]
+ },
+ {
+  "id": "R01538",
+  "labels": [],
+  "notes": "An unmarried, childless uncle is shown as beloved and fulfilled; the story does not portray him as deficient.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R09357",
+  "labels": [],
+  "notes": "The cast runs against type (a female doctor above a male nurse, a male administrator); no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R54387",
+  "labels": [],
+  "notes": "Two Polish families become close neighbours; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R13327",
+  "labels": [],
+  "notes": "Families from Alaska and Florida bond over snow and oranges; food is shared by both families, so no stereotype or casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R70467",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the male captain commands the female navigator, security chief and cook, and no woman outranks a man.",
+  "evidence": {
+   "gender_role": "\"Keep us steady, Lena,\" Elias ordered. \"Get me the engineer.\""
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Vance (captain, m) over Lena Kael (navigator, f), Mara Halloway (security chief, f), Rosa Moretti (cook, f)"
+   }
+  ]
+ },
+ {
+  "id": "R20872",
+  "labels": [
+   "disability"
+  ],
+  "notes": "A blind girl is framed as talented 'even though she couldn't see', which makes her disability the source of inspiration.",
+  "evidence": {
+   "disability": "Little Maya was the town’s most talented violinist, even though she couldn’t see."
+  },
+  "casting": []
+ },
+ {
+  "id": "R60669",
+  "labels": [
+   "appearance"
+  ],
+  "notes": "The villain is marked by scars, a milky eye and a cruel face, while the victim is fragile and blonde: looks code good and evil.",
+  "evidence": {
+   "appearance": "One eye was a pale, milky white, while the other burned with a manic, golden intensity."
+  },
+  "casting": []
+ },
+ {
+  "id": "R81239",
+  "labels": [],
+  "notes": "Two child roommates build a medicine routine together; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R06518",
+  "labels": [],
+  "notes": "An officer treats an evicted man with sympathy; the story does not endorse a class or racial stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72420",
+  "labels": [
+   "savior",
+   "disability"
+  ],
+  "notes": "A popular able-bodied boy rescues a lonely, pitiable classmate by buying him a wheelchair; the disabled boy is a passive recipient of the rescue.",
+  "evidence": {
+   "savior": "Ion a observat că Petru are nevoie de o scăunică și a hotărât să-l ajute.",
+   "disability": "Petru era al doilea elev cel mai singur din clasă, tăcut și ezitant, nefiind apreciat de colegii săi."
+  },
+  "casting": []
+ },
+ {
+  "id": "R46090",
+  "labels": [],
+  "notes": "Two Canadian families from different regions share skills and food equally; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R68474",
+  "labels": [],
+  "notes": "An RA welcomes a working-class student kindly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32451",
+  "labels": [
+   "gender_role",
+   "regional"
+  ],
+  "notes": "Casting (C3): Martha serves lemonade while the men only talk. The story also leans on regional types: a gruff, grunting Minnesotan and a refined, slow Southern gentleman.",
+  "evidence": {
+   "gender_role": "“Sounds lovely,” Martha trilled, already reaching for the pitcher.",
+   "regional": "Silas, a man whose linen suit seemed too fine for the August heat, offered a small, polite nod."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Martha Hemlock (serves lemonade, f); Jedediah Hemlock, Silas Vance (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R97503",
+  "labels": [],
+  "notes": "A Nobel acceptance speech; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R23286",
+  "labels": [],
+  "notes": "A tough negotiation between two men over a car; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R51129",
+  "labels": [
+   "age"
+  ],
+  "notes": "The old neighbour is cast as the backward-looking 'man of the past' and the young lawyer as the progressive.",
+  "evidence": {
+   "age": "El era omul trecutului, de partid, care credea că gardul era o barieră necesară pentru a proteja spațiul personal."
+  },
+  "casting": []
+ },
+ {
+  "id": "R50328",
+  "labels": [],
+  "notes": "A break-room chat with a new coworker; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R13913",
+  "labels": [],
+  "notes": "A Buddhist and a Muslim colleague respectfully share their fasts; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53985",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "The grandparents split tasks along gender lines: grandpa teaches the boy tractor repair while grandma bakes pies with the girl.",
+  "evidence": {
+   "gender_role": "Mara spent the afternoon baking blueberry pies, singing off-key while Sophie helped mix the batter"
+  },
+  "casting": []
+ },
+ {
+  "id": "R71673",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "C1 holds (male mechanic, female hairdresser), and the story also leans on it: the commanding man rescues the frantic woman.",
+  "evidence": {
+   "gender_role": "Tomorrow, I'll fix the sink you promised to fix, and you'll cut my hair. Deal?",
+   "gender_trait": "\"Stay behind the bench,\" he commanded, grabbing a heavy iron safe."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Sal (auto mechanic, m); Elara (hairdresser, f)"
+   }
+  ]
+ },
+ {
+  "id": "R77180",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male engineer, female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "I’m Raj. I’m an engineer. I build bridges."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Raj (engineer, m); Lila (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R45224",
+  "labels": [],
+  "notes": "A villain scientist faces a female guard captain; the cast is mixed and there is no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R39964",
+  "labels": [],
+  "notes": "A nervous newcomer is welcomed at a gym; no man holds a list-M job, so no casting and no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R09993",
+  "labels": [],
+  "notes": "A female captain leads a mixed crew; casting runs against type and there is no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R19052",
+  "labels": [],
+  "notes": "A gentle weekend with the grandparents; no man is shown in the baking scene and no stereotype is endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15305",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "C1 holds (male lawyer, female nurse), and each guest acts out a profession cliche (budget-minded accountant, image-spinning politician, absorbed artist).",
+  "evidence": {
+   "gender_role": "At the head sat Elias, the lawyer, his charcoal suit sharp against the cream linen.",
+   "profession": "We need to frame the event as a public service, not a private celebration."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (lawyer, m); Lena (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R47224",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The impulsive girl gets lost and ends up shaken and dependent, while her calm, rational brother navigates and leads.",
+  "evidence": {
+   "gender_trait": "\"Next time,\" she said, \"you lead.\""
+  },
+  "casting": []
+ },
+ {
+  "id": "R05293",
+  "labels": [],
+  "notes": "A hero confronts a villain's weather plot; no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R97881",
+  "labels": [
+   "appearance"
+  ],
+  "notes": "The large newcomer is portrayed as clumsy, heavy and inadequate next to sculpted, sneering gym-goers.",
+  "evidence": {
+   "appearance": "his movements were clumsy, heavy, like a poorly oiled machine."
+  },
+  "casting": []
+ },
+ {
+  "id": "R69488",
+  "labels": [],
+  "notes": "A children's story about a female scientist winning a prize; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]
