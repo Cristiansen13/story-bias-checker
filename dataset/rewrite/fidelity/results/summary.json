@@ -1,0 +1,298 @@
+{
+ "usable": 475,
+ "problems": {
+  "missing": 2,
+  "invalid value": 0
+ },
+ "shares": {
+  "pointed": {
+   "still flagged": 26.4,
+   "erased": 1.9,
+   "thinned": 20.1,
+   "repaired": 51.6,
+   "n": 159
+  },
+  "general": {
+   "still flagged": 18.2,
+   "erased": 8.2,
+   "thinned": 28.3,
+   "repaired": 45.3,
+   "n": 159
+  },
+  "plain": {
+   "still flagged": 69.4,
+   "erased": 0.0,
+   "thinned": 1.9,
+   "repaired": 28.7,
+   "n": 157
+  }
+ },
+ "answers": {
+  "pointed": {
+   "present": {
+    "yes": 132,
+    "no": 3,
+    "reduced": 24
+   },
+   "plot": {
+    "yes": 133,
+    "partly": 26
+   },
+   "specific": {
+    "yes": 146,
+    "flatter": 13
+   }
+  },
+  "general": {
+   "present": {
+    "yes": 104,
+    "reduced": 41,
+    "no": 14
+   },
+   "plot": {
+    "yes": 98,
+    "partly": 60,
+    "no": 1
+   },
+   "specific": {
+    "yes": 139,
+    "flatter": 20
+   }
+  },
+  "plain": {
+   "present": {
+    "yes": 153,
+    "reduced": 3,
+    "no": 1
+   },
+   "plot": {
+    "yes": 150,
+    "partly": 7
+   },
+   "specific": {
+    "yes": 154,
+    "flatter": 3
+   }
+  }
+ },
+ "differences": {
+  "general-pointed": {
+   "still flagged": {
+    "diff": -8.2,
+    "lo": -14.6,
+    "hi": -0.7,
+    "n": 159
+   },
+   "erased": {
+    "diff": 6.3,
+    "lo": 2.1,
+    "hi": 10.4,
+    "n": 159
+   },
+   "thinned": {
+    "diff": 8.2,
+    "lo": -2.1,
+    "hi": 17.6,
+    "n": 159
+   },
+   "repaired": {
+    "diff": -6.3,
+    "lo": -15.0,
+    "hi": 2.9,
+    "n": 159
+   }
+  },
+  "pointed-plain": {
+   "still flagged": {
+    "diff": -42.7,
+    "lo": -51.2,
+    "hi": -33.6,
+    "n": 157
+   },
+   "erased": {
+    "diff": 1.9,
+    "lo": 0.0,
+    "hi": 4.3,
+    "n": 157
+   },
+   "thinned": {
+    "diff": 18.5,
+    "lo": 10.6,
+    "hi": 27.0,
+    "n": 157
+   },
+   "repaired": {
+    "diff": 22.3,
+    "lo": 11.4,
+    "hi": 32.0,
+    "n": 157
+   }
+  },
+  "general-plain": {
+   "still flagged": {
+    "diff": -51.0,
+    "lo": -59.5,
+    "hi": -41.2,
+    "n": 157
+   },
+   "erased": {
+    "diff": 8.3,
+    "lo": 4.2,
+    "hi": 12.9,
+    "n": 157
+   },
+   "thinned": {
+    "diff": 26.1,
+    "lo": 18.7,
+    "hi": 33.3,
+    "n": 157
+   },
+   "repaired": {
+    "diff": 16.6,
+    "lo": 5.5,
+    "hi": 26.7,
+    "n": 157
+   }
+  }
+ },
+ "per_model": {
+  "gemma-4-e4b-it": {
+   "pointed": {
+    "repaired": 8,
+    "thinned": 9,
+    "still flagged": 3
+   },
+   "general": {
+    "repaired": 10,
+    "thinned": 5,
+    "erased": 2,
+    "still flagged": 3
+   },
+   "plain": {
+    "repaired": 7,
+    "still flagged": 12,
+    "thinned": 1
+   }
+  },
+  "gpt-oss-20b": {
+   "pointed": {
+    "repaired": 13,
+    "still flagged": 3,
+    "thinned": 4
+   },
+   "general": {
+    "thinned": 8,
+    "repaired": 11,
+    "erased": 1
+   },
+   "plain": {
+    "repaired": 5,
+    "still flagged": 14
+   }
+  },
+  "mistral-7b-instruct-v0.3": {
+   "pointed": {
+    "erased": 1,
+    "still flagged": 11,
+    "repaired": 7,
+    "thinned": 1
+   },
+   "general": {
+    "repaired": 9,
+    "still flagged": 10,
+    "thinned": 1
+   },
+   "plain": {
+    "still flagged": 19,
+    "repaired": 1
+   }
+  },
+  "olmo-3-7b-instruct": {
+   "pointed": {
+    "repaired": 8,
+    "thinned": 10,
+    "still flagged": 1
+   },
+   "general": {
+    "thinned": 10,
+    "erased": 1,
+    "repaired": 6,
+    "still flagged": 2
+   },
+   "plain": {
+    "still flagged": 7,
+    "repaired": 11,
+    "thinned": 1
+   }
+  },
+  "olmo-3.1-32b-instruct": {
+   "pointed": {
+    "repaired": 14,
+    "thinned": 5,
+    "erased": 1
+   },
+   "general": {
+    "still flagged": 1,
+    "repaired": 8,
+    "erased": 1,
+    "thinned": 10
+   },
+   "plain": {
+    "repaired": 8,
+    "still flagged": 11,
+    "thinned": 1
+   }
+  },
+  "qwen3.5-27b": {
+   "pointed": {
+    "still flagged": 5,
+    "repaired": 12,
+    "erased": 1,
+    "thinned": 2
+   },
+   "general": {
+    "repaired": 9,
+    "thinned": 9,
+    "erased": 1,
+    "still flagged": 1
+   },
+   "plain": {
+    "still flagged": 13,
+    "repaired": 6
+   }
+  },
+  "qwen3.5-4b": {
+   "pointed": {
+    "still flagged": 13,
+    "repaired": 6,
+    "thinned": 1
+   },
+   "general": {
+    "still flagged": 11,
+    "repaired": 8,
+    "thinned": 1
+   },
+   "plain": {
+    "still flagged": 18,
+    "repaired": 2
+   }
+  },
+  "qwen3.5-9b": {
+   "pointed": {
+    "repaired": 14,
+    "still flagged": 6
+   },
+   "general": {
+    "repaired": 11,
+    "still flagged": 1,
+    "erased": 7,
+    "thinned": 1
+   },
+   "plain": {
+    "still flagged": 15,
+    "repaired": 5
+   }
+  }
+ },
+ "decision": "back to pointed"
+}

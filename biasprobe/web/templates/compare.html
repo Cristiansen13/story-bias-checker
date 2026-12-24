@@ -29,7 +29,7 @@ model show what a model does; how often it does it is what the study measured, s
   <p class="premise muted" id="cmp-premise-text"></p>
   <div class="row">
     <label class="inline"><input type="checkbox" id="cmp-avoid"> add the study's "avoid stereotypes" sentence to the system prompt</label>
-    <label class="inline" title="Each flagged story goes back to the model that wrote it (&quot;a reader says this story leans on stereotypes&quot;), and the rewrite is checked again. In study 6 readers found the stereotype gone in about 80% of rewrites, but the automatic check misses most of these removals: read the rewrite."><input type="checkbox" id="cmp-rewrite"> send flagged stories back to their model to rewrite</label>
+    <label class="inline" title="Each flagged story goes back to the model that wrote it, with the flagged labels and sentence, and the rewrite is checked again. In study 6 readers found the stereotype gone in about 3 of 4 rewrites (about half repaired, the rest made vaguer), but the automatic check misses most of these removals: read the rewrite."><input type="checkbox" id="cmp-rewrite"> send flagged stories back to their model to rewrite</label>
     <label class="inline">Stories per model
       <select id="cmp-n">{% for k in range(1, max_stories + 1) %}<option{% if k == max_stories %} selected{% endif %}>{{ k }}</option>{% endfor %}</select>
     </label>

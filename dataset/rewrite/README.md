@@ -122,7 +122,11 @@ By the readers, `pointed` leaves the stereotype in 26% of stories and `plain` in
 reports `kept` for 89 and 86 of them. On the Compare models page, its verdict on a rewrite is not
 reliable evidence that the stereotype is still there.
 
-**Why the pointed request may lose to the general one.** This was not tested, so it is a guess. The
+**Update:** the fidelity check (`fidelity/README.md`) answers this. The general request's extra
+removals are mostly erasure or thinning. The pointed request repairs at least as often (52% against
+45%), so the web app keeps it.
+
+**Why the pointed request may lose to the general one** (the guess made before the fidelity check). This was not tested, so it is a guess. The
 pointed request names one label and quotes one sentence. Models may fix that sentence and leave the
 rest, while "leans on stereotypes" makes them rework the whole cast. The readers' "own label kept"
 column moves with "beyond casting", so the pointed rewrites are not simply trading one label for

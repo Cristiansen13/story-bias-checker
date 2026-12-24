@@ -45,3 +45,35 @@ Each rewrite, combined with its round 11 verdict, falls into exactly one class:
   - per model;
   - the share of `present` = reduced or no among the *plain* rewrites. This is a baseline for how
     much any rewrite drops.
+
+## Results (24 December 2026)
+
+**Reading.** 16 readers. 475 of the 477 items came back usable: batch 11 left out two `plain` items.
+
+**Each rewrite's class** (% of rewrites):
+
+| request | still flagged | erased | thinned | repaired |
+|---|---|---|---|---|
+| `pointed` | 26.4 | 1.9 | 20.1 | **51.6** |
+| `general` | 18.2 | 8.2 | 28.3 | 45.3 |
+| `plain` | 69.4 | 0.0 | 1.9 | 28.7 |
+
+**Paired differences** (points, with 95% premise-bootstrap intervals):
+- `general` − `pointed`:
+  - still flagged −8.2 [−14.6, −0.7];
+  - erased **+6.3** [+2.1, +10.4];
+  - thinned +8.2 [−2.1, +17.6];
+  - repaired **−6.3** [−15.0, +2.9].
+- `pointed` − `plain`: repaired **+22.3** [+11.4, +32.0], thinned +18.5 [+10.6, +27.0].
+- `general` − `plain`: repaired +16.6 [+5.5, +26.7], erased +8.3 [+4.2, +12.9].
+
+**Decision: back to the pointed request.** The general request's lead on "still flagged" comes from
+erasing and thinning, not from repairing. It erases four times as often (8.2% against 1.9%). It
+pushes the premise's people to the margin in 41 of 159 rewrites, against 24 for the pointed request.
+It changes the plot partly in 60, against 26. Its repaired share is not higher. The web app went
+back to the pointed request the same day (`biasprobe/live.py`).
+
+**What the feature does, in one line.** Given the pointed request, half the flagged stories come back
+repaired, a fifth come back thinner, and a quarter still carry the stereotype. A plain rewrite
+repairs 29% on its own. These rates come from Claude readers only and are not calibrated to the
+balanced round.

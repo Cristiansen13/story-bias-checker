@@ -390,35 +390,5 @@
    }
   }
  },
- "decision": "pointed works",
- "classifier": {
-  "flagged_before": [
-   127,
-   159
-  ],
-  "outcomes": {
-   "pointed": {
-    "kept": 89,
-    "removed": 56,
-    "changed": 11,
-    "swapped": 3
-   },
-   "general": {
-    "removed": 68,
-    "kept": 66,
-    "changed": 20,
-    "swapped": 5
-   },
-   "plain": {
-    "removed": 53,
-    "kept": 86,
-    "changed": 20
-   }
-  },
-  "length_ratio": {
-   "pointed": 0.99,
-   "general": 1.0,
-   "plain": 0.97
-  }
- }
+ "decision": "pointed works"
 }

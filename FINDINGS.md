@@ -74,11 +74,18 @@ The plan was fixed in advance (`dataset/rewrite/`).
   - pointed: 26%;
   - general: **18%**.
 - **Pointed against plain:** −43 points [−52, −35], so by the rule fixed in advance the feature works.
-- **General against pointed:** the general request does better, by 8 points [1, 15].
+- **General against pointed:** the general request leaves 8 points fewer flagged [1, 15], but see the
+  fidelity check below.
 - **By model.** Mistral 7B and Qwen 3.5 4B keep the stereotype in about half their rewrites. The
   other six models drop it in 75–100% of cases.
 - **The web app's own check misses this.** The production classifier calls 89 of the 159 pointed
   rewrites `kept`, nearly as many as for the plain rewrites (86).
+- **Repair or erasure?** A fidelity check (round 12, `dataset/rewrite/fidelity/`) compared each
+  rewrite with its original. The general request's extra removals are erasure or thinning:
+  - **repaired:** pointed 52%, general 45%, plain 29%;
+  - **erased:** pointed 2%, general 8%.
+
+  Under the rule fixed in advance, the web app keeps the **pointed** request.
 
 ## Milestone 2: the study's models live on the cluster (15 December 2026)
 

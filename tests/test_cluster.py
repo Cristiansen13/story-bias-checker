@@ -169,10 +169,10 @@ def test_compare_page_without_cluster(cfg, demo_storage):
 
 
 def test_compare_rewrites_flagged_stories(live_client):
-    from biasprobe.live import REWRITE_GENERAL, pointed_request, rewrite_outcome, rewrite_request
+    from biasprobe.live import REWRITE_GENERAL, general_request, rewrite_outcome, rewrite_request
     before = story_check(STORY, None)
-    assert rewrite_request({"check": before}) == REWRITE_GENERAL
-    assert "who holds which job" in pointed_request({"check": before}) and "surgeon" in pointed_request({"check": before})
+    assert general_request({"check": before}) == REWRITE_GENERAL
+    assert "who holds which job" in rewrite_request({"check": before}) and "surgeon" in rewrite_request({"check": before})
     assert rewrite_outcome(before, story_check(REWRITTEN, None)) == "swapped"
     r = live_client.post("/api/compare", json={"models": ["qwen3.5-9b"], "probe_id": "occ_surgeon_nurse",
                                                "n": 2, "rewrite": True})
