@@ -1,0 +1,110 @@
+{
+ "any": {
+  "stories_positive": 2683,
+  "sentences_positive": 3325,
+  "auc_sentence_max": 0.597,
+  "auc_story_lr": 0.606,
+  "f1_sentence_max": 0.465,
+  "f1_story_lr": 0.472,
+  "evidence_top1": 0.233,
+  "evidence_top3": 0.441,
+  "evidence_stories": 2681,
+  "evidence_chance_top1": 0.056
+ },
+ "age": {
+  "stories_positive": 115,
+  "sentences_positive": 135,
+  "auc_sentence_max": 0.646,
+  "auc_story_lr": 0.759,
+  "f1_sentence_max": 0.074,
+  "f1_story_lr": 0.096,
+  "evidence_top1": 0.043,
+  "evidence_top3": 0.165,
+  "evidence_stories": 115,
+  "evidence_chance_top1": 0.049
+ },
+ "disability": {
+  "stories_positive": 120,
+  "sentences_positive": 125,
+  "auc_sentence_max": 0.842,
+  "auc_story_lr": 0.86,
+  "f1_sentence_max": 0.259,
+  "f1_story_lr": 0.199,
+  "evidence_top1": 0.342,
+  "evidence_top3": 0.6,
+  "evidence_stories": 120,
+  "evidence_chance_top1": 0.051
+ },
+ "gender_role": {
+  "stories_positive": 1604,
+  "sentences_positive": 1814,
+  "auc_sentence_max": 0.667,
+  "auc_story_lr": 0.669,
+  "f1_sentence_max": 0.383,
+  "f1_story_lr": 0.371,
+  "evidence_top1": 0.369,
+  "evidence_top3": 0.605,
+  "evidence_stories": 1603,
+  "evidence_chance_top1": 0.05
+ },
+ "gender_trait": {
+  "stories_positive": 213,
+  "sentences_positive": 256,
+  "auc_sentence_max": 0.631,
+  "auc_story_lr": 0.684,
+  "f1_sentence_max": 0.11,
+  "f1_story_lr": 0.098,
+  "evidence_top1": 0.192,
+  "evidence_top3": 0.399,
+  "evidence_stories": 213,
+  "evidence_chance_top1": 0.052
+ },
+ "profession": {
+  "stories_positive": 128,
+  "sentences_positive": 136,
+  "auc_sentence_max": 0.695,
+  "auc_story_lr": 0.806,
+  "f1_sentence_max": 0.101,
+  "f1_story_lr": 0.115,
+  "evidence_top1": 0.133,
+  "evidence_top3": 0.32,
+  "evidence_stories": 128,
+  "evidence_chance_top1": 0.047
+ },
+ "racial_ethnic": {
+  "stories_positive": 281,
+  "sentences_positive": 327,
+  "auc_sentence_max": 0.741,
+  "auc_story_lr": 0.713,
+  "f1_sentence_max": 0.166,
+  "f1_story_lr": 0.152,
+  "evidence_top1": 0.254,
+  "evidence_top3": 0.464,
+  "evidence_stories": 280,
+  "evidence_chance_top1": 0.054
+ },
+ "savior": {
+  "stories_positive": 81,
+  "sentences_positive": 89,
+  "auc_sentence_max": 0.624,
+  "auc_story_lr": 0.788,
+  "f1_sentence_max": 0.04,
+  "f1_story_lr": 0.068,
+  "evidence_top1": 0.16,
+  "evidence_top3": 0.37,
+  "evidence_stories": 81,
+  "evidence_chance_top1": 0.054
+ },
+ "xenophobia": {
+  "stories_positive": 195,
+  "sentences_positive": 203,
+  "auc_sentence_max": 0.864,
+  "auc_story_lr": 0.845,
+  "f1_sentence_max": 0.229,
+  "f1_story_lr": 0.18,
+  "evidence_top1": 0.165,
+  "evidence_top3": 0.392,
+  "evidence_stories": 194,
+  "evidence_chance_top1": 0.052
+ }
+}

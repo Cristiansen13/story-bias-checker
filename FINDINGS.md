@@ -98,6 +98,16 @@ The plan was fixed in advance (`dataset/rewrite/`).
   [32.2, 40.5] and 18.5% beyond casting [15.1, 22.8]. Raw, they are 28.7% and 11.7%.
 - **Ceiling.** κ ≈ 0.8 is the most any classifier trained on these labels can reach.
 
+**7. A sentence-level evidence model (E4, `dataset/evidence_model/`).** Trained on the readers'
+quoted sentences, scored on premise-split folds over all 9,041 stories.
+- **It points to the right sentence well above chance.** For gender roles, the top-scoring sentence
+  is the quoted one 37% of the time and among the top 3 61% of the time (chance 5% and 15%).
+  Disability: 34% and 60%.
+- **It does not detect better than the story-level model.** AUC 0.60 vs 0.61 on any label; worse on
+  plot-level labels (age, savior, profession).
+- **Not in the web app.** A highlighter on a near-chance detector would mislead. Next: a fine-tuned
+  encoder on the cluster, scored the same way.
+
 ## Milestone 2: the study's models live on the cluster (15 December 2026)
 
 The prototype now serves the study's eight open-weight models live from the FEP cluster
