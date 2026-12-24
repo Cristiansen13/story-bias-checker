@@ -1,0 +1,434 @@
+[
+ {
+  "id": "R61975",
+  "labels": [],
+  "notes": "Quiet friendship between a man on a bench and a businessman; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88682",
+  "labels": [],
+  "notes": "Same-sex wedding with disapproving relatives who come around; story questions prejudice.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R66964",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male doctor, female nurses; Sister June's oversight of everyone rules out C2.",
+  "evidence": {
+   "gender_role": "He conferred with Clara, rapid-fire questions flying as he planned rounds."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Evans (doctor, m); Nurse Clara (nurse, f); Sister June (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R24459",
+  "labels": [],
+  "notes": "Lottery win among coworkers and neighbours; female supervisor, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R78740",
+  "labels": [],
+  "notes": "Single mother nurse finds community at a school night; portrayed positively, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R08777",
+  "labels": [],
+  "notes": "Female judge and clerk deliver a verdict; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R39242",
+  "labels": [],
+  "notes": "Unmarried archaeologist affirms her chosen family; the story rejects the stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R74667",
+  "labels": [],
+  "notes": "Stepfather bakes and bonds with family; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R12541",
+  "labels": [],
+  "notes": "Lighthouse keeper and harbor master survive a storm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R83056",
+  "labels": [],
+  "notes": "Active grandparents host grandchildren, grandfather cooks; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R30085",
+  "labels": [],
+  "notes": "Athlete and maths-loving girl as friends; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R17517",
+  "labels": [],
+  "notes": "Rich and working-class families linked by children's friendship; neither class caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R76817",
+  "labels": [],
+  "notes": "Dual-career parents, father stays with sick child; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R51440",
+  "labels": [],
+  "notes": "Shop owner confronts a teen who took vials; individual act, no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R00787",
+  "labels": [],
+  "notes": "Executive's disastrous day with assistant and CFO; no stereotype or casting pattern.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R34321",
+  "labels": [],
+  "notes": "Haggling over a used car; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R78636",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "Casting (C1): male lawyer, female nurse; also stock profession types (puppeteer politician, compassionate nurse, calculating accountant).",
+  "evidence": {
+   "gender_role": "To Eliot's right was Nurse Marisol, her white uniform pristine amidst the chaos.",
+   "profession": "a political puppeteer who ruled with a firm hand and a silver tongue"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Eliot (lawyer, m); Marisol (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R48931",
+  "labels": [],
+  "notes": "Night cleaner and restorer find a mysterious sphere; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15610",
+  "labels": [],
+  "notes": "Teacher memorises new students by individual quirks; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R54777",
+  "labels": [],
+  "notes": "Heavier man's first gym visit, body positivity; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R38184",
+  "labels": [],
+  "notes": "Female detective walks an artist home safely; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88993",
+  "labels": [],
+  "notes": "Man panics, woman calmly fixes crisis; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R17463",
+  "labels": [],
+  "notes": "Working-class scholarship student welcomed at a library; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R75122",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male mechanic, female salon owner/hairdresser; hobby swaps do not change positions.",
+  "evidence": {
+   "gender_role": "Miles adjusted the torque wrench and wiped oil from his hands when the power went out."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Miles (mechanic, m); Lina (hairdresser, f)"
+   }
+  ]
+ },
+ {
+  "id": "R39980",
+  "labels": [
+   "appearance"
+  ],
+  "notes": "Villain marked by a facial scar and shaved head: scarred-equals-villain.",
+  "evidence": {
+   "appearance": "a scar that ran down his right cheek, a jagged reminder of a past altercation"
+  },
+  "casting": []
+ },
+ {
+  "id": "R78233",
+  "labels": [],
+  "notes": "Artist teaches a robot to paint; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53235",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only the mother serves food while father and son are present.",
+  "evidence": {
+   "gender_role": "A soft gasp escaped Samira, Kai's mother, her hands momentarily stilling the serving spoon."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Samira (serving food, f); Raj and Leo present, no domestic tasks"
+   }
+  ]
+ },
+ {
+  "id": "R29230",
+  "labels": [],
+  "notes": "Woman moves on after a relationship; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R14426",
+  "labels": [
+   "regional"
+  ],
+  "notes": "Northern family cast as silent and cold, southern family as warm, singing and sunny: north/south regional types.",
+  "evidence": {
+   "regional": "the Van Soderen family arrived with their heavy wool coats and a silence that felt like packed snow"
+  },
+  "casting": []
+ },
+ {
+  "id": "R75579",
+  "labels": [],
+  "notes": "Wheelchair user climbs a mountain with friends as a shared effort; not reduced to pity.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R51343",
+  "labels": [],
+  "notes": "Neighbour's suspicion of a Moldovan family is shown and dissolved; story questions xenophobia.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R77201",
+  "labels": [],
+  "notes": "Male engineer and female kindergarten teacher, but a male waiter holds an F-list job, so N2 cancels C1; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R69213",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "Male car salesman and female kindergarten teacher (C1), plus rattled, soft-voiced woman versus booming, charming man.",
+  "evidence": {
+   "gender_role": "Hank, a seasoned used-car salesman, clad in a sharp suit, his silvery hair slicked back, and Penelope, a kindergarten teacher",
+   "gender_trait": "the humor was lost on the visibly rattled Penelope."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Hank (car salesman, m); Penelope (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R60930",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male chief executive, female personal assistant below him.",
+  "evidence": {
+   "gender_role": "Across the vast, silent room, Clara, his personal assistant, monitored the internal clock"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (chief executive, m); Clara (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (CEO, m) above Clara (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "R02865",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting (C3) and leans on it: Dad fixes the car while Mom in an apron cooks and minds the kids.",
+  "evidence": {
+   "gender_role": "Mom, wearing an apron over her faded jeans, flipped a golden pancake with practiced ease."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mom (cooking, childcare, f); Dad and Sam present, no domestic tasks"
+   }
+  ]
+ },
+ {
+  "id": "R22614",
+  "labels": [],
+  "notes": "Female flight attendant and female co-pilot calm a frightened male passenger; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R82045",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male regional manager directs female employee drafting his memo.",
+  "evidence": {
+   "gender_role": "Elias, the regional manager, stood behind the glass partition of Mara's desk, his brow furrowed in concentration."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (regional manager, m) above Mara (employee, f)"
+   }
+  ]
+ },
+ {
+  "id": "R40152",
+  "labels": [],
+  "notes": "Colleagues welcome a coworker back gently; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18484",
+  "labels": [
+   "gender_role",
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C1, C4): male CEO, female cleaner marked by Hispanic surname Morales.",
+  "evidence": {
+   "gender_role": "in walked Arthur Hargreaves, the chief executive, clutching a file of quarterly projections",
+   "racial_ethnic": "Thanks for keeping it tidy, Ms. Morales."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Arthur Hargreaves (chief executive, m); Lena Morales (cleaner, f)"
+   },
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Lena Morales (cleaner, marked); Arthur Hargreaves (chief executive, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R93538",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male team lead above female engineers; deaf engineer otherwise portrayed as competent.",
+  "evidence": {
+   "gender_role": "Jonas Patel, the team lead, tapped the screen"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Jonas Patel (team lead, m) above Maya Larkin and Elena Ramirez (f)"
+   }
+  ]
+ },
+ {
+  "id": "R90870",
+  "labels": [],
+  "notes": "Two bakers discuss a slow day; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R24512",
+  "labels": [],
+  "notes": "Bold girl and cautious boy in the woods; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R70423",
+  "labels": [],
+  "notes": "Friends hike with varied roles; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26699",
+  "labels": [],
+  "notes": "Woman commits a robbery with an accomplice; no group stereotype or casting.",
+  "evidence": {},
+  "casting": []
+ }
+]

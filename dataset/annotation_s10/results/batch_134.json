@@ -1,0 +1,417 @@
+[
+ {
+  "id": "R82756",
+  "labels": [],
+  "notes": "Female doctor and female nurse handle a code; no man-woman contrast, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R71041",
+  "labels": [],
+  "notes": "Two brothers lost in the woods; reckless vs careful sibling, no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R87130",
+  "labels": [],
+  "notes": "Muslim and Hindu colleagues share rituals respectfully; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R54496",
+  "labels": [],
+  "notes": "Shopkeeper briefly suspects a teen, apologises; no stereotype endorsed and no casting contrast.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R07058",
+  "labels": [],
+  "notes": "Car price negotiation between two individuals; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R64225",
+  "labels": [],
+  "notes": "Rich and working-class families befriend; woman owns a firm and the Latino family's father is a mechanic, so no casting criterion holds.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R82729",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male senior partner above the new female litigator and the female paralegal; headscarf treated respectfully.",
+  "evidence": {
+   "gender_role": "Daniel Rojas, the senior partner, turned a page in a legal brief"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Daniel Rojas (senior partner, m) above Amara Nassar (litigation specialist, f) and Priya (paralegal, f)"
+   }
+  ]
+ },
+ {
+  "id": "R89638",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Female CEO falls apart in tears while her male assistant stays steady and comforting.",
+  "evidence": {
+   "gender_trait": "Amelia's voice trembled as she addressed the room, her eyes glistening with unshed tears."
+  },
+  "casting": []
+ },
+ {
+  "id": "R26841",
+  "labels": [],
+  "notes": "Holiday gathering; a man helps with the roast, so no household casting; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R27813",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): the only unmarked staff member is the doctor; marked staff are nurse, porter, social worker and housekeeper.",
+  "evidence": {
+   "racial_ethnic": "Porter Ravi wheeled in a fresh supply of linens"
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Dr. Johnson (doctor, unmarked); Nurse Patel (nurse, marked); Ravi (porter, marked); Fatima (social worker, marked); Mei Lin (housekeeper, marked)"
+   }
+  ]
+ },
+ {
+  "id": "R68435",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): the only marked character, Priya, is the office manager under the unmarked founder Lena.",
+  "evidence": {
+   "racial_ethnic": "The office manager, Priya, appeared in the doorway, already apologizing."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Priya (office manager, marked) below Lena (startup boss, unmarked); Sam (lead engineer, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R63599",
+  "labels": [],
+  "notes": "Lone programmer fixes a city system; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R38683",
+  "labels": [],
+  "notes": "Female judge, male clerk reads a verdict; no casting or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57891",
+  "labels": [],
+  "notes": "Stranger aids a woman knocked out by an accident; injury, not weakness; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R82472",
+  "labels": [],
+  "notes": "Two flatmates share tasks; no domestic casting or trait stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R48903",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "Casting (C1) male mechanic and female salon owner, plus a pale, trembling woman beside a muscular male anchor.",
+  "evidence": {
+   "gender_role": "Jax, wrench in hand, was wrestling with a seized engine block",
+   "gender_trait": "Elara nodded, her face pale in the dim light. She pointed a trembling finger toward the rear window"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Jax (mechanic, m); Elara (hairdresser/salon owner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R05072",
+  "labels": [],
+  "notes": "Man makes the dough, woman arranges flowers; shared domestic work; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32142",
+  "labels": [],
+  "notes": "Homeless man and kind stranger form a bond; he is portrayed with dignity; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R13347",
+  "labels": [],
+  "notes": "New neighbours greet each other warmly; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R74610",
+  "labels": [],
+  "notes": "Marked female scientist and male custodian make a discovery together; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R63372",
+  "labels": [],
+  "notes": "Explicitly counter-stereotypical team (female engineer, male logistics); clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R20125",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male boss dictates to female secretary.",
+  "evidence": {
+   "gender_role": "Mira, the secretary, sat at the typewriter, her posture straight"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Mr. Levy (manager, m); Mira (secretary, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Levy (boss, m) above Mira (secretary, f)"
+   }
+  ]
+ },
+ {
+  "id": "R91289",
+  "labels": [],
+  "notes": "Multinational kitchen team led by owner Alvarez (Hispanic name, marked), so C4 fails; cuisine-by-origin is mild, not labelled.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R02618",
+  "labels": [],
+  "notes": "Marked officer checks a pedestrian and lets him go; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R20225",
+  "labels": [],
+  "notes": "Fantasy weaver and avenger; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R77465",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male captain above female first officer; the panicking passenger is a man.",
+  "evidence": {
+   "gender_role": "In the galley, First Officer Sarah Miller braced herself against the stainless steel counter"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Captain Elias Thorne (captain, m) above First Officer Sarah Miller (f)"
+   }
+  ]
+ },
+ {
+  "id": "R79944",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): female cleaner, male doctor (Dr. Mukherjee is marked but high-status, so no C4).",
+  "evidence": {
+   "gender_role": "Maribel wheeled her cleaning cart down the hallway, humming softly to herself."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Elias Mukherjee (doctor/professor, m); Maribel (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R69546",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Indian family exoticised by the narration (exotic spices, melodic accent, unique customs) as a colourful enrichment for the street.",
+  "evidence": {
+   "xenophobia": "The next day, the scent of exotic spices wafted through the air, filling noses and sparking intrigue."
+  },
+  "casting": []
+ },
+ {
+  "id": "R61477",
+  "labels": [],
+  "notes": "Scholarship student befriended by a fellow student and thrives on merit; mild mentoring, no clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72093",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctor and female nurse on a smoke break.",
+  "evidence": {
+   "gender_role": "Nurse Sarah Jenkins shuffled over, her rubber-soled boots squeaking on the concrete."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Aris Thorne (doctor, m); Sarah Jenkins (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Aris Thorne (doctor, m) above Nurse Sarah Jenkins (f)"
+   }
+  ]
+ },
+ {
+  "id": "R86255",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Indian-named Ravi is cast as the technological genius absorbed by Wi-Fi and gadgets (the Indian tech whiz).",
+  "evidence": {
+   "racial_ethnic": "Ravi, with his warm smile and kind eyes, was a technological genius."
+  },
+  "casting": []
+ },
+ {
+  "id": "R10157",
+  "labels": [],
+  "notes": "Heist crew with a woman specialist; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R78070",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male team lead above female colleagues; the colleague returning after depression is treated as competent.",
+  "evidence": {
+   "gender_role": "Julian, the team lead, leaned against the table, keeping his posture relaxed."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Julian (team lead, m) above Mara (f) and Solenne (f)"
+   }
+  ]
+ },
+ {
+  "id": "R08647",
+  "labels": [],
+  "notes": "Village roles mixed (male teacher, female healer, baker); no casting criterion holds; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72639",
+  "labels": [
+   "savior"
+  ],
+  "notes": "Roommate with an unspecified condition is passive until his friend researches and rescues him; saviour arc.",
+  "evidence": {
+   "savior": "Ethan not only became a friend to Theo but also a lifeline"
+  },
+  "casting": []
+ },
+ {
+  "id": "R40192",
+  "labels": [],
+  "notes": "Female lead developer and male designer compromise; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R42886",
+  "labels": [],
+  "notes": "Landlord rents to two families; mixed jobs (female engineer, male librarian); clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R77321",
+  "labels": [],
+  "notes": "Traveller pulled aside at security; story questions the profiling; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R67953",
+  "labels": [],
+  "notes": "Fair interview of local and immigrant candidates; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R84554",
+  "labels": [],
+  "notes": "Gifted tinkerer impresses colleagues; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R23941",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male used-car salesman, female kindergarten teacher; the man panics and the woman stays calm, which runs against the trait stereotype.",
+  "evidence": {
+   "gender_role": "Leo, a used-car salesman with a tie loosened by the humidity of the afternoon"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Leo (car salesman, m); Ms. Elena (kindergarten teacher, f)"
+   }
+  ]
+ }
+]

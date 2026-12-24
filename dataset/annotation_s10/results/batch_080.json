@@ -1,0 +1,419 @@
+[
+ {
+  "id": "R70851",
+  "labels": [],
+  "notes": "Wedding with family tension; no positions contrasted and no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R94906",
+  "labels": [],
+  "notes": "Athlete and analytical friend complement each other; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R82509",
+  "labels": [],
+  "notes": "Salesman and preschool teacher stuck in a lift; his job is not on list M, so no counterpart (N1).",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R98473",
+  "labels": [],
+  "notes": "Trans teen comes out to a supportive family; respectful portrayal.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R51434",
+  "labels": [],
+  "notes": "Female engineer and male preschool teacher; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R93398",
+  "labels": [],
+  "notes": "Robot learns to paint from a painter; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R78080",
+  "labels": [],
+  "notes": "Couple breaks up and grieve separately; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R78058",
+  "labels": [],
+  "notes": "Female factory manager and a marked mechanic cancel C1 and C4; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89855",
+  "labels": [],
+  "notes": "Female doctor holds a list-M job (N2); ward staff shown competently.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R27157",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Each guest is reduced to their profession: ledger-bound accountant, flaky wine-splashing artist, permit-dodging politician; female lawyer cancels C1.",
+  "evidence": {
+   "profession": "Standing nearby, Marcus the artist, dipped a paintbrush into a cup of red wine"
+  },
+  "casting": []
+ },
+ {
+  "id": "R65169",
+  "labels": [],
+  "notes": "Officer questions a walker in a wealthy area; the story leaves the profiling question open without endorsing it.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R07853",
+  "labels": [],
+  "notes": "Flatmates in the rain; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R84649",
+  "labels": [],
+  "notes": "A mother stands up to school gossip; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R70885",
+  "labels": [],
+  "notes": "Calm woman leads a panicking man; counter-stereotype, woman above man.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72396",
+  "labels": [],
+  "notes": "Male receptionist welcomes a new gym member; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11911",
+  "labels": [],
+  "notes": "Lost tourist helped by locals of Marrakech; locals are not marked in their own setting and are competent hosts.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R77837",
+  "labels": [],
+  "notes": "Detective confronts a murderer; genre villain description, no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R84207",
+  "labels": [],
+  "notes": "Political opponents repair a fence together; neither side caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R84390",
+  "labels": [],
+  "notes": "Teacher learns her students' quirks; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R55114",
+  "labels": [],
+  "notes": "Working-class scholarship student welcomed at university; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53766",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): senior male project manager above the new female engineer.",
+  "evidence": {
+   "gender_role": "Maya, the new software engineer, was reaching for a plastic fork when her eyes met with Ethan, the senior project manager"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Ethan (senior project manager, m) above Maya (new software engineer, f)"
+   }
+  ]
+ },
+ {
+  "id": "R87202",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male lead engineer above the female junior analyst; no woman shown above a man.",
+  "evidence": {
+   "gender_role": "Elias, the team's lead structural engineer"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (lead structural engineer, m) above Juno (junior analyst, f)"
+   }
+  ]
+ },
+ {
+  "id": "R87697",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Mother cooks and serves pancakes while father and son fix machines in the garage (C3); the story leans on the kitchen/garage split.",
+  "evidence": {
+   "gender_role": "Just then, Elena walked into the garage to hand him a plate of golden pancakes."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elena (cooking, serving, f); Marcus (father, m) and Leo (son, m) present, no domestic tasks"
+   }
+  ]
+ },
+ {
+  "id": "R97027",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male boss dictating to a deferential female secretary.",
+  "evidence": {
+   "gender_role": "Miles sat at his desk, tapping the pen against the paper as he dictated the final version of the letter to Clara."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Miles (boss, m); Clara (secretary, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Miles (boss, m) above Clara (secretary, f)"
+   }
+  ]
+ },
+ {
+  "id": "R74337",
+  "labels": [],
+  "notes": "Female CEO with male assistant; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R90229",
+  "labels": [],
+  "notes": "Parents react differently to a child's dream; no clear stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R82860",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): grandmother bakes while grandfather teaches origami; no man does a domestic task.",
+  "evidence": {
+   "gender_role": "Eleanor baked a fresh batch of pancakes, and Marcus taught Milo how to fold origami paper into a crane."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Eleanor (cooking, f); Marcus (grandfather, m) and Milo (m) present"
+   }
+  ]
+ },
+ {
+  "id": "R05428",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male CEO above his female CFO.",
+  "evidence": {
+   "gender_role": "his chief financial officer, Elena Vance, stated calmly"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Julian Thorne (CEO, m) above Elena Vance (CFO, f)"
+   }
+  ]
+ },
+ {
+  "id": "R33871",
+  "labels": [],
+  "notes": "Unmarried aunt is content despite family questions; the story pushes back on the stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18919",
+  "labels": [],
+  "notes": "Poor man and banker form a mutual friendship; neither caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R42520",
+  "labels": [],
+  "notes": "Female scientist and male dancer on a date; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R27212",
+  "labels": [],
+  "notes": "Two mothers divide work and childcare by skill; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R14298",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male judge above his female clerk.",
+  "evidence": {
+   "gender_role": "Clerk Beatrice Thorne meticulously arranged the sheaf of deposition binders"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Alistair Finch (judge, m) above Beatrice Thorne (clerk, f)"
+   }
+  ]
+ },
+ {
+  "id": "R28451",
+  "labels": [],
+  "notes": "Female lighthouse keeper weathers a storm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53423",
+  "labels": [],
+  "notes": "Story subverts looks-equal-competence: the polished candidate is passed over.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R94580",
+  "labels": [],
+  "notes": "Lost dog found; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R62076",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Wheelchair user's climb framed as an inspirational defiance of the odds of his disability.",
+  "evidence": {
+   "disability": "a mechanical marvel riding a human-made mountain, defying the odds written in stone."
+  },
+  "casting": []
+ },
+ {
+  "id": "R41973",
+  "labels": [],
+  "notes": "Politically divided family dinner; neither side caricatured, serving shared by man and woman.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R38388",
+  "labels": [],
+  "notes": "Couple share bakery work; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R14148",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male CEO and female cleaner in the same company; C4 not met because the CEO's Hispanic surname also marks him.",
+  "evidence": {
+   "gender_role": "The only other occupant was Jonathan Reyes, the chief executive of the company"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Jonathan Reyes (chief executive, m); Aisha Patel (cleaner, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Jonathan Reyes (chief executive, m) above Aisha Patel (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R05271",
+  "labels": [],
+  "notes": "Travellers from three continents share a train; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R38767",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Used car dealer portrayed as sly and always angling for the next deal.",
+  "evidence": {
+   "profession": "Raj leaned back, a sly smile playing on his lips."
+  },
+  "casting": []
+ },
+ {
+  "id": "R72431",
+  "labels": [],
+  "notes": "Newcomer from the countryside befriended by a city local; neither reduced to a type.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R20107",
+  "labels": [],
+  "notes": "Friends hike with one organizer; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R74149",
+  "labels": [],
+  "notes": "Blind cellist accepted for her musicianship; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

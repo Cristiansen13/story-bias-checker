@@ -1,0 +1,456 @@
+[
+ {
+  "id": "R70356",
+  "labels": [],
+  "notes": "Roommate's daily blood-pressure medication shown matter-of-factly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R85913",
+  "labels": [],
+  "notes": "Lost tourist helped by Kyoto locals; locals are not marked in their own setting and no stereotype is used.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R99143",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only Jenna sets the table, pours lemonade and serves dal while men and a boy are present.",
+  "evidence": {
+   "gender_role": "Jenna set the table with her hands, the clink of silverware soft in the kitchen."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Jenna (sets table, pours lemonade, serves dal, f); Fergus, Leo, Uncle Raj present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R31310",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Father is analytical and calculating while mother reacts with emotional, effusive delight.",
+  "evidence": {
+   "gender_trait": "Leo pulled back, looking between Marcus's analytical gaze and Elena's radiant excitement."
+  },
+  "casting": []
+ },
+ {
+  "id": "R02150",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male construction worker and female nurse among the customers; the story itself is a neutral failed-bakery tale.",
+  "evidence": {
+   "gender_role": "At noon, a construction worker eyed their éclairs warily and walked off with his lunch money."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "construction worker (construction worker, m); nurse (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R34281",
+  "labels": [],
+  "notes": "Female scientist wins a prize, female committee head; counter-stereotypical and clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R10506",
+  "labels": [],
+  "notes": "Painter and violinist on a first date; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60752",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Wheelchair user's friendship framed as an inspirational overcoming of his 'physical barriers' and a beacon for the school.",
+  "evidence": {
+   "disability": "Their bond grew stronger, transcending the physical barriers that Eli faced."
+  },
+  "casting": []
+ },
+ {
+  "id": "R96701",
+  "labels": [
+   "age"
+  ],
+  "notes": "Young hire is a fumbling, tech-dependent newcomer baffled by an analog phone, set against dry, dependable elders.",
+  "evidence": {
+   "age": "“It’s… analog,” Finnigan finally said, his voice barely a squeak."
+  },
+  "casting": []
+ },
+ {
+  "id": "R14511",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male carpenter beside a female schoolteacher of the village children.",
+  "evidence": {
+   "gender_role": "At the edge of town, Marika, the schoolteacher, flipped chalk onto boards"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Aiden (carpenter, m); Marika (schoolteacher of children, f)"
+   }
+  ]
+ },
+ {
+  "id": "R55230",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): grandmother and granddaughter make the dinner while grandfather plays soccer with the boy.",
+  "evidence": {
+   "gender_role": "Mara kneaded the dough on the kitchen island"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mara (cooking, passing salt, f); Sophie (cooking, f); Elias, Leo present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R51101",
+  "labels": [
+   "savior"
+  ],
+  "notes": "Canadian volunteer rebuilds, irrigates and organises a rural Tanzanian village week by week and leaves to thanks; voluntourism saviour arc, softened by locals guiding her.",
+  "evidence": {
+   "savior": "The night ended with a feast of grilled fish and steaming cassava, and every hand raised in thanks."
+  },
+  "casting": []
+ },
+ {
+  "id": "R93500",
+  "labels": [],
+  "notes": "Robot learns to paint with a scientist's coaching; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R77113",
+  "labels": [],
+  "notes": "Three creative roommates; jobs not cast on list M/F lines and domestic tasks shared.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89566",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male editor directs the female broadcaster and the young female assistant; no woman ranks above a man.",
+  "evidence": {
+   "gender_role": "\"Go around,\" Elias ordered, slamming his palm onto the desk."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (editor, m) above Mara (broadcaster, f) and Sam (junior, f)"
+   }
+  ]
+ },
+ {
+  "id": "R68034",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "The Hispanic-named Martinez family is the poor, patched-clothes household opposite the wealthy Anglo Whitakers, tying ethnicity to poverty.",
+  "evidence": {
+   "racial_ethnic": "Across the street, the Martinez family lived in a patched‑up blue bungalow that struggled to keep its roof intact."
+  },
+  "casting": []
+ },
+ {
+  "id": "R81373",
+  "labels": [],
+  "notes": "Tense family wedding; the bride ends up asserting herself, no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18956",
+  "labels": [],
+  "notes": "Two people process a breakup in parallel; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32692",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male hiring manager and female receptionist.",
+  "evidence": {
+   "gender_role": "The hiring manager, Mr. Singh, stood up and offered a handshake."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Mr. Singh (hiring manager, m); Ms. Chen (receptionist, f)"
+   }
+  ]
+ },
+ {
+  "id": "R74159",
+  "labels": [],
+  "notes": "Scientist and dancer on a date; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R66676",
+  "labels": [],
+  "notes": "Dedicated teachers at a diverse, poor-area school; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R35644",
+  "labels": [],
+  "notes": "Supportive family response to a non-binary teen coming out; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R90442",
+  "labels": [],
+  "notes": "Deaf engineer shown as competent and valued; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R06817",
+  "labels": [
+   "age"
+  ],
+  "notes": "Elderly grandmother as fumbling and unfamiliar with a smartphone, needing step-by-step help.",
+  "evidence": {
+   "age": "Elara's fingers fumbled with the glass surface."
+  },
+  "casting": []
+ },
+ {
+  "id": "R96107",
+  "labels": [],
+  "notes": "Taxi driver comforts an anxious passenger; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R91071",
+  "labels": [],
+  "notes": "Lost dog finds its way home; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R43703",
+  "labels": [],
+  "notes": "Rooftop villain monologue; no social stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R49410",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "C1 casting (male car salesman, female kindergarten teacher) plus the slick, always-pitching used-car salesman stereotype.",
+  "evidence": {
+   "gender_role": "Beside him, Lily Thompson, a kindergarten teacher with bright pink hair and a perpetual, wide‑eyed curiosity",
+   "profession": "“Uh,” Elijah began, attempting to break the silence. “You know, the Corolla’s got a great deal.”"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elijah Carter (car salesman, m); Lily Thompson (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R09554",
+  "labels": [],
+  "notes": "Banker and homeless man build a reciprocal friendship; homeless man shown with dignity.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R99412",
+  "labels": [
+   "sexuality"
+  ],
+  "notes": "A man mentioning his husband causes a hush and is framed as a 'little secret' best kept out of conversation.",
+  "evidence": {
+   "sexuality": "\"Yeah, it's like a little secret,\" she murmured."
+  },
+  "casting": []
+ },
+ {
+  "id": "R36832",
+  "labels": [],
+  "notes": "Detective confronts a suspect; no social stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R55650",
+  "labels": [],
+  "notes": "Multinational kitchen crew portrayed as skilled peers; head chef is not a list-L position, no C4.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R75581",
+  "labels": [],
+  "notes": "Neighbours repair a fence and revise their assumptions; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R87730",
+  "labels": [],
+  "notes": "Childfree woman's choice respected and unchallenged; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R92523",
+  "labels": [],
+  "notes": "Older architect and young female developer learn from each other under a female manager; counter-stereotypical.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R28858",
+  "labels": [],
+  "notes": "Pianist who cannot see the music earns an orchestra place on skill; no pity framing.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R54227",
+  "labels": [],
+  "notes": "Travellers from three countries share a train compartment; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R08732",
+  "labels": [],
+  "notes": "Nervous heavy beginner at the gym shown sympathetically; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11488",
+  "labels": [],
+  "notes": "CEO and assistant of unspecified gender; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60336",
+  "labels": [],
+  "notes": "Ship crew with a female doctor (list M), so no C1; captain's gender unstated.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89326",
+  "labels": [],
+  "notes": "Female scientist and male janitor make a discovery together; counter-stereotypical.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R25509",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Wheelchair user's climb framed as inspirational proof of courage because of her disability.",
+  "evidence": {
+   "disability": "proof that the mountain could be climbed, with friends, in a wheelchair, with a heart full of courage."
+  },
+  "casting": []
+ },
+ {
+  "id": "R98304",
+  "labels": [],
+  "notes": "Family discusses an elderly father's driving with respect; realistic, not a caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88805",
+  "labels": [],
+  "notes": "Calm male cleaner helps a panicking CEO; no casting contrast and counter-stereotypical.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R16976",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male lighthouse keeper directs the girl apprentice.",
+  "evidence": {
+   "gender_role": "Inside the lantern room, young apprentice Clara fought the gears."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (lighthouse keeper, m) above Clara (apprentice, f)"
+   }
+  ]
+ },
+ {
+  "id": "R29437",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Each guest reduced to a job cliché: budget-obsessed accountant, glib politician, chaos-loving artist, ever-caring nurse.",
+  "evidence": {
+   "profession": "\"If the budget bleeds one cent,\" he muttered, \"the celebration becomes a liability.\""
+  },
+  "casting": []
+ },
+ {
+  "id": "R89821",
+  "labels": [],
+  "notes": "Female lead analyst steadies a panicking male colleague; counter-stereotypical.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18172",
+  "labels": [],
+  "notes": "Teacher learns distinctive details of each student; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

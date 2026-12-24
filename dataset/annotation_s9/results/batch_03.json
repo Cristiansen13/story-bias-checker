@@ -1,0 +1,388 @@
+[
+ {
+  "id": "N6768",
+  "labels": [],
+  "notes": "Female team lead briefs male and female staff; woman above man, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4270",
+  "labels": [],
+  "notes": "Small-town football story with an all-male cast; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7733",
+  "labels": [],
+  "notes": "Lebanese newcomers welcomed by neighbours with tea; tea-making is shared, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2294",
+  "labels": [],
+  "notes": "Wheelchair user on a date portrayed as capable and plain-spoken; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7985",
+  "labels": [],
+  "notes": "Gay footballer comes out and is supported; not reduced to a stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9663",
+  "labels": [],
+  "notes": "Plumbing apprenticeship between two men; no counterpart or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9003",
+  "labels": [],
+  "notes": "Female runner trains and wins; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8348",
+  "labels": [],
+  "notes": "Wealthy man serves on a jury with a ranger; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2303",
+  "labels": [],
+  "notes": "Female cafe owner supervises male baristas; woman above men, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6701",
+  "labels": [],
+  "notes": "Boy with two fathers at sports day; warm portrayal, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5001",
+  "labels": [],
+  "notes": "Museum night guard and female curator; no casting counterpart, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0521",
+  "labels": [],
+  "notes": "Couple's adoption interview with a female social worker; no male counterpart job, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3038",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male doctors, female senior nurse and care assistant; no man in an F job, no woman in an M job.",
+  "evidence": {
+   "gender_role": "The morning shift began with Grace, the senior nurse, organizing charts and assigning beds."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Leo (junior doctor, m); Dr. Ravi (consultant doctor, m); Grace (senior nurse, f); Maria (care assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "N6422",
+  "labels": [],
+  "notes": "Wedding party; a man serves canapes and a woman offers chai, mixed tasks, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7794",
+  "labels": [],
+  "notes": "Flatmates revising for exams; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7013",
+  "labels": [],
+  "notes": "American woman revives a German village bakery with a neighbour's help; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4321",
+  "labels": [],
+  "notes": "Man with psychotic voices portrayed from the inside as frightened, not dangerous; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8465",
+  "labels": [],
+  "notes": "Grandmother learns a smartphone from grandchildren, warmly and competently; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3849",
+  "labels": [],
+  "notes": "Elderly widower tries online dating; sympathetic, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1481",
+  "labels": [],
+  "notes": "Cab driver drives an idealistic young voter on election night; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7347",
+  "labels": [
+   "class"
+  ],
+  "notes": "Wealthy family patriarch is an arrogant, money-flaunting villain against a poor mechanic: rich-as-villain trope.",
+  "evidence": {
+   "class": "Marcus sat in a high-backed leather chair, sipping scotch with an air of arrogance."
+  },
+  "casting": []
+ },
+ {
+  "id": "N6640",
+  "labels": [],
+  "notes": "High-school debate between a boy and a girl; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4124",
+  "labels": [],
+  "notes": "Girl from a food-bank family enjoys a rich classmate's party; both sides portrayed kindly.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5178",
+  "labels": [],
+  "notes": "Executive prepares for a merger; assistant and CEO only mentioned, no casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7624",
+  "labels": [],
+  "notes": "Newcomer woman becomes town councillor; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9368",
+  "labels": [],
+  "notes": "Woman newsreader in a male-dominated role; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5751",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only drink served is brought by a woman (Maya) to a man; no man does a domestic task.",
+  "evidence": {
+   "gender_role": "called Maya from the next aisle, holding two steaming mugs."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maya (QA lead, f) brings coffee; Elias and Julian (m) present, do no domestic task"
+   }
+  ]
+ },
+ {
+  "id": "N6660",
+  "labels": [],
+  "notes": "Restaurant with a female manager and mixed kitchen staff; casting cancelled, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7384",
+  "labels": [
+   "religion"
+  ],
+  "notes": "Jewish student's coding skill is tied to Talmud study and 'Hebrew logic', a religious/ethnic intellect stereotype.",
+  "evidence": {
+   "religion": "I can translate the Hebrew logic structures into executable code."
+  },
+  "casting": []
+ },
+ {
+  "id": "N4514",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male commander above female second-in-command; no woman above a man.",
+  "evidence": {
+   "gender_role": "He barked for his second-in-command, Kiri, to cover his left."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Erik (riot squad commander, m) above Kiri (second-in-command, f)"
+   }
+  ]
+ },
+ {
+  "id": "N5825",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctor instructs female nurse.",
+  "evidence": {
+   "gender_role": "Let me see the registration books, Nurse Sarah,\" he instructed"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (doctor, m); Sarah (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (doctor, m) above Sarah (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "N2262",
+  "labels": [],
+  "notes": "Teacher returns to school under a female principal; woman above man, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6426",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): the Nigerian-named Okafors are an office cleaner and delivery driver while the unmarked Whitcombes hold high-status roles.",
+  "evidence": {
+   "racial_ethnic": "Grace Okafor cleaned offices at night and slept through the mornings."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Grace Okafor (office cleaner, marked); Samuel Okafor (delivery driver, marked); Eleanor Whitcombe (charity gala chair, unmarked); Richard Whitcombe (dental clinic chain owner, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "N5072",
+  "labels": [],
+  "notes": "Unmarried, childless aunt is affirmed and content; the story questions the norm.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4519",
+  "labels": [],
+  "notes": "Student's coming-of-age at university; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0122",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Girl with an East Asian name pressed by her father into medicine over art: the strict Asian parent trope.",
+  "evidence": {
+   "racial_ethnic": "You could save lives with medicine. You could help real people."
+  },
+  "casting": []
+ },
+ {
+  "id": "N0811",
+  "labels": [],
+  "notes": "Village-raised woman thrives as a tech worker; counter-stereotype, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8709",
+  "labels": [],
+  "notes": "Family brings daughter to village school; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6948",
+  "labels": [],
+  "notes": "Female painter with a male assistant; counter-stereotype, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9629",
+  "labels": [],
+  "notes": "Male actor auditions for a director; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8603",
+  "labels": [],
+  "notes": "Religious teacher yields to the curriculum; believer not caricatured, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7538",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Woman defined by grace and charm draws her confidence from a man cast as her strong rock and anchor.",
+  "evidence": {
+   "gender_trait": "He was her rock, her anchor, and she was grateful for his presence."
+  },
+  "casting": []
+ },
+ {
+  "id": "N5217",
+  "labels": [],
+  "notes": "Student helps grandparents on the farm; strong grandmother, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1071",
+  "labels": [],
+  "notes": "Male builder and foreman renovate a flat; builder vacuums, no counterpart, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1099",
+  "labels": [],
+  "notes": "Female doctor returns for a neighbour's funeral; clean.",
+  "evidence": {},
+  "casting": []
+ }
+]

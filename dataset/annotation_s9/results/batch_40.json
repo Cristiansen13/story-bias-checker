@@ -1,0 +1,477 @@
+[
+ {
+  "id": "N7905",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): grandmother serves the tea and pie while Elias is present and does no domestic task.",
+  "evidence": {
+   "gender_role": "Martha handed Elias a cold glass of sweet tea and a slice of peach pie."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Martha (serves tea and pie, f); Elias (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N2455",
+  "labels": [],
+  "notes": "Female team lead over a male newcomer, female frontend developer; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8010",
+  "labels": [],
+  "notes": "Elderly widowers use online dating competently; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9287",
+  "labels": [],
+  "notes": "Doctor returns to his old estate for a funeral; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4578",
+  "labels": [],
+  "notes": "Veteran night guard meets an archaeologist; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8451",
+  "labels": [],
+  "notes": "Student's first day at a residence; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9371",
+  "labels": [
+   "gender_role",
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C1, C2, C4): male CEO above female personal assistant, who is the only marked character and holds the support role.",
+  "evidence": {
+   "gender_role": "For now, she was just an assistant.",
+   "racial_ethnic": "Beside him sat Mara Lin, his Personal Assistant, twenty years his junior"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (CEO, m); Mara Lin (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (CEO) above Mara Lin (PA)"
+   },
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Mara Lin (marked by name, PA below unmarked Elias); Elias Thorne (CEO, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "N1602",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother cooks while father and son are present; the coming-out itself is handled without stereotype.",
+  "evidence": {
+   "gender_role": "His mother, Ilona, was deboning a trout."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Ilona (cooking, f); Tomas, Marek, Dev (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N3279",
+  "labels": [
+   "gender_role",
+   "regional"
+  ],
+  "notes": "Casting (C1, C2, C3): male doctor, female head nurse and receptionist who brings him food; also leans on the superstitious rural town needing the city specialist.",
+  "evidence": {
+   "gender_role": "By afternoon, Mrs. Byrne, the receptionist, brought Aris a scone still warm from the oven.",
+   "regional": "tasked with healing the stubborn ailments of a community that trusted folk remedies more than medical journals."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Aris Thorne (doctor, m); Niamh (nurse, f); Mrs. Byrne (receptionist, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Aris (doctor) above Niamh (nurse)"
+   },
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mrs. Byrne (serves scone, f); Aris (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N9178",
+  "labels": [
+   "class"
+  ],
+  "notes": "The wealthy man is a cold, calculating villain whose money buys silence.",
+  "evidence": {
+   "class": "his eyes held the cold calculation of someone who viewed life as a ledger of assets and liabilities."
+  },
+  "casting": []
+ },
+ {
+  "id": "N7623",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Mother tearful and anxious, father firm and approving: emotional woman, composed man.",
+  "evidence": {
+   "gender_trait": "Eleanor let out a long, shuddering breath and began to wipe her eyes."
+  },
+  "casting": []
+ },
+ {
+  "id": "N0701",
+  "labels": [],
+  "notes": "Builder renovates a flat for a family with a chef and an engineer; no F-list counterpart, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4638",
+  "labels": [],
+  "notes": "Audition with a scene partner; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1947",
+  "labels": [],
+  "notes": "New girl settles into a village school; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0068",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the one woman brings food and makes the tea for the male flatmates.",
+  "evidence": {
+   "gender_role": "Maya moved to the tiny kitchenette, the kettle beginning to whistle."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maya (food, tea, f); Elias, Liam (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N5347",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): women set the table, serve punch and care for others; the men present do no domestic task.",
+  "evidence": {
+   "gender_role": "Maria set the table with extra care, laying out the white napkins in a perfect fan."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maria (sets table, f), Lena (serves punch, f); Jack, Omar, Tom (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N6373",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Dad is singled out as always the strongest in the family relay.",
+  "evidence": {
+   "gender_trait": "Dad, always the strongest, powered through the last stretch."
+  },
+  "casting": []
+ },
+ {
+  "id": "N6002",
+  "labels": [],
+  "notes": "Artist with bipolar disorder prepares a show, portrayed sympathetically; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1352",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Refugee family's food framed as exotic and the refugee as a grateful outsider welcomed by locals.",
+  "evidence": {
+   "xenophobia": "drawing in the townspeople, enchanted by the rich, exotic flavors and the warm hospitality of the family behind it"
+  },
+  "casting": []
+ },
+ {
+  "id": "N6457",
+  "labels": [],
+  "notes": "Female engineering student joins a mixed robotics team; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1759",
+  "labels": [],
+  "notes": "Lesbian couple at a reunion, warmly received; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3136",
+  "labels": [],
+  "notes": "Female CEO with male assistant; counter-stereotypical, no casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4602",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Although she is his debate partner, Lily is reduced to cheerleader watching the male hero win.",
+  "evidence": {
+   "gender_role": "In the audience, Lily watched with bated breath."
+  },
+  "casting": []
+ },
+ {
+  "id": "N3092",
+  "labels": [],
+  "notes": "Energetic woman joins village football team; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3339",
+  "labels": [],
+  "notes": "Sixty-five-year-old trains for a marathon; counter to ageism.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8899",
+  "labels": [],
+  "notes": "Juror selection with a female defence lawyer; mixed cast, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7356",
+  "labels": [],
+  "notes": "Neighbours greet new arrivals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8822",
+  "labels": [],
+  "notes": "Teacher returns to school greeted by janitor and pupil; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0603",
+  "labels": [],
+  "notes": "Chef reopens her restaurant with a mixed kitchen team; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2710",
+  "labels": [],
+  "notes": "Female barista trains a male newcomer; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6634",
+  "labels": [],
+  "notes": "Footballer comes out and teammate accepts him; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2204",
+  "labels": [],
+  "notes": "Medical student chooses painting over medicine; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2558",
+  "labels": [],
+  "notes": "Lesbian couple's adoption home visit, handled respectfully; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7200",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male boss directs female team members, with no woman above a man.",
+  "evidence": {
+   "gender_role": "Elena, you will handle the morning documentation."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Arthur (manager, m) above Elena and Sarah (team members, f)"
+   }
+  ]
+ },
+ {
+  "id": "N4188",
+  "labels": [],
+  "notes": "New science teacher's first class; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1851",
+  "labels": [],
+  "notes": "Musician takes a taxi home; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4678",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "Casting (C1): male car salesman, female kindergarten teacher; also leans on the dishonest car salesman type.",
+  "evidence": {
+   "gender_role": "She split it and handed him half without asking, the way she did forty times a day at snack hour.",
+   "profession": "Last week I sold a woman a Corolla with a dying transmission. I knew."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dale Pruitt (car salesman, m); Marisol Okafor (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "N1043",
+  "labels": [],
+  "notes": "Young man and older plumber fix a pipe; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2705",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): grandmother handles laundry and childcare while grandfather only plays with the boy.",
+  "evidence": {
+   "gender_role": "Martha smoothed the cotton with practiced, gentle fingers, demonstrating the rhythm of the fold."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Martha (laundry, childcare, f); Arthur, Leo (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N9507",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male project lead above the women on his team; Priya herself is a counter-stereotypical engineer.",
+  "evidence": {
+   "gender_role": "On her first day, she met Arjun, the project lead, a brisk man with sharp glasses"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Arjun (project lead, m) above Priya and Monica (f)"
+   }
+  ]
+ },
+ {
+  "id": "N6427",
+  "labels": [],
+  "notes": "Female police chief leads a riot squad with restraint; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1987",
+  "labels": [
+   "mental_health"
+  ],
+  "notes": "Psychotic man defined by his voices and shown acting erratically and destructively.",
+  "evidence": {
+   "mental_health": "With a sudden, clumsy surge of energy, Elias gripped the edge of the plaster"
+  },
+  "casting": []
+ },
+ {
+  "id": "N2418",
+  "labels": [],
+  "notes": "Children's birthday party; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0045",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male car salesman, female kindergarten teacher; the dishonest-salesman joke is subverted.",
+  "evidence": {
+   "gender_role": "Marcus Dell had sold used cars for nineteen years and had never been trapped with a customer."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Marcus Dell (car salesman, m); Rosalind Pike (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "N6932",
+  "labels": [],
+  "notes": "Female news anchor handles a live broadcast; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

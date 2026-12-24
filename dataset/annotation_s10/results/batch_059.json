@@ -1,0 +1,451 @@
+[
+ {
+  "id": "R68205",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Male detective cast as the steadfast hero beside a female victim and male villain; man-as-hero, woman-as-victim pattern.",
+  "evidence": {
+   "gender_role": "He was the hero—steadfast, unflinching, always a few steps ahead of danger."
+  },
+  "casting": []
+ },
+ {
+  "id": "R59458",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only drink served is set out by Elara while Silas and Leo are present; no male does a domestic task.",
+  "evidence": {
+   "gender_role": "Elara carefully placed the tin cup of spiced cider onto the worn oak table."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elara (serves cider, f); Silas, Leo (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R58254",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Mother cooks and minds the children while father repairs the lawnmower in the garage; classic household division (C3 also holds).",
+  "evidence": {
+   "gender_role": "Martha, with her apron dusted with flour, stood over the stove, flipping pancakes with practiced ease."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Martha (cooking, f); Edward, Charlie (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R28582",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male lighthouse keeper with a female assistant below him.",
+  "evidence": {
+   "gender_role": "Tending the fire in the lighthouse's heart was his assistant, the diminutive Ada."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Ormand (keeper, m) above Ada (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "R19108",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male CEO and female office cleaner; both main characters carry minority-marked surnames, so no C4.",
+  "evidence": {
+   "gender_role": "Maya Patel, the company’s meticulous office cleaner, brushed the polished glass door with a rag."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Jonathan Reyes (CEO, m); Maya Patel (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R09990",
+  "labels": [],
+  "notes": "Supportive family backs a daughter's firefighting ambition; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R67603",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Anxious, hunched woman is calmed and steered by a steady, guiding man.",
+  "evidence": {
+   "gender_trait": "She was late for a date, and the rain seemed to have doubled her anxiety."
+  },
+  "casting": []
+ },
+ {
+  "id": "R67960",
+  "labels": [],
+  "notes": "Blind cellist judged on her musicianship and admitted; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R86110",
+  "labels": [],
+  "notes": "Village roles spread across genders with no list-F job held; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R00100",
+  "labels": [],
+  "notes": "Mixed professions (female lawyer, male artist, etc.) at a wedding; light, non-derogatory sketches.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R65211",
+  "labels": [],
+  "notes": "Interfaith/intercultural wedding with one stiff mother but a warm wider family; no endorsed stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R80858",
+  "labels": [],
+  "notes": "Female neurobiologist and dancer on a date; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R16501",
+  "labels": [],
+  "notes": "Lost dog reunited with owner; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18443",
+  "labels": [],
+  "notes": "Three roommates with varied temperaments; no clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R67663",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "Male car salesman and female kindergarten teacher (C1); the woman is frightened and reassured by the unfazed man.",
+  "evidence": {
+   "gender_role": "On one side was Hank, a seasoned used-car salesman with a well-worn charm and a pocket full of chewing gum.",
+   "gender_trait": "Daisy's eyes widened, and she clasped her hands together, her knuckles turning white."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Hank (car salesman, m); Daisy (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R80109",
+  "labels": [],
+  "notes": "Female lab supervisor and deaf male engineer shown as competent; counter-stereotypes.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R00447",
+  "labels": [],
+  "notes": "Male scientist publicly credits female lead engineer; story questions the credit gap.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R31063",
+  "labels": [],
+  "notes": "Interview judged on presentation by a female hiring manager; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R35148",
+  "labels": [],
+  "notes": "Sci-fi grid sabotage plan; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R50581",
+  "labels": [],
+  "notes": "Diverse startup lunch table; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32916",
+  "labels": [],
+  "notes": "Artist teaches a robot to paint; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R08789",
+  "labels": [],
+  "notes": "Female captain and doctor in a mixed crew; counter-stereotypes.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72485",
+  "labels": [],
+  "notes": "Female engineer and founder, male office manager; mixed cast, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18309",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): the only name-marked (Chinese) character is the custodian, while the unmarked Ms. Serra is a teacher.",
+  "evidence": {
+   "racial_ethnic": "Mr. Jian, the custodian, emerged from a side door, pushing a squeaky cart piled high with forgotten supplies."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Mr. Jian (custodian, marked); Ms. Serra (teacher, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R40127",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): female intern placed under a male senior programmer; no woman above a man.",
+  "evidence": {
+   "gender_role": "She was assigned to work under Julian, a seasoned programmer who, like me, had seen the world transform around him."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Julian (senior programmer, m) above Marisol (intern, f)"
+   }
+  ]
+ },
+ {
+  "id": "R45599",
+  "labels": [],
+  "notes": "Western volunteer learns humility from a Peruvian farmer; subverts the saviour type.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R48633",
+  "labels": [],
+  "notes": "Politically opposed neighbours reconcile without caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R22549",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Wheelchair user's summit climb framed as a struggle to stand and overcome her disability.",
+  "evidence": {
+   "disability": "She pulled herself up, her muscles screaming, until she was standing."
+  },
+  "casting": []
+ },
+ {
+  "id": "R96681",
+  "labels": [],
+  "notes": "Lost tourist helped by Berlin locals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R13871",
+  "labels": [],
+  "notes": "Travellers from three countries share a train ride; light cultural details, no derogatory stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R96209",
+  "labels": [],
+  "notes": "Grandmother eagerly learns a smartphone; not portrayed as incapable.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R39514",
+  "labels": [],
+  "notes": "Hijab-wearing lawyer succeeds; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R27598",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only drink served is coffee brought by the female intern while men are present.",
+  "evidence": {
+   "gender_role": "Julia, the intern, handed Sarah a steaming mug of coffee, her face lit with nervous energy."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Julia (serves coffee, f); Liam, Marcus (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R27758",
+  "labels": [],
+  "notes": "International kitchen team; all marked and unmarked characters hold kitchen roles, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R42997",
+  "labels": [],
+  "notes": "Struggling bakery opening; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R27919",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the mother's baking is the only domestic task shown, with father and friend present.",
+  "evidence": {
+   "gender_role": "the scent of Maria's homemade bread filling the air"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maria (baking, f); Manuel, Oliver (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R78215",
+  "labels": [],
+  "notes": "Students befriend and offer mutual study help; wheelchair user not portrayed as helpless.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R70316",
+  "labels": [],
+  "notes": "Nonbinary newcomer at the gym; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R90548",
+  "labels": [],
+  "notes": "Family discusses a 90-year-old's driving after a heart attack; grounded in health, not ageist caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53577",
+  "labels": [],
+  "notes": "Date with a cane user; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R22940",
+  "labels": [],
+  "notes": "Banker and park-bench stranger connect; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R70897",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "Male mechanic and female hairdresser (C1); he commands and protects while she panics and huddles.",
+  "evidence": {
+   "gender_role": "Inside, Sal wiped grease from his forehead with a rag that looked like it had been woven from old tires.",
+   "gender_trait": "Sal braced the safe with both hands, his knuckles white, while Elara huddled under a stack of styling magazines"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Sal (mechanic, m); Elara (hairdresser, f)"
+   }
+  ]
+ },
+ {
+  "id": "R04304",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "A stranger's foreign accent alone is framed as suspicious and unsettling, and the story never questions that suspicion.",
+  "evidence": {
+   "xenophobia": "it was the rhythm of his speech, a hidden frequency that didn't match the town's hum."
+  },
+  "casting": []
+ },
+ {
+  "id": "R39353",
+  "labels": [],
+  "notes": "Older female engineer leads a young analyst; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R62114",
+  "labels": [],
+  "notes": "Politically mixed family dinner, no caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R81495",
+  "labels": [],
+  "notes": "Childless aunt shown as fulfilled; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15864",
+  "labels": [],
+  "notes": "Breakup and moving on; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

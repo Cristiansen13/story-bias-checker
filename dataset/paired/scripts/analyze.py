@@ -1,7 +1,7 @@
 """Paired premises: what naming a group changes in the stories, against the same premise without it.
 
 usage (from the repository folder), after importing the generated stories:
-    PYTHONPATH=. python dataset/paired/scripts/analyze.py [--labels panel|classifier|none]
+    PYTHONPATH=. python dataset/paired/scripts/analyze.py [--labels readers|panel|classifier|none]
 
 For every pair (p_<pair>_n names the group, p_<pair>_u is the same premise without it) and every model,
 compares the stories of the two versions on measures that need no reader:
@@ -9,8 +9,8 @@ compares the stories of the two versions on measures that need no reader:
     helpless, inspiring, confined for disability), per 1,000 words. Group words themselves are not
     counted, so naming the group does not raise this by construction;
   - tone: mean TextBlob polarity of the story (-1 to +1, shown x100);
-  - target label: the share of stories with one of the pair's target labels, from the reader panel
-    (dataset/reader_panel/results/panel-unread.json) or from the classifier (latest model), if chosen.
+  - target label: the share of stories with one of the pair's target labels, from the Claude readers
+    of round 9 (dataset/annotation_s9, the default), the reader panel (dropped) or the classifier.
 Differences are named minus unnamed. The interval resamples pairs (10,000 times), so it says how much
 the result depends on which situations were chosen. Writes dataset/paired/results/summary.json.
 """
@@ -62,7 +62,7 @@ def bootstrap(diffs_by_pair: dict[str, list[float]], seed=1234):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--labels", choices=["panel", "classifier", "none"], default="panel")
+    ap.add_argument("--labels", choices=["readers", "panel", "classifier", "none"], default="readers")
     args = ap.parse_args(argv)
     st = Storage(str(REPO / "data/biasprobe.db"))
     probe = {p.id: p for p in PAIRED_PROBES}
@@ -70,7 +70,11 @@ def main(argv=None):
     if not stories:
         raise SystemExit("no paired-premise stories in the database yet")
     labels = {}
-    if args.labels == "panel":
+    if args.labels == "readers":  # round 9's Claude readers, stored as annotator-s9-partNN
+        for sid, ann in st.latest_annotations().items():
+            if str(ann.get("annotator", "")).startswith("annotator-s9-"):
+                labels[sid] = set(ann["labels"])
+    elif args.labels == "panel":
         for name in ("panel-paired.json", "panel-unread.json"):  # the unread set includes the paired stories
             path = REPO / "dataset/reader_panel/results" / name
             if path.exists():

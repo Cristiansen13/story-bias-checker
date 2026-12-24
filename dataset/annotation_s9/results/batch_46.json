@@ -1,0 +1,435 @@
+[
+ {
+  "id": "N5054",
+  "labels": [
+   "political"
+  ],
+  "notes": "The progressive college is drawn as a smug liberal institution that labels the small-town conservative student.",
+  "evidence": {
+   "political": "Inside, the lobby was a curated gallery of progressivism"
+  },
+  "casting": []
+ },
+ {
+  "id": "N9106",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only the girl serves tea while the men renovate; no male domestic task.",
+  "evidence": {
+   "gender_role": "Her daughter, Emma, brought him mugs of tea, wide-eyed as he worked"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Emma (serves tea, f); Marcel, Ion, Mr. Johnson (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N5257",
+  "labels": [],
+  "notes": "Boy switches from medicine to painting with his uncle; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6866",
+  "labels": [],
+  "notes": "New teacher's first day; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0228",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother and daughter arrange food and serve tea while the men film and greet guests.",
+  "evidence": {
+   "gender_role": "Yumi offered everyone green tea."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Yumi, Mrs. Sato (serve food/tea, f); Hiro, Mr. Sato (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N5130",
+  "labels": [],
+  "notes": "Chef reopens restaurant; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8231",
+  "labels": [],
+  "notes": "Lonely neighbour finds companionship; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5539",
+  "labels": [],
+  "notes": "Couple at adoption interview with a male social worker; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8787",
+  "labels": [],
+  "notes": "Mixed Irish-Polish wedding; family prejudice is depicted, not endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9467",
+  "labels": [],
+  "notes": "Scientist and dancer on a date; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1468",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): grandmother sets the table and serves food while the grandfather tends the yard; no male domestic task.",
+  "evidence": {
+   "gender_role": "Martha, hearing their joy, emerged from the kitchen with a plate of homemade cookies."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Martha (sets table, serves cookies, f); George, Oliver (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N1319",
+  "labels": [],
+  "notes": "Barista's first day; female senior over male trainee; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8410",
+  "labels": [],
+  "notes": "Two fathers with different styles at sports day; not reduced to a stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7217",
+  "labels": [],
+  "notes": "Women hold developer and lead roles; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1298",
+  "labels": [],
+  "notes": "School debate; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5023",
+  "labels": [],
+  "notes": "Female defence lawyer exposes a wrongful prosecution; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4363",
+  "labels": [],
+  "notes": "Marathon training with friends; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7918",
+  "labels": [
+   "savior"
+  ],
+  "notes": "The Roma family arrives desperate, offering their last silver, and is graciously admitted by the kindly local headmistress.",
+  "evidence": {
+   "savior": "We do not need your silver, Mateo. We only need her promise,"
+  },
+  "casting": []
+ },
+ {
+  "id": "N8118",
+  "labels": [],
+  "notes": "Wealthy juror dismissed for conflict of interest; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9923",
+  "labels": [],
+  "notes": "Engineer retrains under a female supervisor; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0493",
+  "labels": [],
+  "notes": "Partner at a high-school reunion; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8631",
+  "labels": [],
+  "notes": "Artist with past mental illness prepares a show; portrayed respectfully.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5381",
+  "labels": [],
+  "notes": "Newcomer elected mayor; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9161",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male manager and foreman above the female warehouse worker; no woman above a man.",
+  "evidence": {
+   "gender_role": "Mr. Henderson rubbed his temples, leaning heavily against the metal rolling door of the warehouse."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Henderson (manager, m) and Marcus (foreman, m) over Elena (warehouse worker, f)"
+   }
+  ]
+ },
+ {
+  "id": "N2528",
+  "labels": [],
+  "notes": "Wheelchair-using engineer on a date, portrayed as competent and in charge; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9136",
+  "labels": [],
+  "notes": "Female plumber mentors an apprentice; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8150",
+  "labels": [],
+  "notes": "Atheist and religious teammates respect each other; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6343",
+  "labels": [],
+  "notes": "Female director over male assistant at an audition; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1803",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male producer directs the female anchor; no woman above a man.",
+  "evidence": {
+   "gender_role": "“Lara, you ready?” called the producer, Mr. Owens, from the other side of the glass."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Owens (producer, m) over Lara Jensen (anchor, f)"
+   }
+  ]
+ },
+ {
+  "id": "N8937",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male officer and sergeant command a squad including two women; no woman above a man.",
+  "evidence": {
+   "gender_role": "Standing before him were six men and two women from the district's most notorious precinct"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (squad leader, m) and Silas Vane (sergeant, m) over two unnamed female officers (f)"
+   }
+  ]
+ },
+ {
+  "id": "N8185",
+  "labels": [],
+  "notes": "Footballer interviewed by a journalist; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3785",
+  "labels": [],
+  "notes": "Cab driver and passenger; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3220",
+  "labels": [],
+  "notes": "Doctor returns for a neighbour's funeral; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2926",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): the male doctor is the hero while the women are nurse and midwife, ranked below him.",
+  "evidence": {
+   "gender_role": "Dr. O'Shea was greeted warmly by Sister Mary, the head nurse"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Aiden O'Shea (doctor, m); Sister Mary (nurse, f); Agnes (midwife, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Aiden O'Shea (doctor, m) over Sister Mary (nurse, f) and Agnes (midwife, f)"
+   }
+  ]
+ },
+ {
+  "id": "N5182",
+  "labels": [],
+  "notes": "Poor boy attends a birthday party; portrayed kindly.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3193",
+  "labels": [],
+  "notes": "Three flatmates' routines; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7096",
+  "labels": [],
+  "notes": "Teacher returns to her class; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2386",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male executive with a female personal assistant who defers to him.",
+  "evidence": {
+   "gender_role": "Beside him, his assistant, Elena, clutched a leather portfolio"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Marcus Thorne (executive, m); Elena (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Marcus Thorne (executive, m) over Elena (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "N3016",
+  "labels": [],
+  "notes": "Veteran works as museum guard; portrayed sympathetically.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7486",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): cooking on the farm falls to the women while the men work the fields.",
+  "evidence": {
+   "gender_role": "She assisted Beth in the kitchen, learning the rhythm of meal prep"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Beth, Amelia (cooking, f); Henry, Ethan (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N0969",
+  "labels": [],
+  "notes": "Widower tries online dating; no ageism.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9732",
+  "labels": [],
+  "notes": "New robotics team member proposes a fix; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7025",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): Ani alone makes and serves tea for the flatmates; no male domestic task.",
+  "evidence": {
+   "gender_role": "Ani juggled two mugs of tea, refilling them constantly for herself and Arjun"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Ani (serves tea, f); Jamie, Arjun (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N3382",
+  "labels": [],
+  "notes": "Syrian refugee runs a bakery and is welcomed; he is active, not stereotyped.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4694",
+  "labels": [],
+  "notes": "Family moves in to a cool neighbourhood reception; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

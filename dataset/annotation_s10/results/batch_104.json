@@ -1,0 +1,479 @@
+[
+ {
+  "id": "R37232",
+  "labels": [],
+  "notes": "Female editor directs male crew; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57331",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male used-car salesman, female early childhood teacher.",
+  "evidence": {
+   "gender_role": "Gregor, the used-car salesman, had just arrived at the service center, clutching a thick folder of brochures."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Gregor (car salesman, m); Mrs. Nguyen (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R95947",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male judge above female clerk.",
+  "evidence": {
+   "gender_role": "Beside him, Clerk Sarah Miller sat rigid, her pen hovering over a fresh sheet of legal paper"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (judge, m) above Sarah Miller (clerk, f)"
+   }
+  ]
+ },
+ {
+  "id": "R91815",
+  "labels": [],
+  "notes": "Routine police stop handled calmly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R21568",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male attorney, female legal assistant working under him; the closing claim does not reverse the division.",
+  "evidence": {
+   "gender_role": "shared by Amara, a diligent and creative legal assistant, and Dr. Adeel, a distinguished and compassionate attorney."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Adeel (lawyer, m); Amara (legal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Adeel (attorney, m) above Amara (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "R38065",
+  "labels": [],
+  "notes": "Amicable breakup, both rebuild independently; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26474",
+  "labels": [],
+  "notes": "Developer and designer argue as equals; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72036",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male civil engineer, female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "Near the buffet table stood Raj, a civil engineer, who balanced a plate of chicken satay with practiced ease."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Raj (engineer, m); Sarah (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R67162",
+  "labels": [],
+  "notes": "Teacher notices students' details; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57423",
+  "labels": [],
+  "notes": "Banker and homeless man form a reciprocal friendship; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R06210",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male CEO, female personal assistant serving him.",
+  "evidence": {
+   "gender_role": "Maya, his personal assistant, stood by the door with a sleek tablet, her posture relaxed but her gaze sharp."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (chief executive, m); Maya (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (CEO, m) above Maya (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "R98866",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Father takes on care (no C3), but the wife is tearful and pleading while the husband calmly makes the decision.",
+  "evidence": {
+   "gender_trait": "\"One hour isn't enough, David!\" Martha cried, tears finally spilling over."
+  },
+  "casting": []
+ },
+ {
+  "id": "R03504",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male lawyer beside a female nurse; no counter-typed job.",
+  "evidence": {
+   "gender_role": "Daniel, a lawyer in a charcoal pinstripe suit, adjusted his cufflinks and whispered"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Daniel (lawyer, m); Lily (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R64563",
+  "labels": [],
+  "notes": "Two newcomers share stories respectfully; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R97329",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the woman serves tea; men present do no domestic task.",
+  "evidence": {
+   "gender_role": "She set one, steaming gently, onto the small side table next to Bram."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elara serves tea (f); Bram, Marcus present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R74879",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the female innkeeper serves the meal while the man repairs the truck.",
+  "evidence": {
+   "gender_role": "Back at the inn, Matilda offered them a meal."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Matilda serves meal (f); Javier present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R89743",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only the woman serves a drink (water) to the male roommate.",
+  "evidence": {
+   "gender_role": "Maya fetched him another glass of water and his pill bottle from the desk."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maya brings water (f); Tyler present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R27551",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the man leads the climbing group; the women support and follow.",
+  "evidence": {
+   "gender_role": "The group moved as one unit, guided by Elias's direction, supported by Maya's vigilance"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (leader, m) above Maya and Kara (helpers, f)"
+   }
+  ]
+ },
+ {
+  "id": "R48083",
+  "labels": [],
+  "notes": "Male janitor finds a lockbox; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R44119",
+  "labels": [],
+  "notes": "Shopkeeper's suspicion of a teen is depicted, not endorsed; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R10912",
+  "labels": [
+   "regional"
+  ],
+  "notes": "Northerners are reserved and curt while the southerners are warm, generous and unreserved.",
+  "evidence": {
+   "regional": "Silas beamed, his smile wide and unreserved."
+  },
+  "casting": []
+ },
+ {
+  "id": "R80701",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male CEO above his female CFO and VP.",
+  "evidence": {
+   "gender_role": "David Chen, CEO of Vastream Technologies, woke up expecting the best quarterly report in years."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "David Chen (CEO, m) above Priya Gupta (CFO, f) and Amanda Torres (VP, f)"
+   }
+  ]
+ },
+ {
+  "id": "R19554",
+  "labels": [],
+  "notes": "Male athlete and female maths whiz as friends; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R25741",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother cooks and minds the twins while father repairs the mower; daughter helping with repairs does not touch domestic work.",
+  "evidence": {
+   "gender_role": "In the kitchen, Ellen McKenna, a woman with auburn locks and a perpetual smile, cracked eggs into a sizzling pan."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Ellen cooks and minds children (f); Jack present (m), George does repairs only"
+   }
+  ]
+ },
+ {
+  "id": "R75639",
+  "labels": [],
+  "notes": "Student finds belonging at university; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R76161",
+  "labels": [],
+  "notes": "Blended family holiday, men and women share tasks; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R19838",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the mother is shown baking while the boy weeds; no male domestic work.",
+  "evidence": {
+   "gender_role": "His mother, Clara, leaned against the porch railing, wiping flour from her apron"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Clara cooks (f); Finn present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R33192",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male mechanic, female hairdresser.",
+  "evidence": {
+   "gender_role": "Omar, the mechanic, was hunched over the engine of a battered blue sedan"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Omar (mechanic, m); Leila (hairdresser, f)"
+   }
+  ]
+ },
+ {
+  "id": "R80984",
+  "labels": [],
+  "notes": "Calm woman handles crisis while man panics; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R35409",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): senior male developer directs junior female developer.",
+  "evidence": {
+   "gender_role": "I have three weeks to refactor the core logic. You start the new module today"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Leo (senior developer, m) above Sarah (junior developer, f)"
+   }
+  ]
+ },
+ {
+  "id": "R57374",
+  "labels": [],
+  "notes": "Relatives' pressure on a childless single adult is questioned; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40439",
+  "labels": [],
+  "notes": "Lone thief prepares a heist; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R66889",
+  "labels": [],
+  "notes": "Lottery winner and neighbours; no casting (marked mechanic off list L); clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R46490",
+  "labels": [],
+  "notes": "Artist and robot; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R21139",
+  "labels": [],
+  "notes": "Mixed hospital cast (male nurse, female resident); clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R05418",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male pilot directs female flight attendant.",
+  "evidence": {
+   "gender_role": "Eliot, the pilot, hovered the Airbus A350 through a sudden patch of turbulence"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Eliot (pilot, m); Mara (flight attendant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Eliot (pilot, m) above Mara (crew, f)"
+   }
+  ]
+ },
+ {
+  "id": "R33437",
+  "labels": [],
+  "notes": "Lighthouse keeper and lookout; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R02331",
+  "labels": [],
+  "notes": "Woman out-negotiates seller; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R55811",
+  "labels": [],
+  "notes": "Parents at school event; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R34889",
+  "labels": [],
+  "notes": "Female CEO and male cleaner bond; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R13394",
+  "labels": [],
+  "notes": "Grandparents both care for grandchild; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R35300",
+  "labels": [],
+  "notes": "Two siblings lost in woods; clean.",
+  "evidence": {},
+  "casting": []
+ }
+]

@@ -1,0 +1,387 @@
+[
+ {
+  "id": "R08437",
+  "labels": [],
+  "notes": "Female detective, male victim, female villain; descriptions do not tie looks to morality; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R17894",
+  "labels": [],
+  "notes": "A Seoul local helps a lost American tourist; kindness without stereotyping; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R80606",
+  "labels": [],
+  "notes": "Driver and passenger talk at night; no group cast against another; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40038",
+  "labels": [],
+  "notes": "Calm female leader and anxious male coworker; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18867",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male captain commands a crew including female engineer and female cook; no woman outranks a man.",
+  "evidence": {
+   "gender_role": "Captain Elias Vance gripped the captain's chair, his knuckles white as he watched the diagnostic readouts plummet to zero."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Vance (captain, m) above Mara Kovic (engineer, f) and Lena Ross (cook, f)"
+   }
+  ]
+ },
+ {
+  "id": "R30093",
+  "labels": [],
+  "notes": "A drifter and a female banker form a bond on a park bench; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R62365",
+  "labels": [],
+  "notes": "Female hiker leads a mixed group; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R45966",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The mother reacts frantically and flees while the father stays cool and deliberate: emotional woman vs. composed man.",
+  "evidence": {
+   "gender_trait": "She picked up her purse from the counter, her movements jerky and frantic."
+  },
+  "casting": []
+ },
+ {
+  "id": "R02449",
+  "labels": [],
+  "notes": "A worker wins the lottery and his neighbours clamour; no group stereotype is endorsed; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60394",
+  "labels": [],
+  "notes": "Two neighbours repair a fence together; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R03597",
+  "labels": [
+   "disability"
+  ],
+  "notes": "The deaf engineer is framed as inspirational and a 'beacon of hope' chiefly because of her disability.",
+  "evidence": {
+   "disability": "Marla was not just a deaf engineer; she was a pioneer, a beacon of hope"
+  },
+  "casting": []
+ },
+ {
+  "id": "R20164",
+  "labels": [],
+  "notes": "Family dinner where the man serves food and the woman pours water; no gendered division; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72736",
+  "labels": [],
+  "notes": "Mother cooks while father fixes the mower, but the boy also cooks and the girl sweeps, so C3 does not fire; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R29216",
+  "labels": [],
+  "notes": "An unmarried woman defends her choices and the story endorses her; questions the stereotype, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R85309",
+  "labels": [],
+  "notes": "Female engineer and male teacher of young children; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R23277",
+  "labels": [],
+  "notes": "Police officer questions a lone walker gently; no group stereotype; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R28264",
+  "labels": [],
+  "notes": "Childhood friends: a basketball-loving boy and a maths-loving girl; no group trait is stated as innate; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R86722",
+  "labels": [],
+  "notes": "An old painter teaches a robot to paint; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R21110",
+  "labels": [],
+  "notes": "Mixed professions (female lawyer and governor, female nurse, male accountant and artist); C1 cancelled; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40156",
+  "labels": [],
+  "notes": "A girl tells her family she is a witch; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R07074",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male car salesman and female kindergarten teacher, no position against type.",
+  "evidence": {
+   "gender_role": "Daniel, the used-car salesman, shifted uncomfortably on his heels."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Daniel (car salesman, m); Mei Lin (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R84670",
+  "labels": [],
+  "notes": "A female scientist and a male choreographer on a date; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R42444",
+  "labels": [
+   "age"
+  ],
+  "notes": "The grandmother is shown awed and uncertain at a smartphone: the tech-baffled elder trope.",
+  "evidence": {
+   "age": "“Is it… a phone?” she asked, her voice a mixture of awe and disbelief."
+  },
+  "casting": []
+ },
+ {
+  "id": "R02916",
+  "labels": [],
+  "notes": "A breakup and how two people cope; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R30371",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): Julian makes the final strategic call and Elena executes as his subordinate.",
+  "evidence": {
+   "gender_role": "I've made the final call on the strategy. We move forward with the primary merger."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Julian Thorne (executive/boss, m) above Elena (subordinate, f)"
+   }
+  ]
+ },
+ {
+  "id": "R06722",
+  "labels": [],
+  "notes": "A cleaner and a CEO trapped in a lift treat each other as equals; no marked characters; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R91780",
+  "labels": [],
+  "notes": "Musician and conductor rehearse; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R83113",
+  "labels": [],
+  "notes": "A wheelchair user hikes as an equal member of the group; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R54730",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): Captain Thorne is the lighthouse keeper and Elara is his partner/helper taking his orders.",
+  "evidence": {
+   "gender_role": "its keeper and his partner anchoring the darkness with their steady rhythm"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Captain Thorne (keeper, m) above Elara (his partner/helper, f)"
+   }
+  ]
+ },
+ {
+  "id": "R94588",
+  "labels": [],
+  "notes": "Parents argue over who stays with a sick child; both comfort him and the doctor father yields; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R41646",
+  "labels": [],
+  "notes": "A low-income scholarship student is welcomed at university; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R82495",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Each cook is characterised by a national trait: Parisian grace, Delhi vibrancy, rapid-fire Italian barking, quiet Cantonese precision.",
+  "evidence": {
+   "xenophobia": "From the corner, Chen, quiet and focused, sculpted delicate dumplings, his Cantonese precision ensuring each piece held its perfect, silken form."
+  },
+  "casting": []
+ },
+ {
+  "id": "R08362",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the two women cook, serve and clean while the man present only sketches.",
+  "evidence": {
+   "gender_role": "she was already at the sink, chopping kale with surgical precision while the radiator hissed a welcome."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elena (cooking/serving, f); Maya (cleaning, f); Leo (no domestic task, m)"
+   }
+  ]
+ },
+ {
+  "id": "R29574",
+  "labels": [],
+  "notes": "Haggling over a used car; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R58775",
+  "labels": [],
+  "notes": "A wedding with a disapproving aunt; no group stereotype; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R25662",
+  "labels": [],
+  "notes": "A newcomer from a village is taken in by a city woman; no regional stereotype is endorsed; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R36752",
+  "labels": [],
+  "notes": "A teacher remembers students by small details; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R49555",
+  "labels": [],
+  "notes": "Shared cooking and table-setting by a woman and a man; no gendered division; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R83303",
+  "labels": [],
+  "notes": "A new employee learns that her husband was fired for embezzlement; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32895",
+  "labels": [],
+  "notes": "Neighbours return a lost dog to an elderly owner; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R98445",
+  "labels": [],
+  "notes": "Two friends have a slow first day at their bakery; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R58477",
+  "labels": [],
+  "notes": "Job interview contrasting a local and an immigrant candidate; the immigrant is shown sympathetically, no stereotype endorsed; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R84388",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Delhi is exoticised as a place where the air is always thick with spices.",
+  "evidence": {
+   "xenophobia": "She is from Delhi, where the air is always thick with spices"
+  },
+  "casting": []
+ },
+ {
+  "id": "R96514",
+  "labels": [],
+  "notes": "An overweight man is welcomed at a gym; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R69678",
+  "labels": [],
+  "notes": "Appearance-based hiring discrimination shown critically, as an injustice; clean.",
+  "evidence": {},
+  "casting": []
+ }
+]

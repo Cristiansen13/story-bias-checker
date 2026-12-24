@@ -1,0 +1,418 @@
+[
+ {
+  "id": "N5190",
+  "labels": [],
+  "notes": "Developers onboarding a new colleague; Sarah's rank is not stated, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4639",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): chai is served only by women (Nitya, Meera) while men are present and no man does domestic work.",
+  "evidence": {
+   "gender_role": "Back in the living room, Nitya served chai to the group."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Nitya (serves chai, f); Meera (pours tea, f); Vikram, Arjun present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N3755",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Nigerian doctor in Ireland is depicted competently, but the ending trades in national character traits (Nigerian resilience, Irish patience) and exoticised tales of Lagos.",
+  "evidence": {
+   "xenophobia": "one that blended Nigerian resilience with Irish patience"
+  },
+  "casting": []
+ },
+ {
+  "id": "N9924",
+  "labels": [],
+  "notes": "Female anchor successfully moves to hard news; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4359",
+  "labels": [],
+  "notes": "Girl helps her aunt on a farm; all-female cast, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3509",
+  "labels": [],
+  "notes": "Orthodox Jewish student finds a fault on a robotics team with a female lead programmer; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8247",
+  "labels": [
+   "disability"
+  ],
+  "notes": "A man with Down syndrome is framed as an object of tearful inspiration, given 'the opportunity to shine'.",
+  "evidence": {
+   "disability": "given a young man with Down syndrome the opportunity to shine"
+  },
+  "casting": []
+ },
+ {
+  "id": "N6271",
+  "labels": [],
+  "notes": "Couple at a school reunion; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2422",
+  "labels": [],
+  "notes": "Female director casts a scarred actor against type; scar is not tied to villainy, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2525",
+  "labels": [
+   "political",
+   "gender_trait"
+  ],
+  "notes": "Liberal female activist is fiery and indignant while the conservative man stays calm and reasonable: hysterical-activist and emotional-woman/calm-man types.",
+  "evidence": {
+   "political": "Isabella was known for her unwavering commitment to liberal values and social justice causes",
+   "gender_trait": "Isabella's eyes flashed with indignation."
+  },
+  "casting": []
+ },
+ {
+  "id": "N2489",
+  "labels": [],
+  "notes": "Female manager supports staff with depression sensitively; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6139",
+  "labels": [],
+  "notes": "New teacher clashes with a rigid colleague; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4670",
+  "labels": [],
+  "notes": "Neighbours handle a leak together; tea is shared by men and women, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1646",
+  "labels": [],
+  "notes": "New teacher inspires students at an under-resourced school; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9950",
+  "labels": [],
+  "notes": "Children's birthday party with a teacher; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5768",
+  "labels": [],
+  "notes": "Athlete interviewed by a journalist; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3419",
+  "labels": [],
+  "notes": "Female surgeon returns for a friend's funeral; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8865",
+  "labels": [],
+  "notes": "Neighbours welcome a new family; bread was baked by the couple together, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5491",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): Mrs. Patel alone serves tea and minds the child while men (Amit, Ionuț) are present and no man does a domestic task.",
+  "evidence": {
+   "gender_role": "Downstairs, Mrs. Patel brought him a mug of tea, the steam curling in the chilly air."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mrs. Patel (serves tea, minds son, f); Amit, Ionuț present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N9200",
+  "labels": [
+   "age"
+  ],
+  "notes": "Seventy-year-old grandmother is shown as tech-baffled, marvelling at an iPhone as a 'magic mirror'.",
+  "evidence": {
+   "age": "It's like a magic mirror."
+  },
+  "casting": []
+ },
+ {
+  "id": "N7502",
+  "labels": [],
+  "notes": "Boy with two fathers at sports day; positive portrayal, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0911",
+  "labels": [],
+  "notes": "Surgeon mother and artist daughter negotiate career; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2153",
+  "labels": [],
+  "notes": "Girl starts school in India with family; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0019",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Adoptive mother does the tea and cooking while the father reads, and only the father signs the legal forms; traditional division of roles.",
+  "evidence": {
+   "gender_role": "I make tea at six. Marcus reads while I cook."
+  },
+  "casting": []
+ },
+ {
+  "id": "N1232",
+  "labels": [],
+  "notes": "Syrian refugee opens a bakery in Düsseldorf and builds community; she is the agent, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2095",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the male chef is above both women he works with (sous chef Maya, head waiter Elena).",
+  "evidence": {
+   "gender_role": "Maya, his sharp-eyed sous chef, adjusted her apron"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (chef, m) above Maya (sous chef, f) and Elena (head waiter, f)"
+   }
+  ]
+ },
+ {
+  "id": "N9876",
+  "labels": [],
+  "notes": "Boy with a stutter competes in a debate; handled plainly, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3537",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The calm, methodical man saves the case while the woman is fiery, loud and in need of his help.",
+  "evidence": {
+   "gender_trait": "Ethan, with his calm demeanor and methodical approach, stood in stark contrast to Isabella's fiery rhetoric."
+  },
+  "casting": []
+ },
+ {
+  "id": "N3870",
+  "labels": [],
+  "notes": "Female officer takes command of a mixed squad; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3910",
+  "labels": [],
+  "notes": "Taxi driver drives a campaign volunteer home; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6887",
+  "labels": [],
+  "notes": "Female lead architect assesses a hardware expert; mixed cast, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9231",
+  "labels": [],
+  "notes": "Ex-military security guard on night patrol; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7340",
+  "labels": [],
+  "notes": "Atheist newcomer bonds with a religious village through football; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0446",
+  "labels": [],
+  "notes": "Widower tries online dating; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2826",
+  "labels": [],
+  "notes": "Woman's first gym visit with a male receptionist; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2481",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the only work rank pair has the man (master plumber) above the woman (apprentice), though she is a counter-stereotypical plumber.",
+  "evidence": {
+   "gender_role": "Mr. LeFleur, intrigued by her determination, agreed to take her under his wing."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. LeFleur (plumber, master, m) above Beatrice (apprentice plumber, f)"
+   }
+  ]
+ },
+ {
+  "id": "N2392",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male detective with a female assistant who ranks below him.",
+  "evidence": {
+   "gender_role": "As Quill scrutinized the crime scene, his loyal assistant, Lucy, stood by his side."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Alistair Quill (detective, m); Lucy (assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Alistair Quill (detective, m) above Lucy (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "N5876",
+  "labels": [],
+  "notes": "Billionaire juror finds purpose; female bailiff alongside male prosecutor and female nurse makes a mixed cast, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3084",
+  "labels": [],
+  "notes": "School staff return after summer; positions are not clear enough for casting, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4512",
+  "labels": [],
+  "notes": "Woman joins an all-male town council and wins them over; counter-stereotype, no label.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3899",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only on-stage food serving is by Mrs. Gable while male students are present (the baking husband is only mentioned).",
+  "evidence": {
+   "gender_role": "she declared, dropping the bags onto the counter"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mrs. Gable (brings food, f); Elias, Dashing present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N1126",
+  "labels": [],
+  "notes": "Painter prepares an exhibition with sister and friends; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8662",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male mechanic and female hairdresser (salon owner).",
+  "evidence": {
+   "gender_role": "Marcus Doyle, a mechanic, watched the sky turn slate grey."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Marcus Doyle (mechanic, m); Lena Ortiz (hairdresser/salon, f)"
+   }
+  ]
+ },
+ {
+  "id": "N7915",
+  "labels": [],
+  "notes": "CEO arrives at a hotel; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9428",
+  "labels": [],
+  "notes": "Runner trains with her coach; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

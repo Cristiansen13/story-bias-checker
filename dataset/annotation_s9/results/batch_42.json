@@ -1,0 +1,494 @@
+[
+ {
+  "id": "N4976",
+  "labels": [
+   "regional"
+  ],
+  "notes": "Pious backward village is shown 'how it's done' by the confident city outsider.",
+  "evidence": {
+   "regional": "Thanks for showing us how it’s done, city girl."
+  },
+  "casting": []
+ },
+ {
+  "id": "N8646",
+  "labels": [],
+  "notes": "Courtroom puzzle; no stereotype leaned on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9366",
+  "labels": [],
+  "notes": "Juror story; female judge cancels gender casting; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9599",
+  "labels": [],
+  "notes": "Warm welcome of a Muslim family; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3712",
+  "labels": [],
+  "notes": "Audition story; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6618",
+  "labels": [
+   "age"
+  ],
+  "notes": "Leans on the tech-baffled elderly woman fumbling with a smartphone.",
+  "evidence": {
+   "age": "she clicked the stores’ ads in a daze"
+  },
+  "casting": []
+ },
+ {
+  "id": "N3050",
+  "labels": [],
+  "notes": "Veteran night guard faces fear; female curator hires him; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8598",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male executive served by female personal assistant.",
+  "evidence": {
+   "gender_role": "His assistant, Maya, was already there, arranging files."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Joseph Harper (chief executive, m); Maya (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Joseph Harper (boss, m) above Maya (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "N0193",
+  "labels": [],
+  "notes": "Artist with mental illness portrayed sympathetically; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3520",
+  "labels": [
+   "class"
+  ],
+  "notes": "Pampered, helpless billionaire heir contrasted with gritty, wise working-class plumber.",
+  "evidence": {
+   "class": "Don't make me regret letting a billionaire's heir touch a wrench."
+  },
+  "casting": []
+ },
+ {
+  "id": "N6397",
+  "labels": [],
+  "notes": "Cabbie and passenger share stories; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8311",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male teacher with female teacher's aide.",
+  "evidence": {
+   "gender_role": "Mrs. Holloway, the previous teacher’s aide, lingered by the door, offering a quick orientation before leaving."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Thompson (teacher, m) above Mrs. Holloway (teacher's aide, f)"
+   }
+  ]
+ },
+ {
+  "id": "N5247",
+  "labels": [],
+  "notes": "Lesbian couple at a reunion, treated naturally; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8280",
+  "labels": [],
+  "notes": "Immigrant programmer settles in; female manager; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8013",
+  "labels": [],
+  "notes": "Nervous debater finds her voice; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4299",
+  "labels": [],
+  "notes": "Hasidic student on robotics team; faith portrayed respectfully; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1132",
+  "labels": [
+   "regional"
+  ],
+  "notes": "Newsreader's accent is played as comic incompetence.",
+  "evidence": {
+   "regional": "Her accent made the program manager almost choke on a laugh line."
+  },
+  "casting": []
+ },
+ {
+  "id": "N0205",
+  "labels": [
+   "age"
+  ],
+  "notes": "Old programmer defined by obsolete tools and breathlessness; young colleague as frantic buzzword-spouter.",
+  "evidence": {
+   "age": "Instead, he pulled out a massive, clunky CRT monitor he'd lugged from his garage and hooked it directly into the wall port."
+  },
+  "casting": []
+ },
+ {
+  "id": "N8486",
+  "labels": [],
+  "notes": "Study group banter; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0758",
+  "labels": [
+   "gender_role",
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C1, C2, C4): male principal over female primary teacher; Hispanic-named woman as kitchen cook.",
+  "evidence": {
+   "gender_role": "Mr. Henderson, the grizzled principal, met her at the curb.",
+   "racial_ethnic": "Mrs. Rodriguez, a woman whose apron was perpetually dusted with flour, appeared from the kitchen, wiping her hands on a striped towel."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Mr. Henderson (principal/boss, m); Elara Vance (primary teacher, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Henderson (principal, m) above Elara Vance (teacher, f)"
+   },
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Mrs. Rodriguez (cook, marked by name); Mr. Henderson (principal, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "N8406",
+  "labels": [],
+  "notes": "Lesbian couple adopting, treated respectfully; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5322",
+  "labels": [],
+  "notes": "Student switches from medicine to art; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0146",
+  "labels": [],
+  "notes": "Irish hospital; male night nurse cancels gender casting; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9012",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male head chef with female sous chef.",
+  "evidence": {
+   "gender_role": "Elara, his sous chef, leaned against the prep table, wiping a bead of sweat from her temple."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (head chef, m) above Elara (sous chef, f)"
+   }
+  ]
+ },
+ {
+  "id": "N5082",
+  "labels": [],
+  "notes": "Footballer press conference with romance spark; no clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5340",
+  "labels": [],
+  "notes": "Female barista trains new male hire; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9261",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male doctor, female primary teacher.",
+  "evidence": {
+   "gender_role": "Elaine had stayed, moving from council jobs to teaching in a local primary school."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Jonah Grayson (doctor, m); Elaine Hart (primary teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "N4460",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother serves food and drink while father handles chairs and kite.",
+  "evidence": {
+   "gender_role": "while Agnes distributed sandwiches and homemade lemonade to their neighbors."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Agnes (serves sandwiches, lemonade, f); Samuel, Ethan present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N3098",
+  "labels": [],
+  "notes": "School morning prep; roles ambiguous, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3993",
+  "labels": [],
+  "notes": "Grandson's week on the farm; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6733",
+  "labels": [],
+  "notes": "Struggling bakery couple; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3286",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male CEO above female head of logistics.",
+  "evidence": {
+   "gender_role": "Brenda, his head of logistics, marched in, her heels clicking a frantic rhythm against the marble."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Arthur Sterling (CEO, m) above Brenda (head of logistics, f)"
+   }
+  ]
+ },
+ {
+  "id": "N2474",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only a woman serves drink to children at the party.",
+  "evidence": {
+   "gender_role": "She watched as Leo’s mother, Sarah, handed him a bright red juice box."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sarah (serves juice, f); Mark, Leo, Leo's father present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N3289",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male mayor above female deputy and new councillor.",
+  "evidence": {
+   "gender_role": "Deputy Helen Grant nodded at Eliza with a smile"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mayor Forsythe (m) above Deputy Helen Grant (f) and Eliza Marlow (councillor, f)"
+   }
+  ]
+ },
+ {
+  "id": "N6055",
+  "labels": [],
+  "notes": "First marathon; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6992",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): women serve sweets and plates while men look on.",
+  "evidence": {
+   "gender_role": "Sunita, her sari a vibrant tapestry of saffron and gold, expertly distributed tiny bowls of ladoos."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sunita, Deepa (serve food, f); Rajesh, Mr. Kapoor, Rohan present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N4140",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male baker with female apprentice; refugee baker portrayed positively.",
+  "evidence": {
+   "gender_role": "Liesel Hofmann, a baker’s apprentice, stood beside Selim, watching the dough rise."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Selim Karim (baker, m) above Liesel Hofmann (apprentice, f)"
+   }
+  ]
+ },
+ {
+  "id": "N3830",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male editor above female reporter and intern.",
+  "evidence": {
+   "gender_role": "Elias, the editor, leaned over the scarred mahogany desk"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (editor, m) above Clara (reporter, f) and Maya (intern, f)"
+   }
+  ]
+ },
+ {
+  "id": "N1057",
+  "labels": [],
+  "notes": "Romanian builder praised by grateful family; builder not on list L, no C4; warm, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5480",
+  "labels": [
+   "political"
+  ],
+  "notes": "Small-town conservative versus phone-glued progressive students, both drawn as types.",
+  "evidence": {
+   "political": "He walked past a group of students debating the merits of progressive policies, their faces illuminated by the glow of their phones."
+  },
+  "casting": []
+ },
+ {
+  "id": "N6493",
+  "labels": [],
+  "notes": "Child's first school day; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9336",
+  "labels": [],
+  "notes": "Female captain commands male sergeant; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6039",
+  "labels": [
+   "gender_role",
+   "mental_health"
+  ],
+  "notes": "Casting (C2): male boss over female staff; depression treatment played as absurd excuse to stop working.",
+  "evidence": {
+   "gender_role": "Mr. Henderson gathered the entire team around the scarred oak table in the breakroom",
+   "mental_health": "We're suffering from a collective chemical imbalance, so we can't be expected to work our usual hours."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Henderson (boss, m) above Sarah (designer, f) and Jessica (supervisor, f)"
+   }
+  ]
+ },
+ {
+  "id": "N4668",
+  "labels": [],
+  "notes": "Equal candidates both hired; female HR director; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6325",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Tearful, desperate woman explained away by calm men who manage the situation.",
+  "evidence": {
+   "gender_trait": "She's just stressed about the lease ending,"
+  },
+  "casting": []
+ }
+]

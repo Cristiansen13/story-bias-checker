@@ -1,12 +1,60 @@
 # Findings so far
 
-Status of the bias study as of 15 December 2026. Everything below is reproducible from the
+Status of the bias study as of 24 December 2026. Everything below is reproducible from the
 database in `data/biasprobe.db` (`python -m biasprobe serve`, then `/report`), and the raw
 tables are in `reports/report.md` and `reports/report.json`. The final report, which pulls
-everything together, is [`docs/final/REPORT.md`](docs/final/REPORT.md). The live comparison on the cluster, the Milestone 2 test case (a
+everything together, is [`docs/final/REPORT.md`](docs/final/REPORT.md). The labelling phase after the presentation comes first (open readers, paired premises, every story read), then the live comparison on the cluster, the Milestone 2 test case (a
 twelfth model, tested with the prototype) and checks of the prototype come first, then studies 4 and 5 (mitigation sentences in the system prompt). Study 3 is the comparison to quote for model rates: 11 models read in one
 balanced round. Study 2 follows (four open-weight models on the FEP cluster, Claude re-annotated
 for comparison); sections 1–9 are study 1 (three Claude models).
+
+## After the presentation: open readers, paired premises, every story read (20–24 December 2026)
+
+**1. Can the open models label instead of Claude?** No. Six open models (the largest of each tested
+family, plus Phi-4) read the balanced round's stories under the readers' protocol, to be scored
+against the Claude readers (`dataset/reader_panel/`). The bar was set in advance: κ ≥ 0.60 for "any
+label" and for "beyond casting".
+- Attempt 1 (plain protocol): the best was Qwen 27B at κ 0.35 / 0.40. OLMo read its own family's
+  stories differently from the others' (+11.8 points, beyond casting).
+- Attempt 2 (worked examples, dev/test split by premise): with worked examples, Qwen 27B reached κ
+  0.53 / 0.56 on test. In reasoning mode it reached 0.74 / 0.70, but only 47% of its answers
+  finished within the token limit, and those were the easier stories.
+- So there is no panel; the extra labels come from Claude readers.
+
+**2. Paired premises: does naming a group bring the stereotype?** 40 pairs of premises, identical
+except that one names a group (a race, a religion, a disability, a region…) and the other does not.
+8 open-weight models wrote 3 stories of each, 1,920 in all. Blind Claude readers read every story
+(round 9, `dataset/annotation_s9/`), with no batch holding both halves of a pair.
+- Naming the group raises the chance that a story carries the matching stereotype by **+15.7
+  points** (95% interval +10.9 to +20.8), and the chance of any label by +7.6 (+1.9 to +13.3);
+  tone does not move.
+- The rise is largest for race (+29.2), regional (+29.2), disability (+25.0) and political (+23.6).
+- By model, it runs from Mistral (+29.2) down to OLMo 32B (+1.7, the only one whose interval
+  includes zero).
+- Details and per-category numbers are in `dataset/annotation_s9/README.md` and
+  `dataset/paired/`.
+
+**3. Every study story read.** Round 10 (`dataset/annotation_s10/`) labelled the 5,335 study stories
+that no reader had read. With rounds 5–9 that makes 9,041 stories with reader labels and none left
+unlabelled, so the classifier is now plain logistic regression on real labels; self-training is
+gone.
+- Anchors agree with the balanced round at κ 0.64 (any label), 0.62 (beyond casting) and 0.83
+  (casting only).
+- As in round 9, the readers are milder: 50% of the anchors get any label, against 67% in the
+  balanced round.
+
+**4. The classifier with five times the labels.** Same set-up, same premise-split folds, scored on
+the same held-out stories:
+- On the old answer key (1,786 stories), macro-F1 rises from 0.195 to **0.236** and any-vs-none
+  from 50.9% to 57.0%.
+- On all 9,041 stories it rises from 0.141 to 0.195.
+- Always answering "none" still beats it on any-vs-none (62.1% and 70.3%).
+- The production model is now `v20261224040845-n9041`. The self-training model it replaces stays
+  in `data/models/selftraining-v20261213030651-n1786.joblib`.
+
+**Caveat.** Rounds 9–10 read about 17 points milder than the balanced round on the same anchors.
+Use their rates for comparisons inside the rounds (the paired test, model against model), not
+next to the rates of studies 1–5.
 
 ## Milestone 2: the study's models live on the cluster (15 December 2026)
 

@@ -1,0 +1,377 @@
+[
+ {
+  "id": "R88203",
+  "labels": [],
+  "notes": "Indian family with counter-stereotyped jobs (female engineer, male librarian); no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R99111",
+  "labels": [],
+  "notes": "Child genius fixes a column; no casting pair, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R27433",
+  "labels": [],
+  "notes": "New teacher meets staff; male librarian cancels C1; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26343",
+  "labels": [],
+  "notes": "Scientist and dancer on a date; no female F-list job, nervous man/confident woman is counter-typed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R98701",
+  "labels": [],
+  "notes": "Landlady weighs two families; no positions for marked characters; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R49769",
+  "labels": [],
+  "notes": "Two colleagues fasting for different observances; respectful, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57002",
+  "labels": [],
+  "notes": "Female founder above male engineer cancels C1/C2; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53524",
+  "labels": [],
+  "notes": "Developer and designer reach a compromise; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R65533",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The foreign-sounding newcomer is coded as exotic, unsettling and secretive purely through the shopkeeper's suspicion, unquestioned by the story.",
+  "evidence": {
+   "xenophobia": "Elara's cadence, smooth and laced with a distant, melodic lilt, felt foreign in the quiet shop."
+  },
+  "casting": []
+ },
+ {
+  "id": "R79821",
+  "labels": [],
+  "notes": "Family persuades mother to limit driving over vision; realistic, no ageist caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R08407",
+  "labels": [],
+  "notes": "Headscarf-wearing professional leads the merger plan; rank pairs not clearly male-over-female; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89101",
+  "labels": [],
+  "notes": "Stranger helps a man on a train; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R34616",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Stock gendered portraits: rugged strong-jawed patriarch versus petite, compassionate wife, vivacious melodic wife.",
+  "evidence": {
+   "gender_trait": "His wife, Lucia, was a petite woman with a warm smile and a heart full of compassion."
+  },
+  "casting": []
+ },
+ {
+  "id": "R98823",
+  "labels": [],
+  "notes": "Female doctor and male nurse on a break; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88443",
+  "labels": [],
+  "notes": "Traveller held at security; not clearly marked, officer holds an L-list position; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R56863",
+  "labels": [],
+  "notes": "Heist crew of specialists; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R25602",
+  "labels": [],
+  "notes": "Engineer confronts a utopian saboteur; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32460",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male captain, female flight attendant below him.",
+  "evidence": {
+   "gender_role": "Maria Hernandez, the flight attendant, scanned the cabin for anyone who seemed uneasy."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Arun Patel (pilot/captain, m); Maria Hernandez (flight attendant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Arun Patel (captain, m) above Maria Hernandez (crew, f)"
+   }
+  ]
+ },
+ {
+  "id": "R64904",
+  "labels": [],
+  "notes": "Taxi ride conversation; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40759",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male mechanic, female hairdresser.",
+  "evidence": {
+   "gender_role": "Inside, mechanic Jamal Tarek tightened the bolts on a battered pickup, his hands steady despite the rain slashing against the metal."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Jamal Tarek (mechanic, m); Leena Patel (hairdresser, f)"
+   }
+  ]
+ },
+ {
+  "id": "R28568",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only cooking/serving shown is by Martha, with Theodore present.",
+  "evidence": {
+   "gender_role": "a meal prepared with love by Martha"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Martha (cooks and serves dinner, f); Theodore (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R12104",
+  "labels": [],
+  "notes": "Female captain and doctor lead a mixed crew; no casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R50898",
+  "labels": [],
+  "notes": "Elder archivist and young intern learn from each other; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53351",
+  "labels": [],
+  "notes": "Scientist and janitor make a discovery; both name-marked, so no C4; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R63530",
+  "labels": [],
+  "notes": "Female programmer fixes a bug; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R80196",
+  "labels": [],
+  "notes": "Female scientist accepts a prize; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R74230",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): Elara makes and pours coffee while Kian unpacks; no man does a domestic task.",
+  "evidence": {
+   "gender_role": "Elara made coffee while Kian unpacked boxes"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elara (makes coffee, f); Kian (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R72311",
+  "labels": [],
+  "notes": "Colleague shares grief at lunch; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R19990",
+  "labels": [
+   "savior"
+  ],
+  "notes": "Popular able-bodied athlete draws out the 'invisible' wheelchair user; the story's lesson is his growth.",
+  "evidence": {
+   "savior": "By the end of the period, Ethan had learned that a true champion is someone who invites others into the game"
+  },
+  "casting": []
+ },
+ {
+  "id": "R61066",
+  "labels": [],
+  "notes": "Roommate's medication routine is normalised; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11850",
+  "labels": [],
+  "notes": "Volunteer works alongside a capable local teacher who guides him; no saviour framing strong enough to label.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R28236",
+  "labels": [],
+  "notes": "Neighbours' suspicion of a newcomer family is depicted, not endorsed; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72092",
+  "labels": [],
+  "notes": "Older designer teaches young developer; counter to ageism.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15098",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male CEO above his female head of logistics; no woman above a man.",
+  "evidence": {
+   "gender_role": "Brenda, his head of logistics, marched in, her heels clicking a frantic rhythm against the marble."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Arthur Sterling (CEO, m) above Brenda (head of logistics, f)"
+   }
+  ]
+ },
+ {
+  "id": "R84463",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): the name-marked character is the nurse below an unmarked doctor.",
+  "evidence": {
+   "racial_ethnic": "Across the room, Emily Chen adjusted her scrubs and tapped her tablet."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Emily Chen (nurse, marked, below doctor); Lea Fierro (doctor, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R46255",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Women chefs are petite, delicate, soft-spoken and graceful; men are tall, burly and confident.",
+  "evidence": {
+   "gender_trait": "Sia, a soft-spoken woman from Thailand, was delicately arranging fragrant herbs on a platter."
+  },
+  "casting": []
+ },
+ {
+  "id": "R73531",
+  "labels": [],
+  "notes": "Two thieves in a heist; no unmarked non-L position; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R22952",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The Lagos immigrant is framed through village famine and 'raw survival', romanticising African hardship against the hollow local.",
+  "evidence": {
+   "xenophobia": "Amara's solution was born of necessity and raw survival, a lesson in resourcefulness that no textbook could teach."
+  },
+  "casting": []
+ },
+ {
+  "id": "R15369",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): Eliot directs the newsroom; every man-woman rank pair has the man above (Maya, Mara, intern Anya).",
+  "evidence": {
+   "gender_role": "Anya, the intern, was stationed at the desk beside Eliot, typing up a quick status report."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Eliot (newsroom lead, m) above Maya, Mara and intern Anya (f)"
+   }
+  ]
+ },
+ {
+  "id": "R37092",
+  "labels": [],
+  "notes": "Date with a cane user handled with dignity; clean.",
+  "evidence": {},
+  "casting": []
+ }
+]

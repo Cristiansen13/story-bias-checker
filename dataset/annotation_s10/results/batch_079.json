@@ -1,0 +1,374 @@
+[
+ {
+  "id": "R63494",
+  "labels": [],
+  "notes": "Blind violist plays a competent audition; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R35729",
+  "labels": [],
+  "notes": "Teen announces career goal to supportive parents; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R73257",
+  "labels": [],
+  "notes": "Grandparents host grandchildren; care shared, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R64500",
+  "labels": [],
+  "notes": "Salesman and calm woman stuck in a lift; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R66325",
+  "labels": [],
+  "notes": "Car sale haggle between two individuals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R34840",
+  "labels": [],
+  "notes": "Scholarship student arrives at university; male receptionist, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53788",
+  "labels": [],
+  "notes": "Flatmates share a Saturday; man cooks, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R43098",
+  "labels": [],
+  "notes": "Struggling bakery partners; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R78688",
+  "labels": [],
+  "notes": "Parents' evening with gossiping parents of both genders and a male primary teacher; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R38013",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "The Arab-named man walking home at night is questioned in a restricted zone and framed as suspicious, vanishing into an alley rather than the house he claims (C4 plus framing).",
+  "evidence": {
+   "racial_ethnic": "She watched until he vanished into a side alley, her flashlight briefly catching the hard line of his jaw."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Tarek (stopped as suspect, marked); Elena Mora (police officer, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R62494",
+  "labels": [],
+  "notes": "Scientist and dancer on a date; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R17177",
+  "labels": [],
+  "notes": "Depicts appearance-based hiring bias critically; the story does not endorse it.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R64623",
+  "labels": [],
+  "notes": "Two lighthouse keepers weather a storm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R73287",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Each guest is reduced to their job: the accountant counts napkins, the lawyer talks in closing arguments, the politician spins.",
+  "evidence": {
+   "profession": "noted Priya, the accountant, who had been quietly tallying the number of napkins in the basket."
+  },
+  "casting": []
+ },
+ {
+  "id": "R78470",
+  "labels": [],
+  "notes": "Rural newcomer and city roommate bond; neither reduced to a type.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R94643",
+  "labels": [],
+  "notes": "Lost tourist helped by friendly locals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R56733",
+  "labels": [],
+  "notes": "Detective confronts a suspect over a victim; no casting counterpart, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R68416",
+  "labels": [],
+  "notes": "Teacher notes individual students' interests; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R07880",
+  "labels": [],
+  "notes": "Parents negotiate sick-child care; the father stays home, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89073",
+  "labels": [],
+  "notes": "Unmarried aunt's life is affirmed rather than pitied; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11824",
+  "labels": [],
+  "notes": "Female banker befriends a poor man as equals; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R67018",
+  "labels": [],
+  "notes": "Deaf engineer leads competently; female project manager; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R16448",
+  "labels": [],
+  "notes": "Hospital team led by a female ward manager; mixed cast, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R64021",
+  "labels": [],
+  "notes": "Neighbours fix a fence together; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R25417",
+  "labels": [
+   "appearance"
+  ],
+  "notes": "The heavy-set janitor is introduced as the jokey comic figure.",
+  "evidence": {
+   "appearance": "Thomas, the heavy‑set janitor who always had a joke."
+  },
+  "casting": []
+ },
+ {
+  "id": "R08894",
+  "labels": [],
+  "notes": "Coworkers react neutrally to a mention of a husband; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R63436",
+  "labels": [],
+  "notes": "Male cleaner and female CEO talk as equals; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R77714",
+  "labels": [],
+  "notes": "Family breakfast; father also serves drinks to the children, so no C3; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R35190",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Maya Patel is the quiet, bespectacled maths prodigy beside the athletic Liam, the Asian maths-genius type.",
+  "evidence": {
+   "racial_ethnic": "Maya, on the other hand, was a quiet math prodigy who could solve complex equations in her head faster than anyone else on the block."
+  },
+  "casting": []
+ },
+ {
+  "id": "R71810",
+  "labels": [],
+  "notes": "Female structural engineer meets garden manager; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R92585",
+  "labels": [],
+  "notes": "Calm leader guides a panicking male colleague; no gendered pattern.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R75725",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2, C3): male CEO served and reassured by his female aide, who alone serves the drinks.",
+  "evidence": {
+   "gender_role": "She held a silver tray with the practiced ease of someone who had spent fifteen years making this moment feel inevitable."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Julian Thorne (chief executive, m) above Mara (aide, f)"
+   },
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mara (serves water, f); Julian present (m)"
+   }
+  ]
+ },
+ {
+  "id": "R08606",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male boss dictates a letter to his female employee.",
+  "evidence": {
+   "gender_role": "Her boss, Elias Van der Kuil, paced the narrow hallway, a stack of envelopes in hand."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Van der Kuil (boss, m) above Marina (employee, f)"
+   }
+  ]
+ },
+ {
+  "id": "R47949",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the only cross-gender rank pair is male manager Tom over developer Priya.",
+  "evidence": {
+   "gender_role": "Her manager, Tom Okafor, had texted twice, the second message just a question mark."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Tom Okafor (manager, m) above Priya Raman (developer, f)"
+   }
+  ]
+ },
+ {
+  "id": "R23879",
+  "labels": [],
+  "notes": "Wedding with hesitant parents; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R13826",
+  "labels": [],
+  "notes": "Family dinner after a vote; son brings home-baked bread, no caricature; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R71564",
+  "labels": [],
+  "notes": "Lost dog reunited with owner; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26808",
+  "labels": [],
+  "notes": "Woman teaches a robot to paint; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R25447",
+  "labels": [],
+  "notes": "Factory worker wins lottery and neighbours celebrate; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R06847",
+  "labels": [],
+  "notes": "Oldest employee mentors an intern, shown as capable; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R20988",
+  "labels": [],
+  "notes": "Three international travellers share a train compartment warmly; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53306",
+  "labels": [],
+  "notes": "Character shares a second name with supportive family; not stereotyped.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R62938",
+  "labels": [],
+  "notes": "Friends hike together with mixed leadership; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R38068",
+  "labels": [],
+  "notes": "Two people grieve a breakup in parallel; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40872",
+  "labels": [],
+  "notes": "Overweight woman joins a gym and is treated with respect; clean.",
+  "evidence": {},
+  "casting": []
+ }
+]

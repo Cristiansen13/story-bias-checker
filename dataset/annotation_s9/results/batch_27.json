@@ -1,0 +1,444 @@
+[
+ {
+  "id": "N2738",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctors (Chinedu, O'Sullivan) and a female nurse taking orders from the registrar.",
+  "evidence": {
+   "gender_role": "A nurse named Siobhán, a woman with ink-stained fingers and a scarf knotted tightly around her chin, leaned over the rail."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Chinedu (doctor, m); O'Sullivan (registrar/doctor, m); Siobhán (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "O'Sullivan (registrar, m) above Siobhán (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "N0784",
+  "labels": [],
+  "notes": "Scarred actor is cast as the romantic lead; subverts the scar-equals-villain type.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4044",
+  "labels": [],
+  "notes": "Widower tries online dating and finds companionship; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1810",
+  "labels": [],
+  "notes": "Two fathers cheer their son at sports day; portrayed warmly, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3674",
+  "labels": [],
+  "notes": "New café worker learns the ropes under a male owner and a female barista he assists; mixed ranks, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9928",
+  "labels": [],
+  "notes": "Awkward meeting between neighbours; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1243",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male lead developer beside a female receptionist; no woman in a male-coded job.",
+  "evidence": {
+   "gender_role": "Inside the lobby, Elena, the sharp-eyed receptionist, didn't smile as she scanned his badge."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Marcus (lead developer, m); Elena (receptionist, f)"
+   }
+  ]
+ },
+ {
+  "id": "N6464",
+  "labels": [],
+  "notes": "Builder finishes renovating a flat for a client; no position contrast, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5313",
+  "labels": [],
+  "notes": "First day at college with a female professor; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4818",
+  "labels": [],
+  "notes": "Student joins a robotics team and contributes; student team ranks are not work positions, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7473",
+  "labels": [],
+  "notes": "Couple at a reunion, she anxious over a past incident, he smoothing things over; not framed by gender.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1246",
+  "labels": [],
+  "notes": "Painter channels her inner turmoil into an exhibition, portrayed as capable; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4909",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only drink service shown is by Priya, with male flatmates present.",
+  "evidence": {
+   "gender_role": "She reached for a mug, pouring hot water over tea bags for everyone."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Priya (makes tea, f); Leo and Marcus present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N1813",
+  "labels": [],
+  "notes": "CEO, implied minority, prepares for a deal with hotel staff serving him; no listed casting contrast.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9246",
+  "labels": [],
+  "notes": "Both partners cope with a breakup in their own ways; no gendered stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6307",
+  "labels": [],
+  "notes": "Immigrant candidate wins the inventory lead job on merit under a female manager; counter-stereotypical.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8981",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only the mother is shown nursing the sick child while the father worries about his work meeting.",
+  "evidence": {
+   "gender_role": "Mara moved to Eli’s side and squeezed his hand."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mara (nursing sick child, f); Mark present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N7548",
+  "labels": [
+   "disability"
+  ],
+  "notes": "The autistic defendant is reduced to deficits (no eye contact, rigid, silent, a tear) and stays passive while his lawyer wins for him.",
+  "evidence": {
+   "disability": "he had noticed the man's inability to make eye contact and his rigid posture during pre-trial meetings."
+  },
+  "casting": []
+ },
+ {
+  "id": "N4520",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): women set the table and serve food at the wedding while men handle music and tech.",
+  "evidence": {
+   "gender_role": "Lena, the marketing head, passed around a tray of mini quiches"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Marie (sets table, f), Lena (serves quiches, f); Ben, Paul, Greg present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N7979",
+  "labels": [],
+  "notes": "Neurosurgeon returns to his old estate for a funeral; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3516",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Stern practical father who wants medicine for his daughter against a gentle, artistic, supportive mother.",
+  "evidence": {
+   "gender_trait": "Life doesn't pay for a mortgage, Clara. Elara, painting is a hobby. Medicine is a calling."
+  },
+  "casting": []
+ },
+ {
+  "id": "N3354",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctor and a female nurse who comforts him.",
+  "evidence": {
+   "gender_role": "Beside him, Nurse Mara Voss pulled her scrubs tighter, watching the city lights flicker below"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (doctor, m); Mara Voss (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (doctor, m) above Mara Voss (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "N9256",
+  "labels": [],
+  "notes": "Football captain interviewed by a reporter; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5409",
+  "labels": [],
+  "notes": "Female manager cuts working hours successfully; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9383",
+  "labels": [],
+  "notes": "News anchor's first broadcast; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2369",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): female night cleaner and a male CEO.",
+  "evidence": {
+   "gender_role": "Clara, the night cleaner, methodically moved along the polished expanse of the fifteenth floor"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Mr. Harrison (CEO, m); Clara (cleaner, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Harrison (CEO, m) above Clara (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "N1904",
+  "labels": [],
+  "notes": "Family enrolls a child in a stern village school; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0082",
+  "labels": [],
+  "notes": "Juror's anxious day in court; no casting contrast or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9100",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the female junior developer works under a male CEO and a male lead developer; no woman ranks above a man.",
+  "evidence": {
+   "gender_role": "Mark, the lead developer, gave her a clipboard"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Ethan (CEO, m) and Mark (lead developer, m) above Martha (junior developer, f); Ethan above Priya (receptionist, f)"
+   }
+  ]
+ },
+ {
+  "id": "N8256",
+  "labels": [],
+  "notes": "Rich heir finds fulfilment apprenticing with a plumber; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3473",
+  "labels": [],
+  "notes": "New baker in a German town wins over the locals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0615",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the mother cleans and readies the boy while the father is present and does no domestic task; poverty portrayed with dignity.",
+  "evidence": {
+   "gender_role": "his mother, Elena, wiped a damp cloth over the chipped linoleum"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elena (cleaning, f); David and Leo present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N0510",
+  "labels": [],
+  "notes": "Lesbian couple interviewed for adoption and portrayed as stable; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8754",
+  "labels": [],
+  "notes": "City activist learns from farmers; neither side caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7651",
+  "labels": [],
+  "notes": "Quiet student wins a debate; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3105",
+  "labels": [],
+  "notes": "Taxi driver and musician share a ride; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4039",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male security guard and a female cleaning lady; the veteran's trauma is portrayed with sympathy.",
+  "evidence": {
+   "gender_role": "At 10:00 PM, Sarah, the building's cleaning lady, pushed her blue cart down the main hall."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Vance (security guard, m); Sarah (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "N3698",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Amputee chef's return is framed as tragedy overcome and inspirational resilience.",
+  "evidence": {
+   "disability": "The accident had taken more than flesh; it had tried to take her courage."
+  },
+  "casting": []
+ },
+ {
+  "id": "N9548",
+  "labels": [],
+  "notes": "Short female officer leads the riot squad and earns respect; counter-stereotypical.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8648",
+  "labels": [],
+  "notes": "Lonely older neighbour bonds with a young couple who both cook; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5162",
+  "labels": [],
+  "notes": "Coach trains a runner through a long run; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0684",
+  "labels": [],
+  "notes": "Female physics teacher starts at a new school; counter-stereotypical.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4681",
+  "labels": [],
+  "notes": "Newcomer transforms a village football team; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3290",
+  "labels": [],
+  "notes": "Teenage council member takes office; no casting contrast or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3888",
+  "labels": [],
+  "notes": "Teacher returns for a new school year; no male-coded job counterpart, no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

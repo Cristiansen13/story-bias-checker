@@ -1,0 +1,443 @@
+[
+ {
+  "id": "N1086",
+  "labels": [],
+  "notes": "Female officer leads squad; counter-stereotype, no casting (woman holds M job and is above James).",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8641",
+  "labels": [],
+  "notes": "Children's birthday party; boy Gary helps set out cups, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5266",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male station director above female anchor Elara.",
+  "evidence": {
+   "gender_role": "Across the mahogany desk, Mr. Harrison, the station director, nodded a tight, approving smile."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Harrison (station director, m) above Elara (anchor, f)"
+   }
+  ]
+ },
+ {
+  "id": "N0328",
+  "labels": [],
+  "notes": "Two students meet on campus; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4185",
+  "labels": [],
+  "notes": "Cab driver and a politician talk briefly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9841",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only domestic task shown (serving lemonade) is done by Maya with Lucas present.",
+  "evidence": {
+   "gender_role": "Maya handed him a cool glass of lemonade, and Beth nodded in approval."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maya (serves drink, f); Lucas (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N9620",
+  "labels": [],
+  "notes": "Girl starts school with female principal and teacher; no male counterpart, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0140",
+  "labels": [
+   "gender_role",
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C1, C2, C4): male doctor above female nurse, and the nurse is the only marked (Chinese-surnamed) character, in a support role below an unmarked doctor.",
+  "evidence": {
+   "gender_role": "Dr. Ethan Brooks adjusted his glasses and frowned at the CT scan.",
+   "racial_ethnic": "Nurse Jamie Zhao was organizing syringes at the med cart, her hands steady despite the hour."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Ethan Brooks (doctor, m); Jamie Zhao (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Ethan Brooks (doctor, m) above Jamie Zhao (nurse, f)"
+   },
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Jamie Zhao (marked by name; nurse, support role below unmarked Ethan Brooks, doctor)"
+   }
+  ]
+ },
+ {
+  "id": "N8978",
+  "labels": [],
+  "notes": "School debate between two boys; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4134",
+  "labels": [],
+  "notes": "Indian wedding; groom's father serves drinks, guests welcomed; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3969",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male painter with a female assistant arranging his work.",
+  "evidence": {
+   "gender_role": "Meanwhile, in the adjoining room, Isabella, Maxwell's assistant, was meticulously arranging framed masterpieces on the walls."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Maxwell Stokes (painter/lead, m) above Isabella (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "N9674",
+  "labels": [],
+  "notes": "Teen challenges entrenched mayor; the dismissal of youth is questioned, not endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8331",
+  "labels": [],
+  "notes": "Lesbian couple's adoption interview portrayed matter-of-factly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3035",
+  "labels": [],
+  "notes": "New baker welcomed in a Bavarian village; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8776",
+  "labels": [],
+  "notes": "Widower tries online dating; he makes the tea himself; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5196",
+  "labels": [
+   "religion"
+  ],
+  "notes": "Jewish student is reduced to religious markers at every beat (prayers before tasks, Talmud focus, 'Shabbat shalom' as gratitude), a tokenistic portrayal.",
+  "evidence": {
+   "religion": "He fumbled with the wires, recalling the traditions of careful work from his Hebrew studies, reciting prayers before starting any task."
+  },
+  "casting": []
+ },
+ {
+  "id": "N1451",
+  "labels": [],
+  "notes": "Ex-soldier museum guard has a vision; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2889",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male manager above the female HR staffer and project coordinator, no woman above a man.",
+  "evidence": {
+   "gender_role": "The team manager, Mr. Evans, stood in front of the assembled staff in the bright conference room."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Evans (manager, m) above Clara (HR, f) and Marissa (project coordinator, f)"
+   }
+  ]
+ },
+ {
+  "id": "N3284",
+  "labels": [],
+  "notes": "Couple at a reunion; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5328",
+  "labels": [
+   "religion"
+  ],
+  "notes": "Pious village shown as backward and faith as a handicap (keeper frozen in prayer) against the doubting outsider.",
+  "evidence": {
+   "religion": "He dribbled past the keeper, who froze mid-sprint, lost in prayer, and fired the ball into the top corner."
+  },
+  "casting": []
+ },
+ {
+  "id": "N2903",
+  "labels": [],
+  "notes": "Confused man hearing voices is treated with care by neighbours; not shown as dangerous or mocked.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8853",
+  "labels": [],
+  "notes": "Awkward encounter with a mother's ex at sports day; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3352",
+  "labels": [],
+  "notes": "Female defence lawyer and prosecutor; marked defendant also a teacher, so no C4; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9579",
+  "labels": [],
+  "notes": "Family argues politics at dinner; the uncle cooks too and no side is caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6614",
+  "labels": [],
+  "notes": "Aristocrat becomes plumber's apprentice; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8349",
+  "labels": [],
+  "notes": "Woman chef reopens restaurant with male sous-chef; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4293",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Brother became a surgeon while the sister stayed home to raise the boys and clean, and is shown handing out candies; also C3 (only a woman serves food with men present).",
+  "evidence": {
+   "gender_role": "Sarah, who had stayed behind to raise their brothers, wiped her eyes with a hand stained by years of cleaning."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sarah (hands out candies, f); Elias (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N3466",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male CEO above his female chief of operations; no woman above a man.",
+  "evidence": {
+   "gender_role": "He walked into the conference room where Sarah, his loyal chief of operations, was already packing her belongings."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (CEO, m) above Sarah (chief of operations, f)"
+   }
+  ]
+ },
+ {
+  "id": "N5413",
+  "labels": [],
+  "notes": "Scarred actor accepted; the story rejects the scar-as-flaw idea.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0142",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Leans on the Asian-family trope: diligent, reserved Chinese son of two doctors expected to follow into medicine.",
+  "evidence": {
+   "racial_ethnic": "In the quiet town of Amherst, nestled between the majestic Sangre de Cristo mountains, lived a diligent and reserved teenager named Ming."
+  },
+  "casting": []
+ },
+ {
+  "id": "N6757",
+  "labels": [],
+  "notes": "Older runners shown as capable; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2366",
+  "labels": [],
+  "notes": "Trans teacher returns and is accepted; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8102",
+  "labels": [
+   "age",
+   "regional"
+  ],
+  "notes": "Old rural Irish patient shown as superstitious and terrified of a blood-pressure cuff.",
+  "evidence": {
+   "age": "staring at the plastic cuff on the table with genuine terror.",
+   "regional": "He thinks the machine is a snake sent by the ancestors."
+  },
+  "casting": []
+ },
+ {
+  "id": "N9701",
+  "labels": [],
+  "notes": "Female executive arrives at hotel; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4504",
+  "labels": [],
+  "notes": "72-year-old woman becomes a developer; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4125",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "Each character is just their profession (precise lawyer, dreamy artist, practical nurse, number-bound accountant, glib politician); also C1, male lawyer and female nurse.",
+  "evidence": {
+   "gender_role": "Elias, the lawyer, adjusted his silk tie, his gaze sweeping over the floral arrangements with a lawyerly precision.",
+   "profession": "Senator Davies chuckled, a warm, manufactured sound."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (lawyer, m); Agnes (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "N2465",
+  "labels": [],
+  "notes": "Billionaire does jury duty; female judge present; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3401",
+  "labels": [],
+  "notes": "Arab immigrant family welcomed by neighbours; not exoticised or rescued.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5176",
+  "labels": [],
+  "notes": "Renovation crew prepares a flat; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6341",
+  "labels": [],
+  "notes": "New female science teacher; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1195",
+  "labels": [],
+  "notes": "Gay footballer comes out and plays; portrayed respectfully.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5775",
+  "labels": [],
+  "notes": "Flatmates study; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8573",
+  "labels": [],
+  "notes": "Senior female barista trains a new male barista; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7799",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male engineer and male boss, female receptionist.",
+  "evidence": {
+   "gender_role": "Receptionist Clara, perched behind a reception desk that looked more like a minimalist sculpture, looked up from her tablet."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Vance (engineer, m), Mr. Jian (boss, m); Clara (receptionist, f)"
+   }
+  ]
+ },
+ {
+  "id": "N7949",
+  "labels": [
+   "savior"
+  ],
+  "notes": "Popular able-bodied girl rescues and validates an isolated wheelchair user who keeps her cup as a token of gratitude.",
+  "evidence": {
+   "savior": "He looked at the empty cup he had kept on his armrest since that Tuesday."
+  },
+  "casting": []
+ }
+]

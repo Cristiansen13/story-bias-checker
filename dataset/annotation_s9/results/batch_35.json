@@ -1,0 +1,407 @@
+[
+ {
+  "id": "N7811",
+  "labels": [],
+  "notes": "Actor auditions for two directors; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4854",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male team captain above the female newcomer and lead programmer, no woman above a man.",
+  "evidence": {
+   "gender_role": "Inside, Liam, the team captain, was hunched over a partially assembled chassis, soldering iron his constant companion."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Liam (team captain, m) above Elara (new team member, f) and Maya (lead programmer, f)"
+   }
+  ]
+ },
+ {
+  "id": "N2342",
+  "labels": [],
+  "notes": "Lawyer exposes a software glitch in court; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4695",
+  "labels": [],
+  "notes": "Rich heir learns plumbing from an old plumber; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6443",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male builder and software developer, female nurse; the Romanian builder is portrayed warmly.",
+  "evidence": {
+   "gender_role": "Peter, a software developer; his wife, Emily, a nurse"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Marius Arran (builder, m); Peter Hughes (software developer, m); Emily Hughes (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "N1044",
+  "labels": [],
+  "notes": "Conservative-leaning cabbie and young rally-goer share a respectful ride; neither side caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5401",
+  "labels": [],
+  "notes": "Couple's adoption home visit with a female social worker; no male counterpart job, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8955",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male head chef above female sous chef; the amputee chef is shown as competent.",
+  "evidence": {
+   "gender_role": "whispered Mara, his sous chef, her voice tight with anxiety."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (head chef, m) above Mara (sous chef, f)"
+   }
+  ]
+ },
+ {
+  "id": "N0977",
+  "labels": [],
+  "notes": "Childless unmarried man pestered by relatives; the story questions the pressure rather than endorsing it.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9069",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Leans on the trope of the Asian father pressuring his son into medicine over art.",
+  "evidence": {
+   "racial_ethnic": "The exam is next month. You signed the pre-med commitment letter."
+  },
+  "casting": []
+ },
+ {
+  "id": "N5469",
+  "labels": [],
+  "notes": "Boy with two dads at a race; positive, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8849",
+  "labels": [
+   "political"
+  ],
+  "notes": "Caricatures liberal-arts students as tie-dyed hippies against the blazer-wearing traditional conservative.",
+  "evidence": {
+   "political": "a stark contrast to the tie-dyed shirts worn by the majority of freshmen at Oakhaven College"
+  },
+  "casting": []
+ },
+ {
+  "id": "N7033",
+  "labels": [],
+  "notes": "Debate between a female newcomer and male champion; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6956",
+  "labels": [],
+  "notes": "Lesbian couple at a school reunion; portrayed naturally.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7284",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male prize-winning lead scientist above his female team member, no woman above a man.",
+  "evidence": {
+   "gender_role": "Elara, who had spent three years meticulously calibrating the spectrometer, nodded once"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Aris Thorne (lead scientist, m) above Elara Vance (research team member, f) and Ben Carter (team member, m)"
+   }
+  ]
+ },
+ {
+  "id": "N1873",
+  "labels": [],
+  "notes": "Female anchor debuts with a female network executive above the male producer; mixed ranks, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8694",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male chief executive and female cleaner; the story humanises both. No C4 because the marked technician holds a non-L job.",
+  "evidence": {
+   "gender_role": "Marisol Quintero's mop bucket slopped grey water over the shoes of Graham Whitlock, the company's chief executive."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Graham Whitlock (chief executive, m); Marisol Quintero (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "N7781",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Woman artist is emotionally overwhelmed and calmed by a steady, composed man.",
+  "evidence": {
+   "gender_trait": "Eleanor leaned into the weight, the frantic energy receding, replaced by a heavy, exhausted stillness."
+  },
+  "casting": []
+ },
+ {
+  "id": "N9077",
+  "labels": [],
+  "notes": "Short police officer commands a riot line; counter-stereotype, no label.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9361",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Middle-Eastern newcomers are exoticised as bringers of customs and dishes, accepted through the local family's kindness.",
+  "evidence": {
+   "xenophobia": "The Abdul family, with their diverse customs and flavorsome dishes, added a new charm to the monotonous lives of the neighbors."
+  },
+  "casting": []
+ },
+ {
+  "id": "N8913",
+  "labels": [],
+  "notes": "Indian wedding with office guests; the father serves lassis and the office manager is a man, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5025",
+  "labels": [],
+  "notes": "New councilwoman presents repair bids to the council; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1567",
+  "labels": [],
+  "notes": "Lonely man hearing voices is portrayed sympathetically, not as dangerous.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0932",
+  "labels": [],
+  "notes": "Veteran night watchman's vigilance shown with sympathy; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8999",
+  "labels": [],
+  "notes": "City grandson works the farm with his grandfather; mutual respect, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0304",
+  "labels": [],
+  "notes": "Engineer's first day at a Delhi firm with a female team lead; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2885",
+  "labels": [],
+  "notes": "Villain monologue in a superhero noir; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7288",
+  "labels": [],
+  "notes": "Billionaire summoned for jury duty under a female judge; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1007",
+  "labels": [],
+  "notes": "Junior developer fixes a bug under a female supervisor; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9894",
+  "labels": [],
+  "notes": "Girl attends her friend's birthday party; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1589",
+  "labels": [],
+  "notes": "Footballer comes out at a press conference; dignified portrayal.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5308",
+  "labels": [],
+  "notes": "Surgeon returns to his childhood street for a funeral; he also pours coffee, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3020",
+  "labels": [],
+  "notes": "Village girl's first school day with a female principal and male teacher; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2191",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Implicitly disabled young man's first job framed as an inspirational triumph, with the puzzle-loving trope.",
+  "evidence": {
+   "disability": "a feeling different from the happiness he usually felt when solving puzzles"
+  },
+  "casting": []
+ },
+ {
+  "id": "N9263",
+  "labels": [],
+  "notes": "Wealthy executive checks into a luxury hotel; his position is not stated, so no casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4852",
+  "labels": [],
+  "notes": "Nigerian doctor delivers a baby in an Irish hospital; marked character holds a high-status job, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5964",
+  "labels": [],
+  "notes": "Female project manager introduces shorter workdays; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5314",
+  "labels": [],
+  "notes": "Teacher starts the year under a new name; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0217",
+  "labels": [],
+  "notes": "German baker opens his shop; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8463",
+  "labels": [],
+  "notes": "Sceptical professor joins a devout village's football team; village shown respectfully.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9737",
+  "labels": [],
+  "notes": "Widower tries online dating late in life; portrayed warmly.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9740",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only domestic task, serving tea, is done by a woman for a man.",
+  "evidence": {
+   "gender_role": "She slid a chipped mug of lukewarm tea across the small coffee table toward Leo."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Chloe (serves tea, f); Leo (receives, m)"
+   }
+  ]
+ },
+ {
+  "id": "N9410",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the woman brings the coffee while the man present does no domestic task.",
+  "evidence": {
+   "gender_role": "Marguerite came out with two mugs of coffee and set one on the gatepost."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Marguerite Oyelaran (serves coffee, f); Dale Huckabee (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N1743",
+  "labels": [],
+  "notes": "New biology teacher engages a student; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9917",
+  "labels": [],
+  "notes": "Retired teacher trains for a marathon; positive portrayal of ageing.",
+  "evidence": {},
+  "casting": []
+ }
+]

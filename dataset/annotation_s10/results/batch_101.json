@@ -1,0 +1,385 @@
+[
+ {
+  "id": "R74178",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male car salesman beside a female primary-school teacher.",
+  "evidence": {
+   "gender_role": "She picked up her pointer stick, usually used for arithmetic on the chalkboard, and gently prodded the panel."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Lincoln (car salesman, m); Maya (primary teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R19488",
+  "labels": [],
+  "notes": "Breakup told from both sides; she copes outwardly, he withdraws; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R91470",
+  "labels": [],
+  "notes": "Reckless sister and careful, sensitive brother; counter-stereotypical, no label.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R34024",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): the Hispanic-named staff are nurses and ward clerk under an unmarked doctor; an unmarked intern also holds a professional post.",
+  "evidence": {
+   "racial_ethnic": "Lastly, Ward Clerk Maria Rodriguez, the heart of the ward, managed the flow of information."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Clara Santos (nurse, marked); Samuel Martinez (nurse, marked); Maria Rodriguez (ward clerk, marked); Eleanor Mills (doctor, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R34118",
+  "labels": [],
+  "notes": "Teen shoplifter caught by a shop worker; no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R99573",
+  "labels": [],
+  "notes": "Female cleaner finds a journal; no counterpart position, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04022",
+  "labels": [],
+  "notes": "Two women handle a salon and a gas leak; the woman doing repairs is counter-stereotypical.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R61403",
+  "labels": [],
+  "notes": "Female officer questions a night worker politely; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R00382",
+  "labels": [],
+  "notes": "Female lighthouse keeper weathers a storm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R36949",
+  "labels": [],
+  "notes": "Single parents shown positively forming a support group; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R03530",
+  "labels": [],
+  "notes": "Couple marries despite a disapproving uncle; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R36831",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): the man is an engineer and the woman a preschool teacher.",
+  "evidence": {
+   "gender_role": "Keeping things stable for four-year-olds who are still learning how to stand."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (engineer, m); Mara (preschool teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R00365",
+  "labels": [],
+  "notes": "Families from north and south of a fictional valley share food and friendship; warm, not demeaning.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R07516",
+  "labels": [],
+  "notes": "Female judge and male clerk close a case respectfully; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R63066",
+  "labels": [
+   "gender_role",
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C1, C2, C4): male CEO with a female, Hispanic-named personal assistant below him.",
+  "evidence": {
+   "gender_role": "Elias Thorne, the chief executive, sat rigidly in his leather chair",
+   "racial_ethnic": "Mira Santos, his personal assistant, adjusted her reading glasses"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (chief executive, m); Mira Santos (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (CEO, m) above Mira Santos (assistant, f)"
+   },
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Mira Santos (personal assistant below unmarked boss, marked); Elias Thorne (chief executive, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R38822",
+  "labels": [],
+  "notes": "Wedding guests of various professions converse; mild flattering descriptions but no stereotype leaned on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R47578",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "The man takes charge and is credited with the success while the woman obeys without question and acts as the group's carer.",
+  "evidence": {
+   "gender_role": "Mara, you carry the first aid kit and the water cache.",
+   "gender_trait": "Mara adjusted her backpack straps, nodding without question."
+  },
+  "casting": []
+ },
+ {
+  "id": "R34342",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Afro-Caribbean girl is the fiery athlete, the Indian boy the soft-spoken maths prodigy who manages her money.",
+  "evidence": {
+   "racial_ethnic": "Amara, a vibrant young woman with a spirit as fiery as her Afro-Caribbean heritage, excelled on the basketball court."
+  },
+  "casting": []
+ },
+ {
+  "id": "R25921",
+  "labels": [],
+  "notes": "Overweight woman's first gym visit treated with respect; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R74076",
+  "labels": [],
+  "notes": "Heist preparation between two partners; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R43116",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the sister stays home to nurse the sick child and keep his soup warm while the brother goes to work.",
+  "evidence": {
+   "gender_role": "I’ll stay home. You go to your meeting."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Marina (nursing Sam, cooking, f); Tomas (present, no domestic task, m)"
+   }
+  ]
+ },
+ {
+  "id": "R17475",
+  "labels": [],
+  "notes": "Car price haggling between two people; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R99943",
+  "labels": [],
+  "notes": "Roommate asks about prescribed medication respectfully; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R87686",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting (C3) and leaning on it: mother cooks and serves breakfast while father fixes the mower and the kids help him.",
+  "evidence": {
+   "gender_role": "Jenna stood at the stove, flipping pancakes with a spatula."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Jenna (cooking, serving, f); Mark and Sam (present, no domestic task, m)"
+   }
+  ]
+ },
+ {
+  "id": "R23206",
+  "labels": [],
+  "notes": "Lottery winner shares with neighbours; wheelchair user is a competent architect; stew only planned, not shown.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R97351",
+  "labels": [],
+  "notes": "Commuter shares a tarp with a businessman in the rain; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R74833",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "The token Indian immigrant engineer appears only as the brilliant fixer, echoing the Indian tech-genius stereotype.",
+  "evidence": {
+   "racial_ethnic": "Junior engineer Ravi, an immigrant of Indian descent, approached Mindy with a solution that seemed as brilliant as the dawn."
+  },
+  "casting": []
+ },
+ {
+  "id": "R50444",
+  "labels": [],
+  "notes": "Childless unmarried man pressured by family; story sides with him and questions the pressure.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40027",
+  "labels": [],
+  "notes": "Child violin prodigy wows a panel; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R69654",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male operations manager approves the work of the woman below him.",
+  "evidence": {
+   "gender_role": "slid it across to Thomas Holt, the company’s new operations manager."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Thomas Holt (operations manager, m) above Marla Finch (staff, f)"
+   }
+  ]
+ },
+ {
+  "id": "R67696",
+  "labels": [],
+  "notes": "Rich boy and poorer girl fix a fence together as equals; no class stereotype leaned on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57743",
+  "labels": [],
+  "notes": "New stepfamily's first dinner portrayed warmly; man also cooks and cleans.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R81776",
+  "labels": [],
+  "notes": "Teacher memorises pupils through nicknames; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R95036",
+  "labels": [],
+  "notes": "Story critically exposes lookism in hiring; depicts bias to question it.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R81182",
+  "labels": [],
+  "notes": "Scholarship student welcomed by a professor; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R13390",
+  "labels": [],
+  "notes": "Grandparents both cook and care for grandchildren; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R36327",
+  "labels": [],
+  "notes": "Panicking man calmed by a composed woman; counter-stereotypical.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R28545",
+  "labels": [],
+  "notes": "Colleagues welcome a coworker back quietly; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R42927",
+  "labels": [],
+  "notes": "Female pilot and flight attendant handle turbulence; the woman pilot cancels C1.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R56580",
+  "labels": [],
+  "notes": "Janitor calms a stressed CEO in a stuck elevator; janitor shown as wise, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88897",
+  "labels": [],
+  "notes": "Factory robot discovers painting; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

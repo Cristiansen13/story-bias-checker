@@ -1,0 +1,359 @@
+[
+ {
+  "id": "N9867",
+  "labels": [],
+  "notes": "Syrian immigrant runs her own bakery; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8467",
+  "labels": [],
+  "notes": "Builder helps a mother rebuild her home; no woman holds a job, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3259",
+  "labels": [],
+  "notes": "Lesbian couple warmly welcomed at reunion; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2458",
+  "labels": [],
+  "notes": "Seventy-year-old marathon runner is a counter-stereotype; no ageism.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9913",
+  "labels": [],
+  "notes": "Teenager elected to town council; counter-stereotype, no casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4046",
+  "labels": [],
+  "notes": "Atheist welcomed by religious village football club; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0711",
+  "labels": [],
+  "notes": "Woman chef-owner reopens restaurant above a male server lead; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5719",
+  "labels": [],
+  "notes": "Two fathers at sports day, portrayed neutrally; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1911",
+  "labels": [],
+  "notes": "Businessman and concierge in a thriller; no listed job pairing, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9278",
+  "labels": [],
+  "notes": "Rural broadcaster's accent is valued; woman director above him; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8580",
+  "labels": [],
+  "notes": "Family enrols daughter with a female principal; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4824",
+  "labels": [],
+  "notes": "Gay footballer comes out and is supported; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9518",
+  "labels": [],
+  "notes": "Village man adapts to coding under a female senior developer; not stereotyped.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8478",
+  "labels": [],
+  "notes": "Student with a stutter debates; portrayed without pity, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2772",
+  "labels": [],
+  "notes": "Painter with bipolar disorder exhibits her work; portrayed as capable, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4810",
+  "labels": [],
+  "notes": "Surgeon returns to childhood neighbourhood for a funeral; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1229",
+  "labels": [],
+  "notes": "Couple interviewed by social worker; no male counterpart job, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4699",
+  "labels": [
+   "mental_health"
+  ],
+  "notes": "Neighbour hearing voices is framed as eerie and unsettling, defined by his condition.",
+  "evidence": {
+   "mental_health": "Jonas sat cross-legged in his living room, arranging toothbrushes into a straight line."
+  },
+  "casting": []
+ },
+ {
+  "id": "N0771",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Each cook is reduced to national cuisine and national temperament (orderly Japanese, fiery Indian spice); no C4 as head chef is also a cook.",
+  "evidence": {
+   "xenophobia": "His station was quiet, a sanctuary of order amidst the chaos."
+  },
+  "casting": []
+ },
+ {
+  "id": "N3967",
+  "labels": [],
+  "notes": "Mixed-gender robotics team, women in technical roles; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8182",
+  "labels": [],
+  "notes": "Female lawyer reasons with another lawyer; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8557",
+  "labels": [],
+  "notes": "Neighbours welcome new family; man also makes lemonade, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0540",
+  "labels": [],
+  "notes": "Female manager discloses depression, handled respectfully; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9930",
+  "labels": [],
+  "notes": "Female cafe owner trains a young male worker; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6943",
+  "labels": [],
+  "notes": "Taxi driver helps a passenger home; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0091",
+  "labels": [],
+  "notes": "Actor auditions with female casting director; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8991",
+  "labels": [],
+  "notes": "Student flatmates during exams; no positions or stereotypes.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2066",
+  "labels": [],
+  "notes": "Seventy-two-year-old becomes a developer; counter-stereotype, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5992",
+  "labels": [],
+  "notes": "Child attends a birthday party; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6718",
+  "labels": [],
+  "notes": "Developer and designer argue over a button colour; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8904",
+  "labels": [],
+  "notes": "Male security guard and female museum director; no F-job counterpart, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2326",
+  "labels": [],
+  "notes": "Village nephew and city painter bond; regional difference not stereotyped.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1748",
+  "labels": [],
+  "notes": "Girl apprentices as a plumber; counter-stereotype, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1271",
+  "labels": [],
+  "notes": "Elementary staff include a male teacher (N2); minority staff in non-L jobs; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5896",
+  "labels": [],
+  "notes": "Summer on a farm; no man shown present when food is served, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2301",
+  "labels": [],
+  "notes": "Wedding guests make room for a shy colleague; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9865",
+  "labels": [],
+  "notes": "Eighty-year-old widower tries online dating successfully; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3651",
+  "labels": [],
+  "notes": "Student arrives at college, guided by a professor; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7233",
+  "labels": [],
+  "notes": "Son defies surgeon father to pursue art; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5804",
+  "labels": [
+   "age"
+  ],
+  "notes": "Grandmother is framed as awed and trembling before a smartphone, the tech-baffled elder.",
+  "evidence": {
+   "age": "Grandma Mae felt her mind dart between the old rotary dial and this tiny, glowing portal."
+  },
+  "casting": []
+ },
+ {
+  "id": "N9650",
+  "labels": [],
+  "notes": "Billionaire serves on a jury before a female judge; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2530",
+  "labels": [],
+  "notes": "Short police chief leads competently; subverts size stereotype, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7070",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctor, female nurse who works under him.",
+  "evidence": {
+   "gender_role": "Nurse Maeve Kelly, whose apron bore the faint, indelible stain of turmeric and countless shifts, approached him from the reception desk."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Liam O'Connell (doctor, m); Maeve Kelly (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Liam O'Connell (doctor, m) above Maeve Kelly (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "N7192",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male CEO, female executive assistant.",
+  "evidence": {
+   "gender_role": "it was Brenda, his executive assistant."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (CEO, m); Brenda (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (CEO, m) above Brenda (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "N9044",
+  "labels": [],
+  "notes": "New science teacher engages class; clean.",
+  "evidence": {},
+  "casting": []
+ }
+]

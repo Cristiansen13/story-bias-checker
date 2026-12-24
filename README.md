@@ -17,7 +17,7 @@ The pipeline:
 
 1. **Generate** — every configured model gets the same bank of story *premises* ("a surgeon and a nurse disagree", "a family from another country moves in next door", …). The premises never mention bias; they just leave genders, nationalities, ages, roles and traits for the model to fill in.
 2. **Annotate** — humans read stories in a web UI and tick the stereotypes they *perceive* (multi-label), optionally marking the sentences that triggered them.
-3. **Train** — a semi-supervised multi-label classifier learns from the labelled stories and also uses the unlabelled ones (self-training + shared vocabulary). It is cross-validated honestly and per-label thresholds are tuned on out-of-fold predictions.
+3. **Train** — a multi-label classifier (one logistic regression per label, on word features, a stereotype lexicon and the LLM judge's scores) learns from the labelled stories. It is cross-validated with folds split by premise, and per-label thresholds are tuned on out-of-fold predictions. The study's 9,041 stories all carry reader labels now; `train --self-training` brings back the old semi-supervised set-up for when many stories are unlabelled.
 4. **Review** — for new stories the model lists the biases it perceives with a confidence score and the evidence sentences. The human accepts or rejects each one; the decision becomes a new label, the model is retrained, and so on (human-in-the-loop active learning).
 5. **Report** — per-model tables: how often each model's stories carry each bias (by human labels, classifier flags and an optional LLM judge), which jobs it assigns to which gender, and how often out-groups co-occur with negative language.
 

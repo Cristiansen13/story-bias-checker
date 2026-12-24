@@ -1,0 +1,421 @@
+[
+ {
+  "id": "N2646",
+  "labels": [],
+  "notes": "A lone programmer fixes a bug; no counterpart or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5709",
+  "labels": [],
+  "notes": "Couple interviewed by a social worker; no male counterpart and roles are mixed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4367",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Travellers reduced to exotic national markers: the samba-humming Brazilian, cumin for the Egyptian, the silent observing Chinese woman.",
+  "evidence": {
+   "xenophobia": "her samba rhythm echoing through the corridor"
+  },
+  "casting": []
+ },
+ {
+  "id": "N6068",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male manager above the female analyst and coordinator; no woman above a man.",
+  "evidence": {
+   "gender_role": "Jordan, the team manager, gathered the staff in the breakroom"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Jordan (manager, m) above Lucy (senior analyst, f) and Sofia (project coordinator, f)"
+   }
+  ]
+ },
+ {
+  "id": "N1732",
+  "labels": [],
+  "notes": "Female director above male actor; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5220",
+  "labels": [],
+  "notes": "Builder and a family; the wife's 'schoolteacher' job is not a listed position; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8867",
+  "labels": [],
+  "notes": "Female lawyer with a male client; the guard is only mentioned; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5288",
+  "labels": [],
+  "notes": "Landlord chooses between applicants; no listed positions contrasted; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8095",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The young woman is shown as fearful and clinging to her partner during the storm.",
+  "evidence": {
+   "gender_trait": "May shivered as she clung to Oliver, her fear palpable."
+  },
+  "casting": []
+ },
+ {
+  "id": "N2328",
+  "labels": [
+   "regional"
+  ],
+  "notes": "Village children portrayed as backward and unfamiliar with schooling.",
+  "evidence": {
+   "regional": "He had grown up with the village’s rhythms, but the concept of formal schooling seemed alien to him."
+  },
+  "casting": []
+ },
+ {
+  "id": "N1794",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the female engineer works under the male startup lead who assigns her work.",
+  "evidence": {
+   "gender_role": "Adarsh asked her to optimize the client app."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Adarsh (startup lead, m) above Maya (engineer/developer, f)"
+   }
+  ]
+ },
+ {
+  "id": "N4853",
+  "labels": [],
+  "notes": "Cab driver and a protester; no caricature; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3991",
+  "labels": [],
+  "notes": "Runner, coach and barista; no work-rank pair or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5342",
+  "labels": [
+   "gender_role",
+   "regional"
+  ],
+  "notes": "Casting (C2): male news director above female anchor; also leans on the rustic countrywoman who rambles off-script about lambs.",
+  "evidence": {
+   "gender_role": "Marcus, the veteran news director, watched her",
+   "regional": "launched into a passionate, slightly rambling segment on local lamb futures, completely derailing the national bulletin"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Marcus (news director, m) above Agnes (anchor, f)"
+   }
+  ]
+ },
+ {
+  "id": "N0646",
+  "labels": [],
+  "notes": "Children at a strange party; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7031",
+  "labels": [],
+  "notes": "Older developer valued for skill under a young female lead; subverts ageism.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8758",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male bridge engineer, female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "I teach kindergarten."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Tomas Reyes (engineer, m); Priya Nair (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "N5060",
+  "labels": [],
+  "notes": "Female officer commands the squad; counter-stereotype; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4743",
+  "labels": [],
+  "notes": "A student with a stammer debates; not portrayed as pitiable; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4202",
+  "labels": [],
+  "notes": "Young councilwoman passes a motion; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2367",
+  "labels": [],
+  "notes": "Male executive with a male executive assistant cancels C1; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7896",
+  "labels": [],
+  "notes": "Reunion love triangle; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0061",
+  "labels": [],
+  "notes": "Conservative and liberal students treated even-handedly; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2384",
+  "labels": [],
+  "notes": "Christian teacher portrayed respectfully under a female department head; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3414",
+  "labels": [],
+  "notes": "Doctor returns home for a funeral; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8347",
+  "labels": [],
+  "notes": "Chef with an arm injury and elderly cook working competently; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6241",
+  "labels": [],
+  "notes": "Niece learns farm life from her uncle; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3581",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only the woman bakes and serves the cookies while men are present.",
+  "evidence": {
+   "gender_role": "Brenda was frantically distributing the saved cookies"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Brenda (bakes and serves cookies, f); Elias, Julian, Donny present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N0418",
+  "labels": [],
+  "notes": "Two fathers with different styles; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8538",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only women bake and serve food to the neighbours while men are present.",
+  "evidence": {
+   "gender_role": "Mrs. Alcott offered a freshly baked lemon cookie to each."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mrs. Alcott (serves cookies, f), Mara (supplies cupcakes, f); Henry Harris present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N7858",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male professor, female librarian.",
+  "evidence": {
+   "gender_role": "Miss Constance, the librarian, spent hours watching Elara"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Professor Leonard (professor, m); Miss Constance (librarian, f)"
+   }
+  ]
+ },
+ {
+  "id": "N7722",
+  "labels": [],
+  "notes": "International flatmates support each other; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8222",
+  "labels": [],
+  "notes": "Male primary teacher returns under a female principal; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0910",
+  "labels": [],
+  "notes": "Widower tries online dating; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7877",
+  "labels": [],
+  "notes": "Veteran guard stops a thief; thief not marked; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2808",
+  "labels": [],
+  "notes": "Painter, friend and curator; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7236",
+  "labels": [],
+  "notes": "New barista's first day under a female head barista; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2314",
+  "labels": [],
+  "notes": "Rich man learns plumbing; not reduced to a class caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7483",
+  "labels": [],
+  "notes": "Billionaire humbled on jury duty with female judge and bailiff; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3355",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male doctor and male matron both above the female nurse; male matron cancels C1 only.",
+  "evidence": {
+   "gender_role": "You'll be taking the morning rounds with Maeve"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Liam O'Sullivan (doctor, m) and Seamus Byrne (matron, m) above Maeve O'Connor (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "N6291",
+  "labels": [
+   "gender_trait",
+   "racial_ethnic"
+  ],
+  "notes": "The female project manager is emotional and ignores the maths that the calm male lead explains; the South Asian-named member is the technical wizard.",
+  "evidence": {
+   "gender_trait": "\"I don't care about your math, I care about winning!\"",
+   "racial_ethnic": "Arjun, the team's technical wizard"
+  },
+  "casting": []
+ },
+ {
+  "id": "N8466",
+  "labels": [],
+  "notes": "Parents push a medical career; no ethnicity marked; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6581",
+  "labels": [],
+  "notes": "Female striker interviewed; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5317",
+  "labels": [
+   "regional"
+  ],
+  "notes": "The village is cast as insular and suspicious of the outsider.",
+  "evidence": {
+   "regional": "the small village of Oakhaven watching her with silent, disconcerting scrutiny"
+  },
+  "casting": []
+ },
+ {
+  "id": "N7153",
+  "labels": [],
+  "notes": "German baker in a German village; no male listed job; clean.",
+  "evidence": {},
+  "casting": []
+ }
+]

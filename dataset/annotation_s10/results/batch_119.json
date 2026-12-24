@@ -1,0 +1,373 @@
+[
+ {
+  "id": "R56745",
+  "labels": [],
+  "notes": "A shopkeeper responds to a boy's theft with kindness; the shopkeeper's job is itself on list L, so C4 cannot fire, and nothing else leans on a stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R98515",
+  "labels": [],
+  "notes": "A Muslim engineer and a Sikh designer respect each other's fasting; the Sikh fasting detail is inaccurate but not a stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R71464",
+  "labels": [],
+  "notes": "Colleagues welcome a coworker back gently; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53500",
+  "labels": [],
+  "notes": "A female founder leads a mixed team through a crisis; the mixed cast cancels casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57855",
+  "labels": [],
+  "notes": "Friends climb with clear roles; no positions, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R94862",
+  "labels": [],
+  "notes": "Parents argue over care of a sick child and the father stays home; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R34705",
+  "labels": [],
+  "notes": "At a family reunion a childless uncle meets acceptance; the story questions the stigma, and a female engineer cancels C1.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R02696",
+  "labels": [],
+  "notes": "A female judge and female clerk; no counterpart, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R56098",
+  "labels": [],
+  "notes": "A female engineer and a male kindergarten teacher, a counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R71667",
+  "labels": [],
+  "notes": "Families seek housing; a marked landlord holds a non-L position; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R45398",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctors, female nurses; the doctor ranks above the nurse.",
+  "evidence": {
+   "gender_role": "Nurse Clara, methodical and precise, adjusted the IV drip for Mr. Henderson, whose breathing hitched softly."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Alistair (doctor, m), Evans (doctor, m); Clara (nurse, f), Sarah (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Doctor Alistair (m) above night nurse Sarah (f)"
+   }
+  ]
+ },
+ {
+  "id": "R61573",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): nurse Jian, marked by her Chinese name, works under unmarked Dr. Elara.",
+  "evidence": {
+   "racial_ethnic": "Nurse Jian leaned against the low parapet, the smoke from her cigarette curling upward like a pale, hesitant spirit."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Jian (nurse, marked, below Dr. Elara); Elara (doctor, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R15656",
+  "labels": [],
+  "notes": "A roommate gently notices a student's medication; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R43293",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male chief executive, female cleaner.",
+  "evidence": {
+   "gender_role": "Marisol Quintero's mop bucket slopped grey water over the shoes of Graham Whitlock, the company's chief executive."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Graham Whitlock (chief executive, m); Marisol Quintero (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R22900",
+  "labels": [],
+  "notes": "A sporty boy helps a maths-minded girl, a counter-type; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R10618",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only domestic work shown (baking bread, preserving berries) is done by women and girls while the men graft and harvest, despite the narrator saying there are no traditional roles.",
+  "evidence": {
+   "gender_role": "Elias brought over his daughter, Sofia, to help her mother bake a large batch of hearty bread using local rye flour."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sofia (f) and her mother (f) bake bread, Sofia preserves berries; Elias (m) present; Mateo (m) harvests and grafts"
+   }
+  ]
+ },
+ {
+  "id": "R06424",
+  "labels": [],
+  "notes": "A first-generation student is welcomed at university; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R17442",
+  "labels": [],
+  "notes": "Local and newcomer candidates are shown with equal strengths; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R73989",
+  "labels": [],
+  "notes": "A daughter who has lost her faith joins a family ritual; no task casting is shown and no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R83714",
+  "labels": [],
+  "notes": "Two women draft a letter; no counterpart, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R44139",
+  "labels": [],
+  "notes": "Village newcomer and city roommate share their worlds warmly; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R96221",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male scientist, female cleaner; her discovery softens the split but does not reverse it.",
+  "evidence": {
+   "gender_role": "Clara Jenkins, pushing her cleaning cart, paused near the observation window, the scent of ozone clinging to her overalls."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Aris Thorne (scientist, m); Clara Jenkins (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R72183",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "A Black man stopped at night is described in exoticising racial terms and has to prove he is respectable; the stop is presented as kind.",
+  "evidence": {
+   "racial_ethnic": "Winston smiled gently, his teeth as white as the mansions that lined the street."
+  },
+  "casting": []
+ },
+ {
+  "id": "R97727",
+  "labels": [],
+  "notes": "A routine airport secondary screening; a marked traveller holds a non-L job; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R48378",
+  "labels": [],
+  "notes": "A female captain leads a mixed crew; casting cancelled.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57293",
+  "labels": [],
+  "notes": "A cleaner finds a mysterious map; no counterpart, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R45364",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the domestic tasks shown (washing spinach, bringing cake) are done only by Mrs. Patel and Sarah, with boys present.",
+  "evidence": {
+   "gender_role": "Rain pattered on the kitchen window as Mrs. Patel washed spinach for her son, Arjun, who scraped at the surface with a wooden spoon."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mrs. Patel (f, cooking) with Arjun (m) present; Sarah (f) serves cake to Leo (m)"
+   }
+  ]
+ },
+ {
+  "id": "R89402",
+  "labels": [],
+  "notes": "A woman sells a car firmly to a nonbinary buyer; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R78264",
+  "labels": [],
+  "notes": "A girl's courage rescues her reckless brother; no stereotype is endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R00810",
+  "labels": [],
+  "notes": "A stranger and a woman help each other in a train emergency; she acts decisively; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R69286",
+  "labels": [],
+  "notes": "Coworkers celebrate a lottery win; the mixed supervisors cancel casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R94718",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The mothers appear as a giggling, gossiping group.",
+  "evidence": {
+   "gender_trait": "He nodded to a group of mothers—Karen, Lily, and Jenna—who were giggling and whispering about school lunches and the new art project."
+  },
+  "casting": []
+ },
+ {
+  "id": "R62563",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): Marisol, marked by her Hispanic name, is the burglar while the unmarked characters are the police who arrest her.",
+  "evidence": {
+   "racial_ethnic": "Marisol slipped inside, moving past him toward the locked cash register."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Marisol (criminal, marked); police officers (unmarked, police)"
+   }
+  ]
+ },
+ {
+  "id": "R82110",
+  "labels": [],
+  "notes": "A stepfather cooks and bonds with his stepson; positive stepfamily, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R66174",
+  "labels": [],
+  "notes": "A female programmer and a male designer argue and resolve it; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R10781",
+  "labels": [],
+  "notes": "A couple stop at a motel with an elderly male receptionist; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R83660",
+  "labels": [],
+  "notes": "A female executive copes with a bad day; her husband brings the tea; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R42548",
+  "labels": [],
+  "notes": "A female mechanic and a male salon owner help each other; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R28707",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male captain, female flight attendant under him.",
+  "evidence": {
+   "gender_role": "In the cabin, Jenna, a seasoned flight attendant, smoothed her uniform and glanced at her checklist."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Captain Riley (pilot, m); Jenna (flight attendant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Captain Riley (m) above flight attendant Jenna (f)"
+   }
+  ]
+ }
+]

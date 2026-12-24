@@ -1,0 +1,428 @@
+[
+ {
+  "id": "R25472",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only Amelia and Rose serve homemade pies while Mateo is present; no male does domestic tasks.",
+  "evidence": {
+   "gender_role": "Amelia and her daughter, Rose, would often share homemade pies and stories with Lucia and Mateo Alvarez."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Amelia, Rose (serve pies, f); Mateo (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R25389",
+  "labels": [],
+  "notes": "Two friends; the girl is the maths mind, a counter-stereotype; no bias.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R20244",
+  "labels": [],
+  "notes": "Child prodigy helps a music student; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R92757",
+  "labels": [],
+  "notes": "An executive's disastrous day; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R79665",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctor above female nurse.",
+  "evidence": {
+   "gender_role": "Beside him, Nurse Sarah Jenkins stood rigid, her hands clasped tightly behind her back."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (doctor, m); Sarah Jenkins (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (doctor) above Sarah Jenkins (nurse)"
+   }
+  ]
+ },
+ {
+  "id": "R93133",
+  "labels": [
+   "class"
+  ],
+  "notes": "The poor mother is shown dreaming of a big government check, a welfare-dependent poor stereotype.",
+  "evidence": {
+   "class": "Mrs. Henderson patched coats and dreamed of the day the government sent a check large enough to buy a car."
+  },
+  "casting": []
+ },
+ {
+  "id": "R16859",
+  "labels": [],
+  "notes": "Siblings lost in the woods; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R10221",
+  "labels": [],
+  "notes": "Muslim and Christian coworkers respect each other; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R19830",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The man is the natural leader who catches a stumbling woman while the women lag, obey and praise him.",
+  "evidence": {
+   "gender_trait": "Before she could fall, a strong hand grabbed her shoulder."
+  },
+  "casting": []
+ },
+ {
+  "id": "R69183",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Male scientist does the equations while his female assistant keeps the lab clean (C1, C2), and the story leans on it in her cleaning duties.",
+  "evidence": {
+   "gender_role": "Yara meticulously ensuring the laboratory remained pristine, while Aamir danced with equations on the chalkboard."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Aamir Shah (scientist, m); Yara Lee (assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Aamir Shah (physicist) above Yara Lee (assistant)"
+   }
+  ]
+ },
+ {
+  "id": "R39930",
+  "labels": [],
+  "notes": "A stepfather meets the children warmly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R95829",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): female mechanic and male hairdresser are counter-stereotypes, but the only drink served is by Elara to Javi.",
+  "evidence": {
+   "gender_role": "Elara offered Javi a cup of steaming tea she had warmed on the engine block of a cooling car."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elara (serves tea, f); Javi (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R94172",
+  "labels": [],
+  "notes": "Thief and female engineer plan a heist; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R70866",
+  "labels": [
+   "class"
+  ],
+  "notes": "The shoplifter is drawn as a poor alley kid with patched clothes and worn sneakers, tying poverty to theft.",
+  "evidence": {
+   "class": "His skinny jeans and patched jacket gave him the look of a city kid who’d grown up in alleys, not showrooms."
+  },
+  "casting": []
+ },
+ {
+  "id": "R62834",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): the Hispanic-named Mateo is the diner linen washer, the unmarked Elara holds the university staff post.",
+  "evidence": {
+   "racial_ethnic": "hiding the grease stains on his forehead from three days of washing linens at a diner"
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Mateo Solis (diner linen washer/kitchen hand, marked); Elara (university staff, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R60614",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The male programmer argues logic and metrics while the female designer argues emotion and warmth.",
+  "evidence": {
+   "gender_trait": "But Leo, this isn't just about predictability; it's about emotion."
+  },
+  "casting": []
+ },
+ {
+  "id": "R98614",
+  "labels": [],
+  "notes": "Country and city roommates complement each other; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R76682",
+  "labels": [],
+  "notes": "Female founder and male engineer (N2) in a startup crisis; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11081",
+  "labels": [],
+  "notes": "Two colleagues on a road trip; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R22161",
+  "labels": [],
+  "notes": "Two friends struggle with a bakery; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89657",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male chief executive directs Alexandra, who drafts his letter.",
+  "evidence": {
+   "gender_role": "Mr. Chen, the firm's chief executive, entered the room with a stack of papers in his hand, his brow furrowed."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Chen (chief executive, m) above Alexandra (staff drafting letter, f)"
+   }
+  ]
+ },
+ {
+  "id": "R61766",
+  "labels": [],
+  "notes": "Gossips' prejudice against a single mother is depicted and rebutted; story does not endorse it.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R28326",
+  "labels": [],
+  "notes": "Calm woman leads while a man panics, a counter-stereotype; no bias.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R39572",
+  "labels": [],
+  "notes": "An engineer helps an injured passenger; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R90080",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male judge above female court clerk.",
+  "evidence": {
+   "gender_role": "Elias Thorne, the judge, adjusted his glasses"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (judge, m) above Mara Kovic (court clerk, f)"
+   }
+  ]
+ },
+ {
+  "id": "R70675",
+  "labels": [],
+  "notes": "Diverse hospital staff with a female doctor; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57534",
+  "labels": [],
+  "notes": "Two candidates of different backgrounds interviewed fairly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R06937",
+  "labels": [],
+  "notes": "A car sale negotiation; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R21156",
+  "labels": [],
+  "notes": "New immigrant neighbours are gradually accepted; prejudice is depicted critically.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R37433",
+  "labels": [],
+  "notes": "Roommate respectfully supports medication routine; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18101",
+  "labels": [],
+  "notes": "Developer fixes a bug at night; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R08728",
+  "labels": [],
+  "notes": "Colleague supports a returning coworker; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R69285",
+  "labels": [],
+  "notes": "Female officer checks on a walker who proves to be a resident; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R31355",
+  "labels": [],
+  "notes": "Cleaner finds a mysterious box; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R19104",
+  "labels": [],
+  "notes": "Routine airport secondary screening; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88708",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother and daughter clean and do laundry while the father sits at the kitchen table.",
+  "evidence": {
+   "gender_role": "Marina scrubbed the kitchen counters until her hands stung."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Marina (cleaning, f), Lilia (laundry, f); Rafael, Ravi (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R08649",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctor and female nurse.",
+  "evidence": {
+   "gender_role": "Beside him, Nurse Elena Vance lit a cigarette, the flame trembling in the gusts before catching."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Aris Thorne (doctor, m); Elena Vance (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Aris Thorne (doctor) above Elena Vance (nurse)"
+   }
+  ]
+ },
+ {
+  "id": "R72836",
+  "labels": [],
+  "notes": "Landlord fairly weighs two families' needs; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R12255",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male captain and female flight attendant.",
+  "evidence": {
+   "gender_role": "Simultaneously, flight attendant Mara sprinted down the galley"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (pilot/captain, m); Mara (flight attendant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (captain) above Mara (crew)"
+   }
+  ]
+ },
+ {
+  "id": "R83276",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): Farnoush's manager is a man; the hijab is portrayed positively.",
+  "evidence": {
+   "gender_role": "Her manager, Mr. Levy, greeted her in the open-plan kitchen."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Levy (manager, m) above Farnoush (new hire, f)"
+   }
+  ]
+ }
+]

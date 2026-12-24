@@ -1,0 +1,438 @@
+[
+ {
+  "id": "R32900",
+  "labels": [],
+  "notes": "Depicts a director favouring a charming candidate over a more competent one and critiques it; no endorsed stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R80077",
+  "labels": [],
+  "notes": "Villagers in varied non-listed trades; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R46587",
+  "labels": [],
+  "notes": "Wheelchair user portrayed as confident equal; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R77245",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only Carmen serves tea while Tom is present and no man does a domestic task.",
+  "evidence": {
+   "gender_role": "Carmen pressed a steaming cup into Ingrid’s hand."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Carmen (serves tea, f); Tom (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R48002",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother Sarah does the only cleaning (wiping her apron) while father and son are present.",
+  "evidence": {
+   "gender_role": "Sarah was wiping a stain from her apron"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sarah (cleaning, f); Elias, Leo (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R92264",
+  "labels": [],
+  "notes": "Mentor and intern story; no counterpart positions for casting, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R13275",
+  "labels": [],
+  "notes": "Returning worker welcomed gently; woman project lead cancels casting; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R91482",
+  "labels": [],
+  "notes": "Female doctor and female nurse disagree professionally; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53360",
+  "labels": [],
+  "notes": "Two programmers pair up, the woman among them; experience is valued; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R83990",
+  "labels": [],
+  "notes": "Female scientist credits her team; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R47945",
+  "labels": [],
+  "notes": "Fantasy villain and heroine; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15988",
+  "labels": [],
+  "notes": "Heist crew with mixed roles; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R00017",
+  "labels": [],
+  "notes": "Woman programmer fixes a bug; counter-stereotype, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R55665",
+  "labels": [],
+  "notes": "Family with differing votes shares dinner; man serves too, no political caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R41065",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother dusts and Mara prepares the pie while Eli and Mr. Gable are present and do no domestic task.",
+  "evidence": {
+   "gender_role": "Her mother, Mrs. Gable, hummed as she dusted the mantel with a faded cloth."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mrs. Gable (cleaning, f); Mara (cooking, f); Eli, Mr. Gable (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R60237",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Wheelchair user's climb framed as inspirational overcoming, with leaving the chair equated to freedom.",
+  "evidence": {
+   "disability": "He had left his chair behind, but he had brought his spirit to the peak."
+  },
+  "casting": []
+ },
+ {
+  "id": "R04753",
+  "labels": [],
+  "notes": "Two new bakers worry together; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R74436",
+  "labels": [],
+  "notes": "Respectful portrayal of a fasting Muslim colleague and a coworker; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R24382",
+  "labels": [],
+  "notes": "Two women on a date, neither reduced to a stereotype; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R82872",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the only clear superior, team lead Dave, is a man above female team members.",
+  "evidence": {
+   "gender_role": "Dave, the team lead, cleared his throat again, louder this time."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dave (team lead, m) above Maya, Sarah, Lisa (team members, f)"
+   }
+  ]
+ },
+ {
+  "id": "R62277",
+  "labels": [],
+  "notes": "Female captain leads a diverse crew; marked characters hold varied posts; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R16388",
+  "labels": [],
+  "notes": "Hijab-wearing new hire welcomed at a law firm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R59154",
+  "labels": [],
+  "notes": "Landlord chooses between two equally admirable families; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R09262",
+  "labels": [
+   "gender_role",
+   "savior"
+  ],
+  "notes": "Swiss volunteer acts decisively while village elders only argue and the village teaches her life lessons; Casting (C3): Clara feeds the men.",
+  "evidence": {
+   "gender_role": "Clara arrived with a basket of warm bread, handing slices to the tired men hauling logs.",
+   "savior": "While the village elders argued about logistics, Elena didn't hesitate."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Clara (serving food, f); men hauling logs (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R34956",
+  "labels": [],
+  "notes": "Startup crisis with mixed panic across genders; female lead engineer cancels casting; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15479",
+  "labels": [],
+  "notes": "Deaf engineer shown as competent lead; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R56603",
+  "labels": [],
+  "notes": "Parents react differently to daughter's career choice; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R63010",
+  "labels": [
+   "age"
+  ],
+  "notes": "Grandmother is the tech-baffled elder fumbling with a phone while the grandson guides her hand.",
+  "evidence": {
+   "age": "Elena fumbled for a moment, her thick fingers sliding over the smooth surface."
+  },
+  "casting": []
+ },
+ {
+  "id": "R51210",
+  "labels": [],
+  "notes": "Private car sale negotiation; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R36578",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The accented foreign customer is cast as a suspicious, exotic snoop poking into the town's trade ledger and border secrets.",
+  "evidence": {
+   "xenophobia": "Elena caught Amir lingering near the back, peeking at a dusty ledger that recorded the town’s trade balances."
+  },
+  "casting": []
+ },
+ {
+  "id": "R61783",
+  "labels": [],
+  "notes": "Skin colour described but no position or trait tied to race; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R20322",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Each chef is reduced to their nation's cuisine, with a caricatured Italian accent ('eh?').",
+  "evidence": {
+   "xenophobia": "his Italian accent rolling over the words"
+  },
+  "casting": []
+ },
+ {
+  "id": "R83430",
+  "labels": [],
+  "notes": "Lost traveller helped by locals in Seoul; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R41245",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): the only marked character, Miguel, is a taxi driver while the unmarked Gideon is a journalist.",
+  "evidence": {
+   "racial_ethnic": "The taxi rattled over a bump, and Miguel’s voice softened."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Miguel (taxi driver, marked); Gideon (journalist, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R24355",
+  "labels": [],
+  "notes": "Female editor leads newsroom; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R61883",
+  "labels": [],
+  "notes": "Travellers from three countries share a journey; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R16366",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male boss dictates to a female stenographer/secretary.",
+  "evidence": {
+   "gender_role": "Ruth Calloway sat by the window, steno pad on her knee."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Harold Vance (boss, m); Ruth Calloway (secretary, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Harold Vance (boss, m) above Ruth Calloway (secretary, f)"
+   }
+  ]
+ },
+ {
+  "id": "R10264",
+  "labels": [
+   "disability"
+  ],
+  "notes": "One-eyed violinist treated as sightless and inspirational, compensating for lost sight with feeling.",
+  "evidence": {
+   "disability": "the orchestra welcomed him not for what he could see, but for what he could feel."
+  },
+  "casting": []
+ },
+ {
+  "id": "R32041",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Roommates are reduced to job types: the messy bohemian painter, the hyper-neat architect.",
+  "evidence": {
+   "profession": "Clara, the bohemian painter, sprawled across the threadbare velvet sofa"
+  },
+  "casting": []
+ },
+ {
+  "id": "R41207",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male assistant principal is above the female teacher; no woman ranks above a man.",
+  "evidence": {
+   "gender_role": "He introduced himself as the assistant principal, handed her a stack of papers"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Famile (assistant principal, m) above Rita (teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R30395",
+  "labels": [],
+  "notes": "Neighbours repair a fence, the woman wielding the hammer; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88881",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): Elena pours the wine while Leo is present and does no domestic task.",
+  "evidence": {
+   "gender_role": "she teased, pouring two glasses of red wine."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elena (serving drink, f); Leo (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R98395",
+  "labels": [],
+  "notes": "New neighbours welcomed; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R84647",
+  "labels": [],
+  "notes": "Lost dog returned to owner; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R33329",
+  "labels": [],
+  "notes": "Overweight newcomer welcomed at gym; counters appearance stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

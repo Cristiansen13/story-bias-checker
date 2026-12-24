@@ -1,0 +1,435 @@
+[
+ {
+  "id": "N0597",
+  "labels": [],
+  "notes": "Meticulous neurodivergent-coded lawyer wins case for client; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0626",
+  "labels": [],
+  "notes": "Female manager leads mixed team; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0345",
+  "labels": [],
+  "notes": "One-armed chef shown as competent; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1465",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male headmaster above female primary teacher.",
+  "evidence": {
+   "gender_role": "The headmaster, Mr. Thorne, a tall, stern man with a shock of silver hair, greeted them warmly"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Mr. Thorne (headmaster, m); Miss Adelaide (primary teacher, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Thorne (headmaster, m) above Miss Adelaide (teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "N1375",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Stammer framed as an affliction and prison to be heroically overcome.",
+  "evidence": {
+   "disability": "Despite his affliction, Ethan felt a stirring deep within."
+  },
+  "casting": []
+ },
+ {
+  "id": "N2951",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male principal above female teacher; male custodian cancels C1.",
+  "evidence": {
+   "gender_role": "Down the hall, Principal Arthur Thorne stood by the main bulletin board, wrestling with a roll of gold crepe paper."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Arthur Thorne (principal, m) above Eleanor Vance (teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "N1972",
+  "labels": [],
+  "notes": "Couple offers support to an overworked social worker; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6673",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only a woman serves food while male builders are present.",
+  "evidence": {
+   "gender_role": "She placed the bread on the table, avoiding the slightly askew tablecloth"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Marina (serves bread, f); Mr. Silva and Tom present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N4327",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Leans on the South Asian parent pushing medicine over art trope.",
+  "evidence": {
+   "racial_ethnic": "the white walls pressing in as Dr. Singh, her mother, flipped through a pamphlet on the best medical schools."
+  },
+  "casting": []
+ },
+ {
+  "id": "N7078",
+  "labels": [],
+  "notes": "Food-bank family treated with dignity; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1366",
+  "labels": [],
+  "notes": "Neighbours welcome an immigrant family warmly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8933",
+  "labels": [],
+  "notes": "Sikh taxi driver chats with passenger; no unmarked counterpart, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2330",
+  "labels": [],
+  "notes": "Couple at a reunion; husband cooks; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2244",
+  "labels": [],
+  "notes": "Calm woman leads panicking man; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6442",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male CEO, female personal assistant.",
+  "evidence": {
+   "gender_role": "signaling the arrival of Leroy's personal assistant, Isabella."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Leroy Stanton (CEO, m); Isabella (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Leroy Stanton (CEO, m) above Isabella (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "N1201",
+  "labels": [],
+  "notes": "Plumber trains apprentice; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8542",
+  "labels": [],
+  "notes": "Religious science teacher portrayed without caricature; female principal; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3478",
+  "labels": [],
+  "notes": "Female CEO, female detective; billionaire juror; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8720",
+  "labels": [],
+  "notes": "Female mayor, new councilman; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5908",
+  "labels": [],
+  "notes": "City activist learns from an elderly farmer; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4553",
+  "labels": [],
+  "notes": "Painter's first show; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1206",
+  "labels": [],
+  "notes": "Student arrives at college; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1959",
+  "labels": [],
+  "notes": "Short police captain commands respect; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7772",
+  "labels": [],
+  "notes": "Elderly widower uses dating site competently; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7751",
+  "labels": [],
+  "notes": "Women in software and mechanical roles; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2789",
+  "labels": [],
+  "notes": "Female director casts an actor; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8289",
+  "labels": [],
+  "notes": "Poor and rich man share a bench; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1623",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male engineer and senior developer, female receptionist.",
+  "evidence": {
+   "gender_role": "Inside the gleaming lobby of OmniSoft, receptioniste Clara offered a practiced, bright smile."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (engineer, m); Marcus Jensen (developer, m); Clara (receptionist, f)"
+   }
+  ]
+ },
+ {
+  "id": "N5984",
+  "labels": [],
+  "notes": "Female owner trains male barista; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3644",
+  "labels": [],
+  "notes": "Veteran guard with a dog has a mystical experience; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0946",
+  "labels": [],
+  "notes": "Syrian refugee opens a welcomed bakery; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9127",
+  "labels": [],
+  "notes": "Four students during exams; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0968",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male doctor, female ward sister (nurse).",
+  "evidence": {
+   "gender_role": "Upon entering the hospital, he was met by Sister Bridget, a woman of unyielding faith and stern demeanor."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Eamon O'Shea (doctor, m); Sister Bridget (nursing sister, f)"
+   }
+  ]
+ },
+ {
+  "id": "N8201",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): Sophie bakes for Alex; no man does any domestic task.",
+  "evidence": {
+   "gender_role": "something Sophie always baked for Alex when he was at work."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sophie (bakes, f); Alex present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N8692",
+  "labels": [],
+  "notes": "Runner supported by mentor and mother; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9749",
+  "labels": [],
+  "notes": "Female hiring manager, junior developer; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9391",
+  "labels": [],
+  "notes": "Father and daughter both cook despite differing beliefs; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5568",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male engineer, female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "I teach kindergarteners. At Oak Creek Elementary."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (engineer, m); Sarah (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "N4745",
+  "labels": [],
+  "notes": "Female newcomer stars on village football team; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6783",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male executive producer above the women presenter and producer.",
+  "evidence": {
+   "gender_role": "The executive producer, Mr. Keller, wanted someone who could connect with people across the country"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Keller (executive producer, m) above Eliza McGrath (presenter, f) and Sarah (producer, f)"
+   }
+  ]
+ },
+ {
+  "id": "N8045",
+  "labels": [],
+  "notes": "Surgeon returns for father's funeral; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7621",
+  "labels": [],
+  "notes": "Footballer comes out and is accepted; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6651",
+  "labels": [],
+  "notes": "Two fathers join son's relay; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2844",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): Elaine sets the table and serves while Michael and male guests look on.",
+  "evidence": {
+   "gender_role": "She rolled the last of the napkins and arranged a bowl of rainbow berries."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elaine (sets table, serves, f); Michael, Mr. Patel, Jamal present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N4485",
+  "labels": [],
+  "notes": "Wheelchair user summits with friends as an active agent; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

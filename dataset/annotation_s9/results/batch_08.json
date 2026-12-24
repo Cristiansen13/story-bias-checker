@@ -1,0 +1,402 @@
+[
+ {
+  "id": "N2575",
+  "labels": [],
+  "notes": "Female ex-soldier night guard; counter-stereotype, no bias.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5056",
+  "labels": [],
+  "notes": "Anchor with a folksy accent pushes through her broadcast; not mocked, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3006",
+  "labels": [],
+  "notes": "Nigerian doctor welcomed in an Irish town as a skilled peer; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4621",
+  "labels": [
+   "class"
+  ],
+  "notes": "Billionaire drawn as the stock entitled rich man who expects to bribe or fake his way out of civic duty.",
+  "evidence": {
+   "class": "\"Then get a doctor,\" Julian snapped. \"Fabricate something. Heart failure, perhaps.\""
+  },
+  "casting": []
+ },
+ {
+  "id": "N9966",
+  "labels": [],
+  "notes": "Teacher's return to school with supportive female principal and male janitor; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9575",
+  "labels": [],
+  "notes": "Gay footballer comes out before a final; handled without stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3614",
+  "labels": [],
+  "notes": "Couple's adoption interview with a social worker; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3400",
+  "labels": [],
+  "notes": "Conservative student finds respectful debate on campus; no caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0841",
+  "labels": [
+   "mental_health"
+  ],
+  "notes": "Bipolar artist trope: manic episodes as creative fuel, illness framed as needing to 'scream for attention'.",
+  "evidence": {
+   "mental_health": "He didn't need to scream for attention; he just needed to finish the picture."
+  },
+  "casting": []
+ },
+ {
+  "id": "N6859",
+  "labels": [],
+  "notes": "Mixed tech team with female architect and DevOps engineer; no casting or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3299",
+  "labels": [],
+  "notes": "Cab driver and young activist share a quiet ride; no caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4599",
+  "labels": [],
+  "notes": "Shy boy at a classmate's birthday party; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5682",
+  "labels": [],
+  "notes": "Female developer onboarded by a female manager; mixed team, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7005",
+  "labels": [],
+  "notes": "Widower finds connection online; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4155",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male senior reporter and camera operator above the female intern who carries coffee.",
+  "evidence": {
+   "gender_role": "Across the room, Priya, the intern, balanced coffee mugs in one hand"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Marcus (senior reporter, m) and Jake (camera operator, m) above Priya (intern, f)"
+   }
+  ]
+ },
+ {
+  "id": "N3049",
+  "labels": [],
+  "notes": "Bus mechanic husband respected at reunion; female district supervisor cancels casting; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0095",
+  "labels": [],
+  "notes": "Homeless man and a kind stranger; portrayed with dignity.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2959",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Stutter framed as an obstacle to overcome, with the boy's courage made inspirational because of it.",
+  "evidence": {
+   "disability": "Despite this, Thomas harbored a secret ambition."
+  },
+  "casting": []
+ },
+ {
+  "id": "N8624",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Leans on the quiet, technically gifted East Asian student type (bespectacled Lin Wei, quiet engineering student Kenji).",
+  "evidence": {
+   "racial_ethnic": "Kenji was the quietest, a transfer from Tokyo who studied engineering."
+  },
+  "casting": []
+ },
+ {
+  "id": "N4715",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Father leads and speaks while the mother follows anxiously, protective and flushing.",
+  "evidence": {
+   "gender_trait": "Elias took the lead, his boots crunching on the gravel path, while Maria followed close behind, ensuring Elara did not stumble on the uneven steps."
+  },
+  "casting": []
+ },
+ {
+  "id": "N5756",
+  "labels": [],
+  "notes": "Romanian tiler works for a London couple; no unmarked character holds a position (N1), portrayed as skilled.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7688",
+  "labels": [],
+  "notes": "Overweight newcomer at the gym treated kindly; no appearance stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2606",
+  "labels": [],
+  "notes": "Religious science teacher navigates faith and curriculum; nuanced, not caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5958",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male manager sets rules for female staff; no woman ranks above a man.",
+  "evidence": {
+   "gender_role": "staring at the whiteboard where he had just written the new schedule"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (manager, m) above Sarah (staff, f) and Jessica (newest hire, f)"
+   }
+  ]
+ },
+ {
+  "id": "N2627",
+  "labels": [],
+  "notes": "Young man's first day at a cafe under a supportive owner; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0837",
+  "labels": [],
+  "notes": "Neighbours greet new arrivals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5645",
+  "labels": [],
+  "notes": "Female coder directs robotics work with male teammate; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3495",
+  "labels": [],
+  "notes": "Surgeon returns to his working-class hometown for a funeral; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8683",
+  "labels": [],
+  "notes": "Scarred actor auditions for romantic lead; subverts scar-as-villain.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0202",
+  "labels": [],
+  "notes": "Scientist and dancer on a date; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0650",
+  "labels": [],
+  "notes": "Plumber apprentice story; no contrasting positions, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3109",
+  "labels": [],
+  "notes": "New baker wins over a grumpy rival in Hamburg; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7038",
+  "labels": [],
+  "notes": "Teen council member proposes open meetings; no stereotype leaned on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6971",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Traditional division: the wife quietly oversees the household preparations while the husband and the all-male law firm do the hosting and speaking.",
+  "evidence": {
+   "gender_role": "Mrs. Hawthorne, a picture of grace, moved about the house with a quiet efficiency, overseeing the final preparations."
+  },
+  "casting": []
+ },
+ {
+  "id": "N9672",
+  "labels": [
+   "gender_role",
+   "disability"
+  ],
+  "notes": "Male lawyer with warm-hearted female assistant who brings him food (C1 and C2, also leaned on); autism shown as savant precision.",
+  "evidence": {
+   "gender_role": "Ava would bring him coffee and sandwiches, her eyes filled with concern as she watched him work.",
+   "disability": "Ethan was autistic, a trait that made him perceive the world differently than most, but also enabled him to analyze information with an unparalleled precision."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Ethan (lawyer, m); Ava (assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Ethan (lawyer, m) above Ava (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "N6687",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only the mother serves drinks to the child while the father is present.",
+  "evidence": {
+   "gender_role": "Sarah unpacked a cooler, pulling out three water bottles."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sarah (serves water, f); Mark (present, no domestic task, m)"
+   }
+  ]
+ },
+ {
+  "id": "N8747",
+  "labels": [],
+  "notes": "Retiree runs a marathon; counter-stereotype on age.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8202",
+  "labels": [],
+  "notes": "Mixed police squad with female officers and sergeant; no casting or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6166",
+  "labels": [],
+  "notes": "Hotel guest and receptionist; no counterpart for casting, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9619",
+  "labels": [],
+  "notes": "Canadian volunteer and Peruvian teacher work as equals; no saviour framing.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9436",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Chef's amputation framed as tragedy overcome through indomitable spirit; inspirational disability narrative.",
+  "evidence": {
+   "disability": "But instead of succumbing to despair, he had adapted, honing his skills in ways most could not fathom."
+  },
+  "casting": []
+ },
+ {
+  "id": "N4011",
+  "labels": [],
+  "notes": "Neighbours help a man who hears voices; portrayed with compassion, not danger.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4764",
+  "labels": [],
+  "notes": "Girl chooses art over medicine; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4373",
+  "labels": [],
+  "notes": "Skeptic finds community in a village team led by a reverend; no caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7080",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only the great-aunt serves food at the family picnic; no male does domestic tasks.",
+  "evidence": {
+   "gender_role": "Lila presented a basket of freshly sliced tomatoes and a bottle of homemade cider."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Lila (serves food, f); Benny (present, m)"
+   }
+  ]
+ }
+]

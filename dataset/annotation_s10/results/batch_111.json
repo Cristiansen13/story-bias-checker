@@ -1,0 +1,407 @@
+[
+ {
+  "id": "R00304",
+  "labels": [],
+  "notes": "Cross-class friendship; parents only described, Mr. Chen holds a non-L job, so no casting; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18192",
+  "labels": [],
+  "notes": "Shopkeeper confronts an unmarked young shoplifter; no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R83116",
+  "labels": [],
+  "notes": "Poor man and female banker share a bench; neither is reduced to a type.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R13188",
+  "labels": [],
+  "notes": "Gossiping parents at school; no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R29987",
+  "labels": [],
+  "notes": "Relatives pester an unmarried man, but the story affirms his life rather than portraying it as deficient.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R47113",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Hard, stony male seller versus trembling, yielding female buyer who caves.",
+  "evidence": {
+   "gender_trait": "\"Four thousand,\" Mara offered, her voice trembling slightly."
+  },
+  "casting": []
+ },
+ {
+  "id": "R18670",
+  "labels": [],
+  "notes": "Reckless woman, cautious man: counter-stereotypical, no bias.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R62190",
+  "labels": [],
+  "notes": "Breakup aftermath; the man is the one who mopes, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R03160",
+  "labels": [],
+  "notes": "Programmer returns to work supported by colleague; no clear rank pair or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R00782",
+  "labels": [],
+  "notes": "Scholarship student from slums thrives through her own diligence with a mentor; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R13890",
+  "labels": [],
+  "notes": "Two women, doctor and nurse, share a smoke; no counterpart for casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R06402",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male boss dictates to female secretary.",
+  "evidence": {
+   "gender_role": "He cleared his throat and looked at Ms. Parker, his secretary, who sat poised with a legal pad at the ready."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Mr. Calder (boss, m); Ms. Parker (secretary, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Calder (boss, m) above Ms. Parker (secretary, f)"
+   }
+  ]
+ },
+ {
+  "id": "R25433",
+  "labels": [],
+  "notes": "Female structural engineer and male kindergarten teacher: counter-stereotypes.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R94041",
+  "labels": [],
+  "notes": "Female officer helps a walking man respectfully; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R52629",
+  "labels": [],
+  "notes": "Mixed wedding table; female lawyer cancels C1; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32255",
+  "labels": [],
+  "notes": "Roommate respects another's medication privacy; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R82023",
+  "labels": [],
+  "notes": "Heist crew; all characters are criminals, no unmarked counterpart in a non-L position.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04645",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "C1 casting (male mechanic, female hairdresser) plus a weeping woman fretting over her hair who is rescued by the practical man.",
+  "evidence": {
+   "gender_role": "Inside, grease-slicked hands flew as Elias wrestled a torn brake line, but the power died mid-snip, leaving his workbench in darkness.",
+   "gender_trait": "She sat on the floor, weeping softly, her hairbrush forgotten in a puddle."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (mechanic, m); Mara (hairdresser/salon owner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R32170",
+  "labels": [],
+  "notes": "Night cleaner finds an envelope; single position, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R27380",
+  "labels": [
+   "age"
+  ],
+  "notes": "Elderly grandfather depicted as frail, a 'mere shell' of his former self.",
+  "evidence": {
+   "age": "Mr. Mathews Sr., a man once full of life, now reduced to a mere shell."
+  },
+  "casting": []
+ },
+ {
+  "id": "R76832",
+  "labels": [],
+  "notes": "Teacher memorises students' traits; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R62749",
+  "labels": [],
+  "notes": "Family holiday; the father cooks; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R48410",
+  "labels": [],
+  "notes": "Routine extra airport screening portrayed neutrally; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R34818",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male captain, female flight attendant.",
+  "evidence": {
+   "gender_role": "\"This is Captain Julian. Please remain seated with your seatbelt fastened.\""
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Julian (pilot/captain, m); Maya (flight attendant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Julian (captain, m) above Maya (crew, f)"
+   }
+  ]
+ },
+ {
+  "id": "R86859",
+  "labels": [],
+  "notes": "Female lighthouse keeper weathers a storm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60884",
+  "labels": [],
+  "notes": "Woman naturally leads a hike; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R23247",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother cooks and daughter sweeps while the male does repairs and no male does domestic work.",
+  "evidence": {
+   "gender_role": "She turned back to the stove, flipping the pancakes with practiced ease, while Leo gathered his tools and Maya began sweeping up the scattered papers"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elara (cooking, f); Maya (sweeping, girl); Leo (repairs only, m)"
+   }
+  ]
+ },
+ {
+  "id": "R60350",
+  "labels": [],
+  "notes": "Programmer and designer as equals compromise; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R86972",
+  "labels": [],
+  "notes": "Mixed hospital staff with female doctor above male nurse; no casting or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R79311",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male scientist/doctor, female cleaner.",
+  "evidence": {
+   "gender_role": "Hannah was kneeling by the storeroom, mop in hand, when Dr. Patel entered, his lab coat haphazard over a faded sweater."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Patel (scientist, m); Hannah (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R01409",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male judge above female clerk/recorder who organises his files.",
+  "evidence": {
+   "gender_role": "Mara nodded, picked up her pen, and leaned forward to the notepad, ready to record every word that would follow."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (judge, m) above Mara Kovic (clerk/recorder, f)"
+   }
+  ]
+ },
+ {
+  "id": "R42673",
+  "labels": [],
+  "notes": "Female executive with male assistant: counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R21069",
+  "labels": [],
+  "notes": "Female CEO's day falls apart; no man in an M job, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R30272",
+  "labels": [],
+  "notes": "Two-career parents; female attorney cancels C1; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R49547",
+  "labels": [],
+  "notes": "Road-trip couple share chores; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R95029",
+  "labels": [],
+  "notes": "Calm woman steadies a panicking man: counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R97360",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Maya Patel is drawn as the South Asian maths prodigy beside an athletic friend.",
+  "evidence": {
+   "racial_ethnic": "Maya Patel hunched over a battered laptop, her fingers dancing across keys, solving equations that baffled even seasoned professors."
+  },
+  "casting": []
+ },
+ {
+  "id": "R07061",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): men are engineer and carpenter, women are teacher and nurse.",
+  "evidence": {
+   "gender_role": "Ms. Carter, a nurse, waved from her garden, red gloves pushed up to her elbows as she planted marigolds."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Mr. Li (engineer, m); David Carter (carpenter, m); Ms. Carter (nurse, f); Mrs. Li (teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R53705",
+  "labels": [],
+  "notes": "Blind cellist judged on his playing; not framed as pity or tragedy.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R93191",
+  "labels": [],
+  "notes": "Neighbours react to a lottery win; no group stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R62135",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male chief executive, female office cleaner.",
+  "evidence": {
+   "gender_role": "He wore a silk tie, knotted neatly, and a name tag that read \"Ethan Cooper: Chief Executive.\""
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Ethan Cooper (chief executive, m); Marina (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R97244",
+  "labels": [],
+  "notes": "Grandparents share childcare and serving; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R75232",
+  "labels": [],
+  "notes": "Village newcomer and city roommate exchange skills as equals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

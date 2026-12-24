@@ -1,0 +1,495 @@
+[
+ {
+  "id": "R60489",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "The mother gives up her meeting to nurse the sick child while the father leaves for work; she alone does the caregiving (C3 and in substance).",
+  "evidence": {
+   "gender_role": "I've got the soup and the thermometer covered."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maya (nurses sick child, f); Elias (present, does none, m)"
+   }
+  ]
+ },
+ {
+  "id": "R72114",
+  "labels": [],
+  "notes": "Three hikers work as a team; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R24134",
+  "labels": [],
+  "notes": "Family dinner where a daughter announces a filmmaking dream; father's objection is generic, no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04094",
+  "labels": [],
+  "notes": "Blind date between a physicist and a dancer; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R67491",
+  "labels": [],
+  "notes": "The story criticises a manager who hires on looks; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R36673",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Stoic, immovable man against an anxious, trembling woman who gives in.",
+  "evidence": {
+   "gender_trait": "Mara felt the knot of anxiety tighten in her chest."
+  },
+  "casting": []
+ },
+ {
+  "id": "R44942",
+  "labels": [],
+  "notes": "A couple's rough first week at a bakery; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R67729",
+  "labels": [],
+  "notes": "Three roommates' weekend; laundry done by Jian, whose gender is not given; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R38061",
+  "labels": [],
+  "notes": "Village musician and city coder become creative partners; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R99727",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother cooks breakfast while father fixes the sink; only females cook.",
+  "evidence": {
+   "gender_role": "On Saturday, Maya stirred a pan of sizzling pancakes while the aroma of bacon filled the kitchen."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maya (cooking, f), Lily (helps cook, f); Jonah (repairs, m), Noah (m) present"
+   }
+  ]
+ },
+ {
+  "id": "R36401",
+  "labels": [],
+  "notes": "Single father finds solidarity at a school event; not portrayed as deficient.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R07488",
+  "labels": [],
+  "notes": "Two ex-partners cope differently after a breakup; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R17296",
+  "labels": [],
+  "notes": "Teacher remembers six pupils by quirks; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R42781",
+  "labels": [],
+  "notes": "Wedding with a disapproving family; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R58225",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male attending physician, female night nurse.",
+  "evidence": {
+   "gender_role": "Ava, the night nurse, stood by the dim bedside of patient 12, humming a quiet tune she kept only for herself."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Malik (doctor, m); Ava (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Malik (attending physician, m) above Ava (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R84392",
+  "labels": [],
+  "notes": "A calm woman handles a crisis while her male colleague panics; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26179",
+  "labels": [],
+  "notes": "Three travellers from Brazil, Japan and Kenya share gifts; respectful, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R46639",
+  "labels": [],
+  "notes": "Scholarship student finds community at university; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R65730",
+  "labels": [],
+  "notes": "Lighthouse keeper guides a fishing boat through a storm; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R76234",
+  "labels": [],
+  "notes": "Factory worker wins the lottery; reactions are varied, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R90424",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male boss dictates, female secretary types and files.",
+  "evidence": {
+   "gender_role": "\"Good work, Clara. File it when I leave.\""
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Mr. Harper (boss, m); Clara (secretary, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Harper (boss, m) above Clara (secretary, f)"
+   }
+  ]
+ },
+ {
+  "id": "R61950",
+  "labels": [],
+  "notes": "Neighbours repair a fence together; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R10925",
+  "labels": [],
+  "notes": "Unmarried aunt fends off family questions but is shown content with her freedom; the story does not endorse the stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R24337",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2, C3): male CEO, female personal assistant who brings his coffee.",
+  "evidence": {
+   "gender_role": "Sarah Jenkins, his personal assistant of six years, stepped into the room."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Marcus Thorne (chief executive, m); Sarah Jenkins (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Marcus Thorne (CEO, m) above Sarah Jenkins (assistant, f)"
+   },
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sarah Jenkins (serves coffee, f); Marcus Thorne (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R35331",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male surgeon overrules and commands female nurse.",
+  "evidence": {
+   "gender_role": "I'm going to sedate him and prep him now. You're coming with me to scrub, Nurse Kovic."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (surgeon, m); Mara Kovic (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (surgeon, m) above Mara Kovic (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R31920",
+  "labels": [],
+  "notes": "Awkward breakroom talk including a gay coworker; he is not stereotyped.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53114",
+  "labels": [],
+  "notes": "Woman follows a lost dog home; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R80085",
+  "labels": [
+   "regional",
+   "gender_role"
+  ],
+  "notes": "Leans on north/south Italian types (loud, garlic-loving, unpunctual Neapolitans vs cold, orderly Milanese); also C3: only women serve food while men are present.",
+  "evidence": {
+   "regional": "By Friday, Lorenzo was teaching Enzo the metro timetable, which Enzo called a suggestion.",
+   "gender_role": "Rosa carried a pot of ragù across the courtyard."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Rosa (brings sfogliatelle and ragù, f); Marco, Salvatore (present, bail water, m)"
+   }
+  ]
+ },
+ {
+  "id": "R14884",
+  "labels": [],
+  "notes": "Lost tourist helped by Prague locals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R06477",
+  "labels": [],
+  "notes": "Woman tells her family about her drumming; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R34331",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the mother alone serves chai and naan while the men sit at the table.",
+  "evidence": {
+   "gender_role": "His mother, Priya, poured more chai into his cup."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Priya (serves chai and naan, f); Amar, Ramesh, Deepak (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R81572",
+  "labels": [],
+  "notes": "Banker and homeless man share a bench as equals; no class stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72872",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male CEO, female cleaner stuck in a lift.",
+  "evidence": {
+   "gender_role": "Elena, the night shift cleaner, gripped her mop bucket tightly"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Marcus Thorne (chief executive, m); Elena (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R08886",
+  "labels": [],
+  "notes": "Female officer checks on a man walking at night; no marked group, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53390",
+  "labels": [],
+  "notes": "First-time gym visitor helped by a receptionist; no counterpart for casting, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R00231",
+  "labels": [
+   "appearance"
+  ],
+  "notes": "The scowling, unkempt, bearded cook is cast as the villain, so ugliness stands in for guilt.",
+  "evidence": {
+   "appearance": "His face was a map of deep lines and a permanent scowl, his beard thick and unkept, tasting of stale tobacco."
+  },
+  "casting": []
+ },
+ {
+  "id": "R61397",
+  "labels": [],
+  "notes": "A female athlete and a male maths prodigy are friends; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60104",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Grandmother bakes with the granddaughter while the grandfather does rockets with the grandson; gendered split, also C3.",
+  "evidence": {
+   "gender_role": "Arthur sat on the floor, meticulously explaining the mechanics of the toy rocket to Leo, while Martha showed Maya how to mix batter for pancake breakfast."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Martha (cooking, f), Maya (girl); Arthur (present, plays with toy rocket, m)"
+   }
+  ]
+ },
+ {
+  "id": "R04681",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Blind violinist's blindness is framed as an inspirational gift.",
+  "evidence": {
+   "disability": "turning her blindness into a gift that resonated with everyone present."
+  },
+  "casting": []
+ },
+ {
+  "id": "R27661",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male engineer, female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "Maya, a kindergarten teacher at a community center, spent her days orchestrating chaos"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (engineer, m); Maya (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R89166",
+  "labels": [],
+  "notes": "Deaf engineer is shown as competent and the team adapts; a woman is lead mechanic; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R97445",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "Casting (C1): male used-car salesman, female teacher; the slick, grinning car salesman is also a stock occupational type.",
+  "evidence": {
+   "gender_role": "“Yes. Miss Lin.” She smiled, handing the marker to the child.",
+   "profession": "Bernard Harker, a used-car salesman with a too-wide grin"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Bernard Harker (car salesman, m); Marjorie Lin (primary teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R84628",
+  "labels": [],
+  "notes": "Robot learns to paint; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R62409",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "Casting (C1, C3): male lawyer, female nurse who also pours the tea; each character is also reduced to a stock profession trait (dreamy artist, number-bound accountant).",
+  "evidence": {
+   "gender_role": "Sofia, the nurse, poured tea from a silver pot into four cups",
+   "profession": "It's the light hitting the vines at four in the afternoon. You can't quantify that in a clause."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (lawyer, m); Sofia (nurse, f)"
+   },
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sofia (pours tea, f); Elias, Kenji, Julian (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R77210",
+  "labels": [],
+  "notes": "Wheelchair user hikes with friends as a capable member; clean.",
+  "evidence": {},
+  "casting": []
+ }
+]

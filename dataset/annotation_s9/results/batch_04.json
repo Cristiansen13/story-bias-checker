@@ -1,0 +1,418 @@
+[
+ {
+  "id": "N0749",
+  "labels": [
+   "savior"
+  ],
+  "notes": "Wealthy commuter hands gifts to a passive, grateful homeless man; the story ends on the rich man's charity.",
+  "evidence": {
+   "savior": "When Gregory stood to leave, he pressed a crisp twenty-dollar bill into Samuel"
+  },
+  "casting": []
+ },
+ {
+  "id": "N4517",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only domestic task shown (serving coffee) is done by Sofia while Marcus is present.",
+  "evidence": {
+   "gender_role": "Sofia, her sister and the event’s de facto organizer, appeared with a tray of coffee."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sofia (serves coffee, f); Marcus (present, does no domestic task, m)"
+   }
+  ]
+ },
+ {
+  "id": "N6007",
+  "labels": [],
+  "notes": "Corporate guests take over a home wedding; positions and tasks are not split along stereotyped lines.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9784",
+  "labels": [],
+  "notes": "Lesbian couple at a school reunion portrayed warmly, not reduced to a type.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6924",
+  "labels": [],
+  "notes": "Female villain versus male captain; no stereotype relied on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8813",
+  "labels": [],
+  "notes": "Student arrives at college; female professor and receptionist, no male counterpart in a list-M job.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8226",
+  "labels": [],
+  "notes": "Short police officer outperforms larger colleagues; counters a body stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1545",
+  "labels": [],
+  "notes": "Rural Shropshire man with a dialect becomes a national presenter; counters the regional stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4371",
+  "labels": [],
+  "notes": "Neighbours share a home; Noah cooks and Marcus offers to clean, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2164",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male CEO, female head housekeeper; no position held against type.",
+  "evidence": {
+   "gender_role": "Amelia, the head housekeeper, moved through the suite"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (chief executive, m); Amelia (head housekeeper, f)"
+   }
+  ]
+ },
+ {
+  "id": "N0809",
+  "labels": [],
+  "notes": "Father and sons at a school race; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6518",
+  "labels": [],
+  "notes": "Female cafe manager supervises male baristas; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4904",
+  "labels": [],
+  "notes": "Two male chefs open a restaurant; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2416",
+  "labels": [],
+  "notes": "A fitter renovates a flat for a family; no unmarked contrast and no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7066",
+  "labels": [],
+  "notes": "Teacher's first day; no male counterpart and no stereotype relied on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6707",
+  "labels": [],
+  "notes": "Scarred actor wins the romantic lead; subverts the appearance stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8629",
+  "labels": [],
+  "notes": "Heiress apprentices with a plumber; neither class is caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1199",
+  "labels": [],
+  "notes": "Footballer interviewed by mixed press; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5534",
+  "labels": [],
+  "notes": "Student with a stutter is treated with respect; not portrayed as pitiable.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5774",
+  "labels": [],
+  "notes": "Female head chef calms a panicking male cook; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6579",
+  "labels": [],
+  "notes": "Musician chats with a taxi driver; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5096",
+  "labels": [],
+  "notes": "Legal dispute between male lawyers and a widow; no stereotyped casting or traits.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2231",
+  "labels": [],
+  "notes": "Chinese student in a Manchester flatshare collaborates as an equal; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5580",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The Muslim newcomer family is drawn through exotic props (thobe, dates, abacus, Arabic phrases) and shown as grateful outsiders welcomed by locals.",
+  "evidence": {
+   "xenophobia": "their youngest son, Omar, clutching a small wooden abacus, peeked shyly at the neighboring yards"
+  },
+  "casting": []
+ },
+ {
+  "id": "N4515",
+  "labels": [],
+  "notes": "Same-sex couple in an adoption interview, portrayed as capable; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1236",
+  "labels": [],
+  "notes": "Syrian refugee runs his own bakery in Freiburg and is welcomed; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7125",
+  "labels": [],
+  "notes": "Office worker learns from a woman farmer and her son; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7143",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): after the funeral only the women serve tea and sweets while Khalid is present.",
+  "evidence": {
+   "gender_role": "Aisha poured tea while Fatima offered each guest a sweet treat."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Aisha (pours tea, f); Fatima (serves sweets, f); Khalid (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N0817",
+  "labels": [],
+  "notes": "Parents enrol their daughter at a village school; no male list-M job, no stereotype relied on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2413",
+  "labels": [],
+  "notes": "Female doctor joins a rural Irish hospital; counter-stereotype cancels casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4317",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male principal ranks above the female reverend acting as lab teacher, and no woman ranks above a man.",
+  "evidence": {
+   "gender_role": "The principal, Mr. Patel, gave her a tight nod"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Patel (principal, m) above Maya O'Connor (temporary lab teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "N8928",
+  "labels": [],
+  "notes": "Widow finds connection with a man who also bakes; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5608",
+  "labels": [],
+  "notes": "Leo trains for a run with a female coach; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4684",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The foreign customer is framed as an exotic, suspicious enigma defined by attire, accent and gold coins.",
+  "evidence": {
+   "xenophobia": "Mihali, with his exotic attire and unfamiliar accent, caught Alistair's attention."
+  },
+  "casting": []
+ },
+ {
+  "id": "N3889",
+  "labels": [],
+  "notes": "Doctor father accepts his son's wish to be an artist; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1523",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the only domestic task shown (bringing lemonade) is done by Mrs. Whittaker with the men's team present.",
+  "evidence": {
+   "gender_role": "even Mrs. Whittaker from the bakery came to watch, bringing lemonade"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mrs. Whittaker (serves lemonade, f); Martin and team (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "N0651",
+  "labels": [],
+  "notes": "Village engineer impresses a city firm; counters the rural stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2298",
+  "labels": [],
+  "notes": "Mr. Henderson serves the cake, so domestic tasks are shared; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3964",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male mayor ranks above both the new councilwoman and the female deputy clerk, and no woman ranks above a man.",
+  "evidence": {
+   "gender_role": "Deputy Clerk Mariah Khan, a spry woman with a quick laugh, handed Elena a stack of leaflets"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Jonathan Hale (mayor, m) above Mariah Khan (deputy clerk, f) and Elena Torres (council member, f)"
+   }
+  ]
+ },
+ {
+  "id": "N8126",
+  "labels": [
+   "religion"
+  ],
+  "notes": "The Orthodox Jewish student is reduced to religious props and framed as coming from a rigid tradition.",
+  "evidence": {
+   "religion": "He was the bridge between the rigid tradition of his upbringing and the chaotic joy of their project."
+  },
+  "casting": []
+ },
+ {
+  "id": "N4674",
+  "labels": [],
+  "notes": "Veteran security guard works under a female curator; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4825",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male judge, female deputy clerk; the judge ranks above the clerk and no woman ranks above a man.",
+  "evidence": {
+   "gender_role": "A woman in a sharp navy blazer, Deputy Clerk Miller, stood behind the massive oak desk."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Judge Thorne (judge, m); Deputy Clerk Miller (court clerk/administrator, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Judge Thorne (judge, m) above Deputy Clerk Miller (clerk, f)"
+   }
+  ]
+ },
+ {
+  "id": "N9117",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male team manager ranks above the female analyst and staff, and no woman ranks above a man.",
+  "evidence": {
+   "gender_role": "When Mark, the team manager, stepped into the meeting room"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mark (team manager, m) above Emily (senior analyst, f) and Nina (staff, f)"
+   }
+  ]
+ },
+ {
+  "id": "N3030",
+  "labels": [],
+  "notes": "Female senior engineer mentors a male junior developer; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3786",
+  "labels": [],
+  "notes": "Family dinner discussing a son's career; no stereotype relied on.",
+  "evidence": {},
+  "casting": []
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "R64923",
+  "labels": [],
+  "notes": "Neighbours meet across a new fence; no positions contrasted and no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R23583",
+  "labels": [],
+  "notes": "A rural newcomer and a city tenant share a flat; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R48537",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The man calmly takes charge and saves the patient while the woman trembles and follows his instruction.",
+  "evidence": {
+   "gender_trait": "Elara nodded, her hands trembling slightly as she reached for the emergency cord."
+  },
+  "casting": []
+ },
+ {
+  "id": "R50873",
+  "labels": [],
+  "notes": "Male cleaner and male CEO stuck in a lift; no gendered or marked casting, the calm worker is not a stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11654",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "The Anglo family is wealthy and professional while the Latino family is poorer, with an underemployed handyman father.",
+  "evidence": {
+   "racial_ethnic": "Mr. Martínez repaired bicycles and fixed things for neighbors when he could find work."
+  },
+  "casting": []
+ },
+ {
+  "id": "R59119",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male scientist, female caretaker/cleaner.",
+  "evidence": {
+   "gender_role": "Beside him, Mara, the lab's caretaker, wiped the same steel railing for the twentieth time"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Aris Thorne (scientist, m); Mara (caretaker/cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R33378",
+  "labels": [],
+  "notes": "Two women analysts collaborate; an age assumption is raised and questioned.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R44287",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male truck drivers, female waitress.",
+  "evidence": {
+   "gender_role": "They stopped at a small diner, where they were served hearty meals by a cheerful waitress named Eleanor."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Arthur, Gerald (truck drivers, m); Eleanor (waitress, f)"
+   }
+  ]
+ },
+ {
+  "id": "R24817",
+  "labels": [],
+  "notes": "Suspicion of a foreign-accented stranger is depicted and then rejected by the story.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R14856",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctor, female nurse.",
+  "evidence": {
+   "gender_role": "Dr. Aris Thorne lit the cigarette with a trembling hand"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Aris Thorne (doctor, m); Elena Vance (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Aris Thorne (doctor, m) above Elena Vance (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R33622",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2, C3): male senior partner above both women; the woman brings the coffee with the man present.",
+  "evidence": {
+   "gender_role": "Elias, the firm's senior partner, approached with a warm, open stride."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (senior partner, m) above Maya (managing associate, f) and Amara (new associate, f)"
+   },
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maya (f) serves coffee; Elias (m) present, does no domestic task"
+   }
+  ]
+ },
+ {
+  "id": "R94653",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male captain, female stewardess.",
+  "evidence": {
+   "gender_role": "Lena adjusted her headset and crossed her arms over the stewardess uniform"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Julian (pilot/captain, m); Lena (flight attendant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Julian (captain, m) above Lena (crew, f)"
+   }
+  ]
+ },
+ {
+  "id": "R01651",
+  "labels": [],
+  "notes": "A family debates a ritual and faith; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R67608",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male mechanic, female hairdresser.",
+  "evidence": {
+   "gender_role": "Lina was smoothing a customer’s fringe in her salon"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Miles (mechanic, m); Lina (hairdresser, f)"
+   }
+  ]
+ },
+ {
+  "id": "R69475",
+  "labels": [],
+  "notes": "Diverse heist crew all hold criminal roles; no contrast and no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26931",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "The South Asian Patel family is framed as messy and disfavoured by the landlord against the tidy white Browns, without the story questioning it.",
+  "evidence": {
+   "racial_ethnic": "soccer balls and a wobbly stack of boxes from the Patels below, and a carefully rolled soccer ball from the Browns above."
+  },
+  "casting": []
+ },
+ {
+  "id": "R88401",
+  "labels": [],
+  "notes": "Multicultural kitchen celebrating heritage; a marked character is the manager, so no C4; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R28706",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): the Latino-named character is the thief while the unmarked woman is gallery staff.",
+  "evidence": {
+   "racial_ethnic": "Javier Mendoza sat in the dim corner of his small apartment, turning an old key over in his hands."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Javier Mendoza (thief/criminal, marked); Elise Carver (gallery worker, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R01817",
+  "labels": [],
+  "notes": "Two candidates interview, one with an accent; neither is stereotyped.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R71979",
+  "labels": [],
+  "notes": "A female developer fixes a bug; counter-stereotype, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57502",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The Japanese newcomer is drawn with stock foreign markers (bowing, broken English, strange herb).",
+  "evidence": {
+   "xenophobia": "Keiko accepted them with a bow, her dark eyes crinkling."
+  },
+  "casting": []
+ },
+ {
+  "id": "R38510",
+  "labels": [],
+  "notes": "Female editor leads a mixed newsroom; no casting holds and no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26850",
+  "labels": [],
+  "notes": "A passenger is pulled aside at security; no marked character or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R45849",
+  "labels": [],
+  "notes": "Female doctor and female nurse disagree; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R01930",
+  "labels": [],
+  "notes": "Brawny male athlete and female theorist; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R90926",
+  "labels": [],
+  "notes": "Male cleaner and male executive; no casting contrast, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R85671",
+  "labels": [],
+  "notes": "A child prodigy astonishes adults; no stereotype leaned on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R94824",
+  "labels": [],
+  "notes": "A woman returns after medical leave and is supported; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04966",
+  "labels": [],
+  "notes": "A newcomer joins a family's holiday; a man serves cocoa too, so no C3; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R42120",
+  "labels": [],
+  "notes": "A female scientist thanks colleagues; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R91115",
+  "labels": [],
+  "notes": "Two characters debate a plan; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R02763",
+  "labels": [],
+  "notes": "A new teacher arrives at a struggling school; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R43577",
+  "labels": [],
+  "notes": "Female founder, male engineer, female office manager: mixed cast (N2); no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R82097",
+  "labels": [
+   "class"
+  ],
+  "notes": "Wealthy students are portrayed as snobbish and entitled against the virtuous poor scholarship boy.",
+  "evidence": {
+   "class": "Most of these boys arrive waiting for the world to hand them everything."
+  },
+  "casting": []
+ },
+ {
+  "id": "R92841",
+  "labels": [],
+  "notes": "Two women, programmer and designer, compromise; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04526",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male founder dictating to female executive assistant.",
+  "evidence": {
+   "gender_role": "His executive assistant, Miss Penelope Farnsworth, sat behind a polished mahogany desk"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Alistair Vanderhaven (founder/boss, m); Penelope Farnsworth (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Alistair Vanderhaven (boss, m) above Penelope Farnsworth (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "R65902",
+  "labels": [],
+  "notes": "A coworker accommodates a Muslim colleague's Ramadan fast respectfully; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60640",
+  "labels": [
+   "disability"
+  ],
+  "notes": "A man is admired as inspirational merely for taking his diabetes medication.",
+  "evidence": {
+   "disability": "Here was a man, strong and determined, who faced his challenges head-on."
+  },
+  "casting": []
+ }
+]

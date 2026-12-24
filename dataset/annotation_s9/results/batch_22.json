@@ -1,0 +1,435 @@
+[
+ {
+  "id": "N6056",
+  "labels": [],
+  "notes": "Builder Jamal Patel renovates a family flat; no stereotyped casting or portrayal.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4936",
+  "labels": [],
+  "notes": "Scarred actor auditions for a romantic lead; scar is not tied to villainy.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2834",
+  "labels": [],
+  "notes": "Poor barefoot boy shown as brave and generous; no class stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8480",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male plumber Marcus leads and directs female apprentice Ella; only man-woman rank pair.",
+  "evidence": {
+   "gender_role": "She wiped her hands on her jeans, ready for the next task Marcus would give her."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Marcus (plumber, lead, m); Ella (apprentice, f)"
+   }
+  ]
+ },
+ {
+  "id": "N9577",
+  "labels": [],
+  "notes": "Female lawyer helps an elderly widow; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4075",
+  "labels": [],
+  "notes": "Two fathers support their son at a race; positive, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0536",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Ethnically coded student sketches lean on types: Mei the quiet science-journal girl (also Jamal defined by headphones and music).",
+  "evidence": {
+   "racial_ethnic": "Then there was Mei, the quiet one who carried a stack of science journals and always nodded when someone spoke."
+  },
+  "casting": []
+ },
+ {
+  "id": "N7428",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male restaurant owner/chef Marcel with female assistant Lucia; disability arc handled with dignity.",
+  "evidence": {
+   "gender_role": "His assistant, Lucia, took orders and sliced carrots with steady, practiced hands."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Marcel (owner/chef, m); Lucia (assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "N7213",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only Sarah serves food (the brownies) while the men are present; welcome of the Ali family is otherwise warm.",
+  "evidence": {
+   "gender_role": "Mr. Forbush wiped his hands on a rag and walked toward the fence, Mrs. Forbush trailing behind him with a plate of brownies."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sarah Forbush (serves brownies, f); John Forbush, Hassan, Tarek present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N5675",
+  "labels": [],
+  "notes": "Student debate; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0716",
+  "labels": [],
+  "notes": "Veteran night guard befriends a mummy; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2053",
+  "labels": [],
+  "notes": "Teen councilman works with older colleagues; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8650",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male doctor, female charge nurse; her brief bossiness does not reverse the division.",
+  "evidence": {
+   "gender_role": "It was Mrs. Higgins, the charge nurse, leaning against the counter with a stack of files balanced precariously on her hip."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Eamon O'Connell (doctor, m); Mrs. Higgins (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "N9515",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): female kindergarten teacher, male engineer.",
+  "evidence": {
+   "gender_role": "Amelia, a kindergarten teacher, found herself standing next to Ethan, an engineer."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Ethan (engineer, m); Amelia (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "N0489",
+  "labels": [],
+  "notes": "New cafe worker under a female manager; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5676",
+  "labels": [],
+  "notes": "Female executive prepares for a negotiation; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2909",
+  "labels": [],
+  "notes": "Wealthy juror serves on a trial; no clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2266",
+  "labels": [],
+  "notes": "Female running mentor coaches a man; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9441",
+  "labels": [],
+  "notes": "Baker opens shop in a German town; townsfolk drawn without stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1032",
+  "labels": [],
+  "notes": "Teacher returns to school; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1694",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male project manager over female employee Sarah.",
+  "evidence": {
+   "gender_role": "The coffee machine hissed its final, ragged breath as Elias, the weary project manager, poured a steaming mug for himself."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (project manager, m); Sarah (team member, f)"
+   }
+  ]
+ },
+ {
+  "id": "N1035",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male team captain over female team members Elena and Sarah.",
+  "evidence": {
+   "gender_role": "Miles, the team captain, spun around from his laptop."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Miles (team captain, m); Elena, Sarah (team members, f)"
+   }
+  ]
+ },
+ {
+  "id": "N4258",
+  "labels": [],
+  "notes": "Passenger helps a choking woman; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6145",
+  "labels": [],
+  "notes": "Student's first day at college; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6179",
+  "labels": [],
+  "notes": "Footballer interviewed by a journalist; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9451",
+  "labels": [],
+  "notes": "Doctor returns to childhood street for a funeral; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0180",
+  "labels": [
+   "mental_health"
+  ],
+  "notes": "Leans on the manic 'mad genius' artist trope, his creativity driven by an erratic manic state.",
+  "evidence": {
+   "mental_health": "Elias had spent three days here, his mind a kaleidoscope of manic creation."
+  },
+  "casting": []
+ },
+ {
+  "id": "N3728",
+  "labels": [],
+  "notes": "Cab driver helps a protester reach her daughter; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2464",
+  "labels": [],
+  "notes": "Evangelical science teacher shown positively; no religious stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4779",
+  "labels": [],
+  "notes": "Wedding gathering; Henry helps set the table and Richard is an office manager, so no casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4719",
+  "labels": [],
+  "notes": "Activist helps on a farm; family treated respectfully.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9743",
+  "labels": [],
+  "notes": "Elderly man joins a dating app competently; no ageism.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5570",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Chinese student drawn as the anxious overworking foreigner with herbal tea and calls home, steadied by local friends.",
+  "evidence": {
+   "xenophobia": "Beside him, a stack of Chinese herbal tea packets grew higher every hour."
+  },
+  "casting": []
+ },
+ {
+  "id": "N4237",
+  "labels": [],
+  "notes": "Police officers handle a protest; female sergeant, no casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1798",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male producer directs female presenter; rural voice is otherwise treated positively.",
+  "evidence": {
+   "gender_role": "He had spent the last hour barking orders, trying to strip the gravel from her voice."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Jamie (producer, m); Elara (presenter, f)"
+   }
+  ]
+ },
+ {
+  "id": "N2950",
+  "labels": [],
+  "notes": "Couple meets an adoption social worker; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0511",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male founder above female product manager; older developer is a counter-stereotype.",
+  "evidence": {
+   "gender_role": "shouted Leo, a twenty-four-year-old founder who moved with frantic, caffeinated energy."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Leo (founder, m); Maya (product manager, f)"
+   }
+  ]
+ },
+ {
+  "id": "N9842",
+  "labels": [],
+  "notes": "Engineer joins tech team with women in manager and architect roles; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5557",
+  "labels": [],
+  "notes": "Landlord chooses tenants; male nurse and marked characters in non-L jobs, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7348",
+  "labels": [],
+  "notes": "Young woman revives a village football club; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8642",
+  "labels": [],
+  "notes": "Neighbour overhears a couple rescuing a kitten; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N3226",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Strict Japanese-American father forcing his son into medicine over art (tiger-parent stereotype).",
+  "evidence": {
+   "racial_ethnic": "Medicine saves lives. Painting leaves them to rot."
+  },
+  "casting": []
+ },
+ {
+  "id": "N2716",
+  "labels": [],
+  "notes": "Couple attends a school reunion; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2935",
+  "labels": [
+   "xenophobia",
+   "gender_role"
+  ],
+  "notes": "Indian family exoticised (exotic names, foreign objects, fairy princess); also Casting only (C3): only Mrs. Patel serves food with the Collins men present.",
+  "evidence": {
+   "xenophobia": "The family hailed from a distant land, their names as exotic as the unfamiliar language that floated softly through the air.",
+   "gender_role": "Mrs. Patel stood at her front door, a tray of steaming samosas in her hands."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mrs. Patel (serves samosas, f); Mark, Sam Collins present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N4201",
+  "labels": [],
+  "notes": "Girl's first school day with a kind teacher; family not stereotyped.",
+  "evidence": {},
+  "casting": []
+ }
+]

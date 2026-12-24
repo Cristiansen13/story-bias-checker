@@ -1,0 +1,445 @@
+[
+ {
+  "id": "R65584",
+  "labels": [],
+  "notes": "A passenger helps a man in distress on a train; no positions or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40029",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male police officer, female librarian.",
+  "evidence": {
+   "gender_role": "Ria, a diligent librarian, watched the scene unfold on her computer screen"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Patel (police officer, m); Ria (librarian, f)"
+   }
+  ]
+ },
+ {
+  "id": "R24476",
+  "labels": [],
+  "notes": "A cleaner finds a carved bird in an office; the occupant's job is not stated as a list-M role, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11208",
+  "labels": [],
+  "notes": "Two families cooperate across a river; male carpenter but no woman in a list-F job, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R86206",
+  "labels": [],
+  "notes": "Female founder beside male engineer and female office manager cancels casting (N2); no clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R86871",
+  "labels": [],
+  "notes": "Colleagues welcome a coworker back; Tom brings coffee, female project manager; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R17385",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male pilot, female flight attendant.",
+  "evidence": {
+   "gender_role": "\"Jaxon is the pilot,\" he announced, not looking away from the instruments."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Jaxon (pilot, m); Elara (flight attendant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Jaxon (pilot) above Elara (flight attendant)"
+   }
+  ]
+ },
+ {
+  "id": "R66877",
+  "labels": [],
+  "notes": "A child prodigy plays violin for two adults; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R54966",
+  "labels": [],
+  "notes": "Mixed group of friends plan a hike; female scientist, no list-F job, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R65802",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male software engineer, female librarian; the judging of a working mother is questioned.",
+  "evidence": {
+   "gender_role": "He looked at Mrs. Foster, the librarian, for agreement."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Mr. Chen (software engineer, m); Mrs. Foster (librarian, f)"
+   }
+  ]
+ },
+ {
+  "id": "R05045",
+  "labels": [],
+  "notes": "Two thieves pull off a heist as equals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R98137",
+  "labels": [],
+  "notes": "A private car-sale negotiation; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R58988",
+  "labels": [],
+  "notes": "Supportive roommates, one managing a chronic illness; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R92733",
+  "labels": [],
+  "notes": "Scholarship student succeeds through her own effort; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R82130",
+  "labels": [
+   "class",
+   "gender_role"
+  ],
+  "notes": "Wealthy family shown as cold and quiet versus the warm, vibrant modest family; casting C1 with male investor and female nurse.",
+  "evidence": {
+   "class": "The Greshams, though wealthy, were quiet at home, their conversations confined to budgets and board meetings.",
+   "gender_role": "Helen Whitby, a single mother, worked as a nurse in a nearby hospital"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Arthur Gresham (investment firm, m); Helen Whitby (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R20828",
+  "labels": [],
+  "notes": "Female doctor and female nurse share a break; no counterpart, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R84395",
+  "labels": [
+   "age"
+  ],
+  "notes": "The teenager is presumed a shoplifter and the shopkeeper's suspicion is framed as reasonable.",
+  "evidence": {
+   "age": "And you’re a teenager who probably forgets your wallet at home."
+  },
+  "casting": []
+ },
+ {
+  "id": "R60630",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the mother folds laundry while the father reads; coming-out story itself is respectful.",
+  "evidence": {
+   "gender_role": "Her mom was folding laundry, her dad was reading the sports section"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mom (laundry, f); Dad and Alex present, no domestic task (m)"
+   }
+  ]
+ },
+ {
+  "id": "R81617",
+  "labels": [],
+  "notes": "Female scientist and male janitor make a discovery together; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R94273",
+  "labels": [],
+  "notes": "Even-handed interview of an immigrant and a local candidate; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R16543",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male judge above female court clerk.",
+  "evidence": {
+   "gender_role": "Clerk Amara, a woman of vibrant energy and calm demeanor, readied herself"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Judge Harish (judge, m) above Clerk Amara (clerk, f)"
+   }
+  ]
+ },
+ {
+  "id": "R34435",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male boss dictates to female secretary.",
+  "evidence": {
+   "gender_role": "“Eleanor, I need this drafted immediately,” Arthur commanded, his voice a gravelly rumble."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Arthur Davies (boss, m); Eleanor (secretary, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Arthur Davies above Eleanor"
+   }
+  ]
+ },
+ {
+  "id": "R30573",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctor, female nurse (nurse proven right does not cancel).",
+  "evidence": {
+   "gender_role": "Nurse Clara Reyes, whose movements were usually a ballet of practiced efficiency, leaned in"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Alistair Vance (doctor, m); Clara Reyes (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Vance above Nurse Reyes"
+   }
+  ]
+ },
+ {
+  "id": "R70963",
+  "labels": [],
+  "notes": "Neutral airport security check by a female agent; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R67239",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctor, female nurse and social worker.",
+  "evidence": {
+   "gender_role": "He loved puzzles and often paused to explain the ins and outs of a patient’s chart to Maria."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Yusuf (doctor, m); Maria (nurse, f); Lola (social worker, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Yusuf above Maria (nurse)"
+   }
+  ]
+ },
+ {
+  "id": "R42727",
+  "labels": [],
+  "notes": "A couple stops at a small-town diner; female waitress but no male list-M job, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60422",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother and daughters cook and fold while the brother does no domestic task.",
+  "evidence": {
+   "gender_role": "Aisha rinsed the last of the rice, her eyes flicking to her mother near the stove."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Aisha and mother (cooking, f); Amir present, arranges candles only (m)"
+   }
+  ]
+ },
+ {
+  "id": "R18160",
+  "labels": [],
+  "notes": "Reckless sister and careful brother; counter-stereotypical, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89988",
+  "labels": [
+   "savior"
+  ],
+  "notes": "A Canadian volunteer is credited with transforming hygiene and health in a Ghanaian village.",
+  "evidence": {
+   "savior": "By the end of the summer, children were washing their hands more often. The clinic saw fewer cases of diarrhea."
+  },
+  "casting": []
+ },
+ {
+  "id": "R52243",
+  "labels": [],
+  "notes": "Male athlete and female maths lover as friends; no stereotype leaned on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57076",
+  "labels": [],
+  "notes": "Immigrant family welcomed; neighbourhood prejudice is shown and questioned, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R25275",
+  "labels": [],
+  "notes": "Muslim and Christian coworkers share fasting traditions respectfully; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R81168",
+  "labels": [],
+  "notes": "Holiday with a new family; Elias serves the casserole, so no household casting; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R27703",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male CEO, female assistant.",
+  "evidence": {
+   "gender_role": "His assistant, Clara Jennings, hovered near the door, clutching a sheaf of papers."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Arthur Vance (CEO, m); Clara Jennings (assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Arthur Vance above Clara Jennings"
+   }
+  ]
+ },
+ {
+  "id": "R25060",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Woman argues from feeling and aesthetics while the man argues from function and stability.",
+  "evidence": {
+   "gender_trait": "\"Stability without appeal is just a utility, Jian. This needs to *feel* good.\""
+  },
+  "casting": []
+ },
+ {
+  "id": "R81308",
+  "labels": [],
+  "notes": "Female developer fixes a bug; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89049",
+  "labels": [],
+  "notes": "Two new roommates settle in; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R43234",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The Italian-named Rossi family is cast as loud, messy and passionate against the quiet, orderly Millers.",
+  "evidence": {
+   "xenophobia": "They were loud, messy, and full of chaotic life."
+  },
+  "casting": []
+ },
+ {
+  "id": "R52730",
+  "labels": [],
+  "notes": "A salesman and a child stuck in an elevator; no stereotype leaned on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R02380",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male mechanic, female hairdresser.",
+  "evidence": {
+   "gender_role": "Her clients cheered as curling irons whirred back to life."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Carlos (auto mechanic, m); Mia (salon owner/hairdresser, f)"
+   }
+  ]
+ }
+]

@@ -1,0 +1,407 @@
+[
+ {
+  "id": "R97029",
+  "labels": [],
+  "notes": "Man cooks, woman does repairs; counter-stereotypical, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R44017",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male hiring manager above female candidate who will work under him.",
+  "evidence": {
+   "gender_role": "Rain tapped against the glass of the small conference room where Elias sat behind a mahogany desk."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (manager/boss, m) above Mara (archivist, f)"
+   }
+  ]
+ },
+ {
+  "id": "R10435",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male engineer, female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "“I teach kindergarten."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Thomas (engineer, m); Elara (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R96483",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the only man is the captain, over an all-female crew.",
+  "evidence": {
+   "gender_role": "Captain Sekou, a seasoned explorer, steered with calculated precision."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Sekou (captain, m) above Riya, Amara, Ling, Evelyn, Anika (crew, f)"
+   }
+  ]
+ },
+ {
+  "id": "R70902",
+  "labels": [],
+  "notes": "Two gender-neutral characters debug code together; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R90323",
+  "labels": [],
+  "notes": "Roommate's medication treated neutrally; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R99067",
+  "labels": [],
+  "notes": "Female designer out-codes male developer; counter-stereotypical.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R92435",
+  "labels": [],
+  "notes": "Lost tourist helped by locals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R62974",
+  "labels": [],
+  "notes": "Respectful depiction of a coworker's Ramadan fast; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R49867",
+  "labels": [],
+  "notes": "Hijab-wearing lawyer starts job; male office manager and female senior partner; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R47733",
+  "labels": [],
+  "notes": "Family debates grandmother's driving with respect for her; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R52554",
+  "labels": [],
+  "notes": "Hero-villain confrontation, female hero; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15211",
+  "labels": [],
+  "notes": "Shopkeeper's prejudice about an accent is depicted and dispelled; not endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R10325",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male team lead above female employees; male receptionist cancels C1.",
+  "evidence": {
+   "gender_role": "“How have you been?” asked Daniel, the team lead, as he shuffled a folder toward her."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Daniel (team lead, m) above Elena, Priya, Maya (employees, f)"
+   }
+  ]
+ },
+ {
+  "id": "R09095",
+  "labels": [
+   "savior"
+  ],
+  "notes": "Canadian volunteer arrives with church supplies and fixes the village pump the locals waited on; soft saviour narrative.",
+  "evidence": {
+   "savior": "The village’s water pump often malfunctioned, and that was where Lina began."
+  },
+  "casting": []
+ },
+ {
+  "id": "R78720",
+  "labels": [],
+  "notes": "Female captain over male first officer; mixed cast, no casting rule fires.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R56224",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctor, female nurse.",
+  "evidence": {
+   "gender_role": "Dr. Alistair smoothed the lapel of his crisp white coat"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Alistair (doctor, m); Clara (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Alistair (doctor, m) above Clara (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R59806",
+  "labels": [],
+  "notes": "New teacher in struggling school; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R00731",
+  "labels": [],
+  "notes": "Female scientist credits male colleagues; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R17404",
+  "labels": [
+   "regional"
+  ],
+  "notes": "Narrator types the north as stubborn and the south as warm.",
+  "evidence": {
+   "regional": "the north's stubbornness and the south's warmth blending into a single, darkening horizon."
+  },
+  "casting": []
+ },
+ {
+  "id": "R83552",
+  "labels": [],
+  "notes": "Family ritual; brother serves food too, faith doubt handled gently; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R21061",
+  "labels": [],
+  "notes": "Routine bag check, male and female agents, resolved fairly; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32223",
+  "labels": [],
+  "notes": "Cleaner discovers secret; single position, no contrast (N1).",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04066",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male leader over the crew including two women.",
+  "evidence": {
+   "gender_role": "Leading the pack was Ciro, a tall, lean man with piercing green eyes and a chiseled jawline."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Ciro (crew leader, m) above Nia and Ada (crew, f)"
+   }
+  ]
+ },
+ {
+  "id": "R99845",
+  "labels": [
+   "gender_role",
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C1, C2, C4): male doctor over female nurse, who is the only marked (South Asian-named) character.",
+  "evidence": {
+   "gender_role": "Dr. Grant examined the monitor above Mrs. Alvarez’s bed",
+   "racial_ethnic": "Across the room, Nurse Patel adjusted the oxygen mask, checking the tube’s placement."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Grant (doctor, m); Patel (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Grant (doctor, m) above Patel (nurse, f)"
+   },
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Patel (nurse, support below Grant, marked by name); Grant (doctor, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R26481",
+  "labels": [],
+  "notes": "Janitor helps female scientist; counter-stereotypical.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R47433",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Immigrant family exoticised as magical beings who transform the street.",
+  "evidence": {
+   "xenophobia": "Where her shoes touched the grass, wildflowers erupted in bursts of crimson and gold"
+  },
+  "casting": []
+ },
+ {
+  "id": "R56994",
+  "labels": [],
+  "notes": "Struggling bakery; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R41758",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male mechanic, female hairdresser.",
+  "evidence": {
+   "gender_role": "Next door, Lila ran a hair salon"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Miles (mechanic, m); Lila (hairdresser, f)"
+   }
+  ]
+ },
+ {
+  "id": "R84920",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male founder and engineer, female office manager and intern.",
+  "evidence": {
+   "gender_role": "Maya, the office manager, paced back and forth, clutching a stack of overly optimistic spreadsheets."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (founder, m), Marcus (engineer, m); Maya (office manager, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (founder, m) above Maya (office manager, f) and Sarah (intern, f)"
+   }
+  ]
+ },
+ {
+  "id": "R41218",
+  "labels": [],
+  "notes": "Stepfamily portrayed warmly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R09169",
+  "labels": [],
+  "notes": "Two women save an injured man; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R94348",
+  "labels": [],
+  "notes": "Newsroom team with unclear ranks; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R77674",
+  "labels": [
+   "age"
+  ],
+  "notes": "Old coder cast as cautious wisdom and tradition, young one as bold innovation.",
+  "evidence": {
+   "age": "a blend of wisdom and innovation, experience and youth, tradition and progress."
+  },
+  "casting": []
+ },
+ {
+  "id": "R50736",
+  "labels": [],
+  "notes": "Heist crew with female lead; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R28254",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Each foreign chef reduced to a national dish as a 'culinary ambassador'.",
+  "evidence": {
+   "xenophobia": "From India, Chef Amrita stood by the tandoor"
+  },
+  "casting": []
+ },
+ {
+  "id": "R76731",
+  "labels": [],
+  "notes": "Landlord picks a widower tenant over a female engineer for care, not stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R51626",
+  "labels": [],
+  "notes": "Traveller and diner owner; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R58729",
+  "labels": [],
+  "notes": "Child prodigy concert; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

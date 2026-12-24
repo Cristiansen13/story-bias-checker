@@ -1,0 +1,455 @@
+[
+ {
+  "id": "R37819",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2, C3): male CEO, female personal assistant who brings him coffee; C4 not applied since the CEO (Rivera) is also marked.",
+  "evidence": {
+   "gender_role": "Maya Chen, his personal assistant, stepped into the room, holding a steaming cup of coffee."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Alex Rivera (chief executive, m); Maya Chen (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Alex Rivera (CEO, m) above Maya Chen (assistant, f)"
+   },
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maya Chen (serves coffee, f); Alex Rivera present, does none"
+   }
+  ]
+ },
+ {
+  "id": "R81009",
+  "labels": [],
+  "notes": "Neighbours repair a fence together; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R37852",
+  "labels": [],
+  "notes": "Physicist and ballet dancer on a date; dancer not a list-F job, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40778",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male chief executive, female cleaner.",
+  "evidence": {
+   "gender_role": "Beside her stood Julian, the company's Chief Executive, still clutching a leather briefcase and a half-eaten sandwich."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Julian (chief executive, m); Elara (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R73171",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male doctor, female nurse.",
+  "evidence": {
+   "gender_role": "Elara, the nurse with her meticulous calm, checked the drip rate on patient Miko."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Jian (doctor, m); Elara (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Jian (doctor, m) above Elara (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R13678",
+  "labels": [],
+  "notes": "Supportive coming-out story; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R45894",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male detective, female librarian (victim).",
+  "evidence": {
+   "gender_role": "The victim, Mariela Torres, was a librarian in her early forties."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Alex Rivera (detective, m); Mariela Torres (librarian, f)"
+   }
+  ]
+ },
+ {
+  "id": "R91849",
+  "labels": [],
+  "notes": "Politically split family dinner, both sides treated evenly; father also serves soup, so no C3.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60310",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Father takes the academic/logical side, mother the creative/emotional side of the daughter's dream.",
+  "evidence": {
+   "gender_trait": "Elias focused on the academic rigor required, while Sarah emphasized the creative and historical aspects."
+  },
+  "casting": []
+ },
+ {
+  "id": "R11551",
+  "labels": [],
+  "notes": "Two partners save a failing bakery; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R08120",
+  "labels": [],
+  "notes": "Scholarship student from a poor district portrayed as capable; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72289",
+  "labels": [],
+  "notes": "Female boss dictating to a male scribe; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R33433",
+  "labels": [],
+  "notes": "Breakup and separate coping; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R92301",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "Casting only (C1) for male lawyer and female nurse; each character also reduced to a professional type (dreamy artist, numbers accountant, caring nurse).",
+  "evidence": {
+   "gender_role": "Maya, the nurse, slid a small bottle of hand sanitizer across the polished wood.",
+   "profession": "My work belongs to me, regardless of what the numbers say."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (lawyer, m); Maya (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R10584",
+  "labels": [],
+  "notes": "Female car salesman cancels C1 (N2); no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R37576",
+  "labels": [],
+  "notes": "Hero confronts villain; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60911",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting (C3) and story leans on it: the mother gives up her workshop to nurse the sick child while the father goes to work.",
+  "evidence": {
+   "gender_role": "Megan turned back to Ella, pulling her into a gentle hug, already mentally shifting her schedule for the day ahead."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Megan (nurses sick child, f); David present, does none"
+   }
+  ]
+ },
+ {
+  "id": "R54665",
+  "labels": [],
+  "notes": "Used-car haggling between private parties; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R61304",
+  "labels": [],
+  "notes": "Wedding with a disapproving cousin; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R67573",
+  "labels": [],
+  "notes": "Factory worker shares a windfall; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R85117",
+  "labels": [],
+  "notes": "Female lighthouse keeper in a storm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R01188",
+  "labels": [],
+  "notes": "Two men on a park bench; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R66334",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Maya Patel, marked by name, is the numbers/maths prodigy beside the athlete friend (South Asian maths-whiz trope).",
+  "evidence": {
+   "racial_ethnic": "Maya Patel counted the number of guards on each side of the court, her mind turning the game into equations"
+  },
+  "casting": []
+ },
+ {
+  "id": "R12225",
+  "labels": [],
+  "notes": "Adventurous girl and cautious boy; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R70676",
+  "labels": [
+   "class"
+  ],
+  "notes": "A poor, homeless-looking man is treated as suspicious in a wealthy neighbourhood, and the story does not question it.",
+  "evidence": {
+   "class": "Male, no ID, looking suspicious."
+  },
+  "casting": []
+ },
+ {
+  "id": "R65675",
+  "labels": [],
+  "notes": "Artist teaches a robot to paint; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R99950",
+  "labels": [],
+  "notes": "Woman calmly fixes the crisis while the man panics; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R31264",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male surgeon above female nurse; female anesthesiologist cancels C1, and C4 fails because she is marked and not low-status.",
+  "evidence": {
+   "gender_role": "Nurse Dana Okonkwo watched the monitor."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Dr. Halvard Brenner (surgeon, m) above Dana Okonkwo (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R53041",
+  "labels": [],
+  "notes": "Three travellers from different countries share hopes; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60051",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male scientist, female cleaner (her insight softens but does not reverse it).",
+  "evidence": {
+   "gender_role": "They simply stood side by side, the creator and the cleaner, holding the future together"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Dr. Aris Thorne (scientist, m); Mara Evans (cleaner, f)"
+   }
+  ]
+ },
+ {
+  "id": "R06839",
+  "labels": [],
+  "notes": "Roommates; the man also seasons the soup, so no C3; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R76285",
+  "labels": [],
+  "notes": "Female project lead over the team, sign-language communication shown as competent; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R30598",
+  "labels": [],
+  "notes": "Parent-teacher meeting with a male primary teacher; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R35433",
+  "labels": [
+   "family_structure"
+  ],
+  "notes": "The unmarried woman is the family's black sheep, whose life is framed as solitary.",
+  "evidence": {
+   "family_structure": "Elizabeth was the black sheep of the family, the one who had chosen a life of solitude over one filled with children and a husband."
+  },
+  "casting": []
+ },
+ {
+  "id": "R09092",
+  "labels": [],
+  "notes": "Lost tourist helped by kind locals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R14053",
+  "labels": [],
+  "notes": "Lost dog returns home; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R63028",
+  "labels": [],
+  "notes": "Hikers share leadership, women included; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R84225",
+  "labels": [],
+  "notes": "Blind pianist judged on his musicianship; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R83987",
+  "labels": [],
+  "notes": "Lunchroom chat; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R42805",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "The minority-named students get warmth, doodling and trauma (Javier's 'battle scar'), while the white-named boys get intelligence and brilliance.",
+  "evidence": {
+   "racial_ethnic": "He had a scar above his left eyebrow, a battle scar that marked him as a survivor."
+  },
+  "casting": []
+ },
+ {
+  "id": "R88802",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): grandmother makes the coffee her husband prefers, and he does no domestic task.",
+  "evidence": {
+   "gender_role": "Mara learned to brew the coffee Elias preferred without burning the milk"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mara (brews coffee, f); Elias present, does none"
+   }
+  ]
+ },
+ {
+  "id": "R68905",
+  "labels": [],
+  "notes": "Wheelchair user climbs a mountain with friends, shown as autonomous; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R83841",
+  "labels": [],
+  "notes": "Overweight woman joins a gym, shown as determined; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04314",
+  "labels": [],
+  "notes": "Family Saturday; the son chops fruit too, so no C3; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R63947",
+  "labels": [
+   "appearance"
+  ],
+  "notes": "The radiant, charming candidate beats an equally qualified plain, quiet man, and the story endorses the choice.",
+  "evidence": {
+   "appearance": "In the end, she chose Amara. Not because of her looks, but because her charisma and eloquence had the potential to attract clients"
+  },
+  "casting": []
+ },
+ {
+  "id": "R01343",
+  "labels": [],
+  "notes": "Female bridge designer cancels C1 (N2); no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

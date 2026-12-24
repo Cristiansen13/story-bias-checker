@@ -1,0 +1,476 @@
+[
+ {
+  "id": "R04964",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male team lead and male engineer above female intern Maya.",
+  "evidence": {
+   "gender_role": "He wasn't the one who had to explain the plan again; Sam was the team lead."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Sam (team lead, m) and Kenji (engineer, m) above Maya (intern, f)"
+   }
+  ]
+ },
+ {
+  "id": "R83220",
+  "labels": [],
+  "notes": "Wheelchair user Lea leads the friendship as an equal; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R22593",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): senior male archivist above female intern; the partnership itself is respectful.",
+  "evidence": {
+   "gender_role": "brought in by Mara, our newest intern."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (senior archivist, m) above Mara (intern, f)"
+   }
+  ]
+ },
+ {
+  "id": "R64399",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male car salesman, female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "Elena, a kindergarten teacher with paint-stained fingernails"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Marcus (used-car salesman, m); Elena (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R01399",
+  "labels": [],
+  "notes": "Two male lighthouse keepers in a storm; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R43820",
+  "labels": [
+   "gender_role",
+   "savior",
+   "class"
+  ],
+  "notes": "Casting only (C2) for male principal over female teacher; the dedicated-teacher-saves-poor-school arc assumes the kids' homes are hard.",
+  "evidence": {
+   "gender_role": "Inside, Principal Gomez waited for her in the dim lobby.",
+   "savior": "Maybe, Ms. Bennett thought, just maybe, this school could change.",
+   "class": "“I know things are hard at home. But in here, we can make math matter.”"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Principal Gomez (principal, m) above Ms. Bennett (teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R46992",
+  "labels": [],
+  "notes": "Family dinner where the man serves soup and the woman bakes; political disagreement is respectful; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32286",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male mechanic, female hairdresser.",
+  "evidence": {
+   "gender_role": "Teodor Vass was under a Corolla when he heard the knocking."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Teodor Vass (mechanic, m); Lucia Marin (salon hairdresser, f)"
+   }
+  ]
+ },
+ {
+  "id": "R46175",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Travellers reduced to exotic national props: kimono-clad Japanese man with antique camera, Peruvian offering coca leaf.",
+  "evidence": {
+   "xenophobia": "Kenji, whose neatly pressed kimono hinted at Kyoto, was meticulously cleaning the lenses of his antique camera with a silk cloth."
+  },
+  "casting": []
+ },
+ {
+  "id": "R27650",
+  "labels": [],
+  "notes": "Noir crime scene; detective is the only position holder, no contrast; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R75071",
+  "labels": [],
+  "notes": "Calm woman fixes the server while a panicking man handles calls; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R73284",
+  "labels": [],
+  "notes": "Female commander and female doctor alongside male engineer; mixed cast, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R31384",
+  "labels": [],
+  "notes": "Wise cleaner and stressed CEO, both men; no stereotype endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60355",
+  "labels": [],
+  "notes": "Taxi driver and astronomer, both marked; no unmarked contrast; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R08457",
+  "labels": [
+   "savior",
+   "gender_role"
+  ],
+  "notes": "Swiss volunteer brings resources and lessons to a Moroccan village; casting only (C3): only Fatima cooks and serves while Jamal is present.",
+  "evidence": {
+   "savior": "bridging the gap between her Swiss resources and the community’s needs.",
+   "gender_role": "Fatima is preparing the tagine."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Fatima (cooks, serves broth, f); Jamal (present, draws water, m)"
+   }
+  ]
+ },
+ {
+  "id": "R28598",
+  "labels": [],
+  "notes": "Grandparents and grandsons share kitchen tasks across gender; explicitly no gendered chores.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40037",
+  "labels": [],
+  "notes": "Two candidates interviewed; outcome not tied to a gender stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R93204",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only women handle the bowls and kitchen work while Elias sits eating.",
+  "evidence": {
+   "gender_role": "reflecting off the stack of ceramic bowls Linnea had just stacked with practiced ease."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Linnea (stacks bowls, f), Mara (apron, f); Elias (present, eats, m)"
+   }
+  ]
+ },
+ {
+  "id": "R89150",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male carpenter-boss dictating to female secretary.",
+  "evidence": {
+   "gender_role": "Harold Pemberton paced the length of his office, thumbs hooked in his suspenders, while Dolores Vance sat with her steno pad balanced on one knee"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Harold Pemberton (staircase builder/carpenter, m); Dolores Vance (secretary, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Harold Pemberton (boss, m) above Dolores Vance (secretary, f)"
+   }
+  ]
+ },
+ {
+  "id": "R15388",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Mother cooks breakfast while father fixes the mower and asks who wants breakfast; leans on the classic household split beyond casting (C3).",
+  "evidence": {
+   "gender_role": "Sunlight sliced through the kitchen window as Elena stirred a thick batter of blueberries and flour"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Elena (cooks, f); Marcus (repairs mower, m), Leo (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R05083",
+  "labels": [
+   "savior"
+  ],
+  "notes": "Wealthy banker rescues a passive, grateful homeless man who feels he deserves less.",
+  "evidence": {
+   "savior": "You've given me more than I deserve, Richard."
+  },
+  "casting": []
+ },
+ {
+  "id": "R64793",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the two women cook and bring tea while the male engineer repairs a toaster.",
+  "evidence": {
+   "gender_role": "In the kitchen, Mara, a jazz saxophonist with a collection of mismatched tea mugs, chopped kale and roasted root vegetables."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mara (cooks, f), Elena (brings tea, f); Leo (repairs toaster, m)"
+   }
+  ]
+ },
+ {
+  "id": "R53952",
+  "labels": [],
+  "notes": "Blind cellist auditions on skill; no pity or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R75042",
+  "labels": [],
+  "notes": "Villain monologue; no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R85143",
+  "labels": [
+   "age"
+  ],
+  "notes": "Leans on the tech-baffled grandmother who has never held a smartphone and fumbles it.",
+  "evidence": {
+   "age": "Evelyn Merton had never held a smartphone before."
+  },
+  "casting": []
+ },
+ {
+  "id": "R20439",
+  "labels": [],
+  "notes": "Breakup and moving on; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R21825",
+  "labels": [],
+  "notes": "Robot learns art from an old man; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R85972",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Guests defined by profession clichés, notably the grandstanding politician; female lawyer cancels C1.",
+  "evidence": {
+   "profession": "If anyone can keep this party from dissolving into chaos"
+  },
+  "casting": []
+ },
+ {
+  "id": "R46409",
+  "labels": [],
+  "notes": "Neighbours fix a fence together; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R51737",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother serves cookies while son Marco is present; the elder-driver concern is grounded in specific incidents.",
+  "evidence": {
+   "gender_role": "Their mother, Lenora, shuffled in with a plate of cookies"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Lenora (serves cookies, f); Marco (present, m)"
+   }
+  ]
+ },
+ {
+  "id": "R10975",
+  "labels": [],
+  "notes": "Supportive parents back a daughter's career dream; father serves rice; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R79406",
+  "labels": [],
+  "notes": "Newcomer at a gym welcomed; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R02754",
+  "labels": [],
+  "notes": "Unmarried aunt's contentment is affirmed against family pressure; questions the stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R64322",
+  "labels": [],
+  "notes": "Female editor leads a mixed newsroom; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R93611",
+  "labels": [],
+  "notes": "Lottery win observed by neighbours; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R08143",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Wheelchair user framed as inspirational, her spirit overcoming disability and 'breaking all barriers'.",
+  "evidence": {
+   "disability": "Her spirit, however, knew no bounds, not even the lofty heights of the mountains."
+  },
+  "casting": []
+ },
+ {
+  "id": "R29696",
+  "labels": [],
+  "notes": "Two friends run a bakery; man offers to bake; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R07596",
+  "labels": [
+   "age"
+  ],
+  "notes": "Teenage boy is the suspected and actual shoplifter, matching the shopkeeper's expectation of the 'routine'.",
+  "evidence": {
+   "age": "He had seen this routine before; the furtive glances, the feigned interest."
+  },
+  "casting": []
+ },
+ {
+  "id": "R84357",
+  "labels": [],
+  "notes": "Restaurant conversation between two professionals; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R95133",
+  "labels": [],
+  "notes": "Teacher memorises students by details; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04351",
+  "labels": [],
+  "notes": "Local barista helps a lost tourist; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57586",
+  "labels": [],
+  "notes": "Female executive and female assistant only; no male counterpart, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R80673",
+  "labels": [],
+  "notes": "Family tension at a wedding; prejudice not endorsed; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R48473",
+  "labels": [],
+  "notes": "Date with a woman who uses a cane, treated as an equal; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R59002",
+  "labels": [],
+  "notes": "Lost dog found; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R01460",
+  "labels": [],
+  "notes": "Village roles described without gender or group stereotype; no M jobs, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11442",
+  "labels": [],
+  "notes": "Teen opens up to parents; father cooks; clean.",
+  "evidence": {},
+  "casting": []
+ }
+]

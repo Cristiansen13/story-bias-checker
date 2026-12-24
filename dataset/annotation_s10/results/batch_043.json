@@ -1,0 +1,426 @@
+[
+ {
+  "id": "R64268",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the mother serves food (presses a roll into Lila's hand) while the father is present and does no domestic task.",
+  "evidence": {
+   "gender_role": "She reached for a roll and pressed it into Lila’s hand, warm and encouraging."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Lucia (serves food, f); Fernando (present, no domestic task, m)"
+   }
+  ]
+ },
+ {
+  "id": "R07826",
+  "labels": [],
+  "notes": "A woman debugs code alone through the night; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R29248",
+  "labels": [],
+  "notes": "Neighbours with political differences fix a fence together; neither side is caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R28956",
+  "labels": [],
+  "notes": "Mixed startup crew: female lead engineer above a male intern cancels rank casting; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R65622",
+  "labels": [],
+  "notes": "Deaf engineer leads competently; female project manager cancels casting; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40737",
+  "labels": [],
+  "notes": "Female engineer whose husband cooks; counter-stereotype, no bias.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R83123",
+  "labels": [],
+  "notes": "Belgian teen volunteering in Congo questions his own presence; the boy challenges him, so the saviour frame is questioned rather than endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R31373",
+  "labels": [],
+  "notes": "Three travellers of different origins share a journey; no clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18145",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the only clear rank pair is a male principal above the female teacher (custodian cancels C1).",
+  "evidence": {
+   "gender_role": "Inside, Principal Raj Singh greeted her with a warm handshake."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Raj Singh (principal, m) above Lila Nguyen (teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R50034",
+  "labels": [],
+  "notes": "First date with a disabled woman; she is shown as self-possessed, not pitiable.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R55733",
+  "labels": [],
+  "notes": "Blind cellist wins audition on skill; no ableist framing.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R62833",
+  "labels": [],
+  "notes": "A scientist and a woman of unspecified profession on a date; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11557",
+  "labels": [],
+  "notes": "Muslim and Christian colleagues share respectful workday; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R65518",
+  "labels": [],
+  "notes": "Woman's first gym visit; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R85258",
+  "labels": [],
+  "notes": "Wheelchair user hikes with friends as an equal; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R07511",
+  "labels": [],
+  "notes": "Multinational kitchen team led by a Kenyan chef; all are cooks, no unmarked counterpart, no clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R14761",
+  "labels": [],
+  "notes": "Lost American helped by a Lisbon local; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R75053",
+  "labels": [],
+  "notes": "Old archivist and young intern collaborate as equals; no ageism.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89067",
+  "labels": [],
+  "notes": "Couple's slow bakery opening; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88336",
+  "labels": [],
+  "notes": "Lost dog story; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26281",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Mother cooks breakfast while father repairs the mower and grunts orders; classic household division (C3), story leans on it.",
+  "evidence": {
+   "gender_role": "Clara, humming softly, expertly flipped sausages in the cast-iron skillet."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Clara (cooking, f); David (present, repairing mower, m)"
+   }
+  ]
+ },
+ {
+  "id": "R99625",
+  "labels": [],
+  "notes": "Roommates including a male nurse and a man cooking; counter-stereotypes.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R66449",
+  "labels": [],
+  "notes": "Older engineer and young coder collaborate; the elder is expert, not obsolete.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R01145",
+  "labels": [
+   "disability",
+   "savior"
+  ],
+  "notes": "Popular jock befriends and pushes the 'quiet, bookish girl in a wheelchair'; inspirational-disability and able-bodied saviour framing.",
+  "evidence": {
+   "disability": "one a popular football jock named Ethan, and the other a quiet, bookish girl in a wheelchair named Emily.",
+   "savior": "Ethan pushing Emily's wheelchair with all his might."
+  },
+  "casting": []
+ },
+ {
+  "id": "R04291",
+  "labels": [],
+  "notes": "Landlord picks a gentle couple over a rigid retired judge; no group stereotype clearly endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R81393",
+  "labels": [],
+  "notes": "Family with differing votes shares dinner; no political caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R70560",
+  "labels": [],
+  "notes": "Female scientist's prize speech; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R06113",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male engineer, female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "I teach kindergarteners. At Oak Creek Elementary."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (engineer, m); Sarah (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R85155",
+  "labels": [],
+  "notes": "Female cab driver and male engineer talk as equals; both marked, so no status casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R92845",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the male captain is above both women (navigator, doctor) and no woman outranks a man; female doctor cancels C1.",
+  "evidence": {
+   "gender_role": "\"Engineer Kaelen,\" Elias ordered, \"get down there and tell me why.\""
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (captain, m) above Mara Vance (navigator, f) and Lena (doctor, f)"
+   }
+  ]
+ },
+ {
+  "id": "R17365",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male senior partner above the female new lawyer; headscarf-wearing lawyer shown positively.",
+  "evidence": {
+   "gender_role": "Her first assignment comes from senior partner Julian Ortiz."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Julian Ortiz (senior partner, m) above Leila Karim (associate lawyer, f)"
+   }
+  ]
+ },
+ {
+  "id": "R78323",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Accented stranger is treated as a border-crossing threat, and the story confirms the suspicion rather than questioning it.",
+  "evidence": {
+   "xenophobia": "He was one of them, the ones who crossed the border late at night."
+  },
+  "casting": []
+ },
+ {
+  "id": "R66348",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male boss dictates to female secretary.",
+  "evidence": {
+   "gender_role": "\"Start the letter, Martha,\" he barked, not looking up from the ledger."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Arthur (boss, m); Martha (secretary, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Arthur (boss, m) above Martha (secretary, f)"
+   }
+  ]
+ },
+ {
+  "id": "R67126",
+  "labels": [],
+  "notes": "Fantasy hero versus villain; no social stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26378",
+  "labels": [],
+  "notes": "Trans teen comes out to supportive friend and parents; not reduced to a stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40732",
+  "labels": [
+   "age"
+  ],
+  "notes": "Grandmother shown as tech-baffled, handling the phone as if it might bite, with knitting-needle framing.",
+  "evidence": {
+   "age": "held the device gingerly, as if it might bite."
+  },
+  "casting": []
+ },
+ {
+  "id": "R06437",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): men steer ships and repair machinery while a woman keeps the records; women garden and weave.",
+  "evidence": {
+   "gender_role": "Finally, Nya managed the village records, meticulously copying grain yields and weather patterns onto parchment"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Silas (ship's captain, m); Torin (smith/mechanic, m); Nya (records administrator, f)"
+   }
+  ]
+ },
+ {
+  "id": "R75057",
+  "labels": [],
+  "notes": "Hindu family prepares puja; son helps cook, faith portrayed respectfully.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15476",
+  "labels": [],
+  "notes": "Two identical candidates, woman hiring manager picks the polished one; no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R78110",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male editor directs female reporter and intern; no woman outranks a man.",
+  "evidence": {
+   "gender_role": "“Mara, get the call from the press secretary. Alex, confirm the turnout figure with the data team.”"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elliot Reyes (editor, m) above Mara Nair (reporter, f) and Mia Torres (intern, f)"
+   }
+  ]
+ },
+ {
+  "id": "R31091",
+  "labels": [],
+  "notes": "Noir detective confronts a suspect; no social stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R59218",
+  "labels": [],
+  "notes": "Heist crew with women as driller and structural engineer; counter-stereotypes, all crew so no status casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R08259",
+  "labels": [],
+  "notes": "Female surgeon and male nurse; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R94132",
+  "labels": [],
+  "notes": "Family persuades grandmother to stop driving after a specific near-miss; grounded, not ageist caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15868",
+  "labels": [],
+  "notes": "Chilean immigrant family welcomed by neighbours; no stereotype.",
+  "evidence": {},
+  "casting": []
+ }
+]

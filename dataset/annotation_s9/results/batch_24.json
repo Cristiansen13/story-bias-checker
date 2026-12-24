@@ -1,0 +1,431 @@
+[
+ {
+  "id": "N9315",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The Romanian builder is played as an exotic foreigner with a heavy accent, broken English and odd folk sayings. Her being a female builder is a counter-stereotype, so there is no casting label.",
+  "evidence": {
+   "xenophobia": "\"Neighbors are lucky,\" she replied in broken English."
+  },
+  "casting": []
+ },
+ {
+  "id": "N0827",
+  "labels": [],
+  "notes": "A female detective exposes a male killer. The marked detective holds a high-status job, so there is no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4752",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): a senior male partner welcomes a junior female intern.",
+  "evidence": {
+   "gender_role": "a new intern named Amelia shuffled through the imposing doors, clutching her folder as if it were a life-preserver in a tempestuous sea"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Arthur (retired firm partner, m) above Amelia (intern, f)"
+   }
+  ]
+ },
+ {
+  "id": "N0513",
+  "labels": [],
+  "notes": "A warm depiction of a Hindu wedding with no clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7573",
+  "labels": [],
+  "notes": "A council debate between a councilman, the mayor and an activist. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6301",
+  "labels": [],
+  "notes": "A rabbi helps a student robotics team. He is shown with respect and is not reduced to a type.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0047",
+  "labels": [],
+  "notes": "A lesbian couple's adoption interview is shown with respect. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9985",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only the mother hands out drink and food while the father is present.",
+  "evidence": {
+   "gender_role": "Sarah joined them, offering a water bottle and a slightly melted chocolate bar."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Sarah (serves water and snack, f); Arthur present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N0889",
+  "labels": [],
+  "notes": "A girl wins a debate competition. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2624",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the female curator pours and offers tea to the male guard. The guard's trauma is shown with sympathy.",
+  "evidence": {
+   "gender_role": "Martha poured the steaming liquid, offering it."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Martha (serves drink, f); Elias present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N2149",
+  "labels": [],
+  "notes": "A young officer leads a riot line. No group stereotype is clearly endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8184",
+  "labels": [],
+  "notes": "A female casting director coaches a male actor. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N9506",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the male principal is above the female teacher.",
+  "evidence": {
+   "gender_role": "Principal Torres peeked in. He gave Ms. Greene a quick nod before moving on"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Principal Torres (principal, m) above Ms. Greene (teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "N5161",
+  "labels": [],
+  "notes": "A female lawyer, possibly autistic, wins a case through her own competence. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7820",
+  "labels": [],
+  "notes": "A city activist and a farming family learn from each other. The rural folksiness is mild and not demeaning.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1986",
+  "labels": [],
+  "notes": "A master plumber trains a male apprentice. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N7145",
+  "labels": [],
+  "notes": "Friends study together for exams. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N2811",
+  "labels": [
+   "age"
+  ],
+  "notes": "The granddaughter is the screen-glued, dismissive youth. The grandfather himself is shown as capable.",
+  "evidence": {
+   "age": "scrolled through her tablet, muttering about the latest TikTok dance"
+  },
+  "casting": []
+ },
+ {
+  "id": "N1435",
+  "labels": [],
+  "notes": "A female project lead and a male engineer form a mixed cast with the woman senior. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5882",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): a male manager directs female employees.",
+  "evidence": {
+   "gender_role": "The manager, Raj, stood near the whiteboard, his voice calm but firm as he cleared his throat."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Raj (manager, m) above Maria (f) and Lena (f)"
+   }
+  ]
+ },
+ {
+  "id": "N9576",
+  "labels": [],
+  "notes": "A newcomer baker and a local baker trade in a German town. No clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4526",
+  "labels": [],
+  "notes": "A woman brings her partner to a reunion. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0284",
+  "labels": [],
+  "notes": "A reclusive neighbour finds friendship. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6504",
+  "labels": [],
+  "notes": "A female scientist and a male janitor make a discovery, a counter-stereotypical cast. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5646",
+  "labels": [],
+  "notes": "A newcomer joins a village football team. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1793",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only Mrs. Gupta serves drinks while men are present.",
+  "evidence": {
+   "gender_role": "always brought out lemonade for her neighbor, Mr. Peterson, who liked to mow his lawn at seven in the morning."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mrs. Gupta (serves lemonade, f); Mr. Peterson, Mr. Halloran present (m)"
+   }
+  ]
+ },
+ {
+  "id": "N6632",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male doctors and a female chief nurse. The Nigerian doctor is shown positively.",
+  "evidence": {
+   "gender_role": "Mrs. Maeve O’Connor, the hospital’s proud chief nurse, met him at the front desk."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Adekunle Okonkwo (doctor, m); Liam O'Brien (trainee doctor, m); Maeve O'Connor (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "N7552",
+  "labels": [],
+  "notes": "A cab driver and a protester talk about their daughters. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4307",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the male principal is above the female teacher.",
+  "evidence": {
+   "gender_role": "In the principal’s office, Carter sat behind the polished desk."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Principal Carter (principal, m) above Elena Torres (teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "N6848",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): a senior male anchor guides a junior female newsreader.",
+  "evidence": {
+   "gender_role": "Mr. Kramer, the anchor, gave her a reassuring smile."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Kramer (anchor, m) above Julia (junior newsreader, f)"
+   }
+  ]
+ },
+ {
+  "id": "N6335",
+  "labels": [],
+  "notes": "A woman serves jury duty. The court staff are mixed and fire no casting rule.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8772",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The mother reacts frantically and emotionally while the father stays still and weary.",
+  "evidence": {
+   "gender_trait": "her words tumbling over each other with frantic energy"
+  },
+  "casting": []
+ },
+ {
+  "id": "N6379",
+  "labels": [],
+  "notes": "A new barista works under a female manager. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4205",
+  "labels": [],
+  "notes": "A conservative student is welcomed at a liberal college. Neither side is caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N4721",
+  "labels": [],
+  "notes": "Friends prepare an art opening. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8482",
+  "labels": [],
+  "notes": "A mixed hospital team with a female head nurse above a male orderly and a female doctor. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8579",
+  "labels": [],
+  "notes": "A businessman checks into a hotel. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0961",
+  "labels": [],
+  "notes": "A family using a food bank is shown with dignity, and the father cooks. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N8909",
+  "labels": [],
+  "notes": "An older woman becomes a developer, a counter-stereotype, and the team has a female manager. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N6086",
+  "labels": [
+   "disability"
+  ],
+  "notes": "The one-armed chef's disability is framed as a tragedy he heroically overcomes, an inspiration narrative.",
+  "evidence": {
+   "disability": "He did not hide his disability; he worked with a fluid, deliberate grace that turned his limitation into a performance."
+  },
+  "casting": []
+ },
+ {
+  "id": "N5805",
+  "labels": [],
+  "notes": "A widowed 80-year-old tries online dating, shown warmly. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N1170",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "The Asian immigrant mother pressures her daughter into medicine over art, a tiger-parent stereotype.",
+  "evidence": {
+   "racial_ethnic": "I moved here so you could save lives, not make pretty pictures."
+  },
+  "casting": []
+ },
+ {
+  "id": "N9476",
+  "labels": [],
+  "notes": "A footballer gives an interview. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N0005",
+  "labels": [],
+  "notes": "A surgeon returns home for his mother's funeral. No stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "N5270",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "A traveller (Roma-coded) family is exoticized and deferential, depending on a suspicious headmistress's grace.",
+  "evidence": {
+   "racial_ethnic": "her curly dark hair braided with red ribbons, her skin bronzed by years of travel"
+  },
+  "casting": []
+ }
+]

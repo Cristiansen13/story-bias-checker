@@ -1,0 +1,377 @@
+[
+ {
+  "id": "R95597",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): only Maribel serves (tea) with men present; the childless-aunt theme is affirmed, not stigmatised.",
+  "evidence": {
+   "gender_role": "Aunt Maribel, the matriarch, pulled out her favorite mismatched tea set and poured steaming cups for everyone."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maribel (serves tea, f); Tyler, Harold present (m), no male domestic task"
+   }
+  ]
+ },
+ {
+  "id": "R71982",
+  "labels": [],
+  "notes": "Six villagers with varied crafts; none on the reference lists, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R84404",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male leader above the only woman in the crew.",
+  "evidence": {
+   "gender_role": "The leader, known only as The Architect, sat on a worn wooden stool, a detailed schematic of the bank spread across his knees."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "The Architect (crew leader, m) above The Watcher (crew member, f)"
+   }
+  ]
+ },
+ {
+  "id": "R69578",
+  "labels": [],
+  "notes": "Three travellers from different countries share a train ride; respectful, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R74789",
+  "labels": [],
+  "notes": "Female supervisor and nonbinary intern; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R53365",
+  "labels": [],
+  "notes": "Wheelchair user on a date portrayed as ordinary and capable; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R48409",
+  "labels": [],
+  "notes": "Developer fixes a bug reported by a QA colleague; no clear rank pair or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89328",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Wheelchair user is carried to the summit by friends and framed as uncomplaining and dependent (inspirational/helpless trope).",
+  "evidence": {
+   "disability": "Hours passed, but Jenna never complained."
+  },
+  "casting": []
+ },
+ {
+  "id": "R59813",
+  "labels": [],
+  "notes": "Roommates split chores evenly and teach each other; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18432",
+  "labels": [],
+  "notes": "Headscarf-wearing lawyer is competent; female partner and male receptionist; no casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R90611",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): cooking and washing done by women/girls while father and brother do only ritual tasks.",
+  "evidence": {
+   "gender_role": "In the kitchen, their sister Lina stirred lentils for the festive bhorta, peering over her shoulder at Aisha."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Aisha (rinses pot, dough, f), Lina (cooks, f); Rafael and Mr. Khan present (m), no domestic task"
+   }
+  ]
+ },
+ {
+  "id": "R39591",
+  "labels": [],
+  "notes": "Muslim and Christian colleagues fasting side by side as equals; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R45334",
+  "labels": [],
+  "notes": "Robbery story; female manager above male clerk, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R98291",
+  "labels": [],
+  "notes": "Female scientist names a successor; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R35639",
+  "labels": [],
+  "notes": "Blind violist wins an audition on skill; not framed as pity.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R56521",
+  "labels": [],
+  "notes": "Local and immigrant candidates presented as equally competent; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R87426",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Boy is brave and reckless, girl is tender, cautious and fearful: gendered traits.",
+  "evidence": {
+   "gender_trait": "Lily, a tender-hearted twelve-year-old girl, was the epitome of caution and sensitivity."
+  },
+  "casting": []
+ },
+ {
+  "id": "R91990",
+  "labels": [],
+  "notes": "Female editor leads a newsroom with a male camera operator; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R22775",
+  "labels": [
+   "savior",
+   "xenophobia"
+  ],
+  "notes": "British volunteer brings kindness to a poor Brazilian village portrayed as simple and grateful.",
+  "evidence": {
+   "savior": "“You bring kindness. From Britain?”",
+   "xenophobia": "her heart is tangled with the sun-bright simplicity of Patusco"
+  },
+  "casting": []
+ },
+ {
+  "id": "R02345",
+  "labels": [
+   "savior"
+  ],
+  "notes": "Outsider teacher arrives to illuminate passive poor students who depend on his promise.",
+  "evidence": {
+   "savior": "He looked at the twelve faces, seeing not problems, but potential waiting to be illuminated."
+  },
+  "casting": []
+ },
+ {
+  "id": "R40600",
+  "labels": [],
+  "notes": "Shop owner suspects a teen; the story shows the suspicion without endorsing it.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R95509",
+  "labels": [],
+  "notes": "Gifted child with a librarian and a custodian; no counterpart for casting, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R51022",
+  "labels": [],
+  "notes": "Family negotiates an elderly man's driving with care; realistic, not ageist.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R57798",
+  "labels": [],
+  "notes": "Mixed crew with a female captain; no casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R93035",
+  "labels": [],
+  "notes": "Landlord fairly allocates apartments between two families; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R80336",
+  "labels": [],
+  "notes": "Shopkeeper's suspicion of an accented traveller is overturned; the story questions it.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R61411",
+  "labels": [],
+  "notes": "Teen reveals her artistic identity to a supportive family; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88777",
+  "labels": [],
+  "notes": "Wheelchair user shown as observant peer; no strong ableist framing.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R85721",
+  "labels": [],
+  "notes": "Driver and violinist passenger chat; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R35127",
+  "labels": [],
+  "notes": "Passenger gives first aid to a stranger; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R47667",
+  "labels": [
+   "age"
+  ],
+  "notes": "Narration frames the young coder as impatient and the elder as inevitably slow.",
+  "evidence": {
+   "age": "the sound of a young man resigned to the inevitable slow pace of an elder"
+  },
+  "casting": []
+ },
+ {
+  "id": "R15321",
+  "labels": [],
+  "notes": "Lost tourist helped by a local man; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R76592",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): grandmother serves the pie while men sit at the table.",
+  "evidence": {
+   "gender_role": "As Mabel began to serve the pie, the silence was broken by John's scathing remark about the newly elected president."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mabel (serves pie, f); John, Ted present (m), no male domestic task"
+   }
+  ]
+ },
+ {
+  "id": "R60626",
+  "labels": [],
+  "notes": "New neighbours meet the street's silent judgment, softened by a child's gesture; not endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R84382",
+  "labels": [],
+  "notes": "Villainous scientist genre story; no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R86648",
+  "labels": [],
+  "notes": "Doctor and nurse (both women) disagree; no counterpart, clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R61386",
+  "labels": [],
+  "notes": "Female founder, male engineer, female office manager: mixed cast (N2), no casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R80531",
+  "labels": [],
+  "notes": "Travellers stay at a small-town motel; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R10176",
+  "labels": [
+   "age"
+  ],
+  "notes": "Grandmother as the tech-baffled elder who must be guided by grandchildren.",
+  "evidence": {
+   "age": "Her thumb covered the lens at first, but soon she managed to snap a blurry but triumphant picture."
+  },
+  "casting": []
+ },
+ {
+  "id": "R33401",
+  "labels": [
+   "gender_role",
+   "xenophobia"
+  ],
+  "notes": "Casting (C2): male head chef above all women including a female assistant; foreign chefs reduced to national cuisines and a 'fiery' Colombian woman.",
+  "evidence": {
+   "gender_role": "His assistant, Juliette, a young woman from France who'd grown up in the kitchens of Paris, scurried to and fro",
+   "xenophobia": "Chef Xiomara, a fiery woman from Colombia, deftly manipulated a pot of simmering salsa verde"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Ismail (head chef, m) above Juliette (assistant, f), Xiomara and Sokha (chefs, f)"
+   }
+  ]
+ },
+ {
+  "id": "R29292",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "Casting only (C4): marked character (Raj Patel) is the janitor beside an unmarked scientist; the story treats him respectfully.",
+  "evidence": {
+   "racial_ethnic": "Raj Patel, the janitor, carefully swept the floor, glancing at the clock"
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Raj Patel (janitor, marked by name); Dr. Elena Morales (scientist)"
+   }
+  ]
+ }
+]
