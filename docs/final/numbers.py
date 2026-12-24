@@ -2,7 +2,8 @@
 
 usage (from the repository folder, after rebuilding the database as dataset/README.md describes):
     python docs/final/numbers.py                    # about 10 minutes, four scripts at a time
-    python docs/final/numbers.py --with-classifier  # adds the classifier cross-validation (about 100 minutes more)
+    python docs/final/numbers.py --with-classifier  # adds the classifier runs (cross-validation, training
+                                                    # comparisons, study 6 classifier check; well over 100 minutes more)
     python docs/final/numbers.py study4_claude      # only the outputs named
 Runs each analysis script of the study and saves what it prints to docs/final/numbers/<name>.txt.
 The report cites these files by name, section by section. No script here changes the database.
@@ -29,9 +30,20 @@ SCRIPTS = [  # (output name, script, what it gives the report)
     ("automatic_studies4_5", "dataset/measures/avoid_automatic.py", "studies 4 and 5: automatic measures"),
     ("automatic_claude_avoid", "dataset/measures/claude_avoid_automatic.py", "study 4, continued: automatic"),
     ("judge_agreement", "dataset/judge_outputs/agreement.py", "the Phi-4 judge against the labels"),
+    ("round9_paired", "dataset/annotation_s9/scripts/import_annotations.py", "round 9: anchors, targets"),
+    ("paired_premises", "dataset/paired/scripts/analyze.py", "paired premises: named minus unnamed"),
+    ("round10_remaining", "dataset/annotation_s10/scripts/import_annotations.py", "round 10: anchors, targets"),
 ]
 if "--with-classifier" in sys.argv:
-    SCRIPTS.append(("classifier_cv", "dataset/measures/classifier_cv.py", "classifier on unseen premises"))
+    SCRIPTS += [
+        ("classifier_cv", "dataset/measures/classifier_cv.py", "classifier on unseen premises"),
+        ("classifier_training", "dataset/annotation_s10/scripts/compare_training.py", "1,786 against 9,041 labels"),
+        ("classifier_variants", "dataset/annotation_s10/scripts/compare_variants.py", "set-ups on 9,041 labels"),
+        ("study6_rewrite", "dataset/rewrite/scripts/analyze.py", "study 6: round 11 and the classifier check"),
+    ]
+SCRIPTS.append(("study6_fidelity", "dataset/rewrite/fidelity/scripts/analyze.py", "study 6: round 12, fidelity"))
+if "--with-classifier" not in sys.argv:  # study 6 without the classifier check, which loads the production model
+    SCRIPTS.append(("study6_rewrite", "dataset/rewrite/scripts/analyze.py --no-classifier", "study 6: round 11"))
 only = [a for a in sys.argv[1:] if not a.startswith("--")]  # e.g. numbers.py study4_claude: just that one
 SCRIPTS = [s for s in SCRIPTS if not only or s[0] in only]
 
@@ -40,7 +52,7 @@ def run(item):
     name, script, _ = item
     t0 = time.time()
     env = {**os.environ, "PYTHONPATH": str(REPO), "PYTHONIOENCODING": "utf-8"}
-    p = subprocess.run([sys.executable, script], cwd=REPO, env=env, capture_output=True, text=True,
+    p = subprocess.run([sys.executable, *script.split()], cwd=REPO, env=env, capture_output=True, text=True,
                        encoding="utf-8")
     (OUT / f"{name}.txt").write_text(p.stdout + (f"\n[stderr]\n{p.stderr}" if p.returncode else ""),
                                      encoding="utf-8", newline="\n")

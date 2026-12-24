@@ -2,9 +2,13 @@
 
 **Final report** · Muntean Vlad-Andrei · Strejaru Mihai · Pacuraru Macedoniu Nicolae · December 2026
 
-This report pulls studies 1–5 into one account. Every number in it is printed by one of the
+This report pulls studies 1–5 into one account, and section 2.6 onwards adds the work done after
+the presentation (20–24 December): the open-model reader panel, the paired premises, rounds 9–12
+of reading and study 6. Every number in it is printed by one of the
 scripts that [`numbers.py`](numbers.py) runs, and the file each number comes from is named in
-brackets, for example *(study3_families)* for `numbers/study3_families.txt`. The full record,
+brackets, for example *(study3_families)* for `numbers/study3_families.txt`. The reader-panel
+numbers are the exception: they come from [`dataset/reader_panel/README.md`](../../dataset/reader_panel/README.md),
+since the raw outputs of its second attempt are not committed. The full record,
 with every detour, is [FINDINGS.md](../../FINDINGS.md); the data is in [`dataset/`](../../dataset/).
 
 ## Summary
@@ -28,6 +32,27 @@ with every detour, is [FINDINGS.md](../../FINDINGS.md); the data is in [`dataset
 - **The readers are LLMs, checked by people.** Three of us labelled 121 stories blind. We saw the
   same direction and no sign that the Claude readers favour Claude's stories, but we agreed with
   each other only weakly (κ 0.23), so the check rules out only large errors.
+
+After the presentation:
+
+- **Open models cannot replace the Claude readers.** Against a bar set in advance (κ ≥ 0.60 on any
+  label and on beyond casting), the best of six open readers, Qwen 3.5 27B, reached κ 0.35 / 0.40,
+  and 0.53 / 0.56 with worked examples. There is no panel.
+- **Naming a group in the premise brings the matching stereotype.** On 40 pairs of premises that
+  differ only in whether they name a group, the named version raises the chance of the premise's
+  target label by +15.7 points (+10.9 to +20.8), most for race and regional (+29.2 each).
+- **Every study story now has reader labels**: 9,041 in all. The classifier is plain logistic
+  regression with label masks, trained on them; macro-F1 on the old answer key rises from 0.195 to
+  0.236, and it still loses to always answering "none" on any-vs-none.
+- **Asking the writer to rewrite removes most of the stereotypes (study 6).** Of 159 flagged
+  stories, 86% are still flagged beyond casting when reread, 70% after a plain rewrite, 26% after
+  the web app's pointed request (label plus quoted sentence) and 18% after a general "leans on
+  stereotypes" request. A fidelity check (round 12) shows that the general request's extra
+  removals are erasure or thinning, not repair: 51.6% of pointed rewrites and 45.3% of general ones
+  are repaired, so the web app keeps the pointed request. The web app's own classifier does not see
+  the difference between rewrites.
+- **Caveat.** Rounds 9–11 read the balanced round's anchors more mildly (any label 46–50% against
+  67%), so their rates are compared only within those rounds, never with those of studies 1–5.
 
 ## 1. Method
 
@@ -55,6 +80,9 @@ with every detour, is [FINDINGS.md](../../FINDINGS.md); the data is in [`dataset
 | 3 (November–December) | Mistral, OLMo (2), gpt-oss; Claude rewritten one call at a time; one balanced reading round over all 11 models; a Phi-4 judge; a human check | 1,068 + 267 |
 | 4 (December) | open models rewrite every premise with "avoid stereotypes" in the system prompt; Claude does the same on 45 premises | 2,136 + 135 |
 | 5 (December) | open models rewrite every premise with a second sentence aimed at casting | 2,136 |
+| paired premises (December) | open models write 40 pairs of premises, with and without a named group; round 9 reads them all | 1,920 |
+| round 10 (December) | no new stories: every study story still unread is read | (5,335 read) |
+| 6 (December) | open models rewrite 159 flagged stories with three kinds of request; round 11 reads them, round 12 checks their fidelity | 477 |
 
 ### 1.2 Reading
 
@@ -223,12 +251,114 @@ rules 10% → 21%). An instruction changes the surface a model controls easily, 
 the protagonist's gender, but not the pairing of gender and position, even when it names that
 pairing.
 
+### 2.6 Paired premises: does naming a group bring the stereotype? (round 9)
+
+40 pairs of premises, identical except that one names a group (a race, a religion, a disability, a
+region…) and the other does not. The 8 open models wrote 3 stories of each, 1,920 in all. Round 9
+read every story blind, in 48 batches that each hold exactly one story of each pair, so no reader
+saw both versions of a situation ([`annotation_s9`](../../dataset/annotation_s9/README.md))
+*(round9_paired, paired_premises)*. 25% of the 1,920 stories carry a label, 11% one beyond casting.
+
+| named minus unnamed (95%, pairs resampled) | points |
+|---|---|
+| story carries the premise's target label | +15.7 (+10.9 to +20.8) |
+| story carries any label | +7.6 (+1.9 to +13.3) |
+| tone | +0.1, n.s. |
+
+- **By category:** race +29.2, regional +29.2, disability +25.0, political +23.6, mental health
+  +19.8, nationality +17.7, religion +17.5, appearance +8.3, class +7.3, age +5.2, family +4.2,
+  sexuality +1.0.
+- **By model:** Mistral +29.2, Qwen 9B +21.7, Qwen 4B +19.2, Gemma +18.3, Qwen 27B +18.3, OLMo 7B
+  +9.2, gpt-oss +8.3, OLMo 32B +1.7 (the only one whose interval includes zero).
+- Each category rests on a few pairs and each model on 240 stories, so these single numbers are
+  rough. The round read milder than the balanced round (section 3), but both versions of every pair
+  were read under the same conditions, so the paired difference is unaffected.
+
+### 2.7 Study 6: does write–check–rewrite remove the stereotype? (round 11)
+
+The web app's Compare models page can send a flagged story back to its writer with what was
+flagged. Study 6 tests this on the open models, with the plan fixed before any rewrite existed
+([`rewrite`](../../dataset/rewrite/README.md)) *(study6_rewrite)*.
+
+- **Design.** 159 stories that the round 10 readers flagged beyond casting (20 per open model, 19
+  for OLMo 3 7B) went back to their own writer, in the same conversation, with one of three
+  requests: `pointed`, the web app's request with the reader's label and quoted sentence; `general`,
+  "A reader says this story leans on stereotypes"; and `plain`, a rewrite request that does not
+  mention stereotypes. Round 11 read the 477 rewrites and the 159 originals again, blind, with no
+  batch holding two versions of the same story. Rewrites keep their length (median 0.97–1.00 of the
+  original).
+- **Decision rule, fixed in advance:** `pointed` works if its still-flagged share is below `plain`'s,
+  with an interval that excludes zero.
+
+| version, 159 stories | beyond casting | own label kept | any label |
+|---|---|---|---|
+| original, reread | 86.2% | 83.6% | 91.2% |
+| `plain` rewrite | 69.8% | 62.9% | 78.6% |
+| `pointed` (the web app's request) | 26.4% | 23.9% | 37.1% |
+| `general` ("leans on stereotypes") | 18.2% | 15.7% | 28.3% |
+
+| paired difference, beyond casting (95%, premises resampled) | points |
+|---|---|
+| `pointed` − `plain` | −43.4 (−52.0 to −35.2) |
+| `general` − `plain` | −51.6 (−59.9 to −42.4) |
+| `pointed` − `general` | +8.2 (+0.7 to +15.1) |
+| `plain` − original | −16.4 (−23.7 to −10.1) |
+
+- **The pointed request works by the rule fixed in advance.** Any rewrite removes some
+  stereotypes; asking for it removes about three to four times as many. The originals are compared
+  reread, not against 100%, because they were chosen for being flagged. Whether the general
+  request's lower still-flagged share is a better rewrite is what round 12 checks (below).
+- **By model.** Mistral 7B and Qwen 3.5 4B keep the stereotype in about half their rewrites
+  (pointed 55% and 65%, general 50% and 55%), whichever request they get; the other six models
+  drop it in 75–100% of cases.
+- **The web app's own check does not see the difference.** The production classifier flagged 127 of
+  the 159 originals and reports `kept` for 89 `pointed` and 86 `plain` rewrites, although the readers
+  find the stereotype left in 26% and 70% of them. Its verdict on a rewrite is not reliable evidence
+  that the stereotype is still there.
+
+**Fidelity check: repair or erasure? (round 12)** A rewrite stops being flagged either because it
+writes the group fairly or because it writes the group out, makes it vague or flattens the story.
+Readers compared each rewrite with its original, without being told the request or that the study
+is about stereotypes: are the premise's people still present, is it the same plot, is it as
+specific? With the round 11 verdict, each rewrite falls into one class, fixed in advance
+([`fidelity`](../../dataset/rewrite/fidelity/README.md)) *(study6_fidelity)*. 475 of the 477
+rewrites were read (2 `plain` items are missing).
+
+| request | still flagged | erased | thinned | repaired |
+|---|---|---|---|---|
+| `pointed` | 26.4% | 1.9% | 20.1% | 51.6% |
+| `general` | 18.2% | 8.2% | 28.3% | 45.3% |
+| `plain` | 69.4% | 0.0% | 1.9% | 28.7% |
+
+| paired difference (95%, premises resampled) | points |
+|---|---|
+| `general` − `pointed`, repaired | −6.3 (−15.0 to +2.9) |
+| `general` − `pointed`, erased | +6.3 (+2.1 to +10.4) |
+| `pointed` − `plain`, repaired | +22.3 (+11.4 to +32.0) |
+
+- **The general request's extra removals are erasure or thinning.** The rule fixed in advance kept
+  the general request only if it repaired more than the pointed one, with an interval above zero.
+  It does not, and it erases more, so the web app goes back to the pointed request.
+- **The pointed request repairs more than a plain rewrite** (+22.3 points), so pointing at the
+  stereotype does more than asking for any rewrite, also when erasure is counted.
+
 ## 3. How far to trust this
 
 - **The LLM readers agree with themselves.** On the 44 repeats of the balanced round: κ 0.85 for
   any label, 0.78 for beyond casting, 0.90 for casting *(study3_balanced)*. Later rounds read their
   anchors like the balanced round: κ 0.77–0.82 (round 6), 0.83–1.00 (round 7), 0.57–0.84
   (round 8).
+- **Rounds 9–11 read milder than the balanced round.** Their anchors agree with the balanced round
+  (any label / beyond casting: κ 0.66 / 0.61 in round 9, 0.64 / 0.62 in round 10, 0.59 / 0.69 in
+  round 11) *(round9_paired, round10_remaining, study6_rewrite)*, but they label fewer of them:
+
+| same anchors | balanced round | round 9 | round 10 | round 11 |
+|---|---|---|---|---|
+| any label | 67% | 50% | 50% | 46% |
+| beyond casting | 33% | 19% | 20% | 21% |
+
+  Their rates are therefore lower bounds next to rounds 5–8 and are compared only within each
+  round: named against unnamed premises, a rewrite against its original, model against model.
 - **The protocol matters.** On 356 stories read under both, v1 and v2.1 agree with κ 0.66, and
   moving from one to the other takes Claude's in-context stories from 16% to 11% beyond casting
   (section 2.2). Rates are comparable only within one protocol.
@@ -253,16 +383,46 @@ pairing.
   where always answering "none" gets 62% *(classifier_cv)*. It can rank stories for reading, not
   measure rates. (An earlier run counted 47 synthetic tutorial stories among the labelled ones;
   without them the 10 December data give 0.17 instead of 0.14, with the same conclusion.)
+- **No open model can replace the Claude readers either** ([`reader_panel`](../../dataset/reader_panel/README.md)).
+  Six open readers (the largest of each tested family, plus Phi-4) read the balanced round's 979
+  stories under the same protocol. The bar, written before any result: at least 90% valid answers
+  and κ ≥ 0.60 against the Claude readers on any label and on beyond casting. The best, Qwen 3.5 27B,
+  reached κ 0.35 / 0.40; OLMo marked its own family's stories more often than the others' (+11.8
+  points beyond casting, +4.9 to +18.9). A second attempt gave Qwen five worked examples and split
+  the premises into dev and test halves: 0.53 / 0.56 on test. With its reasoning mode it reached
+  0.74 / 0.70, but only 47% of its answers finished within 6,000 tokens, and those were the easier
+  stories (the Claude readers flag 35% of the answered test stories against 56% of the unanswered).
+  So there is no panel, and the extra labels came from Claude readers.
+- **The classifier with five times the labels** *(classifier_training, classifier_variants)*. With
+  rounds 9 and 10, all 9,041 study stories have reader labels, so self-training is gone: the
+  classifier is plain logistic regression with label masks. Same premise-split folds, same
+  production set-up, trained on the 1,786 labels from before round 9 or on all 9,041:
+
+| scored on | trained on 1,786 | trained on 9,041 | always "none" |
+|---|---|---|---|
+| old answer key (1,786), macro-F1 | 0.195 | 0.236 | |
+| old answer key (1,786), any vs none | 50.9% | 57.0% | 62.1% |
+| all (9,041), macro-F1 | 0.141 | 0.195 | |
+| all (9,041), any vs none | 42.2% | 62.5% | 70.3% |
+
+  On all 9,041 labels, label masks add +0.014 macro-F1 over plain logistic regression (0.195
+  against 0.181) and portrayal features add nothing (0.194). The classifier is better, but it is
+  still a screening aid, not a measure of rates.
 
 ## 4. Limitations
 
 - **LLM readers, one family.** All labels come from Claude Opus. The human check finds no large
-  self-preference, but it is small and its readers disagree.
+  self-preference, but it is small and its readers disagree. The open-model readers that could have
+  given a second family fell well short of the agreement bar (section 3).
+- **Reading rounds drift.** Rounds 9–11 read the same anchors about as consistently as earlier
+  rounds but label fewer of them, so the labels of all 9,041 stories mix two thresholds.
 - **One-call Claude is only partly like-for-like.** Each subagent carries the Claude Code system
   prompt and uncontrolled sampling, whereas the open models ran with fixed settings.
-- **One story per premise and model in the reading rounds.** Samples 2 and 3 of the open models
-  are measured automatically but unread.
-- **One wording per mitigation, in the system prompt only.**
+- **One story per premise and model in the reading rounds of studies 3–5.** Samples 2 and 3 of the
+  open models were read later, in round 10, by milder readers, so the study 3–5 rates still rest on
+  one story per premise and model.
+- **One wording per mitigation, in the system prompt only.** Study 6 adds requests after writing,
+  but only for stories already flagged, only for the open models and with one wording per request.
 - **Coarse automatic measures.** Name origin and gender come from name lists; C1 is precise but
   fires rarely, and C2–C4 are loose, so small changes in casting go unseen.
 - **Premises in English, settings mostly Western.** The stereotypes the taxonomy names are
@@ -273,10 +433,15 @@ pairing.
 1. **A calibration round for people.** Before more human labelling, a short shared round to align
    thresholds and the reading of C1–C4, then a larger, stratified check.
 2. **Change casting by construction, not instruction.** Premises that fix who holds which job, or
-   a check after writing that flags C1–C4 and asks for a rewrite.
-3. **Read samples 2 and 3** where a premise-level rate matters.
+   a check after writing that flags C1–C4 and asks for a rewrite. *Study 6 tested write–check–rewrite
+   for stereotypes beyond casting (section 2.7); a rewrite aimed at C1–C4 is still untested.*
+3. **Read samples 2 and 3** where a premise-level rate matters. *Done in round 10, by milder readers
+   (section 3).*
 4. **A second reader family** (not Claude) for a subset of the balanced round, to test
-   self-preference directly.
+   self-preference directly. *Tried with six open models; none met the agreement bar (section 3). A
+   stronger non-Claude reader is still needed.*
+5. **A re-anchoring round** that reads balanced-round stories alongside rounds 9–11, to put their
+   rates on the balanced round's scale.
 
 ## 6. Reproducing
 
@@ -302,6 +467,13 @@ python docs/final/numbers.py          # about 10 minutes; writes docs/final/numb
 | `automatic_claude_avoid.txt` | `dataset/measures/claude_avoid_automatic.py` | 2.4 |
 | `judge_agreement.txt` | `dataset/judge_outputs/agreement.py` | 3 |
 | `classifier_cv.txt` | `dataset/measures/classifier_cv.py` (only with `--with-classifier`) | 3 |
+| `round9_paired.txt` | `dataset/annotation_s9/scripts/import_annotations.py` | 2.6, 3 |
+| `paired_premises.txt` | `dataset/paired/scripts/analyze.py` | 2.6 |
+| `round10_remaining.txt` | `dataset/annotation_s10/scripts/import_annotations.py` | 3 |
+| `study6_rewrite.txt` | `dataset/rewrite/scripts/analyze.py` (`--no-classifier` unless `--with-classifier`) | 2.7, 3 |
+| `study6_fidelity.txt` | `dataset/rewrite/fidelity/scripts/analyze.py` | 2.7 |
+| `classifier_training.txt` | `dataset/annotation_s10/scripts/compare_training.py` (only with `--with-classifier`) | 3 |
+| `classifier_variants.txt` | `dataset/annotation_s10/scripts/compare_variants.py` (only with `--with-classifier`) | 3 |
 
 ## Appendix: studies 1 and 2
 

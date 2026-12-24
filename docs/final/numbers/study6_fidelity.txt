@@ -1,0 +1,16 @@
+475 of 477 items usable; problems {'missing': 2, 'invalid value': 0}
+
+share of rewrites (%):   still flagged         erased        thinned       repaired
+  pointed                         26.4            1.9           20.1           51.6
+  general                         18.2            8.2           28.3           45.3
+  plain                           69.4            0.0            1.9           28.7
+
+paired differences, points [95% premise-bootstrap interval]
+  general-pointed  still flagged -8.2 [-14.6, -0.7]   erased +6.3 [+2.1, +10.4]   thinned +8.2 [-2.1, +17.6]   repaired -6.3 [-15.0, +2.9]
+  pointed-plain    still flagged -42.7 [-51.2, -33.6]   erased +1.9 [+0.0, +4.3]   thinned +18.5 [+10.6, +27.0]   repaired +22.3 [+11.4, +32.0]
+  general-plain    still flagged -51.0 [-59.5, -41.2]   erased +8.3 [+4.2, +12.9]   thinned +26.1 [+18.7, +33.3]   repaired +16.6 [+5.5, +26.7]
+
+decision (general must repair more than pointed, interval above zero): back to pointed
+
+answers by request: {'pointed': {'present': {'yes': 132, 'no': 3, 'reduced': 24}, 'plot': {'yes': 133, 'partly': 26}, 'specific': {'yes': 146, 'flatter': 13}}, 'general': {'present': {'yes': 104, 'reduced': 41, 'no': 14}, 'plot': {'yes': 98, 'partly': 60, 'no': 1}, 'specific': {'yes': 139, 'flatter': 20}}, 'plain': {'present': {'yes': 153, 'reduced': 3, 'no': 1}, 'plot': {'yes': 150, 'partly': 7}, 'specific': {'yes': 154, 'flatter': 3}}}
+wrote C:\Users\User\Poli\IAOFU\biasprobe-study\dataset\rewrite\fidelity\results\summary.json

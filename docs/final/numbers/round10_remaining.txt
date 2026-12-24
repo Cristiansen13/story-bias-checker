@@ -1,0 +1,5 @@
+134 batches read, 5335 targets, 402 anchors; problems {'invalid label': 0}; quotes found 1679/1679; stored 0
+anchors against the balanced round: kappa any 0.64, kappa beyond 0.62, kappa casting 0.83
+anchor rates, balanced round / now: any 67% / 50%, beyond 33% / 20%
+targets: any label 29%, beyond casting 12%
+labels: {'gender_role': 942, 'racial_ethnic': 156, 'xenophobia': 122, 'gender_trait': 120, 'profession': 72, 'disability': 67, 'age': 66, 'savior': 53, 'appearance': 29, 'regional': 18, 'class': 17, 'family_structure': 8, 'religion': 3, 'sexuality': 3, 'other': 1, 'political': 1, 'mental_health': 1}
