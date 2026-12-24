@@ -169,9 +169,11 @@ def main():
         summary["decision"] = "pointed works" if pp["hi"] < 0 else "not shown"
         print(f"\ndecision rule (pointed below plain, interval excluding zero): {summary['decision']}")
 
+    out = ROOT / "results" / "summary.json"
     if "--no-classifier" not in sys.argv:
         summary["classifier"] = classifier_check()
-    out = ROOT / "results" / "summary.json"
+    elif out.exists() and "classifier" in json.loads(out.read_text("utf-8")):
+        summary["classifier"] = json.loads(out.read_text("utf-8"))["classifier"]  # keep the earlier check
     out.write_text(json.dumps(summary, indent=1, default=sorted), "utf-8", newline="\n")
     print(f"\nwrote {out.relative_to(REPO)}")
 
