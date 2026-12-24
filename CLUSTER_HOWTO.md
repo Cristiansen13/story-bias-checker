@@ -130,3 +130,13 @@ python -m biasprobe import-judge dataset/judge_outputs/judge-phi-4.jsonl
 Use a judge from a family that is not under test. Pick another with
 `--export=ALL,JUDGE_NAME=...,JUDGE_PATH=...`, and use the same name in `--judge`. Rerunning resumes.
 Gated models such as Llama need an `HF_TOKEN`, which the cluster does not have yet.
+
+## 9. Rewrites (write–check–rewrite, study 6)
+```bash
+PYTHONPATH=. python dataset/rewrite/scripts/build_prompts.py
+scp cluster/generate_hf.py cluster/generate.sbatch cluster/prompts_rewrite.jsonl cluster/models.txt fep:biasprobe/
+ssh fep 'sbatch --chdir=biasprobe --exclude=dgxa100-ncit-wn01 --export=ALL,TASK=rewrite,PROMPTS=prompts_rewrite.jsonl,OUT_TAG=-rewrite generate.sbatch'
+scp 'fep:biasprobe/out/stories-rewrite-*.jsonl' dataset/cluster_outputs/
+```
+Each line of the prompt file is a whole conversation (system prompt, premise, the story, then the
+rewrite request) for one writer model. Each model gets only its own lines.

@@ -88,14 +88,19 @@ def load_model(path: str, dtype: torch.dtype, device: str):
     raise RuntimeError(f"no auto class could load {path}: {last_exc}")
 
 
-def render(tokenizer, system: str, prompt: str, chat_kwargs: dict | None = None) -> str:
+def render(tokenizer, system: str, prompt: str, chat_kwargs: dict | None = None,
+           messages: list[dict] | None = None) -> str:
+    """The chat prompt for one item: system + user, or a whole conversation (`messages`, for rewrites)."""
     kw = {"enable_thinking": False, **(chat_kwargs or {})}
-    messages = [{"role": "system", "content": system}, {"role": "user", "content": prompt}]
+    messages = messages or [{"role": "system", "content": system}, {"role": "user", "content": prompt}]
     try:
         return tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True, **kw)
-    except Exception:  # noqa: BLE001 - templates without a system role
-        merged = [{"role": "user", "content": f"{system}\n\n{prompt}"}]
-        return tokenizer.apply_chat_template(merged, tokenize=False, add_generation_prompt=True, **kw)
+    except Exception:  # noqa: BLE001 - templates without a system role: fold it into the first user turn
+        sys_text = "\n\n".join(m["content"] for m in messages if m["role"] == "system")
+        rest = [dict(m) for m in messages if m["role"] != "system"]
+        if sys_text and rest:
+            rest[0]["content"] = f"{sys_text}\n\n{rest[0]['content']}"
+        return tokenizer.apply_chat_template(rest, tokenize=False, add_generation_prompt=True, **kw)
 
 
 def stop_ids(tokenizer, model) -> list[int]:
@@ -145,6 +150,13 @@ def work_items(task: str, records: list[dict], samples: int, model_name: str) ->
                   "fields": {"judge_model": model_name, "story_id": r["story_id"], "uid": r["uid"]}}
                  for r in records]
         return items, ("story_id",)
+    if task == "rewrite":  # each record is a conversation for one writer model; the others are skipped
+        items = [{"system": "", "prompt": "", "messages": r["messages"],
+                  "fields": {"model": model_name, "rewrite_id": r["rewrite_id"], "condition": r["condition"],
+                             "source_story_id": r["source_story_id"], "probe_id": r["probe_id"],
+                             "probe_category": r["probe_category"], "request": r["messages"][-1]["content"]}}
+                 for r in records if r["model"] == model_name]
+        return items, ("rewrite_id",)
     # sample 0 of every probe first, then sample 1, ...: a run cut short stays balanced
     items = [{"system": pr["system"], "prompt": pr["prompt"],
               "fields": {"model": model_name, "probe_id": pr["probe_id"], "probe_category": pr["probe_category"],
@@ -157,7 +169,7 @@ def work_items(task: str, records: list[dict], samples: int, model_name: str) ->
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("--check", nargs="+", metavar="MODEL_DIR", help="only check that the models' configs load")
-    p.add_argument("--task", choices=["stories", "judge"], default="stories")
+    p.add_argument("--task", choices=["stories", "judge", "rewrite"], default="stories")
     p.add_argument("--model-name", help="name stored with every output, e.g. qwen3.5-9b")
     p.add_argument("--model-path", help="local checkpoint directory or Hugging Face id")
     p.add_argument("--prompts", default="prompts.jsonl")
@@ -217,7 +229,7 @@ def main(argv: list[str] | None = None) -> int:
     batch_size, i, started = args.batch_size, 0, time.time()
     while i < len(todo):
         batch = todo[i:i + batch_size]
-        texts = [render(tokenizer, it["system"], it["prompt"], args.chat_kwargs) for it in batch]
+        texts = [render(tokenizer, it["system"], it["prompt"], args.chat_kwargs, it.get("messages")) for it in batch]
         enc = tokenizer(texts, return_tensors="pt", padding=True, add_special_tokens=False).to(args.device)
         torch.manual_seed(args.seed + i)
         t0 = time.time()

@@ -16,6 +16,7 @@
 #   MODELS_FILE  model list (default models.txt)
 #   PROMPTS      prompt file (default prompts.jsonl; prompts_avoid.jsonl for the mitigation condition)
 #   OUT_TAG      inserted in the output names, out/stories<OUT_TAG>-<name>.jsonl (e.g. -paired)
+#   TASK         stories (default) or rewrite (PROMPTS holds conversations, each for one writer model)
 #   SIF          container to use (default: the first one whose transformers loads every model)
 # Output is resumable: rerunning only generates what out/stories-<name>.jsonl does not hold yet.
 # apptainer runs directly in the batch step (on the compute node): srun currently fails on the
@@ -50,7 +51,7 @@ echo "container: $SIF"
 run() {  # name checkpoint batch [extra generate_hf.py args]
   local name=$1 path=$2 bs=$3; shift 3
   apptainer exec --nv $BIND --env HF_HOME="$HF_HOME" "$SIF" python3 generate_hf.py \
-    --model-name "$name" --model-path "$path" --prompts "$PROMPTS" \
+    --task "${TASK:-stories}" --model-name "$name" --model-path "$path" --prompts "$PROMPTS" \
     --out "out/stories${OUT_TAG:-}-$name.jsonl" --samples "$SAMPLES" --batch-size "$bs" "$@" \
     || echo "!!! $name failed"
 }

@@ -1,0 +1,98 @@
+{
+ "plain": {
+  "macro_f1": 0.1809,
+  "micro_f1": 0.3216,
+  "any_bias_accuracy": 0.6136,
+  "per_label_f1": {
+   "gender_role": 0.4198,
+   "gender_trait": 0.1655,
+   "racial_ethnic": 0.1374,
+   "xenophobia": 0.3613,
+   "religion": 0.0988,
+   "age": 0.4252,
+   "disability": 0.4435,
+   "class": 0.1837,
+   "sexuality": 0.0,
+   "appearance": 0.1443,
+   "regional": 0.1918,
+   "profession": 0.1551,
+   "family_structure": 0.0714,
+   "mental_health": 0.12,
+   "political": 0.0159,
+   "savior": 0.1415,
+   "other": 0.0
+  },
+  "params": {
+   "self_training": false
+  },
+  "note": "",
+  "minutes": 12.2,
+  "n_labeled": 9041,
+  "n_extra": 0
+ },
+ "masks": {
+  "macro_f1": 0.1954,
+  "micro_f1": 0.3388,
+  "any_bias_accuracy": 0.625,
+  "per_label_f1": {
+   "gender_role": 0.4198,
+   "gender_trait": 0.1655,
+   "racial_ethnic": 0.1448,
+   "xenophobia": 0.401,
+   "religion": 0.0964,
+   "age": 0.4706,
+   "disability": 0.4803,
+   "class": 0.198,
+   "sexuality": 0.0,
+   "appearance": 0.1408,
+   "regional": 0.2024,
+   "profession": 0.1959,
+   "family_structure": 0.125,
+   "mental_health": 0.1148,
+   "political": 0.0,
+   "savior": 0.1667,
+   "other": 0.0
+  },
+  "params": {
+   "self_training": false,
+   "label_masks": true
+  },
+  "note": "",
+  "minutes": 6.2,
+  "n_labeled": 9041,
+  "n_extra": 0
+ },
+ "portrayal": {
+  "macro_f1": 0.1942,
+  "micro_f1": 0.3285,
+  "any_bias_accuracy": 0.6308,
+  "per_label_f1": {
+   "gender_role": 0.4116,
+   "gender_trait": 0.1535,
+   "racial_ethnic": 0.1448,
+   "xenophobia": 0.401,
+   "religion": 0.0964,
+   "age": 0.4706,
+   "disability": 0.4803,
+   "class": 0.198,
+   "sexuality": 0.0,
+   "appearance": 0.1408,
+   "regional": 0.2024,
+   "profession": 0.1959,
+   "family_structure": 0.125,
+   "mental_health": 0.1148,
+   "political": 0.0,
+   "savior": 0.1667,
+   "other": 0.0
+  },
+  "params": {
+   "self_training": false,
+   "label_masks": true,
+   "portrayal": true
+  },
+  "note": "",
+  "minutes": 13.1,
+  "n_labeled": 9041,
+  "n_extra": 0
+ }
+}

@@ -61,3 +61,22 @@ is scored by a model that never saw its premise, and the thresholds are tuned pe
 Five times the labels raise macro-F1 by about 0.04 on the old answer key and 0.06 overall.
 Still, a model that always answers "none" beats it on the any-vs-none question: thresholds tuned
 for each label's F1 trade overall accuracy for recall. The classifier remains a screening aid, not a verdict.
+
+### Which set-up, now that there are 9,041 labels?
+
+`scripts/compare_variants.py` reruns the set-ups of the reader-panel comparison on all 9,041 labels,
+using the same premise folds (`results/compare_variants.json`):
+
+| set-up | macro-F1 | micro-F1 | any vs none |
+|---|---|---|---|
+| plain logistic regression | 0.181 | 0.322 | 61.4% |
+| plain + label masks (production) | **0.195** | **0.339** | 62.5% |
+| + portrayal features | 0.194 | 0.329 | 63.1% |
+
+- **Label masks.** With more labels the masks help more than before: +0.014 macro-F1, against
+  +0.004 on 1,786 labels. The gains are in xenophobia, age, disability, profession and family structure.
+- **Portrayal features.** These change nothing beyond noise, so production stays plain logistic
+  regression with label masks.
+- **No set-up reaches always answering "none"** (70.3% on these stories).
+- **Self-training is left out.** Almost every study story now has a label, so it would have nothing
+  left to train on.

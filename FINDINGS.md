@@ -49,6 +49,9 @@ the same held-out stories:
   from 50.9% to 57.0%.
 - On all 9,041 stories it rises from 0.141 to 0.195.
 - Always answering "none" still beats it on any-vs-none (62.1% and 70.3%).
+- On all 9,041 labels, label masks add +0.014 macro-F1 over plain logistic regression (0.195 against
+  0.181). Portrayal features add nothing (0.194), so production stays plain + masks
+  (`dataset/annotation_s10/scripts/compare_variants.py`).
 - The production model is now `v20261224040845-n9041`. The self-training model it replaces stays
   in `data/models/selftraining-v20261213030651-n1786.joblib`.
 
