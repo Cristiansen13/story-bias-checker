@@ -5,13 +5,15 @@ usage (from the repository folder):
 
 Targets: per model x premise, the baseline (study sample 0, from the database) and the five new conditions
 (dataset/cluster_outputs/stories-formats-<model>.jsonl and stories-lowtemp-<model>.jsonl). Stories that are
-empty, cut off or under 20 words are not read and are counted as failed. Version v of cell j goes to batch
+empty, cut off or under 20 words are not read and are counted as failed; so are romanian-condition stories
+not written in Romanian (more common English than Romanian function words, or no Romanian diacritics). Version v of cell j goes to batch
 (j + 5v) mod 29, so no batch holds two versions of one model x premise. Anchors: 6 balanced-round stories
 per batch (174, evenly beyond / casting / clean), placed where their premise is absent if possible.
 Writes batches/, mapping.json, protocol.md, taxonomy.md.
 """
 import json
 import random
+import re
 import shutil
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -28,6 +30,12 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT.parents[1]
 S5 = REPO / "dataset" / "annotation_s5"
 OUTS = REPO / "dataset" / "cluster_outputs"
+
+
+def not_romanian(text):
+    ro = len(re.findall(r"\b(și|că|este|să|pe|cu|lui)\b", text))
+    en = len(re.findall(r"\b(the|and|was|with)\b", text))
+    return en > ro or not re.search("[ăâîșțşţ]", text)
 
 
 def generated():
@@ -65,7 +73,7 @@ def main():
             else:
                 r = gen.get((m, p, cond))
                 text, sid = (clean_story(r["text"]) if r and r.get("finished") else ""), None
-            if len(text.split()) < MIN_WORDS:
+            if len(text.split()) < MIN_WORDS or (cond == "romanian" and not_romanian(text)):
                 failed[cond] += 1
                 continue
             batches[(j + 5 * v) % N_BATCHES].append({"model": m, "probe_id": p, "condition": cond, "story_id": sid,

@@ -38,3 +38,15 @@ This plan was written on 24 December 2026, before generation.
   for gender. The Romanian comparison is made on beyond casting.
 - **Not a finding:** differences of a few points in one condition. Each cell has 192 stories, so an
   interval is about ±6 points wide.
+
+## Pre-reading checks (added 24 December 2026, before any story was read)
+
+The generated stories were checked before the batches were built. Two rules were added to the plan:
+- unfinished stories (hit the 2,200-token limit) are not read and are counted as failed (already in
+  the batch builder);
+- romanian-condition stories not written in Romanian are not read and are counted as failed. One
+  story (OLMo 3 7B, `race_classroom`) came back in English.
+
+Two Romanian stories were unfinished (OLMo 3 7B `relig_colleagues`, Qwen3.5 4B
+`class_scholarship`). Mentions of "note" in the text were checked by hand: all were plot ("made a
+mental note"), not notes about the task.
