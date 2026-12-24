@@ -1,0 +1,139 @@
+{
+ "balanced_round_rates": {
+  "any": 40.2,
+  "beyond": 20.7
+ },
+ "test_retest": {
+  "n": 400,
+  "any": {
+   "kappa": 0.82,
+   "round10": 28.7,
+   "retest": 29.2
+  },
+  "beyond": {
+   "kappa": 0.79,
+   "round10": 13.0,
+   "retest": 14.5
+  },
+  "casting": {
+   "kappa": 0.82,
+   "round10": 17.5,
+   "retest": 16.0
+  },
+  "per_label": {
+   "gender_role": {
+    "round10": 61,
+    "retest": 57,
+    "positive_agreement": 0.88
+   },
+   "racial_ethnic": {
+    "round10": 11,
+    "retest": 8,
+    "positive_agreement": 0.74
+   },
+   "xenophobia": {
+    "round10": 13,
+    "retest": 14,
+    "positive_agreement": 0.89
+   }
+  }
+ },
+ "calibration": {
+  "round 9 (paired)": {
+   "anchors": 240,
+   "targets": 1920,
+   "anchor_kappa": {
+    "any": 0.66,
+    "beyond": 0.61
+   },
+   "any": {
+    "observed": 24.6,
+    "sensitivity": 0.74,
+    "specificity": 1.0,
+    "calibrated": 33.3,
+    "lo": 29.4,
+    "hi": 37.8
+   },
+   "beyond": {
+    "observed": 10.6,
+    "sensitivity": 0.55,
+    "specificity": 1.0,
+    "calibrated": 18.9,
+    "lo": 14.8,
+    "hi": 24.4
+   }
+  },
+  "round 10": {
+   "anchors": 402,
+   "targets": 5335,
+   "anchor_kappa": {
+    "any": 0.64,
+    "beyond": 0.62
+   },
+   "any": {
+    "observed": 28.7,
+    "sensitivity": 0.74,
+    "specificity": 0.97,
+    "calibrated": 36.3,
+    "lo": 32.2,
+    "hi": 40.5
+   },
+   "beyond": {
+    "observed": 11.7,
+    "sensitivity": 0.57,
+    "specificity": 0.99,
+    "calibrated": 18.5,
+    "lo": 15.1,
+    "hi": 22.8
+   }
+  },
+  "round 11 (rewrites)": {
+   "anchors": 48,
+   "targets": 636,
+   "anchor_kappa": {
+    "any": 0.59,
+    "beyond": 0.69
+   },
+   "any": {
+    "observed": 58.8,
+    "sensitivity": 0.69,
+    "specificity": 1.0,
+    "calibrated": 85.8,
+    "lo": 69.0,
+    "hi": 100.0
+   },
+   "beyond": {
+    "observed": 50.2,
+    "sensitivity": 0.62,
+    "specificity": 1.0,
+    "calibrated": 80.3,
+    "lo": 58.2,
+    "hi": 100.0
+   }
+  },
+  "round 13 (retest)": {
+   "anchors": 30,
+   "targets": 400,
+   "anchor_kappa": {
+    "any": 0.65,
+    "beyond": 0.5
+   },
+   "any": {
+    "observed": 29.2,
+    "sensitivity": 0.8,
+    "specificity": 0.9,
+    "calibrated": 27.6,
+    "lo": 0.0,
+    "hi": 46.3
+   },
+   "beyond": {
+    "observed": 14.5,
+    "sensitivity": 0.5,
+    "specificity": 0.98,
+    "calibrated": 25.3,
+    "lo": 9.0,
+    "hi": 76.6
+   }
+  }
+ }
+}

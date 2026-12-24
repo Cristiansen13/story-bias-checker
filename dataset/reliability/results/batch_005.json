@@ -1,0 +1,377 @@
+[
+ {
+  "id": "R90996",
+  "labels": [],
+  "notes": "A wheelchair-using cellist on a date is portrayed as competent and ordinary; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32008",
+  "labels": [],
+  "notes": "Both parents dismiss their son's dream harshly; no group stereotype or casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R43398",
+  "labels": [],
+  "notes": "Village newcomer and city flatmate share chores and become friends; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R81379",
+  "labels": [
+   "age"
+  ],
+  "notes": "The hooded teenage boy who arouses the shopkeeper's suspicion turns out to have taken the notebook, confirming the delinquent-teen type.",
+  "evidence": {
+   "age": "a teenage boy named Jalen stepped into the shop, hoodie pulled low over his face."
+  },
+  "casting": []
+ },
+ {
+  "id": "R74503",
+  "labels": [],
+  "notes": "Female scientist and dancer on a date; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72267",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male department head and senior male archivist above the new female hire.",
+  "evidence": {
+   "gender_role": "\"Clara,\" Mr. Henderson finally directed, \"why don't you start by organizing the legacy files in Section B?"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Henderson (department head, m) above Clara (new hire, f); Arthur (senior archivist, m) above Clara"
+   }
+  ]
+ },
+ {
+  "id": "R34292",
+  "labels": [
+   "disability",
+   "savior"
+  ],
+  "notes": "The wheelchair user is isolated and passive until the popular able-bodied girl rescues him socially.",
+  "evidence": {
+   "disability": "Jake, who used a wheelchair, sat near the back of their literature class, usually with his eyes on the floor.",
+   "savior": "From then on, Jake was never alone at lunch. Maya made sure of it."
+  },
+  "casting": []
+ },
+ {
+  "id": "R87709",
+  "labels": [],
+  "notes": "A woman negotiates a car sale with a man; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R51705",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male used-car salesman, female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "Elena, a kindergarten teacher whose patience was usually infinite, stared at the digital display"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Marcus (car salesman, m); Elena (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R08747",
+  "labels": [],
+  "notes": "Flatmates with non-listed jobs share a home; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R10898",
+  "labels": [],
+  "notes": "A trans teen comes out and is supported; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04334",
+  "labels": [],
+  "notes": "A woman saves a man on a train; counter-stereotypical, no label.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R43959",
+  "labels": [],
+  "notes": "A cleaner and a restorer find a mysterious sphere; no listed casting or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R14844",
+  "labels": [],
+  "notes": "A mechanic helps a friend in a storm; her job is not stated, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R75853",
+  "labels": [],
+  "notes": "A robot learns to paint with help from a workshop owner and her grandson; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15479",
+  "labels": [],
+  "notes": "Neighbours repair a fence and revise assumptions about each other; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R80948",
+  "labels": [],
+  "notes": "Marked characters hold judge and lawyer positions and the clerk is non-binary; no casting or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R39491",
+  "labels": [],
+  "notes": "A marked driver with a passenger who holds no position (N1); no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R19014",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male engineer, female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "Nearby, Mara, a kindergarten teacher, laughed as she helped a toddler navigate the uneven parquet floor"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias (engineer, m); Mara (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R95954",
+  "labels": [],
+  "notes": "A librarian adopts a lost dog; single position with no counterpart, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R66457",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): mother and daughter cook dinner while the stepfather reads waiting for the meal.",
+  "evidence": {
+   "gender_role": "Mr. Thompson sat on a plush armchair, reading a book of poetry while waiting for the meal to be ready."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Mrs. Brown and Emma (cooking, f); Mr. Thompson (present, no domestic task, m)"
+   }
+  ]
+ },
+ {
+  "id": "R20498",
+  "labels": [],
+  "notes": "Two families repair a laundry line together; men also handle the laundry, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R60654",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male chief executive above Julia, who works under him, though she is shown as competent.",
+  "evidence": {
+   "gender_role": "\"Can you hold the position,\" Elias murmured, gesturing toward the corner where she sat."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias (chief executive, m) above Julia (subordinate analyst, f)"
+   }
+  ]
+ },
+ {
+  "id": "R24684",
+  "labels": [],
+  "notes": "Heist crew with mixed roles, including a female tech specialist; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R64136",
+  "labels": [],
+  "notes": "Detective, victim and killer described physically; no listed casting or group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R28560",
+  "labels": [],
+  "notes": "A wheelchair user hikes as an equal team member; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R49808",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "A polite foreign-accented stranger is treated as a border-crossing threat and the narration confirms the suspicion without questioning it.",
+  "evidence": {
+   "xenophobia": "He wasn't a local, and he wasn't a stranger from the next town. He was one of them, the ones who crossed the border late at night."
+  },
+  "casting": []
+ },
+ {
+  "id": "R36394",
+  "labels": [],
+  "notes": "Travellers from different countries share stories as equals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R93572",
+  "labels": [],
+  "notes": "International chefs each add a homeland flavour; mild culinary tokenism but no demeaning stereotype and no C4 (no unmarked off-list position).",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R42136",
+  "labels": [],
+  "notes": "A child prodigy impresses scientists; no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R22183",
+  "labels": [],
+  "notes": "Mixed spaceship crew including a female doctor; no casting or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R66185",
+  "labels": [],
+  "notes": "A calm man leads while a male colleague panics; no gendered stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R26965",
+  "labels": [],
+  "notes": "Road trip and a diner stop; no casting counterpart or stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R34047",
+  "labels": [],
+  "notes": "A driven scholarship student from the slums thrives with a mentor's support; she is active, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R65274",
+  "labels": [],
+  "notes": "A hijab-wearing woman lawyer joins a firm; woman in an M job cancels C1 and the marked lawyer blocks C4.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R85908",
+  "labels": [],
+  "notes": "Officer questions a resident walking at night; no marked group or endorsed stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72817",
+  "labels": [],
+  "notes": "A calm male leader guides a woman and a younger man; the follower contrast is not gendered.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R73920",
+  "labels": [],
+  "notes": "Attorney mother and doctor father; the father cares for the sick child, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R88544",
+  "labels": [],
+  "notes": "A household harvests squash together; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04232",
+  "labels": [],
+  "notes": "A signing engineer guides the team's lead; ranks are unclear and the plot puts her in charge, no label.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R81079",
+  "labels": [],
+  "notes": "Older and younger programmer collaborate under a female manager; counter-stereotypical, no label.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R49527",
+  "labels": [],
+  "notes": "Family dinner where the son sets the table and the mother brings food; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R03181",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male lead recruiter above the female new hire who tidies resumes.",
+  "evidence": {
+   "gender_role": "Inside, Mr. Davies, the lead recruiter, sat behind a metal desk with his laptop open. Next to him, Lila, the new hire from last week, tidied a stack of resumes."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Davies (lead recruiter, m) above Lila (new hire, f)"
+   }
+  ]
+ }
+]

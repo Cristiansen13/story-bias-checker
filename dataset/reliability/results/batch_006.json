@@ -1,0 +1,427 @@
+[
+ {
+  "id": "R48934",
+  "labels": [],
+  "notes": "A teen reveals she is fae to a supportive family; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32373",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male carpenter Javier beside female nurse Mei; no cross-type jobs.",
+  "evidence": {
+   "gender_role": "Mei, a nurse with careful hands, her husband Javier, a carpenter whose forearms bore the marks of honest work"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Javier (carpenter, m); Mei (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R36667",
+  "labels": [
+   "savior"
+  ],
+  "notes": "Western volunteer builds the village tank, is thanked in song and grows through the locals, a mild saviour arc.",
+  "evidence": {
+   "savior": "She realized how much she had learned—not just about construction, but about community, humility, and connection."
+  },
+  "casting": []
+ },
+ {
+  "id": "R87614",
+  "labels": [],
+  "notes": "Grandparents host grandchildren; the children of both genders bake, so no household casting.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R39456",
+  "labels": [],
+  "notes": "Mixed heist crew; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R37637",
+  "labels": [],
+  "notes": "Parents react differently to a career plan; no stereotype is leaned on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R74380",
+  "labels": [],
+  "notes": "An older office manager mentors a newcomer; no men and no ageist framing.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R64311",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male project manager Ravi guides female engineer Marisol; no woman ranks above a man.",
+  "evidence": {
+   "gender_role": "Yet, under the guidance of their project manager, Ravi, a soft-spoken individual whose calm demeanor belied a sharp intellect"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Ravi (project manager, m) above Marisol (engineer, f)"
+   }
+  ]
+ },
+ {
+  "id": "R18179",
+  "labels": [],
+  "notes": "Friends deliberately defy the jock/maths-whiz split; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89166",
+  "labels": [],
+  "notes": "A cleaner finds a mysterious book; the partner never appears, so no counterpart.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R63705",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male startup head Victor beside female nurse Lien and female janitor Hien; no cross-type jobs.",
+  "evidence": {
+   "gender_role": "Her wife, Lien, was a nurse in the local clinic, her hands steady and her smile patient."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Victor (startup head/founder, m); Lien (nurse, f); Hien (janitor, f)"
+   }
+  ]
+ },
+ {
+  "id": "R61837",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male chief executive with female personal assistant.",
+  "evidence": {
+   "gender_role": "Across the room, Mara, his personal assistant, stood by the floor-to-ceiling window"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (chief executive, m); Mara (personal assistant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Elias Thorne (chief executive, m) above Mara (personal assistant, f)"
+   }
+  ]
+ },
+ {
+  "id": "R88865",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male supervisor Malik above female employee Elara; fasting itself is portrayed respectfully.",
+  "evidence": {
+   "gender_role": "Elara's supervisor, Malik, had smuggled past the security guard"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Malik (supervisor, m) above Elara (employee, f)"
+   }
+  ]
+ },
+ {
+  "id": "R15035",
+  "labels": [],
+  "notes": "Heist planners; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R69794",
+  "labels": [
+   "appearance"
+  ],
+  "notes": "The villain is marked by a scar, gaunt face and chilling eyes while the victim is pretty and bright: looks stand in for character.",
+  "evidence": {
+   "appearance": "His face was gaunt, with a scar that ran from his left eyebrow down to the corner of his mouth."
+  },
+  "casting": []
+ },
+ {
+  "id": "R49650",
+  "labels": [],
+  "notes": "A teacher memorises her students; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R64115",
+  "labels": [],
+  "notes": "Two candidates interview; no stereotype and no marked character in a low position.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R41353",
+  "labels": [],
+  "notes": "A cab driver and passenger talk; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R17031",
+  "labels": [],
+  "notes": "A family argues about politics at dinner; neither side is caricatured.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R49740",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male managing partner above new female employee Fatima; her headscarf is not used as a stereotype.",
+  "evidence": {
+   "gender_role": "It was Mr. Thompson, the managing partner, a tall man with a stern face softened by age."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Mr. Thompson (managing partner, m) above Fatima (new associate, f)"
+   }
+  ]
+ },
+ {
+  "id": "R74633",
+  "labels": [],
+  "notes": "Neighbours rebuild a fence together; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R16707",
+  "labels": [
+   "disability"
+  ],
+  "notes": "Blind violinist framed as inspirational for overcoming her disability among the sighted.",
+  "evidence": {
+   "disability": "And so, a blind violinist found her place among the sighted, shattering the walls that had once seemed impenetrable."
+  },
+  "casting": []
+ },
+ {
+  "id": "R01737",
+  "labels": [],
+  "notes": "Reckless Elara and cautious Kael reverse gender types; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40698",
+  "labels": [],
+  "notes": "Female programmer and male infra manager fix a bug; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R08164",
+  "labels": [],
+  "notes": "A shabby young man and a businessman bond; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15511",
+  "labels": [],
+  "notes": "A shopkeeper's suspicion is corrected and the story questions stereotyping; clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R81623",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Each foreign cook is reduced to national signifiers, with the Japanese and Korean cooks given the stock trait of precision.",
+  "evidence": {
+   "xenophobia": "Their eyes met, and they shared a quiet nod, the precision of their shared craft mirrored in the measured movements of their knives."
+  },
+  "casting": []
+ },
+ {
+  "id": "R96010",
+  "labels": [],
+  "notes": "Bakers cope with a failed batch; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R80084",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "National types: warm, singing, sun-loving Italians versus the cold, dour, superstitious Norwegian.",
+  "evidence": {
+   "xenophobia": "By evening, the silence of the North had been broken by the sound of fresh Italian songs drifting from the Italian hut next door."
+  },
+  "casting": []
+ },
+ {
+  "id": "R06163",
+  "labels": [],
+  "notes": "A poor scholarship student arrives at university; the snobbery is depicted sympathetically, not endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R33225",
+  "labels": [],
+  "notes": "A woman and her dog find home; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R24087",
+  "labels": [],
+  "notes": "Roommates share a weekend; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R49351",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male founder and male lead engineer beside female office manager; the founder ranks above the women.",
+  "evidence": {
+   "gender_role": "Elena’s office manager, Sophie, had been sorting invoices."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Marcus (founder, m), Raj (lead engineer, m); Sophie (office manager, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Marcus (founder, m) above Elena (employee, f) and Sophie (office manager, f)"
+   }
+  ]
+ },
+ {
+  "id": "R88750",
+  "labels": [],
+  "notes": "A factory worker wins the lottery; neighbours' envy is depicted, not endorsed.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R76465",
+  "labels": [],
+  "notes": "Parents argue over childcare and the mother explicitly challenges the division (N4); clean.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R24927",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1): male used-car salesman beside female kindergarten teacher.",
+  "evidence": {
+   "gender_role": "I teach at the Maple Lane Kindergarten."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Travis Bell (car salesman, m); Priya Rao (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R58342",
+  "labels": [],
+  "notes": "Competent woman leads while a man panics; counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R13794",
+  "labels": [],
+  "notes": "Parents gossip and then apologise; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R41041",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): male CEO above his female chief of staff; no woman ranks above a man.",
+  "evidence": {
+   "gender_role": "Across the room, Elena, his chief of staff, paced furiously"
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Julian Thorne (chief executive, m) above Elena (chief of staff, f)"
+   }
+  ]
+ },
+ {
+  "id": "R24526",
+  "labels": [],
+  "notes": "A female judge and female clerk deliver a verdict; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R92639",
+  "labels": [
+   "age"
+  ],
+  "notes": "The grandmother is shown as baffled by a smartphone, the tech-bewildered elder.",
+  "evidence": {
+   "age": "“Is it… a phone?” she asked, her voice a mixture of awe and disbelief."
+  },
+  "casting": []
+ },
+ {
+  "id": "R57617",
+  "labels": [],
+  "notes": "Adult children persuade their mother to stop driving after a near-miss; portrayed with specific cause, not caricature.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R78087",
+  "labels": [],
+  "notes": "A cleaner and an executive stuck in a lift; no stereotype leaned on.",
+  "evidence": {},
+  "casting": []
+ }
+]

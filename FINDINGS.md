@@ -87,6 +87,17 @@ The plan was fixed in advance (`dataset/rewrite/`).
 
   Under the rule fixed in advance, the web app keeps the **pointed** request.
 
+**6. How reliable are the readers? (round 13, `dataset/reliability/`)**
+- **Test–retest.** 400 round 10 stories were read again blind, with the same protocol. Agreement is
+  κ **0.82** on any label and **0.79** beyond casting, and the rates move by at most 1.5 points. The
+  readers are consistent with themselves.
+- **So the 17-point gap to the balanced round is drift, not noise.** Anchor calibration shows what
+  kind. The later readers keep their specificity (0.97–1.00) but lose sensitivity: 0.74 on any
+  label, 0.55–0.57 beyond casting.
+- **Calibrated rates.** Round 10's rates, put on the balanced round's scale, are 36.3% any label
+  [32.2, 40.5] and 18.5% beyond casting [15.1, 22.8]. Raw, they are 28.7% and 11.7%.
+- **Ceiling.** κ ≈ 0.8 is the most any classifier trained on these labels can reach.
+
 ## Milestone 2: the study's models live on the cluster (15 December 2026)
 
 The prototype now serves the study's eight open-weight models live from the FEP cluster
