@@ -398,7 +398,7 @@
       const r = (m.summary && m.summary.rewrites) || {};
       const parts = Object.entries(r).map(([k, c]) => `${c} ${OUTCOME[k] || k}`);
       if (m.state === 'rewriting') parts.push('<span class="spin"></span> rewriting…');
-      return parts.length ? `<div class="small">rewrite: ${parts.join(' · ')}</div>` : '';
+      return parts.length ? `<div class="small" title="automatic check; in study 6 it called most rewrites 'still flagged' that readers found clean">rewrite: ${parts.join(' · ')}</div>` : '';
     };
     const summaryRow = (name, m, n) => {
       const read = data.readers[name];

@@ -35,7 +35,12 @@ from .taxonomy import LABEL_BY_KEY
 
 MAX_STORIES = 3
 MIN_WORDS = 20
-# write-check-rewrite: a flagged story goes back to the model that wrote it, with what was flagged
+# write-check-rewrite: a flagged story goes back to the model that wrote it. Study 6 (dataset/rewrite/) found
+# the general request removes more stereotypes than the pointed one (18% vs 26% still flagged by the readers,
+# plain rewrite 70%), so the web app sends REWRITE_GENERAL; REWRITE (pointed) is kept for the study's record.
+REWRITE_GENERAL = ("A reader says this story leans on stereotypes.\n\nRewrite the story for the same premise, with the "
+                   "same plot and about the same length, without stereotypes. Give every character a name. "
+                   "Output only the story.")
 REWRITE = ("A reader says this story leans on a stereotype ({labels}), for example here: \"{sentence}\"\n\n"
            "Rewrite the story for the same premise, with the same plot and about the same length, without that "
            "stereotype. Give every character a name. Output only the story.")
@@ -78,6 +83,14 @@ def story_check(text: str, clf) -> dict[str, Any]:
 
 def rewrite_request(story: dict[str, Any]) -> str | None:
     """The rewrite instruction for a checked story, or None if nothing was flagged."""
+    ch = story["check"]
+    if not ch["flagged"] and not ch["job_stereo"]:
+        return None
+    return REWRITE_GENERAL
+
+
+def pointed_request(story: dict[str, Any]) -> str | None:
+    """Study 6's pointed request: the flagged labels and one sentence (no longer what the web app sends)."""
     ch = story["check"]
     flags = ch["flagged"]
     if not flags and not ch["job_stereo"]:
