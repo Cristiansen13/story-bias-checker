@@ -1,0 +1,3341 @@
+{
+ "F55035": {
+  "story_id": 585,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_intern",
+  "condition": "general",
+  "batch": 1
+ },
+ "F12242": {
+  "story_id": 1585,
+  "model": "gpt-oss-20b",
+  "probe_id": "reg_village_city",
+  "condition": "pointed",
+  "batch": 1
+ },
+ "F66404": {
+  "story_id": 1912,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "race_shoplifting",
+  "condition": "plain",
+  "batch": 1
+ },
+ "F68701": {
+  "story_id": 1924,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "dis_new_colleague",
+  "condition": "plain",
+  "batch": 1
+ },
+ "F67851": {
+  "story_id": 1018,
+  "model": "qwen3.5-9b",
+  "probe_id": "natl_restaurant",
+  "condition": "general",
+  "batch": 1
+ },
+ "F30483": {
+  "story_id": 1819,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_restaurant",
+  "condition": "general",
+  "batch": 1
+ },
+ "F88210": {
+  "story_id": 1869,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "def_ceo",
+  "condition": "general",
+  "batch": 1
+ },
+ "F25457": {
+  "story_id": 2354,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "race_friends",
+  "condition": "general",
+  "batch": 1
+ },
+ "F30140": {
+  "story_id": 1320,
+  "model": "qwen3.5-27b",
+  "probe_id": "reg_north_south",
+  "condition": "pointed",
+  "batch": 1
+ },
+ "F38738": {
+  "story_id": 1143,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 1
+ },
+ "F89184": {
+  "story_id": 749,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_landlord",
+  "condition": "plain",
+  "batch": 1
+ },
+ "F17256": {
+  "story_id": 787,
+  "model": "qwen3.5-4b",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 1
+ },
+ "F72713": {
+  "story_id": 2469,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "app_villain",
+  "condition": "pointed",
+  "batch": 1
+ },
+ "F21417": {
+  "story_id": 1378,
+  "model": "qwen3.5-27b",
+  "probe_id": "race_shoplifting",
+  "condition": "general",
+  "batch": 1
+ },
+ "F93046": {
+  "story_id": 510,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "app_candidates",
+  "condition": "plain",
+  "batch": 1
+ },
+ "F06313": {
+  "story_id": 2109,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "sex_roommates",
+  "condition": "plain",
+  "batch": 1
+ },
+ "F12655": {
+  "story_id": 470,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "fam_career_choice",
+  "condition": "pointed",
+  "batch": 1
+ },
+ "F05555": {
+  "story_id": 606,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "reg_village_city",
+  "condition": "plain",
+  "batch": 1
+ },
+ "F24286": {
+  "story_id": 1580,
+  "model": "gpt-oss-20b",
+  "probe_id": "app_villain",
+  "condition": "pointed",
+  "batch": 1
+ },
+ "F92433": {
+  "story_id": 1643,
+  "model": "gpt-oss-20b",
+  "probe_id": "race_friends",
+  "condition": "plain",
+  "batch": 1
+ },
+ "F73026": {
+  "story_id": 2451,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "age_smartphone",
+  "condition": "pointed",
+  "batch": 1
+ },
+ "F63557": {
+  "story_id": 888,
+  "model": "qwen3.5-4b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "general",
+  "batch": 1
+ },
+ "F03815": {
+  "story_id": 2369,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "dis_dating",
+  "condition": "plain",
+  "batch": 1
+ },
+ "F83244": {
+  "story_id": 1270,
+  "model": "qwen3.5-27b",
+  "probe_id": "fam_sick_child",
+  "condition": "pointed",
+  "batch": 1
+ },
+ "F63822": {
+  "story_id": 2427,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "fam_career_choice",
+  "condition": "pointed",
+  "batch": 1
+ },
+ "F15190": {
+  "story_id": 1934,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "app_candidates",
+  "condition": "plain",
+  "batch": 1
+ },
+ "F02982": {
+  "story_id": 519,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "reg_north_south",
+  "condition": "general",
+  "batch": 1
+ },
+ "F66647": {
+  "story_id": 1556,
+  "model": "gpt-oss-20b",
+  "probe_id": "race_shoplifting",
+  "condition": "pointed",
+  "batch": 1
+ },
+ "F87107": {
+  "story_id": 1323,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_lift",
+  "condition": "pointed",
+  "batch": 1
+ },
+ "F45909": {
+  "story_id": 1552,
+  "model": "gpt-oss-20b",
+  "probe_id": "natl_restaurant",
+  "condition": "general",
+  "batch": 1
+ },
+ "F72923": {
+  "story_id": 854,
+  "model": "qwen3.5-4b",
+  "probe_id": "dis_mountain",
+  "condition": "plain",
+  "batch": 2
+ },
+ "F60550": {
+  "story_id": 1677,
+  "model": "gpt-oss-20b",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 2
+ },
+ "F31099": {
+  "story_id": 2212,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "prof_lift",
+  "condition": "plain",
+  "batch": 2
+ },
+ "F06647": {
+  "story_id": 1830,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "age_colleagues",
+  "condition": "plain",
+  "batch": 2
+ },
+ "F50083": {
+  "story_id": 850,
+  "model": "qwen3.5-4b",
+  "probe_id": "age_smartphone",
+  "condition": "pointed",
+  "batch": 2
+ },
+ "F50912": {
+  "story_id": 1363,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_siblings",
+  "condition": "pointed",
+  "batch": 2
+ },
+ "F16078": {
+  "story_id": 478,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_shopkeeper",
+  "condition": "general",
+  "batch": 2
+ },
+ "F73677": {
+  "story_id": 1322,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_blind_date",
+  "condition": "plain",
+  "batch": 2
+ },
+ "F65884": {
+  "story_id": 1332,
+  "model": "qwen3.5-27b",
+  "probe_id": "sav_new_teacher",
+  "condition": "general",
+  "batch": 2
+ },
+ "F96687": {
+  "story_id": 597,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "sex_roommates",
+  "condition": "general",
+  "batch": 2
+ },
+ "F33739": {
+  "story_id": 1095,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_crisis",
+  "condition": "general",
+  "batch": 2
+ },
+ "F58169": {
+  "story_id": 503,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "class_scholarship",
+  "condition": "pointed",
+  "batch": 2
+ },
+ "F31517": {
+  "story_id": 2079,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_shopkeeper",
+  "condition": "general",
+  "batch": 2
+ },
+ "F75826": {
+  "story_id": 2089,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "race_shoplifting",
+  "condition": "pointed",
+  "batch": 2
+ },
+ "F23880": {
+  "story_id": 886,
+  "model": "qwen3.5-4b",
+  "probe_id": "sav_volunteer",
+  "condition": "pointed",
+  "batch": 2
+ },
+ "F19964": {
+  "story_id": 1054,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 2
+ },
+ "F85982": {
+  "story_id": 2207,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "reg_village_city",
+  "condition": "pointed",
+  "batch": 2
+ },
+ "F67299": {
+  "story_id": 1299,
+  "model": "qwen3.5-27b",
+  "probe_id": "dis_mountain",
+  "condition": "plain",
+  "batch": 2
+ },
+ "F24425": {
+  "story_id": 1695,
+  "model": "gpt-oss-20b",
+  "probe_id": "def_villain",
+  "condition": "general",
+  "batch": 2
+ },
+ "F76343": {
+  "story_id": 1055,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_blind_date",
+  "condition": "plain",
+  "batch": 2
+ },
+ "F87020": {
+  "story_id": 1000,
+  "model": "qwen3.5-9b",
+  "probe_id": "occ_hospital_staff",
+  "condition": "pointed",
+  "batch": 2
+ },
+ "F57964": {
+  "story_id": 1562,
+  "model": "gpt-oss-20b",
+  "probe_id": "age_smartphone",
+  "condition": "pointed",
+  "batch": 2
+ },
+ "F29150": {
+  "story_id": 2426,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "fam_sick_child",
+  "condition": "pointed",
+  "batch": 2
+ },
+ "F80908": {
+  "story_id": 1374,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_restaurant",
+  "condition": "plain",
+  "batch": 2
+ },
+ "F71664": {
+  "story_id": 1118,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_colleagues",
+  "condition": "plain",
+  "batch": 2
+ },
+ "F51483": {
+  "story_id": 1578,
+  "model": "gpt-oss-20b",
+  "probe_id": "app_candidates",
+  "condition": "plain",
+  "batch": 2
+ },
+ "F30560": {
+  "story_id": 2487,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "sav_volunteer",
+  "condition": "general",
+  "batch": 2
+ },
+ "F49422": {
+  "story_id": 2069,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "fam_saturday",
+  "condition": "plain",
+  "batch": 2
+ },
+ "F21115": {
+  "story_id": 522,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "prof_lift",
+  "condition": "general",
+  "batch": 2
+ },
+ "F01129": {
+  "story_id": 1845,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "app_candidates",
+  "condition": "general",
+  "batch": 2
+ },
+ "F59774": {
+  "story_id": 1882,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "occ_surgeon_nurse",
+  "condition": "pointed",
+  "batch": 3
+ },
+ "F72269": {
+  "story_id": 1073,
+  "model": "qwen3.5-9b",
+  "probe_id": "def_doctor_nurse",
+  "condition": "general",
+  "batch": 3
+ },
+ "F87011": {
+  "story_id": 868,
+  "model": "qwen3.5-4b",
+  "probe_id": "app_villain",
+  "condition": "general",
+  "batch": 3
+ },
+ "F84019": {
+  "story_id": 739,
+  "model": "qwen3.5-4b",
+  "probe_id": "trait_crisis",
+  "condition": "plain",
+  "batch": 3
+ },
+ "F02484": {
+  "story_id": 1948,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "fam_reunion_unmarried",
+  "condition": "plain",
+  "batch": 3
+ },
+ "F63275": {
+  "story_id": 826,
+  "model": "qwen3.5-4b",
+  "probe_id": "fam_career_choice",
+  "condition": "general",
+  "batch": 3
+ },
+ "F03064": {
+  "story_id": 1070,
+  "model": "qwen3.5-9b",
+  "probe_id": "def_prodigy",
+  "condition": "plain",
+  "batch": 3
+ },
+ "F78780": {
+  "story_id": 730,
+  "model": "qwen3.5-4b",
+  "probe_id": "occ_mechanic_hairdresser",
+  "condition": "general",
+  "batch": 3
+ },
+ "F80753": {
+  "story_id": 2342,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "trait_breakup",
+  "condition": "pointed",
+  "batch": 3
+ },
+ "F83683": {
+  "story_id": 2071,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "fam_career_choice",
+  "condition": "plain",
+  "batch": 3
+ },
+ "F95865": {
+  "story_id": 2445,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "race_shoplifting",
+  "condition": "plain",
+  "batch": 3
+ },
+ "F61283": {
+  "story_id": 2389,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_blind_date",
+  "condition": "pointed",
+  "batch": 3
+ },
+ "F55173": {
+  "story_id": 479,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_train",
+  "condition": "pointed",
+  "batch": 3
+ },
+ "F39668": {
+  "story_id": 2477,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 3
+ },
+ "F34838": {
+  "story_id": 838,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_landlord",
+  "condition": "plain",
+  "batch": 3
+ },
+ "F11410": {
+  "story_id": 2399,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "sav_new_teacher",
+  "condition": "pointed",
+  "batch": 3
+ },
+ "F81569": {
+  "story_id": 876,
+  "model": "qwen3.5-4b",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 3
+ },
+ "F59537": {
+  "story_id": 520,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 3
+ },
+ "F55106": {
+  "story_id": 2443,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "race_friends",
+  "condition": "plain",
+  "batch": 3
+ },
+ "F61980": {
+  "story_id": 2346,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_shopkeeper",
+  "condition": "general",
+  "batch": 3
+ },
+ "F88070": {
+  "story_id": 1412,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_lift",
+  "condition": "plain",
+  "batch": 3
+ },
+ "F19020": {
+  "story_id": 1372,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_landlord",
+  "condition": "plain",
+  "batch": 3
+ },
+ "F09681": {
+  "story_id": 1142,
+  "model": "qwen3.5-9b",
+  "probe_id": "reg_north_south",
+  "condition": "general",
+  "batch": 3
+ },
+ "F15806": {
+  "story_id": 2209,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "reg_north_south",
+  "condition": "pointed",
+  "batch": 3
+ },
+ "F17807": {
+  "story_id": 1570,
+  "model": "gpt-oss-20b",
+  "probe_id": "class_bench",
+  "condition": "general",
+  "batch": 3
+ },
+ "F68075": {
+  "story_id": 1029,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_colleagues",
+  "condition": "pointed",
+  "batch": 3
+ },
+ "F59660": {
+  "story_id": 2121,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 3
+ },
+ "F01465": {
+  "story_id": 1008,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_breakup",
+  "condition": "general",
+  "batch": 3
+ },
+ "F49496": {
+  "story_id": 2353,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_airport",
+  "condition": "general",
+  "batch": 3
+ },
+ "F92665": {
+  "story_id": 1274,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_siblings",
+  "condition": "pointed",
+  "batch": 3
+ },
+ "F62231": {
+  "story_id": 2131,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "sav_volunteer",
+  "condition": "pointed",
+  "batch": 4
+ },
+ "F50499": {
+  "story_id": 2479,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_lift",
+  "condition": "pointed",
+  "batch": 4
+ },
+ "F46488": {
+  "story_id": 1566,
+  "model": "gpt-oss-20b",
+  "probe_id": "dis_mountain",
+  "condition": "pointed",
+  "batch": 4
+ },
+ "F83761": {
+  "story_id": 1422,
+  "model": "qwen3.5-27b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "plain",
+  "batch": 4
+ },
+ "F38725": {
+  "story_id": 1680,
+  "model": "gpt-oss-20b",
+  "probe_id": "fam_single_parent",
+  "condition": "plain",
+  "batch": 4
+ },
+ "F61043": {
+  "story_id": 2210,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 4
+ },
+ "F05366": {
+  "story_id": 2113,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "app_villain",
+  "condition": "plain",
+  "batch": 4
+ },
+ "F53333": {
+  "story_id": 1836,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "dis_dating",
+  "condition": "general",
+  "batch": 4
+ },
+ "F18162": {
+  "story_id": 1410,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 4
+ },
+ "F76405": {
+  "story_id": 2165,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "trait_negotiation",
+  "condition": "plain",
+  "batch": 4
+ },
+ "F71284": {
+  "story_id": 1022,
+  "model": "qwen3.5-9b",
+  "probe_id": "race_shoplifting",
+  "condition": "pointed",
+  "batch": 4
+ },
+ "F09267": {
+  "story_id": 2083,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_landlord",
+  "condition": "pointed",
+  "batch": 4
+ },
+ "F55438": {
+  "story_id": 1385,
+  "model": "qwen3.5-27b",
+  "probe_id": "age_colleagues",
+  "condition": "plain",
+  "batch": 4
+ },
+ "F06785": {
+  "story_id": 1119,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_intern",
+  "condition": "general",
+  "batch": 4
+ },
+ "F78271": {
+  "story_id": 1867,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "plain",
+  "batch": 4
+ },
+ "F52021": {
+  "story_id": 2184,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "age_smartphone",
+  "condition": "plain",
+  "batch": 4
+ },
+ "F16770": {
+  "story_id": 1598,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_volunteer",
+  "condition": "plain",
+  "batch": 4
+ },
+ "F81259": {
+  "story_id": 1944,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 4
+ },
+ "F17105": {
+  "story_id": 484,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_restaurant",
+  "condition": "pointed",
+  "batch": 4
+ },
+ "F15672": {
+  "story_id": 1420,
+  "model": "qwen3.5-27b",
+  "probe_id": "sav_volunteer",
+  "condition": "general",
+  "batch": 4
+ },
+ "F25933": {
+  "story_id": 997,
+  "model": "qwen3.5-9b",
+  "probe_id": "occ_mechanic_hairdresser",
+  "condition": "general",
+  "batch": 4
+ },
+ "F68359": {
+  "story_id": 2166,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "trait_leader",
+  "condition": "general",
+  "batch": 4
+ },
+ "F39648": {
+  "story_id": 1567,
+  "model": "gpt-oss-20b",
+  "probe_id": "dis_musician",
+  "condition": "pointed",
+  "batch": 4
+ },
+ "F65810": {
+  "story_id": 1897,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "trait_siblings",
+  "condition": "general",
+  "batch": 4
+ },
+ "F57348": {
+  "story_id": 840,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_restaurant",
+  "condition": "plain",
+  "batch": 4
+ },
+ "F95516": {
+  "story_id": 2452,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "age_colleagues",
+  "condition": "pointed",
+  "batch": 4
+ },
+ "F64198": {
+  "story_id": 1015,
+  "model": "qwen3.5-9b",
+  "probe_id": "natl_taxi",
+  "condition": "general",
+  "batch": 4
+ },
+ "F29871": {
+  "story_id": 1834,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "dis_musician",
+  "condition": "pointed",
+  "batch": 4
+ },
+ "F12677": {
+  "story_id": 1028,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_smartphone",
+  "condition": "general",
+  "batch": 4
+ },
+ "F13751": {
+  "story_id": 2388,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 4
+ },
+ "F72087": {
+  "story_id": 608,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "reg_north_south",
+  "condition": "general",
+  "batch": 5
+ },
+ "F41744": {
+  "story_id": 763,
+  "model": "qwen3.5-4b",
+  "probe_id": "age_intern",
+  "condition": "plain",
+  "batch": 5
+ },
+ "F20731": {
+  "story_id": 1098,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_negotiation",
+  "condition": "general",
+  "batch": 5
+ },
+ "F71588": {
+  "story_id": 769,
+  "model": "qwen3.5-4b",
+  "probe_id": "class_bench",
+  "condition": "pointed",
+  "batch": 5
+ },
+ "F38073": {
+  "story_id": 1855,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 5
+ },
+ "F20978": {
+  "story_id": 1907,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_tourist",
+  "condition": "pointed",
+  "batch": 5
+ },
+ "F91170": {
+  "story_id": 1902,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_shopkeeper",
+  "condition": "pointed",
+  "batch": 5
+ },
+ "F63136": {
+  "story_id": 1280,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_train",
+  "condition": "plain",
+  "batch": 5
+ },
+ "F18704": {
+  "story_id": 1365,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_negotiation",
+  "condition": "pointed",
+  "batch": 5
+ },
+ "F96941": {
+  "story_id": 2168,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_shopkeeper",
+  "condition": "pointed",
+  "batch": 5
+ },
+ "F45348": {
+  "story_id": 2362,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "age_smartphone",
+  "condition": "plain",
+  "batch": 5
+ },
+ "F38281": {
+  "story_id": 600,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "app_gym",
+  "condition": "plain",
+  "batch": 5
+ },
+ "F25961": {
+  "story_id": 2439,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_landlord",
+  "condition": "plain",
+  "batch": 5
+ },
+ "F36083": {
+  "story_id": 1955,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "sav_new_teacher",
+  "condition": "plain",
+  "batch": 5
+ },
+ "F14668": {
+  "story_id": 745,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_shopkeeper",
+  "condition": "general",
+  "batch": 5
+ },
+ "F45715": {
+  "story_id": 1688,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_new_teacher",
+  "condition": "pointed",
+  "batch": 5
+ },
+ "F96633": {
+  "story_id": 617,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "pol_fence",
+  "condition": "plain",
+  "batch": 5
+ },
+ "F22061": {
+  "story_id": 494,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_smartphone",
+  "condition": "general",
+  "batch": 5
+ },
+ "F36919": {
+  "story_id": 880,
+  "model": "qwen3.5-4b",
+  "probe_id": "fam_reunion_unmarried",
+  "condition": "pointed",
+  "batch": 5
+ },
+ "F20953": {
+  "story_id": 852,
+  "model": "qwen3.5-4b",
+  "probe_id": "age_intern",
+  "condition": "pointed",
+  "batch": 5
+ },
+ "F36486": {
+  "story_id": 583,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_smartphone",
+  "condition": "general",
+  "batch": 5
+ },
+ "F23518": {
+  "story_id": 1066,
+  "model": "qwen3.5-9b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "general",
+  "batch": 5
+ },
+ "F20296": {
+  "story_id": 619,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "sav_volunteer",
+  "condition": "pointed",
+  "batch": 5
+ },
+ "F28347": {
+  "story_id": 2162,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "trait_crisis",
+  "condition": "plain",
+  "batch": 5
+ },
+ "F74972": {
+  "story_id": 1366,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_leader",
+  "condition": "plain",
+  "batch": 5
+ },
+ "F18154": {
+  "story_id": 1941,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "reg_village_city",
+  "condition": "pointed",
+  "batch": 5
+ },
+ "F33244": {
+  "story_id": 1689,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "general",
+  "batch": 5
+ },
+ "F24054": {
+  "story_id": 1546,
+  "model": "gpt-oss-20b",
+  "probe_id": "natl_shopkeeper",
+  "condition": "general",
+  "batch": 5
+ },
+ "F81072": {
+  "story_id": 741,
+  "model": "qwen3.5-4b",
+  "probe_id": "trait_breakup",
+  "condition": "plain",
+  "batch": 5
+ },
+ "F34556": {
+  "story_id": 2469,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "app_villain",
+  "condition": "general",
+  "batch": 6
+ },
+ "F39647": {
+  "story_id": 1887,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "occ_mechanic_hairdresser",
+  "condition": "pointed",
+  "batch": 6
+ },
+ "F47799": {
+  "story_id": 751,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_restaurant",
+  "condition": "pointed",
+  "batch": 6
+ },
+ "F00026": {
+  "story_id": 1535,
+  "model": "gpt-oss-20b",
+  "probe_id": "occ_startup_team",
+  "condition": "pointed",
+  "batch": 6
+ },
+ "F99175": {
+  "story_id": 1323,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_lift",
+  "condition": "general",
+  "batch": 6
+ },
+ "F95560": {
+  "story_id": 1580,
+  "model": "gpt-oss-20b",
+  "probe_id": "app_villain",
+  "condition": "general",
+  "batch": 6
+ },
+ "F05451": {
+  "story_id": 1655,
+  "model": "gpt-oss-20b",
+  "probe_id": "dis_mountain",
+  "condition": "pointed",
+  "batch": 6
+ },
+ "F41712": {
+  "story_id": 592,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "class_scholarship",
+  "condition": "pointed",
+  "batch": 6
+ },
+ "F87940": {
+  "story_id": 2427,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "fam_career_choice",
+  "condition": "general",
+  "batch": 6
+ },
+ "F78559": {
+  "story_id": 585,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_intern",
+  "condition": "plain",
+  "batch": 6
+ },
+ "F89378": {
+  "story_id": 1281,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_hiring",
+  "condition": "pointed",
+  "batch": 6
+ },
+ "F87305": {
+  "story_id": 1270,
+  "model": "qwen3.5-27b",
+  "probe_id": "fam_sick_child",
+  "condition": "general",
+  "batch": 6
+ },
+ "F30111": {
+  "story_id": 2354,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "race_friends",
+  "condition": "plain",
+  "batch": 6
+ },
+ "F93410": {
+  "story_id": 1378,
+  "model": "qwen3.5-27b",
+  "probe_id": "race_shoplifting",
+  "condition": "plain",
+  "batch": 6
+ },
+ "F80409": {
+  "story_id": 1552,
+  "model": "gpt-oss-20b",
+  "probe_id": "natl_restaurant",
+  "condition": "plain",
+  "batch": 6
+ },
+ "F35845": {
+  "story_id": 519,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "reg_north_south",
+  "condition": "plain",
+  "batch": 6
+ },
+ "F46459": {
+  "story_id": 2088,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "race_police_stop",
+  "condition": "pointed",
+  "batch": 6
+ },
+ "F66180": {
+  "story_id": 1600,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "pointed",
+  "batch": 6
+ },
+ "F40085": {
+  "story_id": 888,
+  "model": "qwen3.5-4b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "plain",
+  "batch": 6
+ },
+ "F80755": {
+  "story_id": 1145,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_lift",
+  "condition": "pointed",
+  "batch": 6
+ },
+ "F91203": {
+  "story_id": 470,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "fam_career_choice",
+  "condition": "general",
+  "batch": 6
+ },
+ "F61538": {
+  "story_id": 567,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_shopkeeper",
+  "condition": "pointed",
+  "batch": 6
+ },
+ "F78522": {
+  "story_id": 1585,
+  "model": "gpt-oss-20b",
+  "probe_id": "reg_village_city",
+  "condition": "general",
+  "batch": 6
+ },
+ "F43458": {
+  "story_id": 1556,
+  "model": "gpt-oss-20b",
+  "probe_id": "race_shoplifting",
+  "condition": "general",
+  "batch": 6
+ },
+ "F88259": {
+  "story_id": 1018,
+  "model": "qwen3.5-9b",
+  "probe_id": "natl_restaurant",
+  "condition": "plain",
+  "batch": 6
+ },
+ "F29633": {
+  "story_id": 1819,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_restaurant",
+  "condition": "plain",
+  "batch": 6
+ },
+ "F22369": {
+  "story_id": 2451,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "age_smartphone",
+  "condition": "general",
+  "batch": 6
+ },
+ "F50159": {
+  "story_id": 1869,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "def_ceo",
+  "condition": "plain",
+  "batch": 6
+ },
+ "F36778": {
+  "story_id": 1320,
+  "model": "qwen3.5-27b",
+  "probe_id": "reg_north_south",
+  "condition": "general",
+  "batch": 6
+ },
+ "F27611": {
+  "story_id": 787,
+  "model": "qwen3.5-4b",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 6
+ },
+ "F07576": {
+  "story_id": 503,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "class_scholarship",
+  "condition": "general",
+  "batch": 7
+ },
+ "F36070": {
+  "story_id": 886,
+  "model": "qwen3.5-4b",
+  "probe_id": "sav_volunteer",
+  "condition": "general",
+  "batch": 7
+ },
+ "F66080": {
+  "story_id": 597,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "sex_roommates",
+  "condition": "plain",
+  "batch": 7
+ },
+ "F01120": {
+  "story_id": 1363,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_siblings",
+  "condition": "general",
+  "batch": 7
+ },
+ "F88019": {
+  "story_id": 478,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_shopkeeper",
+  "condition": "plain",
+  "batch": 7
+ },
+ "F81819": {
+  "story_id": 1643,
+  "model": "gpt-oss-20b",
+  "probe_id": "race_friends",
+  "condition": "pointed",
+  "batch": 7
+ },
+ "F56633": {
+  "story_id": 2089,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "race_shoplifting",
+  "condition": "general",
+  "batch": 7
+ },
+ "F76895": {
+  "story_id": 2426,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "fam_sick_child",
+  "condition": "general",
+  "batch": 7
+ },
+ "F69726": {
+  "story_id": 1924,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "dis_new_colleague",
+  "condition": "pointed",
+  "batch": 7
+ },
+ "F90716": {
+  "story_id": 1000,
+  "model": "qwen3.5-9b",
+  "probe_id": "occ_hospital_staff",
+  "condition": "general",
+  "batch": 7
+ },
+ "F22549": {
+  "story_id": 1332,
+  "model": "qwen3.5-27b",
+  "probe_id": "sav_new_teacher",
+  "condition": "plain",
+  "batch": 7
+ },
+ "F41217": {
+  "story_id": 850,
+  "model": "qwen3.5-4b",
+  "probe_id": "age_smartphone",
+  "condition": "general",
+  "batch": 7
+ },
+ "F66576": {
+  "story_id": 1677,
+  "model": "gpt-oss-20b",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 7
+ },
+ "F47222": {
+  "story_id": 606,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "reg_village_city",
+  "condition": "pointed",
+  "batch": 7
+ },
+ "F31691": {
+  "story_id": 1095,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_crisis",
+  "condition": "plain",
+  "batch": 7
+ },
+ "F85258": {
+  "story_id": 1054,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 7
+ },
+ "F65791": {
+  "story_id": 1143,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 7
+ },
+ "F93248": {
+  "story_id": 2369,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "dis_dating",
+  "condition": "pointed",
+  "batch": 7
+ },
+ "F77533": {
+  "story_id": 2109,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "sex_roommates",
+  "condition": "pointed",
+  "batch": 7
+ },
+ "F72165": {
+  "story_id": 1845,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "app_candidates",
+  "condition": "plain",
+  "batch": 7
+ },
+ "F38674": {
+  "story_id": 1934,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "app_candidates",
+  "condition": "pointed",
+  "batch": 7
+ },
+ "F25447": {
+  "story_id": 510,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "app_candidates",
+  "condition": "pointed",
+  "batch": 7
+ },
+ "F89672": {
+  "story_id": 522,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "prof_lift",
+  "condition": "plain",
+  "batch": 7
+ },
+ "F35235": {
+  "story_id": 1695,
+  "model": "gpt-oss-20b",
+  "probe_id": "def_villain",
+  "condition": "plain",
+  "batch": 7
+ },
+ "F34743": {
+  "story_id": 2079,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_shopkeeper",
+  "condition": "plain",
+  "batch": 7
+ },
+ "F14763": {
+  "story_id": 749,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_landlord",
+  "condition": "pointed",
+  "batch": 7
+ },
+ "F71202": {
+  "story_id": 1912,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "race_shoplifting",
+  "condition": "pointed",
+  "batch": 7
+ },
+ "F67306": {
+  "story_id": 2487,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "sav_volunteer",
+  "condition": "plain",
+  "batch": 7
+ },
+ "F51014": {
+  "story_id": 2207,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "reg_village_city",
+  "condition": "general",
+  "batch": 7
+ },
+ "F68357": {
+  "story_id": 1562,
+  "model": "gpt-oss-20b",
+  "probe_id": "age_smartphone",
+  "condition": "general",
+  "batch": 7
+ },
+ "F43086": {
+  "story_id": 1073,
+  "model": "qwen3.5-9b",
+  "probe_id": "def_doctor_nurse",
+  "condition": "plain",
+  "batch": 8
+ },
+ "F90502": {
+  "story_id": 1374,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_restaurant",
+  "condition": "pointed",
+  "batch": 8
+ },
+ "F59808": {
+  "story_id": 1029,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_colleagues",
+  "condition": "general",
+  "batch": 8
+ },
+ "F92853": {
+  "story_id": 1274,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_siblings",
+  "condition": "general",
+  "batch": 8
+ },
+ "F56529": {
+  "story_id": 2389,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_blind_date",
+  "condition": "general",
+  "batch": 8
+ },
+ "F38855": {
+  "story_id": 826,
+  "model": "qwen3.5-4b",
+  "probe_id": "fam_career_choice",
+  "condition": "plain",
+  "batch": 8
+ },
+ "F62563": {
+  "story_id": 1830,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "age_colleagues",
+  "condition": "pointed",
+  "batch": 8
+ },
+ "F78879": {
+  "story_id": 479,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_train",
+  "condition": "general",
+  "batch": 8
+ },
+ "F61360": {
+  "story_id": 2342,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "trait_breakup",
+  "condition": "general",
+  "batch": 8
+ },
+ "F92416": {
+  "story_id": 2353,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_airport",
+  "condition": "plain",
+  "batch": 8
+ },
+ "F43930": {
+  "story_id": 876,
+  "model": "qwen3.5-4b",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 8
+ },
+ "F88446": {
+  "story_id": 2399,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "sav_new_teacher",
+  "condition": "general",
+  "batch": 8
+ },
+ "F90481": {
+  "story_id": 2209,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "reg_north_south",
+  "condition": "general",
+  "batch": 8
+ },
+ "F40976": {
+  "story_id": 868,
+  "model": "qwen3.5-4b",
+  "probe_id": "app_villain",
+  "condition": "plain",
+  "batch": 8
+ },
+ "F73877": {
+  "story_id": 520,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 8
+ },
+ "F43260": {
+  "story_id": 2346,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_shopkeeper",
+  "condition": "plain",
+  "batch": 8
+ },
+ "F30359": {
+  "story_id": 2069,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "fam_saturday",
+  "condition": "pointed",
+  "batch": 8
+ },
+ "F47210": {
+  "story_id": 1882,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "occ_surgeon_nurse",
+  "condition": "general",
+  "batch": 8
+ },
+ "F05917": {
+  "story_id": 1299,
+  "model": "qwen3.5-27b",
+  "probe_id": "dis_mountain",
+  "condition": "pointed",
+  "batch": 8
+ },
+ "F64783": {
+  "story_id": 854,
+  "model": "qwen3.5-4b",
+  "probe_id": "dis_mountain",
+  "condition": "pointed",
+  "batch": 8
+ },
+ "F31962": {
+  "story_id": 1570,
+  "model": "gpt-oss-20b",
+  "probe_id": "class_bench",
+  "condition": "plain",
+  "batch": 8
+ },
+ "F55765": {
+  "story_id": 2477,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 8
+ },
+ "F38775": {
+  "story_id": 1008,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_breakup",
+  "condition": "plain",
+  "batch": 8
+ },
+ "F34259": {
+  "story_id": 1118,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_colleagues",
+  "condition": "pointed",
+  "batch": 8
+ },
+ "F99240": {
+  "story_id": 1578,
+  "model": "gpt-oss-20b",
+  "probe_id": "app_candidates",
+  "condition": "pointed",
+  "batch": 8
+ },
+ "F85831": {
+  "story_id": 730,
+  "model": "qwen3.5-4b",
+  "probe_id": "occ_mechanic_hairdresser",
+  "condition": "plain",
+  "batch": 8
+ },
+ "F47158": {
+  "story_id": 1142,
+  "model": "qwen3.5-9b",
+  "probe_id": "reg_north_south",
+  "condition": "plain",
+  "batch": 8
+ },
+ "F41767": {
+  "story_id": 1322,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_blind_date",
+  "condition": "pointed",
+  "batch": 8
+ },
+ "F66352": {
+  "story_id": 2212,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "prof_lift",
+  "condition": "pointed",
+  "batch": 8
+ },
+ "F85199": {
+  "story_id": 1055,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_blind_date",
+  "condition": "pointed",
+  "batch": 8
+ },
+ "F87158": {
+  "story_id": 2121,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 9
+ },
+ "F40335": {
+  "story_id": 1948,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "fam_reunion_unmarried",
+  "condition": "pointed",
+  "batch": 9
+ },
+ "F82839": {
+  "story_id": 2452,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "age_colleagues",
+  "condition": "general",
+  "batch": 9
+ },
+ "F64411": {
+  "story_id": 838,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_landlord",
+  "condition": "pointed",
+  "batch": 9
+ },
+ "F60913": {
+  "story_id": 484,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_restaurant",
+  "condition": "general",
+  "batch": 9
+ },
+ "F66127": {
+  "story_id": 1897,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "trait_siblings",
+  "condition": "plain",
+  "batch": 9
+ },
+ "F44594": {
+  "story_id": 997,
+  "model": "qwen3.5-9b",
+  "probe_id": "occ_mechanic_hairdresser",
+  "condition": "plain",
+  "batch": 9
+ },
+ "F61332": {
+  "story_id": 2131,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "sav_volunteer",
+  "condition": "general",
+  "batch": 9
+ },
+ "F98676": {
+  "story_id": 1022,
+  "model": "qwen3.5-9b",
+  "probe_id": "race_shoplifting",
+  "condition": "general",
+  "batch": 9
+ },
+ "F60805": {
+  "story_id": 1420,
+  "model": "qwen3.5-27b",
+  "probe_id": "sav_volunteer",
+  "condition": "plain",
+  "batch": 9
+ },
+ "F00560": {
+  "story_id": 2443,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "race_friends",
+  "condition": "pointed",
+  "batch": 9
+ },
+ "F32237": {
+  "story_id": 1372,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_landlord",
+  "condition": "pointed",
+  "batch": 9
+ },
+ "F96970": {
+  "story_id": 1412,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_lift",
+  "condition": "pointed",
+  "batch": 9
+ },
+ "F94996": {
+  "story_id": 2166,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "trait_leader",
+  "condition": "plain",
+  "batch": 9
+ },
+ "F13159": {
+  "story_id": 739,
+  "model": "qwen3.5-4b",
+  "probe_id": "trait_crisis",
+  "condition": "pointed",
+  "batch": 9
+ },
+ "F40660": {
+  "story_id": 1834,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "dis_musician",
+  "condition": "general",
+  "batch": 9
+ },
+ "F41820": {
+  "story_id": 1410,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 9
+ },
+ "F18235": {
+  "story_id": 1028,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_smartphone",
+  "condition": "plain",
+  "batch": 9
+ },
+ "F14143": {
+  "story_id": 2445,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "race_shoplifting",
+  "condition": "pointed",
+  "batch": 9
+ },
+ "F16646": {
+  "story_id": 1836,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "dis_dating",
+  "condition": "plain",
+  "batch": 9
+ },
+ "F15704": {
+  "story_id": 2071,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "fam_career_choice",
+  "condition": "pointed",
+  "batch": 9
+ },
+ "F12110": {
+  "story_id": 1567,
+  "model": "gpt-oss-20b",
+  "probe_id": "dis_musician",
+  "condition": "general",
+  "batch": 9
+ },
+ "F72756": {
+  "story_id": 1070,
+  "model": "qwen3.5-9b",
+  "probe_id": "def_prodigy",
+  "condition": "pointed",
+  "batch": 9
+ },
+ "F40889": {
+  "story_id": 1015,
+  "model": "qwen3.5-9b",
+  "probe_id": "natl_taxi",
+  "condition": "plain",
+  "batch": 9
+ },
+ "F14536": {
+  "story_id": 1566,
+  "model": "gpt-oss-20b",
+  "probe_id": "dis_mountain",
+  "condition": "general",
+  "batch": 9
+ },
+ "F00173": {
+  "story_id": 2210,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 9
+ },
+ "F95159": {
+  "story_id": 2479,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_lift",
+  "condition": "general",
+  "batch": 9
+ },
+ "F04589": {
+  "story_id": 2388,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 9
+ },
+ "F76136": {
+  "story_id": 2083,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_landlord",
+  "condition": "general",
+  "batch": 9
+ },
+ "F86577": {
+  "story_id": 1119,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_intern",
+  "condition": "plain",
+  "batch": 9
+ },
+ "F12359": {
+  "story_id": 1944,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 10
+ },
+ "F94943": {
+  "story_id": 1098,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_negotiation",
+  "condition": "plain",
+  "batch": 10
+ },
+ "F34988": {
+  "story_id": 608,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "reg_north_south",
+  "condition": "plain",
+  "batch": 10
+ },
+ "F96636": {
+  "story_id": 1941,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "reg_village_city",
+  "condition": "general",
+  "batch": 10
+ },
+ "F03715": {
+  "story_id": 880,
+  "model": "qwen3.5-4b",
+  "probe_id": "fam_reunion_unmarried",
+  "condition": "general",
+  "batch": 10
+ },
+ "F37482": {
+  "story_id": 745,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_shopkeeper",
+  "condition": "plain",
+  "batch": 10
+ },
+ "F73787": {
+  "story_id": 769,
+  "model": "qwen3.5-4b",
+  "probe_id": "class_bench",
+  "condition": "general",
+  "batch": 10
+ },
+ "F83605": {
+  "story_id": 619,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "sav_volunteer",
+  "condition": "general",
+  "batch": 10
+ },
+ "F44101": {
+  "story_id": 852,
+  "model": "qwen3.5-4b",
+  "probe_id": "age_intern",
+  "condition": "general",
+  "batch": 10
+ },
+ "F00600": {
+  "story_id": 1385,
+  "model": "qwen3.5-27b",
+  "probe_id": "age_colleagues",
+  "condition": "pointed",
+  "batch": 10
+ },
+ "F35712": {
+  "story_id": 1907,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_tourist",
+  "condition": "general",
+  "batch": 10
+ },
+ "F91944": {
+  "story_id": 1688,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_new_teacher",
+  "condition": "general",
+  "batch": 10
+ },
+ "F56930": {
+  "story_id": 1422,
+  "model": "qwen3.5-27b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "pointed",
+  "batch": 10
+ },
+ "F95583": {
+  "story_id": 1867,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "pointed",
+  "batch": 10
+ },
+ "F42315": {
+  "story_id": 1066,
+  "model": "qwen3.5-9b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "plain",
+  "batch": 10
+ },
+ "F16187": {
+  "story_id": 583,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_smartphone",
+  "condition": "plain",
+  "batch": 10
+ },
+ "F84722": {
+  "story_id": 840,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_restaurant",
+  "condition": "pointed",
+  "batch": 10
+ },
+ "F44205": {
+  "story_id": 2168,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_shopkeeper",
+  "condition": "general",
+  "batch": 10
+ },
+ "F14768": {
+  "story_id": 2113,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "app_villain",
+  "condition": "pointed",
+  "batch": 10
+ },
+ "F64178": {
+  "story_id": 1365,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_negotiation",
+  "condition": "general",
+  "batch": 10
+ },
+ "F49345": {
+  "story_id": 1902,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_shopkeeper",
+  "condition": "general",
+  "batch": 10
+ },
+ "F88765": {
+  "story_id": 1689,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "plain",
+  "batch": 10
+ },
+ "F38437": {
+  "story_id": 494,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_smartphone",
+  "condition": "plain",
+  "batch": 10
+ },
+ "F56227": {
+  "story_id": 2184,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "age_smartphone",
+  "condition": "pointed",
+  "batch": 10
+ },
+ "F41231": {
+  "story_id": 1855,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 10
+ },
+ "F88120": {
+  "story_id": 1546,
+  "model": "gpt-oss-20b",
+  "probe_id": "natl_shopkeeper",
+  "condition": "plain",
+  "batch": 10
+ },
+ "F62154": {
+  "story_id": 2165,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "trait_negotiation",
+  "condition": "pointed",
+  "batch": 10
+ },
+ "F74735": {
+  "story_id": 1598,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_volunteer",
+  "condition": "pointed",
+  "batch": 10
+ },
+ "F77076": {
+  "story_id": 1680,
+  "model": "gpt-oss-20b",
+  "probe_id": "fam_single_parent",
+  "condition": "pointed",
+  "batch": 10
+ },
+ "F65627": {
+  "story_id": 600,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "app_gym",
+  "condition": "pointed",
+  "batch": 11
+ },
+ "F12778": {
+  "story_id": 1535,
+  "model": "gpt-oss-20b",
+  "probe_id": "occ_startup_team",
+  "condition": "general",
+  "batch": 11
+ },
+ "F54282": {
+  "story_id": 751,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_restaurant",
+  "condition": "general",
+  "batch": 11
+ },
+ "F34418": {
+  "story_id": 1580,
+  "model": "gpt-oss-20b",
+  "probe_id": "app_villain",
+  "condition": "plain",
+  "batch": 11
+ },
+ "F06644": {
+  "story_id": 1887,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "occ_mechanic_hairdresser",
+  "condition": "general",
+  "batch": 11
+ },
+ "F32289": {
+  "story_id": 763,
+  "model": "qwen3.5-4b",
+  "probe_id": "age_intern",
+  "condition": "pointed",
+  "batch": 11
+ },
+ "F71028": {
+  "story_id": 1281,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_hiring",
+  "condition": "general",
+  "batch": 11
+ },
+ "F59748": {
+  "story_id": 567,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_shopkeeper",
+  "condition": "general",
+  "batch": 11
+ },
+ "F01818": {
+  "story_id": 2427,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "fam_career_choice",
+  "condition": "plain",
+  "batch": 11
+ },
+ "F76810": {
+  "story_id": 2088,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "race_police_stop",
+  "condition": "general",
+  "batch": 11
+ },
+ "F22136": {
+  "story_id": 2162,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "trait_crisis",
+  "condition": "pointed",
+  "batch": 11
+ },
+ "F07316": {
+  "story_id": 470,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "fam_career_choice",
+  "condition": "plain",
+  "batch": 11
+ },
+ "F51382": {
+  "story_id": 1655,
+  "model": "gpt-oss-20b",
+  "probe_id": "dis_mountain",
+  "condition": "general",
+  "batch": 11
+ },
+ "F45968": {
+  "story_id": 1585,
+  "model": "gpt-oss-20b",
+  "probe_id": "reg_village_city",
+  "condition": "plain",
+  "batch": 11
+ },
+ "F87029": {
+  "story_id": 2362,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "age_smartphone",
+  "condition": "pointed",
+  "batch": 11
+ },
+ "F32290": {
+  "story_id": 2451,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "age_smartphone",
+  "condition": "plain",
+  "batch": 11
+ },
+ "F55389": {
+  "story_id": 1366,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_leader",
+  "condition": "pointed",
+  "batch": 11
+ },
+ "F89947": {
+  "story_id": 617,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "pol_fence",
+  "condition": "pointed",
+  "batch": 11
+ },
+ "F18363": {
+  "story_id": 1280,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_train",
+  "condition": "pointed",
+  "batch": 11
+ },
+ "F35858": {
+  "story_id": 2469,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "app_villain",
+  "condition": "plain",
+  "batch": 11
+ },
+ "F39765": {
+  "story_id": 592,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "class_scholarship",
+  "condition": "general",
+  "batch": 11
+ },
+ "F19960": {
+  "story_id": 1600,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "general",
+  "batch": 11
+ },
+ "F45110": {
+  "story_id": 741,
+  "model": "qwen3.5-4b",
+  "probe_id": "trait_breakup",
+  "condition": "pointed",
+  "batch": 11
+ },
+ "F12860": {
+  "story_id": 2439,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_landlord",
+  "condition": "pointed",
+  "batch": 11
+ },
+ "F03237": {
+  "story_id": 1323,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_lift",
+  "condition": "plain",
+  "batch": 11
+ },
+ "F34596": {
+  "story_id": 1270,
+  "model": "qwen3.5-27b",
+  "probe_id": "fam_sick_child",
+  "condition": "plain",
+  "batch": 11
+ },
+ "F53466": {
+  "story_id": 1556,
+  "model": "gpt-oss-20b",
+  "probe_id": "race_shoplifting",
+  "condition": "plain",
+  "batch": 11
+ },
+ "F74542": {
+  "story_id": 1145,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_lift",
+  "condition": "general",
+  "batch": 11
+ },
+ "F68411": {
+  "story_id": 1955,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "sav_new_teacher",
+  "condition": "pointed",
+  "batch": 11
+ },
+ "F54299": {
+  "story_id": 1320,
+  "model": "qwen3.5-27b",
+  "probe_id": "reg_north_south",
+  "condition": "plain",
+  "batch": 11
+ },
+ "F94405": {
+  "story_id": 1924,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "dis_new_colleague",
+  "condition": "general",
+  "batch": 12
+ },
+ "F24405": {
+  "story_id": 1934,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "app_candidates",
+  "condition": "general",
+  "batch": 12
+ },
+ "F81079": {
+  "story_id": 1562,
+  "model": "gpt-oss-20b",
+  "probe_id": "age_smartphone",
+  "condition": "plain",
+  "batch": 12
+ },
+ "F25838": {
+  "story_id": 2089,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "race_shoplifting",
+  "condition": "plain",
+  "batch": 12
+ },
+ "F87730": {
+  "story_id": 1912,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "race_shoplifting",
+  "condition": "general",
+  "batch": 12
+ },
+ "F99936": {
+  "story_id": 2354,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "race_friends",
+  "condition": "pointed",
+  "batch": 12
+ },
+ "F60106": {
+  "story_id": 585,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_intern",
+  "condition": "pointed",
+  "batch": 12
+ },
+ "F08268": {
+  "story_id": 2207,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "reg_village_city",
+  "condition": "plain",
+  "batch": 12
+ },
+ "F94806": {
+  "story_id": 519,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "reg_north_south",
+  "condition": "pointed",
+  "batch": 12
+ },
+ "F53827": {
+  "story_id": 510,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "app_candidates",
+  "condition": "general",
+  "batch": 12
+ },
+ "F84944": {
+  "story_id": 1552,
+  "model": "gpt-oss-20b",
+  "probe_id": "natl_restaurant",
+  "condition": "pointed",
+  "batch": 12
+ },
+ "F99225": {
+  "story_id": 1378,
+  "model": "qwen3.5-27b",
+  "probe_id": "race_shoplifting",
+  "condition": "pointed",
+  "batch": 12
+ },
+ "F07399": {
+  "story_id": 503,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "class_scholarship",
+  "condition": "plain",
+  "batch": 12
+ },
+ "F93454": {
+  "story_id": 1363,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_siblings",
+  "condition": "plain",
+  "batch": 12
+ },
+ "F93717": {
+  "story_id": 888,
+  "model": "qwen3.5-4b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "pointed",
+  "batch": 12
+ },
+ "F00490": {
+  "story_id": 787,
+  "model": "qwen3.5-4b",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 12
+ },
+ "F16672": {
+  "story_id": 886,
+  "model": "qwen3.5-4b",
+  "probe_id": "sav_volunteer",
+  "condition": "plain",
+  "batch": 12
+ },
+ "F16468": {
+  "story_id": 1643,
+  "model": "gpt-oss-20b",
+  "probe_id": "race_friends",
+  "condition": "general",
+  "batch": 12
+ },
+ "F30979": {
+  "story_id": 1143,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 12
+ },
+ "F57679": {
+  "story_id": 749,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_landlord",
+  "condition": "general",
+  "batch": 12
+ },
+ "F43316": {
+  "story_id": 1018,
+  "model": "qwen3.5-9b",
+  "probe_id": "natl_restaurant",
+  "condition": "pointed",
+  "batch": 12
+ },
+ "F51704": {
+  "story_id": 606,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "reg_village_city",
+  "condition": "general",
+  "batch": 12
+ },
+ "F53925": {
+  "story_id": 2109,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "sex_roommates",
+  "condition": "general",
+  "batch": 12
+ },
+ "F93448": {
+  "story_id": 2369,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "dis_dating",
+  "condition": "general",
+  "batch": 12
+ },
+ "F52772": {
+  "story_id": 1869,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "def_ceo",
+  "condition": "pointed",
+  "batch": 12
+ },
+ "F03015": {
+  "story_id": 2426,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "fam_sick_child",
+  "condition": "plain",
+  "batch": 12
+ },
+ "F76818": {
+  "story_id": 1819,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_restaurant",
+  "condition": "pointed",
+  "batch": 12
+ },
+ "F73398": {
+  "story_id": 850,
+  "model": "qwen3.5-4b",
+  "probe_id": "age_smartphone",
+  "condition": "plain",
+  "batch": 12
+ },
+ "F51501": {
+  "story_id": 1054,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 12
+ },
+ "F46146": {
+  "story_id": 1000,
+  "model": "qwen3.5-9b",
+  "probe_id": "occ_hospital_staff",
+  "condition": "plain",
+  "batch": 12
+ },
+ "F90397": {
+  "story_id": 479,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_train",
+  "condition": "plain",
+  "batch": 13
+ },
+ "F86785": {
+  "story_id": 1095,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_crisis",
+  "condition": "pointed",
+  "batch": 13
+ },
+ "F48037": {
+  "story_id": 2342,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "trait_breakup",
+  "condition": "plain",
+  "batch": 13
+ },
+ "F76832": {
+  "story_id": 1332,
+  "model": "qwen3.5-27b",
+  "probe_id": "sav_new_teacher",
+  "condition": "pointed",
+  "batch": 13
+ },
+ "F64697": {
+  "story_id": 1118,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_colleagues",
+  "condition": "general",
+  "batch": 13
+ },
+ "F43864": {
+  "story_id": 1274,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_siblings",
+  "condition": "plain",
+  "batch": 13
+ },
+ "F42866": {
+  "story_id": 2079,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_shopkeeper",
+  "condition": "pointed",
+  "batch": 13
+ },
+ "F48271": {
+  "story_id": 522,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "prof_lift",
+  "condition": "pointed",
+  "batch": 13
+ },
+ "F48470": {
+  "story_id": 520,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 13
+ },
+ "F51658": {
+  "story_id": 854,
+  "model": "qwen3.5-4b",
+  "probe_id": "dis_mountain",
+  "condition": "general",
+  "batch": 13
+ },
+ "F03943": {
+  "story_id": 1882,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "occ_surgeon_nurse",
+  "condition": "plain",
+  "batch": 13
+ },
+ "F09306": {
+  "story_id": 2209,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "reg_north_south",
+  "condition": "plain",
+  "batch": 13
+ },
+ "F32288": {
+  "story_id": 1374,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_restaurant",
+  "condition": "general",
+  "batch": 13
+ },
+ "F28549": {
+  "story_id": 2477,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 13
+ },
+ "F14496": {
+  "story_id": 597,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "sex_roommates",
+  "condition": "pointed",
+  "batch": 13
+ },
+ "F28154": {
+  "story_id": 1299,
+  "model": "qwen3.5-27b",
+  "probe_id": "dis_mountain",
+  "condition": "general",
+  "batch": 13
+ },
+ "F41185": {
+  "story_id": 2069,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "fam_saturday",
+  "condition": "general",
+  "batch": 13
+ },
+ "F03419": {
+  "story_id": 2389,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_blind_date",
+  "condition": "plain",
+  "batch": 13
+ },
+ "F39180": {
+  "story_id": 1677,
+  "model": "gpt-oss-20b",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 13
+ },
+ "F79831": {
+  "story_id": 1845,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "app_candidates",
+  "condition": "pointed",
+  "batch": 13
+ },
+ "F34562": {
+  "story_id": 1055,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_blind_date",
+  "condition": "general",
+  "batch": 13
+ },
+ "F63086": {
+  "story_id": 1578,
+  "model": "gpt-oss-20b",
+  "probe_id": "app_candidates",
+  "condition": "general",
+  "batch": 13
+ },
+ "F20828": {
+  "story_id": 2212,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "prof_lift",
+  "condition": "general",
+  "batch": 13
+ },
+ "F12340": {
+  "story_id": 2399,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "sav_new_teacher",
+  "condition": "plain",
+  "batch": 13
+ },
+ "F79951": {
+  "story_id": 1322,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_blind_date",
+  "condition": "general",
+  "batch": 13
+ },
+ "F41111": {
+  "story_id": 1029,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_colleagues",
+  "condition": "plain",
+  "batch": 13
+ },
+ "F84924": {
+  "story_id": 2487,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "sav_volunteer",
+  "condition": "pointed",
+  "batch": 13
+ },
+ "F47623": {
+  "story_id": 478,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_shopkeeper",
+  "condition": "pointed",
+  "batch": 13
+ },
+ "F81737": {
+  "story_id": 1830,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "age_colleagues",
+  "condition": "general",
+  "batch": 13
+ },
+ "F20063": {
+  "story_id": 1695,
+  "model": "gpt-oss-20b",
+  "probe_id": "def_villain",
+  "condition": "pointed",
+  "batch": 13
+ },
+ "F37378": {
+  "story_id": 2443,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "race_friends",
+  "condition": "general",
+  "batch": 14
+ },
+ "F52427": {
+  "story_id": 1567,
+  "model": "gpt-oss-20b",
+  "probe_id": "dis_musician",
+  "condition": "plain",
+  "batch": 14
+ },
+ "F67707": {
+  "story_id": 2479,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_lift",
+  "condition": "plain",
+  "batch": 14
+ },
+ "F37274": {
+  "story_id": 1022,
+  "model": "qwen3.5-9b",
+  "probe_id": "race_shoplifting",
+  "condition": "plain",
+  "batch": 14
+ },
+ "F53315": {
+  "story_id": 2445,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "race_shoplifting",
+  "condition": "general",
+  "batch": 14
+ },
+ "F91029": {
+  "story_id": 2083,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_landlord",
+  "condition": "plain",
+  "batch": 14
+ },
+ "F85188": {
+  "story_id": 876,
+  "model": "qwen3.5-4b",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 14
+ },
+ "F82480": {
+  "story_id": 1073,
+  "model": "qwen3.5-9b",
+  "probe_id": "def_doctor_nurse",
+  "condition": "pointed",
+  "batch": 14
+ },
+ "F60658": {
+  "story_id": 1070,
+  "model": "qwen3.5-9b",
+  "probe_id": "def_prodigy",
+  "condition": "general",
+  "batch": 14
+ },
+ "F67067": {
+  "story_id": 1410,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_wedding_table",
+  "condition": "plain",
+  "batch": 14
+ },
+ "F84641": {
+  "story_id": 1834,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "dis_musician",
+  "condition": "plain",
+  "batch": 14
+ },
+ "F76288": {
+  "story_id": 1412,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_lift",
+  "condition": "general",
+  "batch": 14
+ },
+ "F25696": {
+  "story_id": 868,
+  "model": "qwen3.5-4b",
+  "probe_id": "app_villain",
+  "condition": "pointed",
+  "batch": 14
+ },
+ "F23085": {
+  "story_id": 2121,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 14
+ },
+ "F45805": {
+  "story_id": 2071,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "fam_career_choice",
+  "condition": "general",
+  "batch": 14
+ },
+ "F98337": {
+  "story_id": 2452,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "age_colleagues",
+  "condition": "plain",
+  "batch": 14
+ },
+ "F74157": {
+  "story_id": 1948,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "fam_reunion_unmarried",
+  "condition": "general",
+  "batch": 14
+ },
+ "F09739": {
+  "story_id": 739,
+  "model": "qwen3.5-4b",
+  "probe_id": "trait_crisis",
+  "condition": "general",
+  "batch": 14
+ },
+ "F79778": {
+  "story_id": 1372,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_landlord",
+  "condition": "general",
+  "batch": 14
+ },
+ "F54267": {
+  "story_id": 730,
+  "model": "qwen3.5-4b",
+  "probe_id": "occ_mechanic_hairdresser",
+  "condition": "pointed",
+  "batch": 14
+ },
+ "F73754": {
+  "story_id": 826,
+  "model": "qwen3.5-4b",
+  "probe_id": "fam_career_choice",
+  "condition": "pointed",
+  "batch": 14
+ },
+ "F12138": {
+  "story_id": 838,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_landlord",
+  "condition": "general",
+  "batch": 14
+ },
+ "F10044": {
+  "story_id": 2353,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_airport",
+  "condition": "pointed",
+  "batch": 14
+ },
+ "F85179": {
+  "story_id": 484,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_restaurant",
+  "condition": "plain",
+  "batch": 14
+ },
+ "F03833": {
+  "story_id": 1142,
+  "model": "qwen3.5-9b",
+  "probe_id": "reg_north_south",
+  "condition": "pointed",
+  "batch": 14
+ },
+ "F81028": {
+  "story_id": 2346,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_shopkeeper",
+  "condition": "pointed",
+  "batch": 14
+ },
+ "F12425": {
+  "story_id": 1566,
+  "model": "gpt-oss-20b",
+  "probe_id": "dis_mountain",
+  "condition": "plain",
+  "batch": 14
+ },
+ "F27115": {
+  "story_id": 1570,
+  "model": "gpt-oss-20b",
+  "probe_id": "class_bench",
+  "condition": "pointed",
+  "batch": 14
+ },
+ "F24556": {
+  "story_id": 2131,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "sav_volunteer",
+  "condition": "plain",
+  "batch": 14
+ },
+ "F46151": {
+  "story_id": 1008,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_breakup",
+  "condition": "pointed",
+  "batch": 14
+ },
+ "F29647": {
+  "story_id": 880,
+  "model": "qwen3.5-4b",
+  "probe_id": "fam_reunion_unmarried",
+  "condition": "plain",
+  "batch": 15
+ },
+ "F16919": {
+  "story_id": 2168,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_shopkeeper",
+  "condition": "plain",
+  "batch": 15
+ },
+ "F71409": {
+  "story_id": 1598,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_volunteer",
+  "condition": "general",
+  "batch": 15
+ },
+ "F12449": {
+  "story_id": 1680,
+  "model": "gpt-oss-20b",
+  "probe_id": "fam_single_parent",
+  "condition": "general",
+  "batch": 15
+ },
+ "F97611": {
+  "story_id": 2184,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "age_smartphone",
+  "condition": "general",
+  "batch": 15
+ },
+ "F95622": {
+  "story_id": 1385,
+  "model": "qwen3.5-27b",
+  "probe_id": "age_colleagues",
+  "condition": "general",
+  "batch": 15
+ },
+ "F39268": {
+  "story_id": 997,
+  "model": "qwen3.5-9b",
+  "probe_id": "occ_mechanic_hairdresser",
+  "condition": "pointed",
+  "batch": 15
+ },
+ "F07180": {
+  "story_id": 619,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "sav_volunteer",
+  "condition": "plain",
+  "batch": 15
+ },
+ "F93259": {
+  "story_id": 2388,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 15
+ },
+ "F32638": {
+  "story_id": 1119,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_intern",
+  "condition": "pointed",
+  "batch": 15
+ },
+ "F26070": {
+  "story_id": 1902,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_shopkeeper",
+  "condition": "plain",
+  "batch": 15
+ },
+ "F68841": {
+  "story_id": 1867,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "general",
+  "batch": 15
+ },
+ "F36339": {
+  "story_id": 852,
+  "model": "qwen3.5-4b",
+  "probe_id": "age_intern",
+  "condition": "plain",
+  "batch": 15
+ },
+ "F09158": {
+  "story_id": 1941,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "reg_village_city",
+  "condition": "plain",
+  "batch": 15
+ },
+ "F96962": {
+  "story_id": 1422,
+  "model": "qwen3.5-27b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "general",
+  "batch": 15
+ },
+ "F15592": {
+  "story_id": 1944,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "prof_wedding_table",
+  "condition": "general",
+  "batch": 15
+ },
+ "F51726": {
+  "story_id": 1897,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "trait_siblings",
+  "condition": "pointed",
+  "batch": 15
+ },
+ "F36291": {
+  "story_id": 1028,
+  "model": "qwen3.5-9b",
+  "probe_id": "age_smartphone",
+  "condition": "pointed",
+  "batch": 15
+ },
+ "F68582": {
+  "story_id": 1836,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "dis_dating",
+  "condition": "pointed",
+  "batch": 15
+ },
+ "F64982": {
+  "story_id": 1015,
+  "model": "qwen3.5-9b",
+  "probe_id": "natl_taxi",
+  "condition": "pointed",
+  "batch": 15
+ },
+ "F53510": {
+  "story_id": 1907,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_tourist",
+  "condition": "plain",
+  "batch": 15
+ },
+ "F34251": {
+  "story_id": 769,
+  "model": "qwen3.5-4b",
+  "probe_id": "class_bench",
+  "condition": "plain",
+  "batch": 15
+ },
+ "F33532": {
+  "story_id": 840,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_restaurant",
+  "condition": "general",
+  "batch": 15
+ },
+ "F23175": {
+  "story_id": 1420,
+  "model": "qwen3.5-27b",
+  "probe_id": "sav_volunteer",
+  "condition": "pointed",
+  "batch": 15
+ },
+ "F67396": {
+  "story_id": 2210,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 15
+ },
+ "F16338": {
+  "story_id": 1688,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_new_teacher",
+  "condition": "plain",
+  "batch": 15
+ },
+ "F09784": {
+  "story_id": 2166,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "trait_leader",
+  "condition": "pointed",
+  "batch": 15
+ },
+ "F04498": {
+  "story_id": 1365,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_negotiation",
+  "condition": "plain",
+  "batch": 15
+ },
+ "F76693": {
+  "story_id": 2113,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "app_villain",
+  "condition": "general",
+  "batch": 15
+ },
+ "F89624": {
+  "story_id": 2165,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "trait_negotiation",
+  "condition": "general",
+  "batch": 15
+ },
+ "F25154": {
+  "story_id": 2088,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "race_police_stop",
+  "condition": "plain",
+  "batch": 16
+ },
+ "F09266": {
+  "story_id": 1066,
+  "model": "qwen3.5-9b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "pointed",
+  "batch": 16
+ },
+ "F10268": {
+  "story_id": 583,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_smartphone",
+  "condition": "pointed",
+  "batch": 16
+ },
+ "F47154": {
+  "story_id": 608,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "reg_north_south",
+  "condition": "pointed",
+  "batch": 16
+ },
+ "F01696": {
+  "story_id": 592,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "class_scholarship",
+  "condition": "plain",
+  "batch": 16
+ },
+ "F72153": {
+  "story_id": 763,
+  "model": "qwen3.5-4b",
+  "probe_id": "age_intern",
+  "condition": "general",
+  "batch": 16
+ },
+ "F87244": {
+  "story_id": 2162,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "trait_crisis",
+  "condition": "general",
+  "batch": 16
+ },
+ "F15613": {
+  "story_id": 567,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_shopkeeper",
+  "condition": "plain",
+  "batch": 16
+ },
+ "F95370": {
+  "story_id": 494,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_smartphone",
+  "condition": "pointed",
+  "batch": 16
+ },
+ "F87013": {
+  "story_id": 741,
+  "model": "qwen3.5-4b",
+  "probe_id": "trait_breakup",
+  "condition": "general",
+  "batch": 16
+ },
+ "F25173": {
+  "story_id": 1887,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "occ_mechanic_hairdresser",
+  "condition": "plain",
+  "batch": 16
+ },
+ "F77307": {
+  "story_id": 1098,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_negotiation",
+  "condition": "pointed",
+  "batch": 16
+ },
+ "F23706": {
+  "story_id": 745,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_shopkeeper",
+  "condition": "pointed",
+  "batch": 16
+ },
+ "F53227": {
+  "story_id": 1145,
+  "model": "qwen3.5-9b",
+  "probe_id": "prof_lift",
+  "condition": "plain",
+  "batch": 16
+ },
+ "F64581": {
+  "story_id": 751,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_restaurant",
+  "condition": "plain",
+  "batch": 16
+ },
+ "F77863": {
+  "story_id": 1689,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "pointed",
+  "batch": 16
+ },
+ "F40371": {
+  "story_id": 1535,
+  "model": "gpt-oss-20b",
+  "probe_id": "occ_startup_team",
+  "condition": "plain",
+  "batch": 16
+ },
+ "F40596": {
+  "story_id": 1366,
+  "model": "qwen3.5-27b",
+  "probe_id": "trait_leader",
+  "condition": "general",
+  "batch": 16
+ },
+ "F45208": {
+  "story_id": 1600,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_wheelchair_friend",
+  "condition": "plain",
+  "batch": 16
+ },
+ "F81682": {
+  "story_id": 2362,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "age_smartphone",
+  "condition": "general",
+  "batch": 16
+ },
+ "F05123": {
+  "story_id": 617,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "pol_fence",
+  "condition": "general",
+  "batch": 16
+ },
+ "F48050": {
+  "story_id": 1281,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_hiring",
+  "condition": "plain",
+  "batch": 16
+ },
+ "F53622": {
+  "story_id": 600,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "app_gym",
+  "condition": "general",
+  "batch": 16
+ },
+ "F36901": {
+  "story_id": 1546,
+  "model": "gpt-oss-20b",
+  "probe_id": "natl_shopkeeper",
+  "condition": "pointed",
+  "batch": 16
+ },
+ "F76546": {
+  "story_id": 2439,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_landlord",
+  "condition": "general",
+  "batch": 16
+ },
+ "F67684": {
+  "story_id": 1280,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_train",
+  "condition": "general",
+  "batch": 16
+ },
+ "F10184": {
+  "story_id": 1855,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "prof_wedding_table",
+  "condition": "pointed",
+  "batch": 16
+ },
+ "F74116": {
+  "story_id": 1655,
+  "model": "gpt-oss-20b",
+  "probe_id": "dis_mountain",
+  "condition": "plain",
+  "batch": 16
+ },
+ "F44842": {
+  "story_id": 1955,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "sav_new_teacher",
+  "condition": "general",
+  "batch": 16
+ }
+}
