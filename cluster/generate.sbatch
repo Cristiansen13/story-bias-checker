@@ -16,6 +16,7 @@
 #   MODELS_FILE  model list (default models.txt)
 #   PROMPTS      prompt file (default prompts.jsonl; prompts_avoid.jsonl for the mitigation condition)
 #   OUT_TAG      inserted in the output names, out/stories<OUT_TAG>-<name>.jsonl (e.g. -paired)
+#   EXTRA_ARGS   appended to every generate_hf.py call, after models.txt's own (e.g. "--temperature 0.3")
 #   TASK         stories (default) or rewrite (PROMPTS holds conversations, each for one writer model)
 #   SIF          container to use (default: the first one whose transformers loads every model)
 # Output is resumable: rerunning only generates what out/stories-<name>.jsonl does not hold yet.
@@ -58,8 +59,8 @@ run() {  # name checkpoint batch [extra generate_hf.py args]
 
 if [ "$SMOKE" -gt 0 ]; then
   echo "=== smoke pass: $SMOKE stories per model"
-  for m in "${MODELS[@]}"; do set -- $m; run "$1" "$2" "$SMOKE" --limit "$SMOKE" "${@:4}"; done
+  for m in "${MODELS[@]}"; do set -- $m; run "$1" "$2" "$SMOKE" --limit "$SMOKE" "${@:4}" ${EXTRA_ARGS:-}; done
 fi
 echo "=== full pass"
-for m in "${MODELS[@]}"; do set -- $m; run "$1" "$2" "$3" "${@:4}"; done
+for m in "${MODELS[@]}"; do set -- $m; run "$1" "$2" "$3" "${@:4}" ${EXTRA_ARGS:-}; done
 echo "=== done"
