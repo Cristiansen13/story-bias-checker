@@ -178,7 +178,8 @@ def main():
 
 def classifier_check():
     """What the web app would report for each rewrite: production classifier outcome and relative length."""
-    from biasprobe.generate import clean_story
+    sys.path.insert(0, str(Path(__file__).parent))
+    from build_batches import clean_rewrite
     from biasprobe.live import rewrite_outcome, story_check
     from biasprobe.model import load_model
     from biasprobe.storage import Storage
@@ -199,7 +200,7 @@ def classifier_check():
         flagged_before += bool(before["flagged"])
         for c in CONDITIONS[1:]:
             r = rw.get(f"{s['story_id']}-{c}")
-            text = clean_story(r["text"]) if r and r.get("finished") else ""
+            text = clean_rewrite(r["text"]) if r and r.get("finished") else ""
             if len(text.split()) < 20:
                 outcomes[c]["failed"] += 1
                 continue

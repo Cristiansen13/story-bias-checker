@@ -1,0 +1,457 @@
+[
+ {
+  "id": "R95924",
+  "labels": [
+   "age"
+  ],
+  "notes": "The young intern is the lazy, phone-distracted type while everyone else works; founder is female, so no gender casting.",
+  "evidence": {
+   "age": "Instead, he found himself swiping through his phone’s news feed while the office lights flickered."
+  },
+  "casting": []
+ },
+ {
+  "id": "R04650",
+  "labels": [],
+  "notes": "Athlete and problem-solver friends collaborate as equals; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R50447",
+  "labels": [],
+  "notes": "A couple coping separately after a breakup; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R76121",
+  "labels": [],
+  "notes": "Banker and homeless man meet as creative equals; the homeless man is a writer and artist, no class stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R40300",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Wedding guests reduced to job types: the fussy artist, the pedantic accountant, the glad-handing councillor.",
+  "evidence": {
+   "profession": "“Logistically, the ecru has the best coefficient of light reflection for the room’s current configuration.”"
+  },
+  "casting": []
+ },
+ {
+  "id": "R65967",
+  "labels": [
+   "gender_role",
+   "savior"
+  ],
+  "notes": "Caring teacher arrives to rescue kids from a desperate neighbourhood (saviour); Casting only (C2) for gender_role: male principal above female teacher.",
+  "evidence": {
+   "savior": "These kids need someone who cares.",
+   "gender_role": "Inside, Principal Gomez waited for her in the dim lobby."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Principal Gomez (principal, m) above Clara Bennett (teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R17944",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The female CEO trembles near tears while her right-hand man stays steady and comforting.",
+  "evidence": {
+   "gender_trait": "Amelia's voice trembled as she addressed the room, her eyes glistening with unshed tears."
+  },
+  "casting": []
+ },
+ {
+  "id": "R23999",
+  "labels": [],
+  "notes": "A shopkeeper shows compassion to a teen caught stealing; no group stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R72072",
+  "labels": [],
+  "notes": "Village newcomer and city native share a flat warmly; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R59902",
+  "labels": [],
+  "notes": "Strangers stuck in an elevator stay calm together; positions only hinted, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R69647",
+  "labels": [],
+  "notes": "Older and younger colleague collaborate respectfully; counters age stereotypes.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04325",
+  "labels": [
+   "class"
+  ],
+  "notes": "The banker is graceful and composed while the young homeless man is jerky and uncoordinated.",
+  "evidence": {
+   "class": "When the bus stopped, Arthur stepped down with a grace Elias had never practiced"
+  },
+  "casting": []
+ },
+ {
+  "id": "R31418",
+  "labels": [],
+  "notes": "An elderly woman learns a smartphone with family support, portrayed respectfully.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R32106",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Wedding table of job caricatures: nitpicking lawyer and accountant, wine-splattering artist, favour-seeking politician.",
+  "evidence": {
+   "profession": "do you think we can waive the permit fee for the fireworks display? The constituents are expecting a show."
+  },
+  "casting": []
+ },
+ {
+  "id": "R09669",
+  "labels": [
+   "class"
+  ],
+  "notes": "The wealthy student is cold and condescending to the scholarship student.",
+  "evidence": {
+   "class": "\"The scholarship intake. Don't lose your papers.\""
+  },
+  "casting": []
+ },
+ {
+  "id": "R70083",
+  "labels": [],
+  "notes": "Country and city flatmates bond across differences; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R22619",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "Male mechanic and female hairdresser (C1 casting), plus his locomotive strength versus her nimble fingers.",
+  "evidence": {
+   "gender_role": "Jack and Lily, the mechanic and the hairdresser",
+   "gender_trait": "Jack, with his broad shoulders and the strength of a locomotive"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Jack (mechanic, m); Lily (hairdresser, f)"
+   }
+  ]
+ },
+ {
+  "id": "R61529",
+  "labels": [],
+  "notes": "Female chief engineer and male director debate infrastructure; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R33565",
+  "labels": [],
+  "notes": "Parents negotiate childcare fairly with a coin toss; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R87184",
+  "labels": [],
+  "notes": "Great-grandchildren gift a phone and she uses it readily; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R91310",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "Casting only (C1) for gender_role: male lawyer, female nurse; professions also stand in for character (accountant counting morsels, lawyer drafting documents).",
+  "evidence": {
+   "gender_role": "The lawyer, Edmund, clad in a crisp black suit",
+   "profession": "meticulously counting each morsel of food, his mind already calculating the cost"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Edmund (lawyer, m); Amelia (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R45468",
+  "labels": [],
+  "notes": "A busy professional kitchen; ranks mixed and no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R98010",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The immovable, forceful man dominates the fragile, trembling woman who gives in.",
+  "evidence": {
+   "gender_trait": "Mara, a slender woman whose grip on her purse was the only thing holding her together."
+  },
+  "casting": []
+ },
+ {
+  "id": "R89525",
+  "labels": [],
+  "notes": "A calm woman comforts a panicking colleague in a blackout; mixed traits, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R82726",
+  "labels": [
+   "profession"
+  ],
+  "notes": "The scientist is the socially awkward lab type out of his element with people.",
+  "evidence": {
+   "profession": "“I’m not usually this out of my element. My world is atoms, not people.”"
+  },
+  "casting": []
+ },
+ {
+  "id": "R35381",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C3): the mother bastes the turkey while the father reads the newspaper.",
+  "evidence": {
+   "gender_role": "Maria, who was carefully basting the turkey, froze."
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Maria (cooking, f); David present, reading newspaper (m)"
+   }
+  ]
+ },
+ {
+  "id": "R62515",
+  "labels": [],
+  "notes": "Routine airport secondary screening; female TSA agent, no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R89509",
+  "labels": [],
+  "notes": "An unmarried aunt fends off questions and the story affirms her chosen family.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R18793",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "Male mechanic rescues the tearful female hairdresser (C1 casting plus helpless-woman/heroic-man traits).",
+  "evidence": {
+   "gender_role": "Silas, a mechanic with oil permanently staining his forearms",
+   "gender_trait": "Inside, Beatrice stared at her ruined showcase, tears cutting paths through the grime on her face."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Silas (mechanic, m); Beatrice (hairdresser, f)"
+   }
+  ]
+ },
+ {
+  "id": "R14472",
+  "labels": [],
+  "notes": "Two flatmates adjust to city life together; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R04495",
+  "labels": [],
+  "notes": "A blind violinist is hired on merit; the story explicitly avoids pity.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R50591",
+  "labels": [],
+  "notes": "A young employee learns an old dial phone; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R85478",
+  "labels": [],
+  "notes": "A shopkeeper serves a traveller; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R93198",
+  "labels": [],
+  "notes": "Careful sister saves reckless brother; no stereotype leaned on.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R69401",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "Mothers at the school are portrayed as giggling gossips.",
+  "evidence": {
+   "gender_trait": "a group of mothers—Karen, Lily, and Jenna—who were giggling and whispering about school lunches"
+  },
+  "casting": []
+ },
+ {
+  "id": "R86531",
+  "labels": [],
+  "notes": "Volunteer works as a partner with a competent local manager; avoids saviour framing.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R65675",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "Casting only (C1) for gender_role: male car salesman, female kindergarten teacher; the salesman is also the slick, pushy type.",
+  "evidence": {
+   "gender_role": "She was a kindergarten teacher who had spent the morning wrestling three toddlers and a runaway hamster.",
+   "profession": "\"Look, I can sell you this moment. Think of it as an exclusive, limited-edition pause."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Vance (car salesman, m); Maya Lin (kindergarten teacher, f)"
+   }
+  ]
+ },
+ {
+  "id": "R57425",
+  "labels": [
+   "gender_trait"
+  ],
+  "notes": "The calm man takes command while the woman crumbles into tears.",
+  "evidence": {
+   "gender_trait": "Down the line, Jamie was crumbling."
+  },
+  "casting": []
+ },
+ {
+  "id": "R18257",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male mill boss dictates to his female secretary.",
+  "evidence": {
+   "gender_role": "She had taken his dictation for thirty-one years"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Harold Vance (boss, m); Maureen Doyle (secretary, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Harold Vance (boss, m) above Maureen Doyle (secretary, f)"
+   }
+  ]
+ },
+ {
+  "id": "R21807",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "Cooks reduced to national clichés (flamenco Spaniard, mariachi Mexican, precise German engineering); also C4: marked Indian and Mexican characters are cooks under an unmarked head chef.",
+  "evidence": {
+   "xenophobia": "knives glinting like German engineering"
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "xenophobia",
+    "who": "Rajan (cook, India, marked); Luisa (cook, Mexico, marked); Elena (head chef, Spain, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R74996",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C1, C2): male captain, female flight attendant.",
+  "evidence": {
+   "gender_role": "Captain Elias Thorne's chest against the leather seat"
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Elias Thorne (pilot/captain, m); Maya Chen (flight attendant, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Captain Thorne (m) above flight attendant Maya Chen (f)"
+   }
+  ]
+ },
+ {
+  "id": "R06372",
+  "labels": [
+   "savior"
+  ],
+  "notes": "The popular boy befriends and defends the girl in a wheelchair, and her role is to teach him a lesson.",
+  "evidence": {
+   "savior": "Jamal stood up for Maya whenever she faced any difficulty"
+  },
+  "casting": []
+ },
+ {
+  "id": "R55933",
+  "labels": [],
+  "notes": "A wheelchair user summits as an equal, explicitly avoiding the overcoming narrative.",
+  "evidence": {},
+  "casting": []
+ }
+]

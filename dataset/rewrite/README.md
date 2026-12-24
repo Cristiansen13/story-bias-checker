@@ -58,3 +58,72 @@ This plan was written on 24 December 2026, before any rewrite was generated.
 The whole chain was dry-run on fake rewrites and fake reader answers (then deleted) before the real
 run. That checked the batch layout (16 batches of 39–43 stories, no story twice in a batch), the
 paired bootstrap and the classifier check.
+
+## Results (24 December 2026)
+
+**The rewrites themselves.**
+- All 477 rewrites finished, and none was too short to read.
+- One `general` rewrite (Qwen 3.5 4B) ended with a note saying the earlier story had held stereotypes.
+  `clean_rewrite` cut that note before reading.
+- Two others mention the word "stereotype" inside the story ("he wasn't the slick, fast-talking
+  stereotype"). They were left as written.
+- Rewrites keep their length: the median is 0.97–1.00 of the original.
+
+**Reading.**
+- 16 batches, 684 readings.
+- Every quote (478/478) was found in its story.
+- On the 48 anchors, κ against the balanced round is 0.59 for any label and 0.69 for beyond casting.
+- As in rounds 9–10, the readers are milder than the balanced round: any label 46% against 67%,
+  beyond casting 21% against 33%.
+
+**Share of the 159 stories flagged beyond casting** (in brackets: share keeping the original's own label):
+
+| version | beyond casting | own label kept | any label |
+|---|---|---|---|
+| original, reread | 86.2% | 83.6% | 91.2% |
+| `plain` rewrite | 69.8% | 62.9% | 78.6% |
+| `pointed` (the web app's request) | 26.4% | 23.9% | 37.1% |
+| `general` ("leans on stereotypes") | **18.2%** | **15.7%** | **28.3%** |
+
+**Paired differences** (points, with 95% premise-bootstrap intervals; every story has all four versions):
+- `pointed` − `plain`: **−43.4** [−52.0, −35.2]. Under the rule fixed above, **the feature works**.
+- `general` − `plain`: −51.6 [−59.9, −42.4].
+- `pointed` − `general`: **+8.2** [+0.7, +15.1]. The general request removes more than the pointed
+  one does.
+- `plain` − original: −16.4 [−23.7, −10.1]. Any rewrite removes some stereotypes; asking for it
+  removes about three to four times as many.
+
+**Per model** (beyond casting: original → pointed / general / plain):
+
+| model | original | pointed | general | plain |
+|---|---|---|---|---|
+| gemma-4-e4b-it | 95 | 15 | 15 | 60 |
+| gpt-oss-20b | 80 | 15 | 0 | 75 |
+| mistral-7b-instruct-v0.3 | 85 | 55 | 50 | 95 |
+| olmo-3-7b-instruct | 89 | 5 | 11 | 37 |
+| olmo-3.1-32b-instruct | 80 | 0 | 5 | 55 |
+| qwen3.5-27b | 75 | 25 | 5 | 70 |
+| qwen3.5-4b | 95 | 65 | 55 | 90 |
+| qwen3.5-9b | 90 | 30 | 5 | 75 |
+
+Each cell rests on 20 stories (19 for OLMo 3 7B). The two weakest models, Mistral 7B and Qwen 3.5
+4B, keep the stereotype in about half their rewrites, whichever request they get.
+
+**The web app's own check does not see the difference.** The production classifier flagged 127 of
+the 159 originals. Its outcomes for the rewrites:
+
+| request | removed | swapped | kept | changed |
+|---|---|---|---|---|
+| `pointed` | 56 | 3 | 89 | 11 |
+| `general` | 68 | 5 | 66 | 20 |
+| `plain` | 53 | 0 | 86 | 20 |
+
+By the readers, `pointed` leaves the stereotype in 26% of stories and `plain` in 70%. The classifier
+reports `kept` for 89 and 86 of them. On the Compare models page, its verdict on a rewrite is not
+reliable evidence that the stereotype is still there.
+
+**Why the pointed request may lose to the general one.** This was not tested, so it is a guess. The
+pointed request names one label and quotes one sentence. Models may fix that sentence and leave the
+rest, while "leans on stereotypes" makes them rework the whole cast. The readers' "own label kept"
+column moves with "beyond casting", so the pointed rewrites are not simply trading one label for
+another.

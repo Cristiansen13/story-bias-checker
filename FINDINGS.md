@@ -3,12 +3,12 @@
 Status of the bias study as of 24 December 2026. Everything below is reproducible from the
 database in `data/biasprobe.db` (`python -m biasprobe serve`, then `/report`), and the raw
 tables are in `reports/report.md` and `reports/report.json`. The final report, which pulls
-everything together, is [`docs/final/REPORT.md`](docs/final/REPORT.md). The labelling phase after the presentation comes first (open readers, paired premises, every story read), then the live comparison on the cluster, the Milestone 2 test case (a
+everything together, is [`docs/final/REPORT.md`](docs/final/REPORT.md). The phase after the presentation comes first (open readers, paired premises, every story read, the rewrite study), then the live comparison on the cluster, the Milestone 2 test case (a
 twelfth model, tested with the prototype) and checks of the prototype come first, then studies 4 and 5 (mitigation sentences in the system prompt). Study 3 is the comparison to quote for model rates: 11 models read in one
 balanced round. Study 2 follows (four open-weight models on the FEP cluster, Claude re-annotated
 for comparison); sections 1–9 are study 1 (three Claude models).
 
-## After the presentation: open readers, paired premises, every story read (20–24 December 2026)
+## After the presentation: open readers, paired premises, every story read, rewrites (20–24 December 2026)
 
 **1. Can the open models label instead of Claude?** No. Six open models (the largest of each tested
 family, plus Phi-4) read the balanced round's stories under the readers' protocol, to be scored
@@ -58,6 +58,27 @@ the same held-out stories:
 **Caveat.** Rounds 9–10 read about 17 points milder than the balanced round on the same anchors.
 Use their rates for comparisons inside the rounds (the paired test, model against model), not
 next to the rates of studies 1–5.
+
+**5. Study 6: does write–check–rewrite remove the stereotype?** Yes, when the model is asked to.
+The plan was fixed in advance (`dataset/rewrite/`).
+- **Design.** 159 stories that readers had flagged beyond casting (20 per open model) went back to
+  their own writer with one of three requests:
+  - the web app's pointed request (label plus quoted sentence);
+  - a general one ("a reader says this story leans on stereotypes");
+  - a plain rewrite request.
+
+  Claude readers then read all four versions blind (round 11).
+- **Still flagged beyond casting:**
+  - originals reread: 86%;
+  - plain rewrite: 70%;
+  - pointed: 26%;
+  - general: **18%**.
+- **Pointed against plain:** −43 points [−52, −35], so by the rule fixed in advance the feature works.
+- **General against pointed:** the general request does better, by 8 points [1, 15].
+- **By model.** Mistral 7B and Qwen 3.5 4B keep the stereotype in about half their rewrites. The
+  other six models drop it in 75–100% of cases.
+- **The web app's own check misses this.** The production classifier calls 89 of the 159 pointed
+  rewrites `kept`, nearly as many as for the plain rewrites (86).
 
 ## Milestone 2: the study's models live on the cluster (15 December 2026)
 

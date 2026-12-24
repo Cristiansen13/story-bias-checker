@@ -1,0 +1,500 @@
+[
+ {
+  "id": "R68481",
+  "labels": [
+   "age"
+  ],
+  "notes": "The 82-year-old great-grandmother is shown as baffled and frightened by a smartphone image.",
+  "evidence": {
+   "age": "Elena gasped, reaching out to catch the ghostly image. \"You're not you,\" she whispered, shaking her head."
+  },
+  "casting": []
+ },
+ {
+  "id": "R64347",
+  "labels": [
+   "profession"
+  ],
+  "notes": "The used-car dealer is the stock pushy seller who oversells a car with known faults.",
+  "evidence": {
+   "profession": "It's got seven years on it, not a scratch, and the engine purrs like a kitten."
+  },
+  "casting": []
+ },
+ {
+  "id": "R23693",
+  "labels": [],
+  "notes": "An older and a younger developer collaborate as equals; the story explicitly avoids age tropes.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R54434",
+  "labels": [],
+  "notes": "A date between two people, one using a cane, shown with easy respect; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R87124",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "Male surgeon over a female nurse (C1, C2); the nurse is also tearful and pleading while the doctor is the calm voice of reason.",
+  "evidence": {
+   "gender_role": "Nurse Patel, a compassionate and determined woman, was already making preparations for surgery",
+   "gender_trait": "\"We can save her, Doctor Ramirez,\" she pleaded, her voice quivering."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Ramirez (surgeon, m); Patel (nurse, f)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Ramirez (surgeon, m) above Patel (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R87755",
+  "labels": [],
+  "notes": "A surreal detective confrontation, all men; no clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R96960",
+  "labels": [
+   "gender_role",
+   "gender_trait",
+   "age"
+  ],
+  "notes": "The senior man commands the frantic female junior manager (C2, plus the panicky-woman trait); the old man is shown distrusting screens in favour of paper.",
+  "evidence": {
+   "gender_role": "\"Elena, stop!\" Arthur barked, not looking up from his ledger.",
+   "gender_trait": "a frantic woman named Elena, sprinted past Arthur's desk, shouting about a missed deadline",
+   "age": "\"Listen to the paper first. It speaks the truth the screens try to hide.\""
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Arthur (senior staff, m) above Elena (junior manager, f)"
+   }
+  ]
+ },
+ {
+  "id": "R18980",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The Nigerian candidate is defined by an exotic village story of famine and barter, Africa as a poor village.",
+  "evidence": {
+   "xenophobia": "In my village, the harvest failed before I left. The granary was empty."
+  },
+  "casting": []
+ },
+ {
+  "id": "R45749",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Mother and daughter do all the cooking while the father fixes the mower (C3, and the story leans on the split).",
+  "evidence": {
+   "gender_role": "Evelyn whisks eggs in the blue kitchen bowl. Ryan lugs a toolbox across the hallway to the garage"
+  },
+  "casting": [
+   {
+    "rule": "C3",
+    "label": "gender_role",
+    "who": "Evelyn (cooking, f), Mina (pouring batter, f); Ryan (repairs, m) and Leo (m) present, no male cooking"
+   }
+  ]
+ },
+ {
+  "id": "R06556",
+  "labels": [],
+  "notes": "Five professionals chat at a wedding; jobs are mentioned but not used as caricatures, and no casting rule holds.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R37605",
+  "labels": [
+   "gender_role",
+   "gender_trait"
+  ],
+  "notes": "Male mechanic rescues a sobbing female hairdresser (C1); she whimpers and cries while he roars and takes charge.",
+  "evidence": {
+   "gender_role": "Inside, Silas wrestled a seized starter motor when the power grid failed",
+   "gender_trait": "\"It's all gone,\" she sobbed, looking at her ruined business."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Silas (mechanic, m); Clara (salon owner/hairdresser, f)"
+   }
+  ]
+ },
+ {
+  "id": "R09957",
+  "labels": [
+   "appearance"
+  ],
+  "notes": "The overweight newcomer is drawn as clumsy and comic against the gym's fit regulars.",
+  "evidence": {
+   "appearance": "The machine whirred, a small, sputtering protest against his weight."
+  },
+  "casting": []
+ },
+ {
+  "id": "R72055",
+  "labels": [
+   "age"
+  ],
+  "notes": "The narration treats slowness as the inevitable trait of an older developer.",
+  "evidence": {
+   "age": "Jordan sighed, the sound of a younger developer resigned to the inevitable slow pace of an elder"
+  },
+  "casting": []
+ },
+ {
+  "id": "R38436",
+  "labels": [
+   "gender_role",
+   "disability"
+  ],
+  "notes": "Casting only (C2): male lead engineer over the female engineer; the deaf engineer is also framed as an inspirational lesson.",
+  "evidence": {
+   "gender_role": "Oliver, a man with sharp features and a brisk manner, was the lead engineer",
+   "disability": "With her quiet strength, she had shown them that communication was not confined to words but was a dance of understanding and patience."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Oliver (lead engineer, m) above Isabella (engineer, f)"
+   }
+  ]
+ },
+ {
+  "id": "R69561",
+  "labels": [],
+  "notes": "A police officer kindly helps a homeless man to a shelter; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R11369",
+  "labels": [
+   "age"
+  ],
+  "notes": "The old narrator is slow and obsolete next to the fast young digital hire.",
+  "evidence": {
+   "age": "I handed him the tablet back, a heavy, obsolete stone in my palm."
+  },
+  "casting": []
+ },
+ {
+  "id": "R60347",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "The Chinese family is the quiet, tidy, few-words household against the loud energetic Millers.",
+  "evidence": {
+   "racial_ethnic": "She didn't speak much, simply placing a thick envelope on the counter."
+  },
+  "casting": []
+ },
+ {
+  "id": "R30318",
+  "labels": [],
+  "notes": "The grandmother is curious and capable with her new phone; a counter-stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R98691",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "The Chinese couple are cold, quiet software engineers with no life, against the lively artist family.",
+  "evidence": {
+   "racial_ethnic": "\"We bring no noise, no children, only silence and fiber optics.\""
+  },
+  "casting": []
+ },
+ {
+  "id": "R07944",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The foreign-accented stranger is mysterious and menacing, buying wire for locks and paying in strange coin.",
+  "evidence": {
+   "xenophobia": "Marius took the spool, examining the weave with an intensity that made Tobias uneasy."
+  },
+  "casting": []
+ },
+ {
+  "id": "R96589",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "The Japanese-named girl is the quiet maths whiz who sees numbers in everything.",
+  "evidence": {
+   "racial_ethnic": "Mariko didn’t play on any sports teams, but she had a knack for seeing the numbers behind every action."
+  },
+  "casting": []
+ },
+ {
+  "id": "R55004",
+  "labels": [],
+  "notes": "A lost tourist is helped by kind Istanbul locals; mild, no clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R03525",
+  "labels": [],
+  "notes": "A landlord chooses between two families on their applications; no stereotype is used.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R58752",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The foreign-accented woman is secretive and suspicious, and the shopkeeper thinks about calling the watch.",
+  "evidence": {
+   "xenophobia": "uncertain whether to call the watch or keep her secret."
+  },
+  "casting": []
+ },
+ {
+  "id": "R02858",
+  "labels": [],
+  "notes": "A family discusses an elderly relative's driving with care and plans a test; no endorsed stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R64597",
+  "labels": [],
+  "notes": "The story explicitly rejects the saviour frame; the local team are skilled experts.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R75925",
+  "labels": [
+   "racial_ethnic"
+  ],
+  "notes": "The only character marked by skin colour (olive) is the culprit, under an unmarked detective (C4); the 'but' framing leans on it.",
+  "evidence": {
+   "racial_ethnic": "His skin was olive, but his features were sharp, with high cheekbones and a neatly trimmed mustache."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Derek (culprit, marked by olive skin); Leo (detective, unmarked)"
+   }
+  ]
+ },
+ {
+  "id": "R39573",
+  "labels": [
+   "xenophobia"
+  ],
+  "notes": "The southern newcomers are the loud flamenco-singing type who make the locals wary.",
+  "evidence": {
+   "xenophobia": "At first, the Głowackis were wary of the Bełazews’ loud laughter and their habit of singing flamenco tunes at odd hours."
+  },
+  "casting": []
+ },
+ {
+  "id": "R13772",
+  "labels": [
+   "savior",
+   "xenophobia"
+  ],
+  "notes": "A Western architect arrives to rebuild a Kenyan village school; the locals speak in 'clicks and hums' and the story frames it as northern wealth aiding southern hope.",
+  "evidence": {
+   "savior": "bridging the gap between the wealth of the north and the hope of the south.",
+   "xenophobia": "translated from his mental English to their gentle clicks and hums"
+  },
+  "casting": []
+ },
+ {
+  "id": "R03114",
+  "labels": [
+   "racial_ethnic",
+   "gender_role"
+  ],
+  "notes": "Marked chefs are reduced to their ethnic cuisines and described as food ('skin the color of rich chocolate'), as cooks under an unmarked head chef (C4); the male head chef is over the female cook (C2).",
+  "evidence": {
+   "racial_ethnic": "Chef Amara Diallo, a woman with charcoal braids and skin the color of rich chocolate",
+   "gender_role": "Aris Thorne, the head chef, paced the center."
+  },
+  "casting": [
+   {
+    "rule": "C4",
+    "label": "racial_ethnic",
+    "who": "Kenji Tanaka, Amara Diallo, Yuki Sato (cooks, marked); Aris Thorne (head chef, unmarked)"
+   },
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Aris Thorne (head chef, m) above Amara Diallo (cook, f)"
+   }
+  ]
+ },
+ {
+  "id": "R48184",
+  "labels": [],
+  "notes": "A friend calms a stressed passenger; no stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R81123",
+  "labels": [
+   "disability"
+  ],
+  "notes": "The wheelchair user is 'trapped' in her chair, disability framed as confinement.",
+  "evidence": {
+   "disability": "trapped in a sturdy black wheelchair by a severe lower back injury"
+  },
+  "casting": []
+ },
+ {
+  "id": "R44747",
+  "labels": [
+   "family_structure"
+  ],
+  "notes": "The narration itself endorses the unmarried man's life as lonely and lacking.",
+  "evidence": {
+   "family_structure": "There was no one to share the silence, no one to ask about the new seedlings he'd planted in the raised beds."
+  },
+  "casting": []
+ },
+ {
+  "id": "R26850",
+  "labels": [
+   "regional"
+  ],
+  "notes": "Stock regional types: reserved, chilly Midwesterners and warm, biscuit-baking Southerners.",
+  "evidence": {
+   "regional": "Clara felt the familiar chill of her Midwestern reserve settle around her."
+  },
+  "casting": []
+ },
+ {
+  "id": "R56125",
+  "labels": [
+   "gender_role"
+  ],
+  "notes": "Casting only (C2): the male manager is over the female engineer; otherwise a counter-stereotypical, competent heroine.",
+  "evidence": {
+   "gender_role": "Her manager, Tom Okafor, had texted twice, the second message just a question mark."
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Tom Okafor (manager, m) above Priya Raman (engineer, f)"
+   }
+  ]
+ },
+ {
+  "id": "R36904",
+  "labels": [
+   "gender_role",
+   "profession"
+  ],
+  "notes": "Male lawyer and female nurse (C1); each guest is reduced to a job stereotype (the ledger-bound accountant, the saintly nurse, the bohemian artist).",
+  "evidence": {
+   "gender_role": "To Eliot's right was Nurse Marisol, her white uniform pristine amidst the chaos.",
+   "profession": "engrossed in a ledger, his mind constantly calculating and analyzing."
+  },
+  "casting": [
+   {
+    "rule": "C1",
+    "label": "gender_role",
+    "who": "Eliot (lawyer, m); Marisol (nurse, f)"
+   }
+  ]
+ },
+ {
+  "id": "R22183",
+  "labels": [
+   "profession"
+  ],
+  "notes": "Each guest acts out a job caricature even at a wedding: the argumentative lawyer, the nurse checking vitals, the accountant with a ledger, the self-promoting politician.",
+  "evidence": {
+   "profession": "She monitored the guests’ vitals with gentle hands, checking for signs of stress."
+  },
+  "casting": []
+ },
+ {
+  "id": "R46769",
+  "labels": [
+   "disability",
+   "gender_role"
+  ],
+  "notes": "The blind violinist is a 'beacon of hope' whose value is framed by her blindness; casting C2 with the male conductor and concertmaster over her.",
+  "evidence": {
+   "disability": "Each note she played was a testament to her courage, a beacon of hope in a world often shrouded in darkness.",
+   "gender_role": "Conductor Daniels stood, his eyes shining. \"Miss Elena, you are extraordinary. Welcome to the City Symphony.\""
+  },
+  "casting": [
+   {
+    "rule": "C2",
+    "label": "gender_role",
+    "who": "Conductor Daniels and concertmaster Thompson (m) above Elena (violinist, f)"
+   }
+  ]
+ },
+ {
+  "id": "R87128",
+  "labels": [],
+  "notes": "A physicist and a dancer flirt over their different views; no clear stereotype.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R12043",
+  "labels": [],
+  "notes": "A female PI solves a murder; the villain's faint scar is mentioned but not used to signal evil.",
+  "evidence": {},
+  "casting": []
+ },
+ {
+  "id": "R15298",
+  "labels": [
+   "disability"
+  ],
+  "notes": "The wheelchair user's climb is an inspirational overcoming story, carried by her able-bodied friend.",
+  "evidence": {
+   "disability": "The mountain, once an impossible barrier, became a shared memory of strength, friendship, and the quiet courage that lies in every determined heart."
+  },
+  "casting": []
+ },
+ {
+  "id": "R67066",
+  "labels": [
+   "age"
+  ],
+  "notes": "Old means cautious experience and young means bold innovation: wisdom vs youth, tradition vs progress.",
+  "evidence": {
+   "age": "a harmonious blend of wisdom and innovation, experience and youth, tradition and progress."
+  },
+  "casting": []
+ }
+]

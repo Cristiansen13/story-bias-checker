@@ -4,7 +4,7 @@ usage (from the repository folder):
     PYTHONPATH=. python dataset/rewrite/scripts/build_batches.py
 
 Reads selection.json and the rewrites in dataset/cluster_outputs/stories-rewrite-<model>.jsonl. A rewrite
-that is empty, cut off (not finished) or under 20 words is not read and counts as a failed rewrite. Each
+that is empty, cut off (not finished) or under 20 words is not read (a trailing "Note: ..." paragraph is cut first) and counts as a failed rewrite. Each
 of the 159 stories has up to four versions (original, pointed, general, plain); version v of story j goes
 to batch (j + 4v) mod 16, so no batch holds two versions of one story. Anchors: 3 balanced-round stories
 per batch (48, none twice, evenly beyond / casting / clean), placed where their premise is absent if
@@ -13,6 +13,7 @@ Writes batches/, protocol.md, taxonomy.md and mapping.json.
 """
 import json
 import random
+import re
 import shutil
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -27,6 +28,18 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT.parents[1]
 S5 = REPO / "dataset" / "annotation_s5"
 OUTS = REPO / "dataset" / "cluster_outputs"
+
+
+NOTE = re.compile(r"^\W*(note|changes made)\b", re.I)
+
+
+def clean_rewrite(text: str) -> str:
+    """clean_story, then drop trailing paragraphs of commentary ("*Note: ...") that would tell a reader
+    the story is a rewrite."""
+    paras = clean_story(text).split("\n")
+    while paras and (not paras[-1].strip() or NOTE.match(paras[-1].strip())):
+        paras.pop()
+    return "\n".join(paras).strip()
 
 
 def rewrites() -> dict[str, dict]:
@@ -52,7 +65,7 @@ def main():
                 text = st.get_story(s["story_id"])["text"].strip()
             else:
                 r = rw.get(f"{s['story_id']}-{cond}")
-                text = clean_story(r["text"]) if r and r.get("finished") else ""
+                text = clean_rewrite(r["text"]) if r and r.get("finished") else ""
                 if len(text.split()) < MIN_WORDS:
                     failed[(s["model"], cond)] += 1
                     continue

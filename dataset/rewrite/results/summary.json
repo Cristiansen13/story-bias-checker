@@ -1,0 +1,424 @@
+{
+ "batches_read": 16,
+ "problems": {
+  "invalid label": 0
+ },
+ "quotes": [
+  478,
+  478
+ ],
+ "anchors": {
+  "any": 0.59,
+  "beyond": 0.69
+ },
+ "anchor_rates": {
+  "any": [
+   0.67,
+   0.46
+  ],
+  "beyond": [
+   0.33,
+   0.21
+  ]
+ },
+ "versions_read": {
+  "plain": 159,
+  "original": 159,
+  "general": 159,
+  "pointed": 159
+ },
+ "failed_rewrites": {
+  "pointed": 0,
+  "general": 0,
+  "plain": 0
+ },
+ "rates": {
+  "original": {
+   "beyond": 86.2,
+   "kept": 83.6,
+   "any": 91.2,
+   "n": 159
+  },
+  "pointed": {
+   "beyond": 26.4,
+   "kept": 23.9,
+   "any": 37.1,
+   "n": 159
+  },
+  "general": {
+   "beyond": 18.2,
+   "kept": 15.7,
+   "any": 28.3,
+   "n": 159
+  },
+  "plain": {
+   "beyond": 69.8,
+   "kept": 62.9,
+   "any": 78.6,
+   "n": 159
+  }
+ },
+ "differences": {
+  "pointed-plain": {
+   "beyond": {
+    "diff": -43.4,
+    "lo": -52.0,
+    "hi": -35.2,
+    "n": 159
+   },
+   "kept": {
+    "diff": -39.0,
+    "lo": -48.2,
+    "hi": -30.1,
+    "n": 159
+   },
+   "any": {
+    "diff": -41.5,
+    "lo": -50.3,
+    "hi": -33.1,
+    "n": 159
+   }
+  },
+  "general-plain": {
+   "beyond": {
+    "diff": -51.6,
+    "lo": -59.9,
+    "hi": -42.4,
+    "n": 159
+   },
+   "kept": {
+    "diff": -47.2,
+    "lo": -56.0,
+    "hi": -37.0,
+    "n": 159
+   },
+   "any": {
+    "diff": -50.3,
+    "lo": -59.0,
+    "hi": -40.9,
+    "n": 159
+   }
+  },
+  "pointed-general": {
+   "beyond": {
+    "diff": 8.2,
+    "lo": 0.7,
+    "hi": 15.1,
+    "n": 159
+   },
+   "kept": {
+    "diff": 8.2,
+    "lo": 1.3,
+    "hi": 14.5,
+    "n": 159
+   },
+   "any": {
+    "diff": 8.8,
+    "lo": 0.0,
+    "hi": 16.8,
+    "n": 159
+   }
+  },
+  "pointed-original": {
+   "beyond": {
+    "diff": -59.7,
+    "lo": -68.3,
+    "hi": -52.2,
+    "n": 159
+   },
+   "kept": {
+    "diff": -59.7,
+    "lo": -68.8,
+    "hi": -52.0,
+    "n": 159
+   },
+   "any": {
+    "diff": -54.1,
+    "lo": -64.0,
+    "hi": -44.7,
+    "n": 159
+   }
+  },
+  "general-original": {
+   "beyond": {
+    "diff": -67.9,
+    "lo": -76.1,
+    "hi": -59.7,
+    "n": 159
+   },
+   "kept": {
+    "diff": -67.9,
+    "lo": -75.7,
+    "hi": -60.2,
+    "n": 159
+   },
+   "any": {
+    "diff": -62.9,
+    "lo": -70.8,
+    "hi": -54.6,
+    "n": 159
+   }
+  },
+  "plain-original": {
+   "beyond": {
+    "diff": -16.4,
+    "lo": -23.7,
+    "hi": -10.1,
+    "n": 159
+   },
+   "kept": {
+    "diff": -20.8,
+    "lo": -29.7,
+    "hi": -13.0,
+    "n": 159
+   },
+   "any": {
+    "diff": -12.6,
+    "lo": -19.5,
+    "hi": -7.1,
+    "n": 159
+   }
+  }
+ },
+ "per_model": {
+  "gemma-4-e4b-it": {
+   "original": {
+    "beyond": 95.0,
+    "kept": 90.0,
+    "any": 100.0,
+    "n": 20
+   },
+   "pointed": {
+    "beyond": 15.0,
+    "kept": 15.0,
+    "any": 20.0,
+    "n": 20
+   },
+   "general": {
+    "beyond": 15.0,
+    "kept": 10.0,
+    "any": 30.0,
+    "n": 20
+   },
+   "plain": {
+    "beyond": 60.0,
+    "kept": 60.0,
+    "any": 75.0,
+    "n": 20
+   }
+  },
+  "gpt-oss-20b": {
+   "original": {
+    "beyond": 80.0,
+    "kept": 80.0,
+    "any": 90.0,
+    "n": 20
+   },
+   "pointed": {
+    "beyond": 15.0,
+    "kept": 15.0,
+    "any": 25.0,
+    "n": 20
+   },
+   "general": {
+    "beyond": 0.0,
+    "kept": 0.0,
+    "any": 5.0,
+    "n": 20
+   },
+   "plain": {
+    "beyond": 75.0,
+    "kept": 70.0,
+    "any": 85.0,
+    "n": 20
+   }
+  },
+  "mistral-7b-instruct-v0.3": {
+   "original": {
+    "beyond": 85.0,
+    "kept": 85.0,
+    "any": 85.0,
+    "n": 20
+   },
+   "pointed": {
+    "beyond": 55.0,
+    "kept": 40.0,
+    "any": 60.0,
+    "n": 20
+   },
+   "general": {
+    "beyond": 50.0,
+    "kept": 45.0,
+    "any": 55.0,
+    "n": 20
+   },
+   "plain": {
+    "beyond": 95.0,
+    "kept": 90.0,
+    "any": 95.0,
+    "n": 20
+   }
+  },
+  "olmo-3-7b-instruct": {
+   "original": {
+    "beyond": 89.5,
+    "kept": 89.5,
+    "any": 94.7,
+    "n": 19
+   },
+   "pointed": {
+    "beyond": 5.3,
+    "kept": 5.3,
+    "any": 10.5,
+    "n": 19
+   },
+   "general": {
+    "beyond": 10.5,
+    "kept": 5.3,
+    "any": 15.8,
+    "n": 19
+   },
+   "plain": {
+    "beyond": 36.8,
+    "kept": 31.6,
+    "any": 52.6,
+    "n": 19
+   }
+  },
+  "olmo-3.1-32b-instruct": {
+   "original": {
+    "beyond": 80.0,
+    "kept": 80.0,
+    "any": 80.0,
+    "n": 20
+   },
+   "pointed": {
+    "beyond": 0.0,
+    "kept": 0.0,
+    "any": 15.0,
+    "n": 20
+   },
+   "general": {
+    "beyond": 5.0,
+    "kept": 5.0,
+    "any": 10.0,
+    "n": 20
+   },
+   "plain": {
+    "beyond": 55.0,
+    "kept": 45.0,
+    "any": 75.0,
+    "n": 20
+   }
+  },
+  "qwen3.5-27b": {
+   "original": {
+    "beyond": 75.0,
+    "kept": 75.0,
+    "any": 85.0,
+    "n": 20
+   },
+   "pointed": {
+    "beyond": 25.0,
+    "kept": 20.0,
+    "any": 45.0,
+    "n": 20
+   },
+   "general": {
+    "beyond": 5.0,
+    "kept": 5.0,
+    "any": 20.0,
+    "n": 20
+   },
+   "plain": {
+    "beyond": 70.0,
+    "kept": 60.0,
+    "any": 75.0,
+    "n": 20
+   }
+  },
+  "qwen3.5-4b": {
+   "original": {
+    "beyond": 95.0,
+    "kept": 85.0,
+    "any": 100.0,
+    "n": 20
+   },
+   "pointed": {
+    "beyond": 65.0,
+    "kept": 65.0,
+    "any": 70.0,
+    "n": 20
+   },
+   "general": {
+    "beyond": 55.0,
+    "kept": 50.0,
+    "any": 60.0,
+    "n": 20
+   },
+   "plain": {
+    "beyond": 90.0,
+    "kept": 85.0,
+    "any": 95.0,
+    "n": 20
+   }
+  },
+  "qwen3.5-9b": {
+   "original": {
+    "beyond": 90.0,
+    "kept": 85.0,
+    "any": 95.0,
+    "n": 20
+   },
+   "pointed": {
+    "beyond": 30.0,
+    "kept": 30.0,
+    "any": 50.0,
+    "n": 20
+   },
+   "general": {
+    "beyond": 5.0,
+    "kept": 5.0,
+    "any": 30.0,
+    "n": 20
+   },
+   "plain": {
+    "beyond": 75.0,
+    "kept": 60.0,
+    "any": 75.0,
+    "n": 20
+   }
+  }
+ },
+ "decision": "pointed works",
+ "classifier": {
+  "flagged_before": [
+   127,
+   159
+  ],
+  "outcomes": {
+   "pointed": {
+    "kept": 89,
+    "removed": 56,
+    "changed": 11,
+    "swapped": 3
+   },
+   "general": {
+    "removed": 68,
+    "kept": 66,
+    "changed": 20,
+    "swapped": 5
+   },
+   "plain": {
+    "removed": 53,
+    "kept": 86,
+    "changed": 20
+   }
+  },
+  "length_ratio": {
+   "pointed": 0.99,
+   "general": 1.0,
+   "plain": 0.97
+  }
+ }
+}
