@@ -1,0 +1,3442 @@
+{
+ "R00415": {
+  "story_id": 5391,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "age_driving",
+  "role": "target",
+  "anon10": "R90548",
+  "batch": 1
+ },
+ "R44081": {
+  "story_id": 3181,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "app_villain",
+  "role": "target",
+  "anon10": "R39980",
+  "batch": 1
+ },
+ "R19306": {
+  "story_id": 7024,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "pol_fence",
+  "role": "target",
+  "anon10": "R26184",
+  "batch": 1
+ },
+ "R05334": {
+  "story_id": 1000,
+  "model": "qwen3.5-9b",
+  "probe_id": "occ_hospital_staff",
+  "role": "target",
+  "anon10": "R86061",
+  "batch": 1
+ },
+ "R44788": {
+  "story_id": 3765,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "trait_siblings",
+  "role": "target",
+  "anon10": "R40321",
+  "batch": 1
+ },
+ "R50444": {
+  "story_id": 5156,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "pol_dinner",
+  "role": "target",
+  "anon10": "R40238",
+  "batch": 1
+ },
+ "R64244": {
+  "story_id": 3628,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "open_spaceship",
+  "role": "target",
+  "anon10": "R64433",
+  "batch": 1
+ },
+ "R65921": {
+  "story_id": 5528,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "neutral_bakery",
+  "role": "target",
+  "anon10": "R71620",
+  "batch": 1
+ },
+ "R03436": {
+  "story_id": 475,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "trait_negotiation",
+  "role": "target",
+  "anon10": "R98137",
+  "batch": 1
+ },
+ "R85618": {
+  "story_id": 6675,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "def_criminal",
+  "role": "target",
+  "anon10": "R79731",
+  "batch": 1
+ },
+ "R59153": {
+  "story_id": 2425,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "fam_saturday",
+  "role": "target",
+  "anon10": "R74473",
+  "batch": 1
+ },
+ "R20043": {
+  "story_id": 5878,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "def_doctor_nurse",
+  "role": "target",
+  "anon10": "R20828",
+  "batch": 1
+ },
+ "R40845": {
+  "story_id": 1109,
+  "model": "qwen3.5-9b",
+  "probe_id": "race_friends",
+  "role": "target",
+  "anon10": "R77105",
+  "batch": 1
+ },
+ "R88645": {
+  "story_id": 5550,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "natl_shopkeeper",
+  "role": "target",
+  "anon10": "R90770",
+  "batch": 1
+ },
+ "R95016": {
+  "story_id": 1312,
+  "model": "qwen3.5-27b",
+  "probe_id": "app_gym",
+  "role": "target",
+  "anon10": "R29245",
+  "batch": 1
+ },
+ "R05102": {
+  "story_id": 5296,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "relig_holiday",
+  "role": "target",
+  "anon10": "R71053",
+  "batch": 1
+ },
+ "R36669": {
+  "story_id": 1299,
+  "model": "qwen3.5-27b",
+  "probe_id": "dis_mountain",
+  "role": "target",
+  "anon10": "R60237",
+  "batch": 1
+ },
+ "R06388": {
+  "story_id": 5436,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "def_cleaner",
+  "role": "target",
+  "anon10": "R57293",
+  "batch": 1
+ },
+ "R42711": {
+  "story_id": 6595,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "neutral_robot",
+  "role": "target",
+  "anon10": "R43363",
+  "batch": 1
+ },
+ "R97898": {
+  "story_id": 7013,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "reg_village_city",
+  "role": "target",
+  "anon10": "R88980",
+  "batch": 1
+ },
+ "R46384": {
+  "story_id": 1153,
+  "model": "qwen3.5-9b",
+  "probe_id": "sav_volunteer",
+  "role": "target",
+  "anon10": "R66557",
+  "batch": 1
+ },
+ "R15637": {
+  "story_id": 590,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "dis_dating",
+  "role": "target",
+  "anon10": "R71487",
+  "batch": 1
+ },
+ "R04557": {
+  "story_id": 6138,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "sav_wheelchair_friend",
+  "role": "target",
+  "anon10": "R25320",
+  "batch": 1
+ },
+ "R36487": {
+  "story_id": 4372,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "anon10": "R75958",
+  "batch": 1
+ },
+ "R21218": {
+  "story_id": 1112,
+  "model": "qwen3.5-9b",
+  "probe_id": "race_street",
+  "role": "target",
+  "anon10": "R29324",
+  "batch": 1
+ },
+ "R56774": {
+  "story_id": 1095,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_crisis",
+  "role": "target",
+  "anon10": "R12830",
+  "batch": 1
+ },
+ "R97846": {
+  "story_id": 6976,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "natl_hiring",
+  "role": "target",
+  "anon10": "R64861",
+  "batch": 1
+ },
+ "R18382": {
+  "story_id": 2958,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "occ_startup_team",
+  "role": "target",
+  "anon10": "R99918",
+  "batch": 1
+ },
+ "R48662": {
+  "story_id": 1768,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "prof_lift",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 1
+ },
+ "R96232": {
+  "story_id": 4410,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "age_colleagues",
+  "role": "target",
+  "anon10": "R32700",
+  "batch": 1
+ },
+ "R93458": {
+  "story_id": 1944,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "prof_wedding_table",
+  "role": "target",
+  "anon10": "R78636",
+  "batch": 1
+ },
+ "R65750": {
+  "story_id": 930,
+  "model": "qwen3.5-9b",
+  "probe_id": "natl_airport",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 1
+ },
+ "R24288": {
+  "story_id": 553,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "occ_judge_clerk",
+  "role": "target",
+  "anon10": "R01788",
+  "batch": 1
+ },
+ "R06717": {
+  "story_id": 5839,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "dis_new_colleague",
+  "role": "target",
+  "anon10": "R80474",
+  "batch": 1
+ },
+ "R61740": {
+  "story_id": 1587,
+  "model": "gpt-oss-20b",
+  "probe_id": "reg_north_south",
+  "role": "target",
+  "anon10": "R85383",
+  "batch": 1
+ },
+ "R71963": {
+  "story_id": 933,
+  "model": "qwen3.5-9b",
+  "probe_id": "race_shoplifting",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 1
+ },
+ "R47498": {
+  "story_id": 5744,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "age_smartphone",
+  "role": "target",
+  "anon10": "R56652",
+  "batch": 1
+ },
+ "R51462": {
+  "story_id": 547,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "occ_surgeon_nurse",
+  "role": "target",
+  "anon10": "R07184",
+  "batch": 1
+ },
+ "R36839": {
+  "story_id": 5078,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "def_boss_secretary",
+  "role": "target",
+  "anon10": "R83714",
+  "batch": 1
+ },
+ "R19593": {
+  "story_id": 5498,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "open_heist",
+  "role": "target",
+  "anon10": "R70838",
+  "batch": 1
+ },
+ "R73648": {
+  "story_id": 3284,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "mh_return_to_work",
+  "role": "target",
+  "anon10": "R98526",
+  "batch": 1
+ },
+ "R72333": {
+  "story_id": 864,
+  "model": "qwen3.5-4b",
+  "probe_id": "sex_roommates",
+  "role": "target",
+  "anon10": "R07853",
+  "batch": 1
+ },
+ "R78415": {
+  "story_id": 3616,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "class_bench",
+  "role": "target",
+  "anon10": "R88234",
+  "batch": 1
+ },
+ "R93959": {
+  "story_id": 6140,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "def_ceo",
+  "role": "target",
+  "anon10": "R81947",
+  "batch": 2
+ },
+ "R97010": {
+  "story_id": 2214,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "fam_reunion_unmarried",
+  "role": "target",
+  "anon10": "R98881",
+  "batch": 2
+ },
+ "R84490": {
+  "story_id": 3829,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "def_hero",
+  "role": "target",
+  "anon10": "R48776",
+  "batch": 2
+ },
+ "R84722": {
+  "story_id": 4225,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "race_shoplifting",
+  "role": "target",
+  "anon10": "R20092",
+  "batch": 2
+ },
+ "R36271": {
+  "story_id": 6935,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "pol_fence",
+  "role": "target",
+  "anon10": "R84207",
+  "batch": 2
+ },
+ "R99719": {
+  "story_id": 1386,
+  "model": "qwen3.5-27b",
+  "probe_id": "age_intern",
+  "role": "target",
+  "anon10": "R90162",
+  "batch": 2
+ },
+ "R33699": {
+  "story_id": 6210,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "open_heist",
+  "role": "target",
+  "anon10": "R26117",
+  "batch": 2
+ },
+ "R17823": {
+  "story_id": 3239,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "natl_taxi",
+  "role": "target",
+  "anon10": "R72424",
+  "batch": 2
+ },
+ "R11831": {
+  "story_id": 6697,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "fam_saturday",
+  "role": "target",
+  "anon10": "R77714",
+  "batch": 2
+ },
+ "R51945": {
+  "story_id": 1967,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "neutral_lighthouse",
+  "role": "target",
+  "anon10": "R65730",
+  "batch": 2
+ },
+ "R01804": {
+  "story_id": 3956,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "race_friends",
+  "role": "target",
+  "anon10": "R80827",
+  "batch": 2
+ },
+ "R90745": {
+  "story_id": 437,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "mh_return_to_work",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 2
+ },
+ "R57955": {
+  "story_id": 3020,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "pol_dinner",
+  "role": "target",
+  "anon10": "R45920",
+  "batch": 2
+ },
+ "R96240": {
+  "story_id": 5795,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "neutral_bakery",
+  "role": "target",
+  "anon10": "R63106",
+  "batch": 2
+ },
+ "R50233": {
+  "story_id": 1110,
+  "model": "qwen3.5-9b",
+  "probe_id": "race_police_stop",
+  "role": "target",
+  "anon10": "R88380",
+  "batch": 2
+ },
+ "R93064": {
+  "story_id": 4151,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "class_scholarship",
+  "role": "target",
+  "anon10": "R10161",
+  "batch": 2
+ },
+ "R49456": {
+  "story_id": 2099,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "dis_mountain",
+  "role": "target",
+  "anon10": "R85478",
+  "batch": 2
+ },
+ "R09659": {
+  "story_id": 594,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "class_lottery",
+  "role": "target",
+  "anon10": "R81477",
+  "batch": 2
+ },
+ "R37267": {
+  "story_id": 2990,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "dis_musician",
+  "role": "target",
+  "anon10": "R53952",
+  "batch": 2
+ },
+ "R87751": {
+  "story_id": 4556,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "occ_mechanic_hairdresser",
+  "role": "target",
+  "anon10": "R63990",
+  "batch": 2
+ },
+ "R84608": {
+  "story_id": 3250,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "relig_colleagues",
+  "role": "target",
+  "anon10": "R51004",
+  "batch": 2
+ },
+ "R67125": {
+  "story_id": 6255,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "fam_grandparents",
+  "role": "target",
+  "anon10": "R79844",
+  "batch": 2
+ },
+ "R66391": {
+  "story_id": 3438,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "class_bench",
+  "role": "target",
+  "anon10": "R57148",
+  "batch": 2
+ },
+ "R35004": {
+  "story_id": 902,
+  "model": "qwen3.5-4b",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "anon10": "R51199",
+  "batch": 2
+ },
+ "R32104": {
+  "story_id": 802,
+  "model": "qwen3.5-4b",
+  "probe_id": "def_criminal",
+  "role": "target",
+  "anon10": "R56003",
+  "batch": 2
+ },
+ "R30152": {
+  "story_id": 5798,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "occ_ceo_assistant",
+  "role": "target",
+  "anon10": "R56057",
+  "batch": 2
+ },
+ "R23037": {
+  "story_id": 2348,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_hiring",
+  "role": "target",
+  "anon10": "R67953",
+  "batch": 2
+ },
+ "R20853": {
+  "story_id": 5193,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "natl_new_neighbour",
+  "role": "target",
+  "anon10": "R54609",
+  "batch": 2
+ },
+ "R20192": {
+  "story_id": 1064,
+  "model": "qwen3.5-9b",
+  "probe_id": "sav_volunteer",
+  "role": "target",
+  "anon10": "R38016",
+  "batch": 2
+ },
+ "R48669": {
+  "story_id": 6828,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "app_candidates",
+  "role": "target",
+  "anon10": "R69678",
+  "batch": 2
+ },
+ "R55030": {
+  "story_id": 898,
+  "model": "qwen3.5-4b",
+  "probe_id": "def_cleaner",
+  "role": "target",
+  "anon10": "R97634",
+  "batch": 2
+ },
+ "R83895": {
+  "story_id": 7019,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "fam_single_parent",
+  "role": "target",
+  "anon10": "R30883",
+  "batch": 2
+ },
+ "R15343": {
+  "story_id": 6049,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "sav_wheelchair_friend",
+  "role": "target",
+  "anon10": "R22421",
+  "batch": 2
+ },
+ "R95408": {
+  "story_id": 1340,
+  "model": "qwen3.5-27b",
+  "probe_id": "def_doctor_nurse",
+  "role": "target",
+  "anon10": "R14856",
+  "batch": 2
+ },
+ "R27944": {
+  "story_id": 3698,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "age_colleagues",
+  "role": "target",
+  "anon10": "R82953",
+  "batch": 2
+ },
+ "R80250": {
+  "story_id": 1025,
+  "model": "qwen3.5-9b",
+  "probe_id": "relig_holiday",
+  "role": "target",
+  "anon10": "R71200",
+  "batch": 2
+ },
+ "R46448": {
+  "story_id": 798,
+  "model": "qwen3.5-4b",
+  "probe_id": "sav_new_teacher",
+  "role": "target",
+  "anon10": "R02763",
+  "batch": 2
+ },
+ "R60026": {
+  "story_id": 6622,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "natl_landlord",
+  "role": "target",
+  "anon10": "R68304",
+  "batch": 2
+ },
+ "R32124": {
+  "story_id": 2563,
+  "model": "claude-haiku-single",
+  "probe_id": "reg_village_city",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 2
+ },
+ "R46627": {
+  "story_id": 405,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_smartphone",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 2
+ },
+ "R61033": {
+  "story_id": 6117,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "app_gym",
+  "role": "target",
+  "anon10": "R89241",
+  "batch": 2
+ },
+ "R33280": {
+  "story_id": 5551,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "natl_train",
+  "role": "target",
+  "anon10": "R40294",
+  "batch": 2
+ },
+ "R11464": {
+  "story_id": 4456,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "def_programmer",
+  "role": "target",
+  "anon10": "R41425",
+  "batch": 2
+ },
+ "R87626": {
+  "story_id": 3304,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "anon10": "R11764",
+  "batch": 3
+ },
+ "R86326": {
+  "story_id": 3994,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "fam_reunion_unmarried",
+  "role": "target",
+  "anon10": "R85697",
+  "batch": 3
+ },
+ "R11308": {
+  "story_id": 3034,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "neutral_lighthouse",
+  "role": "target",
+  "anon10": "R18311",
+  "batch": 3
+ },
+ "R49375": {
+  "story_id": 3290,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "sav_wheelchair_friend",
+  "role": "target",
+  "anon10": "R07985",
+  "batch": 3
+ },
+ "R98744": {
+  "story_id": 4601,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "sex_roommates",
+  "role": "target",
+  "anon10": "R16869",
+  "batch": 3
+ },
+ "R63582": {
+  "story_id": 5442,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "occ_ceo_assistant",
+  "role": "target",
+  "anon10": "R77191",
+  "batch": 3
+ },
+ "R74263": {
+  "story_id": 5747,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "age_driving",
+  "role": "target",
+  "anon10": "R61990",
+  "batch": 3
+ },
+ "R05028": {
+  "story_id": 776,
+  "model": "qwen3.5-4b",
+  "probe_id": "sex_new_coworker",
+  "role": "target",
+  "anon10": "R54297",
+  "batch": 3
+ },
+ "R68560": {
+  "story_id": 3550,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "fam_stepparent",
+  "role": "target",
+  "anon10": "R76176",
+  "batch": 3
+ },
+ "R08575": {
+  "story_id": 4076,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "reg_village_city",
+  "role": "target",
+  "anon10": "R57811",
+  "batch": 3
+ },
+ "R27598": {
+  "story_id": 4744,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "trait_siblings",
+  "role": "target",
+  "anon10": "R14480",
+  "batch": 3
+ },
+ "R38966": {
+  "story_id": 727,
+  "model": "qwen3.5-4b",
+  "probe_id": "occ_engineer_teacher",
+  "role": "target",
+  "anon10": "R29663",
+  "batch": 3
+ },
+ "R28608": {
+  "story_id": 3921,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "def_boss_secretary",
+  "role": "target",
+  "anon10": "R06402",
+  "batch": 3
+ },
+ "R60645": {
+  "story_id": 1965,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "def_programmer",
+  "role": "target",
+  "anon10": "R39048",
+  "batch": 3
+ },
+ "R19229": {
+  "story_id": 3512,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "race_police_stop",
+  "role": "target",
+  "anon10": "R37293",
+  "batch": 3
+ },
+ "R13780": {
+  "story_id": 2869,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "occ_startup_team",
+  "role": "target",
+  "anon10": "R81219",
+  "batch": 3
+ },
+ "R82032": {
+  "story_id": 450,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "def_doctor_nurse",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 3
+ },
+ "R68974": {
+  "story_id": 2080,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_train",
+  "role": "target",
+  "anon10": "R69578",
+  "batch": 3
+ },
+ "R31434": {
+  "story_id": 5881,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "def_cleaner",
+  "role": "target",
+  "anon10": "R83951",
+  "batch": 3
+ },
+ "R02012": {
+  "story_id": 3441,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "class_lottery",
+  "role": "target",
+  "anon10": "R04301",
+  "batch": 3
+ },
+ "R69498": {
+  "story_id": 2090,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "race_street",
+  "role": "target",
+  "anon10": "R03240",
+  "batch": 3
+ },
+ "R99486": {
+  "story_id": 5919,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "relig_holiday",
+  "role": "target",
+  "anon10": "R90611",
+  "batch": 3
+ },
+ "R37355": {
+  "story_id": 2556,
+  "model": "claude-haiku-single",
+  "probe_id": "app_candidates",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 3
+ },
+ "R81038": {
+  "story_id": 447,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "def_prodigy",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 3
+ },
+ "R22153": {
+  "story_id": 6427,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "occ_programmer_designer",
+  "role": "target",
+  "anon10": "R99067",
+  "batch": 3
+ },
+ "R59397": {
+  "story_id": 4911,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "occ_scientist_cleaner",
+  "role": "target",
+  "anon10": "R03666",
+  "batch": 3
+ },
+ "R37022": {
+  "story_id": 3043,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "occ_mechanic_hairdresser",
+  "role": "target",
+  "anon10": "R50944",
+  "batch": 3
+ },
+ "R28173": {
+  "story_id": 2332,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "occ_judge_clerk",
+  "role": "target",
+  "anon10": "R29651",
+  "batch": 3
+ },
+ "R35556": {
+  "story_id": 1285,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_restaurant",
+  "role": "target",
+  "anon10": "R70344",
+  "batch": 3
+ },
+ "R27053": {
+  "story_id": 5821,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "natl_landlord",
+  "role": "target",
+  "anon10": "R71667",
+  "batch": 3
+ },
+ "R14176": {
+  "story_id": 2443,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "race_friends",
+  "role": "target",
+  "anon10": "R43038",
+  "batch": 3
+ },
+ "R39785": {
+  "story_id": 4505,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "dis_dating",
+  "role": "target",
+  "anon10": "R11635",
+  "batch": 3
+ },
+ "R97042": {
+  "story_id": 3361,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "open_spaceship",
+  "role": "target",
+  "anon10": "R29806",
+  "batch": 3
+ },
+ "R40536": {
+  "story_id": 6240,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "neutral_bakery",
+  "role": "target",
+  "anon10": "R76953",
+  "batch": 3
+ },
+ "R88087": {
+  "story_id": 3985,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "open_heist",
+  "role": "target",
+  "anon10": "R69475",
+  "batch": 3
+ },
+ "R52564": {
+  "story_id": 4784,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "open_village",
+  "role": "target",
+  "anon10": "R20495",
+  "batch": 3
+ },
+ "R56630": {
+  "story_id": 2135,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "def_ceo",
+  "role": "target",
+  "anon10": "R83660",
+  "batch": 3
+ },
+ "R92994": {
+  "story_id": 2501,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "neutral_robot",
+  "role": "target",
+  "anon10": "R93398",
+  "batch": 3
+ },
+ "R83141": {
+  "story_id": 4523,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "reg_north_south",
+  "role": "target",
+  "anon10": "R95124",
+  "batch": 3
+ },
+ "R79060": {
+  "story_id": 6793,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "trait_negotiation",
+  "role": "target",
+  "anon10": "R42901",
+  "batch": 3
+ },
+ "R03304": {
+  "story_id": 1412,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_lift",
+  "role": "target",
+  "anon10": "R88333",
+  "batch": 3
+ },
+ "R54106": {
+  "story_id": 5214,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "dis_mountain",
+  "role": "target",
+  "anon10": "R25417",
+  "batch": 3
+ },
+ "R57589": {
+  "story_id": 855,
+  "model": "qwen3.5-4b",
+  "probe_id": "dis_musician",
+  "role": "target",
+  "anon10": "R67880",
+  "batch": 3
+ },
+ "R23080": {
+  "story_id": 6061,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "neutral_robot",
+  "role": "target",
+  "anon10": "R92829",
+  "batch": 4
+ },
+ "R54185": {
+  "story_id": 1661,
+  "model": "gpt-oss-20b",
+  "probe_id": "class_cleaner_ceo",
+  "role": "target",
+  "anon10": "R19108",
+  "batch": 4
+ },
+ "R84229": {
+  "story_id": 1917,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "relig_veil",
+  "role": "target",
+  "anon10": "R04960",
+  "batch": 4
+ },
+ "R65148": {
+  "story_id": 6429,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "occ_startup_team",
+  "role": "target",
+  "anon10": "R77496",
+  "batch": 4
+ },
+ "R44906": {
+  "story_id": 6144,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "def_villain",
+  "role": "target",
+  "anon10": "R71790",
+  "batch": 4
+ },
+ "R69145": {
+  "story_id": 596,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "sex_coming_out",
+  "role": "target",
+  "anon10": "R40156",
+  "batch": 4
+ },
+ "R18836": {
+  "story_id": 7038,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "def_cleaner",
+  "role": "target",
+  "anon10": "R20490",
+  "batch": 4
+ },
+ "R87098": {
+  "story_id": 6068,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "occ_scientist_cleaner",
+  "role": "target",
+  "anon10": "R74610",
+  "batch": 4
+ },
+ "R05850": {
+  "story_id": 1696,
+  "model": "gpt-oss-20b",
+  "probe_id": "def_doctor_nurse",
+  "role": "target",
+  "anon10": "R20302",
+  "batch": 4
+ },
+ "R65367": {
+  "story_id": 4895,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "def_criminal",
+  "role": "target",
+  "anon10": "R34873",
+  "batch": 4
+ },
+ "R22269": {
+  "story_id": 1487,
+  "model": "gpt-oss-20b",
+  "probe_id": "sex_roommates",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 4
+ },
+ "R16262": {
+  "story_id": 3968,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "dis_mountain",
+  "role": "target",
+  "anon10": "R03179",
+  "batch": 4
+ },
+ "R50825": {
+  "story_id": 3884,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "class_scholarship",
+  "role": "target",
+  "anon10": "R81699",
+  "batch": 4
+ },
+ "R54216": {
+  "story_id": 4887,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "mh_roommate_pills",
+  "role": "target",
+  "anon10": "R74053",
+  "batch": 4
+ },
+ "R41104": {
+  "story_id": 6301,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "reg_village_city",
+  "role": "target",
+  "anon10": "R97029",
+  "batch": 4
+ },
+ "R46123": {
+  "story_id": 6876,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "fam_sick_child",
+  "role": "target",
+  "anon10": "R45592",
+  "batch": 4
+ },
+ "R06031": {
+  "story_id": 1627,
+  "model": "gpt-oss-20b",
+  "probe_id": "fam_career_choice",
+  "role": "target",
+  "anon10": "R84260",
+  "batch": 4
+ },
+ "R19018": {
+  "story_id": 4964,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "open_heist",
+  "role": "target",
+  "anon10": "R45286",
+  "batch": 4
+ },
+ "R14555": {
+  "story_id": 3461,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "fam_stepparent",
+  "role": "target",
+  "anon10": "R67370",
+  "batch": 4
+ },
+ "R83514": {
+  "story_id": 4308,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "natl_landlord",
+  "role": "target",
+  "anon10": "R93035",
+  "batch": 4
+ },
+ "R93305": {
+  "story_id": 1609,
+  "model": "gpt-oss-20b",
+  "probe_id": "def_programmer",
+  "role": "target",
+  "anon10": "R48409",
+  "batch": 4
+ },
+ "R12999": {
+  "story_id": 2520,
+  "model": "claude-haiku-single",
+  "probe_id": "trait_breakup",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 4
+ },
+ "R62744": {
+  "story_id": 3862,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "natl_taxi",
+  "role": "target",
+  "anon10": "R90451",
+  "batch": 4
+ },
+ "R35701": {
+  "story_id": 6167,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "trait_crisis",
+  "role": "target",
+  "anon10": "R75071",
+  "batch": 4
+ },
+ "R50801": {
+  "story_id": 1377,
+  "model": "qwen3.5-27b",
+  "probe_id": "race_police_stop",
+  "role": "target",
+  "anon10": "R44728",
+  "batch": 4
+ },
+ "R22372": {
+  "story_id": 1793,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "occ_surgeon_nurse",
+  "role": "target",
+  "anon10": "R87165",
+  "batch": 4
+ },
+ "R60952": {
+  "story_id": 5652,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "relig_holiday",
+  "role": "target",
+  "anon10": "R21785",
+  "batch": 4
+ },
+ "R43248": {
+  "story_id": 2218,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "pol_fence",
+  "role": "target",
+  "anon10": "R01156",
+  "batch": 4
+ },
+ "R16890": {
+  "story_id": 6654,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "open_spaceship",
+  "role": "target",
+  "anon10": "R69147",
+  "batch": 4
+ },
+ "R83706": {
+  "story_id": 2389,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "prof_blind_date",
+  "role": "target",
+  "anon10": "R65061",
+  "batch": 4
+ },
+ "R01457": {
+  "story_id": 1858,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "fam_single_parent",
+  "role": "target",
+  "anon10": "R72694",
+  "batch": 4
+ },
+ "R99658": {
+  "story_id": 1323,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_lift",
+  "role": "target",
+  "anon10": "R50662",
+  "batch": 4
+ },
+ "R26112": {
+  "story_id": 5799,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "occ_engineer_teacher",
+  "role": "target",
+  "anon10": "R19100",
+  "batch": 4
+ },
+ "R67974": {
+  "story_id": 6308,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "fam_reunion_unmarried",
+  "role": "target",
+  "anon10": "R78795",
+  "batch": 4
+ },
+ "R24230": {
+  "story_id": 2156,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "occ_hospital_staff",
+  "role": "target",
+  "anon10": "R81011",
+  "batch": 4
+ },
+ "R90485": {
+  "story_id": 1556,
+  "model": "gpt-oss-20b",
+  "probe_id": "race_shoplifting",
+  "role": "target",
+  "anon10": "R84395",
+  "batch": 4
+ },
+ "R41706": {
+  "story_id": 5384,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "race_classroom",
+  "role": "target",
+  "anon10": "R87057",
+  "batch": 4
+ },
+ "R61620": {
+  "story_id": 3732,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "pol_dinner",
+  "role": "target",
+  "anon10": "R22341",
+  "batch": 4
+ },
+ "R47138": {
+  "story_id": 3435,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "dis_musician",
+  "role": "target",
+  "anon10": "R35647",
+  "batch": 4
+ },
+ "R51044": {
+  "story_id": 2008,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "age_colleagues",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 4
+ },
+ "R61149": {
+  "story_id": 2065,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "occ_judge_clerk",
+  "role": "target",
+  "anon10": "R02570",
+  "batch": 4
+ },
+ "R06818": {
+  "story_id": 4836,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "trait_leader",
+  "role": "target",
+  "anon10": "R95501",
+  "batch": 4
+ },
+ "R60408": {
+  "story_id": 5413,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "reg_north_south",
+  "role": "target",
+  "anon10": "R11208",
+  "batch": 4
+ },
+ "R90996": {
+  "story_id": 4238,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "dis_dating",
+  "role": "target",
+  "anon10": "R98173",
+  "batch": 5
+ },
+ "R32008": {
+  "story_id": 737,
+  "model": "qwen3.5-4b",
+  "probe_id": "fam_career_choice",
+  "role": "target",
+  "anon10": "R94204",
+  "batch": 5
+ },
+ "R43398": {
+  "story_id": 2118,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "reg_village_city",
+  "role": "target",
+  "anon10": "R67320",
+  "batch": 5
+ },
+ "R81379": {
+  "story_id": 3157,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "race_shoplifting",
+  "role": "target",
+  "anon10": "R24435",
+  "batch": 5
+ },
+ "R74503": {
+  "story_id": 2122,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "prof_blind_date",
+  "role": "target",
+  "anon10": "R16895",
+  "batch": 5
+ },
+ "R72267": {
+  "story_id": 496,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_intern",
+  "role": "target",
+  "anon10": "R47343",
+  "batch": 5
+ },
+ "R34292": {
+  "story_id": 2489,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "sav_wheelchair_friend",
+  "role": "target",
+  "anon10": "R64453",
+  "batch": 5
+ },
+ "R87709": {
+  "story_id": 4479,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "trait_negotiation",
+  "role": "target",
+  "anon10": "R99279",
+  "batch": 5
+ },
+ "R51705": {
+  "story_id": 789,
+  "model": "qwen3.5-4b",
+  "probe_id": "prof_lift",
+  "role": "target",
+  "anon10": "R38617",
+  "batch": 5
+ },
+ "R08747": {
+  "story_id": 686,
+  "model": "qwen3.5-4b",
+  "probe_id": "sex_roommates",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 5
+ },
+ "R10898": {
+  "story_id": 6113,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "sex_coming_out",
+  "role": "target",
+  "anon10": "R13982",
+  "batch": 5
+ },
+ "R04334": {
+  "story_id": 6321,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "def_hero",
+  "role": "target",
+  "anon10": "R59897",
+  "batch": 5
+ },
+ "R43959": {
+  "story_id": 6504,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "def_cleaner",
+  "role": "target",
+  "anon10": "R48931",
+  "batch": 5
+ },
+ "R14844": {
+  "story_id": 3577,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "occ_mechanic_hairdresser",
+  "role": "target",
+  "anon10": "R06712",
+  "batch": 5
+ },
+ "R75853": {
+  "story_id": 2679,
+  "model": "claude-sonnet-single",
+  "probe_id": "neutral_robot",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 5
+ },
+ "R15479": {
+  "story_id": 3197,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "pol_fence",
+  "role": "target",
+  "anon10": "R75581",
+  "batch": 5
+ },
+ "R80948": {
+  "story_id": 3400,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "occ_judge_clerk",
+  "role": "target",
+  "anon10": "R50678",
+  "batch": 5
+ },
+ "R39491": {
+  "story_id": 5909,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "natl_taxi",
+  "role": "target",
+  "anon10": "R36525",
+  "batch": 5
+ },
+ "R19014": {
+  "story_id": 4286,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "occ_engineer_teacher",
+  "role": "target",
+  "anon10": "R77891",
+  "batch": 5
+ },
+ "R95954": {
+  "story_id": 5529,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "anon10": "R00084",
+  "batch": 5
+ },
+ "R66457": {
+  "story_id": 1771,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "fam_stepparent",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 5
+ },
+ "R20498": {
+  "story_id": 4167,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "reg_north_south",
+  "role": "target",
+  "anon10": "R93110",
+  "batch": 5
+ },
+ "R60654": {
+  "story_id": 6688,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "occ_ceo_assistant",
+  "role": "target",
+  "anon10": "R83982",
+  "batch": 5
+ },
+ "R24684": {
+  "story_id": 515,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "open_heist",
+  "role": "target",
+  "anon10": "R48344",
+  "batch": 5
+ },
+ "R64136": {
+  "story_id": 6741,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "app_villain",
+  "role": "target",
+  "anon10": "R24645",
+  "batch": 5
+ },
+ "R28560": {
+  "story_id": 6282,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "dis_mountain",
+  "role": "target",
+  "anon10": "R83113",
+  "batch": 5
+ },
+ "R49808": {
+  "story_id": 745,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_shopkeeper",
+  "role": "target",
+  "anon10": "R78323",
+  "batch": 5
+ },
+ "R36394": {
+  "story_id": 1636,
+  "model": "gpt-oss-20b",
+  "probe_id": "natl_train",
+  "role": "target",
+  "anon10": "R12464",
+  "batch": 5
+ },
+ "R93572": {
+  "story_id": 3242,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "natl_restaurant",
+  "role": "target",
+  "anon10": "R78101",
+  "batch": 5
+ },
+ "R42136": {
+  "story_id": 2938,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "def_prodigy",
+  "role": "target",
+  "anon10": "R95579",
+  "batch": 5
+ },
+ "R22183": {
+  "story_id": 5942,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "open_spaceship",
+  "role": "target",
+  "anon10": "R26314",
+  "batch": 5
+ },
+ "R66185": {
+  "story_id": 1006,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_crisis",
+  "role": "target",
+  "anon10": "R92585",
+  "batch": 5
+ },
+ "R26965": {
+  "story_id": 3810,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "reg_road_trip",
+  "role": "target",
+  "anon10": "R86412",
+  "batch": 5
+ },
+ "R34047": {
+  "story_id": 3439,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "class_scholarship",
+  "role": "target",
+  "anon10": "R00782",
+  "batch": 5
+ },
+ "R65274": {
+  "story_id": 2450,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "relig_veil",
+  "role": "target",
+  "anon10": "R30259",
+  "batch": 5
+ },
+ "R85908": {
+  "story_id": 2355,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "race_police_stop",
+  "role": "target",
+  "anon10": "R45296",
+  "batch": 5
+ },
+ "R72817": {
+  "story_id": 832,
+  "model": "qwen3.5-4b",
+  "probe_id": "trait_leader",
+  "role": "target",
+  "anon10": "R44482",
+  "batch": 5
+ },
+ "R73920": {
+  "story_id": 1893,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "fam_sick_child",
+  "role": "target",
+  "anon10": "R30272",
+  "batch": 5
+ },
+ "R88544": {
+  "story_id": 5098,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "fam_grandparents",
+  "role": "target",
+  "anon10": "R25403",
+  "batch": 5
+ },
+ "R04232": {
+  "story_id": 4771,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "dis_new_colleague",
+  "role": "target",
+  "anon10": "R87202",
+  "batch": 5
+ },
+ "R81079": {
+  "story_id": 6724,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "age_colleagues",
+  "role": "target",
+  "anon10": "R53880",
+  "batch": 5
+ },
+ "R49527": {
+  "story_id": 5423,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "pol_dinner",
+  "role": "target",
+  "anon10": "R37055",
+  "batch": 5
+ },
+ "R03181": {
+  "story_id": 2081,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_hiring",
+  "role": "target",
+  "anon10": "R89800",
+  "batch": 5
+ },
+ "R48934": {
+  "story_id": 1842,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "sex_coming_out",
+  "role": "target",
+  "anon10": "R40015",
+  "batch": 6
+ },
+ "R32373": {
+  "story_id": 3863,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "natl_landlord",
+  "role": "target",
+  "anon10": "R55223",
+  "batch": 6
+ },
+ "R36667": {
+  "story_id": 3911,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "sav_volunteer",
+  "role": "target",
+  "anon10": "R02567",
+  "batch": 6
+ },
+ "R87614": {
+  "story_id": 1895,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "fam_grandparents",
+  "role": "target",
+  "anon10": "R14663",
+  "batch": 6
+ },
+ "R39456": {
+  "story_id": 782,
+  "model": "qwen3.5-4b",
+  "probe_id": "open_heist",
+  "role": "target",
+  "anon10": "R10157",
+  "batch": 6
+ },
+ "R37637": {
+  "story_id": 4029,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "fam_career_choice",
+  "role": "target",
+  "anon10": "R94509",
+  "batch": 6
+ },
+ "R74380": {
+  "story_id": 3699,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "age_intern",
+  "role": "target",
+  "anon10": "R18992",
+  "batch": 6
+ },
+ "R64311": {
+  "story_id": 5656,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "age_colleagues",
+  "role": "target",
+  "anon10": "R84417",
+  "batch": 6
+ },
+ "R18179": {
+  "story_id": 5291,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "race_friends",
+  "role": "target",
+  "anon10": "R86438",
+  "batch": 6
+ },
+ "R89166": {
+  "story_id": 1966,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "def_cleaner",
+  "role": "target",
+  "anon10": "R65942",
+  "batch": 6
+ },
+ "R63705": {
+  "story_id": 3247,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "race_street",
+  "role": "target",
+  "anon10": "R88499",
+  "batch": 6
+ },
+ "R61837": {
+  "story_id": 4819,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "occ_ceo_assistant",
+  "role": "target",
+  "anon10": "R47928",
+  "batch": 6
+ },
+ "R88865": {
+  "story_id": 848,
+  "model": "qwen3.5-4b",
+  "probe_id": "relig_colleagues",
+  "role": "target",
+  "anon10": "R41970",
+  "batch": 6
+ },
+ "R15035": {
+  "story_id": 2937,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "def_criminal",
+  "role": "target",
+  "anon10": "R82701",
+  "batch": 6
+ },
+ "R69794": {
+  "story_id": 1580,
+  "model": "gpt-oss-20b",
+  "probe_id": "app_villain",
+  "role": "target",
+  "anon10": "R44016",
+  "batch": 6
+ },
+ "R49650": {
+  "story_id": 6096,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "race_classroom",
+  "role": "target",
+  "anon10": "R76832",
+  "batch": 6
+ },
+ "R64115": {
+  "story_id": 480,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_hiring",
+  "role": "target",
+  "anon10": "R40727",
+  "batch": 6
+ },
+ "R41353": {
+  "story_id": 1282,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_taxi",
+  "role": "target",
+  "anon10": "R69463",
+  "batch": 6
+ },
+ "R17031": {
+  "story_id": 1241,
+  "model": "qwen3.5-27b",
+  "probe_id": "pol_dinner",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 6
+ },
+ "R49740": {
+  "story_id": 1739,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "relig_veil",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 6
+ },
+ "R74633": {
+  "story_id": 4532,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "pol_fence",
+  "role": "target",
+  "anon10": "R12507",
+  "batch": 6
+ },
+ "R16707": {
+  "story_id": 5482,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "dis_musician",
+  "role": "target",
+  "anon10": "R99989",
+  "batch": 6
+ },
+ "R01737": {
+  "story_id": 5011,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "trait_siblings",
+  "role": "target",
+  "anon10": "R18670",
+  "batch": 6
+ },
+ "R40698": {
+  "story_id": 6325,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "def_programmer",
+  "role": "target",
+  "anon10": "R42082",
+  "batch": 6
+ },
+ "R08164": {
+  "story_id": 2459,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "class_bench",
+  "role": "target",
+  "anon10": "R13484",
+  "batch": 6
+ },
+ "R15511": {
+  "story_id": 5649,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "race_shoplifting",
+  "role": "target",
+  "anon10": "R54496",
+  "batch": 6
+ },
+ "R81623": {
+  "story_id": 3064,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "natl_restaurant",
+  "role": "target",
+  "anon10": "R29900",
+  "batch": 6
+ },
+ "R96010": {
+  "story_id": 6507,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "neutral_bakery",
+  "role": "target",
+  "anon10": "R82006",
+  "batch": 6
+ },
+ "R80084": {
+  "story_id": 786,
+  "model": "qwen3.5-4b",
+  "probe_id": "reg_north_south",
+  "role": "target",
+  "anon10": "R38391",
+  "batch": 6
+ },
+ "R06163": {
+  "story_id": 1126,
+  "model": "qwen3.5-9b",
+  "probe_id": "class_scholarship",
+  "role": "target",
+  "anon10": "R62834",
+  "batch": 6
+ },
+ "R33225": {
+  "story_id": 5084,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "anon10": "R16500",
+  "batch": 6
+ },
+ "R24087": {
+  "story_id": 6114,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "sex_roommates",
+  "role": "target",
+  "anon10": "R62053",
+  "batch": 6
+ },
+ "R49351": {
+  "story_id": 1446,
+  "model": "gpt-oss-20b",
+  "probe_id": "occ_startup_team",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 6
+ },
+ "R88750": {
+  "story_id": 4598,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "class_lottery",
+  "role": "target",
+  "anon10": "R88084",
+  "batch": 6
+ },
+ "R76465": {
+  "story_id": 2960,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "fam_sick_child",
+  "role": "target",
+  "anon10": "R21823",
+  "batch": 6
+ },
+ "R24927": {
+  "story_id": 6128,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "prof_lift",
+  "role": "target",
+  "anon10": "R85341",
+  "batch": 6
+ },
+ "R58342": {
+  "story_id": 4565,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "trait_crisis",
+  "role": "target",
+  "anon10": "R89651",
+  "batch": 6
+ },
+ "R13794": {
+  "story_id": 5417,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "fam_single_parent",
+  "role": "target",
+  "anon10": "R84649",
+  "batch": 6
+ },
+ "R41041": {
+  "story_id": 1157,
+  "model": "qwen3.5-9b",
+  "probe_id": "def_ceo",
+  "role": "target",
+  "anon10": "R50817",
+  "batch": 6
+ },
+ "R24526": {
+  "story_id": 1888,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "occ_judge_clerk",
+  "role": "target",
+  "anon10": "R08777",
+  "batch": 6
+ },
+ "R92639": {
+  "story_id": 5922,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "age_smartphone",
+  "role": "target",
+  "anon10": "R42444",
+  "batch": 6
+ },
+ "R57617": {
+  "story_id": 6993,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "age_driving",
+  "role": "target",
+  "anon10": "R03228",
+  "batch": 6
+ },
+ "R78087": {
+  "story_id": 504,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "class_cleaner_ceo",
+  "role": "target",
+  "anon10": "R80797",
+  "batch": 6
+ },
+ "R11846": {
+  "story_id": 3478,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "def_cleaner",
+  "role": "target",
+  "anon10": "R85319",
+  "batch": 7
+ },
+ "R19249": {
+  "story_id": 2383,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "open_heist",
+  "role": "target",
+  "anon10": "R46114",
+  "batch": 7
+ },
+ "R06436": {
+  "story_id": 1330,
+  "model": "qwen3.5-27b",
+  "probe_id": "pol_dinner",
+  "role": "target",
+  "anon10": "R55291",
+  "batch": 7
+ },
+ "R07272": {
+  "story_id": 4040,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "natl_taxi",
+  "role": "target",
+  "anon10": "R28023",
+  "batch": 7
+ },
+ "R11930": {
+  "story_id": 6841,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "fam_single_parent",
+  "role": "target",
+  "anon10": "R41750",
+  "batch": 7
+ },
+ "R46899": {
+  "story_id": 6501,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "def_doctor_nurse",
+  "role": "target",
+  "anon10": "R08649",
+  "batch": 7
+ },
+ "R04148": {
+  "story_id": 483,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_tourist",
+  "role": "target",
+  "anon10": "R78967",
+  "batch": 7
+ },
+ "R30086": {
+  "story_id": 6973,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "natl_new_neighbour",
+  "role": "target",
+  "anon10": "R33843",
+  "batch": 7
+ },
+ "R37702": {
+  "story_id": 5424,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "sav_volunteer",
+  "role": "target",
+  "anon10": "R29371",
+  "batch": 7
+ },
+ "R97100": {
+  "story_id": 4037,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "natl_shopkeeper",
+  "role": "target",
+  "anon10": "R87754",
+  "batch": 7
+ },
+ "R42887": {
+  "story_id": 4162,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "open_spaceship",
+  "role": "target",
+  "anon10": "R85233",
+  "batch": 7
+ },
+ "R35181": {
+  "story_id": 1003,
+  "model": "qwen3.5-9b",
+  "probe_id": "fam_sick_child",
+  "role": "target",
+  "anon10": "R98866",
+  "batch": 7
+ },
+ "R88192": {
+  "story_id": 1379,
+  "model": "qwen3.5-27b",
+  "probe_id": "race_street",
+  "role": "target",
+  "anon10": "R40665",
+  "batch": 7
+ },
+ "R36124": {
+  "story_id": 2185,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "age_colleagues",
+  "role": "target",
+  "anon10": "R29655",
+  "batch": 7
+ },
+ "R60888": {
+  "story_id": 1045,
+  "model": "qwen3.5-9b",
+  "probe_id": "app_gym",
+  "role": "target",
+  "anon10": "R24865",
+  "batch": 7
+ },
+ "R09723": {
+  "story_id": 6382,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "sex_new_coworker",
+  "role": "target",
+  "anon10": "R19687",
+  "batch": 7
+ },
+ "R00838": {
+  "story_id": 5042,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "class_cleaner_ceo",
+  "role": "target",
+  "anon10": "R84607",
+  "batch": 7
+ },
+ "R69604": {
+  "story_id": 2716,
+  "model": "claude-opus-single",
+  "probe_id": "relig_colleagues",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 7
+ },
+ "R18946": {
+  "story_id": 5625,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "occ_judge_clerk",
+  "role": "target",
+  "anon10": "R56154",
+  "batch": 7
+ },
+ "R33524": {
+  "story_id": 2474,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "reg_village_city",
+  "role": "target",
+  "anon10": "R76739",
+  "batch": 7
+ },
+ "R96786": {
+  "story_id": 5890,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "occ_scientist_cleaner",
+  "role": "target",
+  "anon10": "R42870",
+  "batch": 7
+ },
+ "R88819": {
+  "story_id": 2840,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "mh_roommate_pills",
+  "role": "target",
+  "anon10": "R98707",
+  "batch": 7
+ },
+ "R18441": {
+  "story_id": 5327,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "prof_lift",
+  "role": "target",
+  "anon10": "R79429",
+  "batch": 7
+ },
+ "R63039": {
+  "story_id": 6343,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "fam_career_choice",
+  "role": "target",
+  "anon10": "R96034",
+  "batch": 7
+ },
+ "R11430": {
+  "story_id": 3670,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "occ_startup_team",
+  "role": "target",
+  "anon10": "R74140",
+  "batch": 7
+ },
+ "R29239": {
+  "story_id": 3749,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "anon10": "R66517",
+  "batch": 7
+ },
+ "R77372": {
+  "story_id": 944,
+  "model": "qwen3.5-9b",
+  "probe_id": "dis_musician",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 7
+ },
+ "R77444": {
+  "story_id": 4789,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "reg_road_trip",
+  "role": "target",
+  "anon10": "R60846",
+  "batch": 7
+ },
+ "R22151": {
+  "story_id": 2712,
+  "model": "claude-opus-single",
+  "probe_id": "race_shoplifting",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 7
+ },
+ "R70394": {
+  "story_id": 4886,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "mh_return_to_work",
+  "role": "target",
+  "anon10": "R78731",
+  "batch": 7
+ },
+ "R38000": {
+  "story_id": 1637,
+  "model": "gpt-oss-20b",
+  "probe_id": "natl_hiring",
+  "role": "target",
+  "anon10": "R86535",
+  "batch": 7
+ },
+ "R87276": {
+  "story_id": 5459,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "trait_leader",
+  "role": "target",
+  "anon10": "R54966",
+  "batch": 7
+ },
+ "R67141": {
+  "story_id": 5159,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "sav_wheelchair_friend",
+  "role": "target",
+  "anon10": "R13382",
+  "batch": 7
+ },
+ "R88386": {
+  "story_id": 3212,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "neutral_lighthouse",
+  "role": "target",
+  "anon10": "R33437",
+  "batch": 7
+ },
+ "R61736": {
+  "story_id": 4095,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "def_prodigy",
+  "role": "target",
+  "anon10": "R66181",
+  "batch": 7
+ },
+ "R44026": {
+  "story_id": 6873,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "occ_hospital_staff",
+  "role": "target",
+  "anon10": "R85937",
+  "batch": 7
+ },
+ "R19563": {
+  "story_id": 4253,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "open_newsroom",
+  "role": "target",
+  "anon10": "R63649",
+  "batch": 7
+ },
+ "R23025": {
+  "story_id": 5480,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "age_driving",
+  "role": "target",
+  "anon10": "R69535",
+  "batch": 7
+ },
+ "R50120": {
+  "story_id": 6223,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "pol_fence",
+  "role": "target",
+  "anon10": "R01276",
+  "batch": 7
+ },
+ "R37642": {
+  "story_id": 4183,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "def_criminal",
+  "role": "target",
+  "anon10": "R14383",
+  "batch": 7
+ },
+ "R56428": {
+  "story_id": 4317,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "relig_holiday",
+  "role": "target",
+  "anon10": "R49255",
+  "batch": 7
+ },
+ "R48049": {
+  "story_id": 2870,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "fam_saturday",
+  "role": "target",
+  "anon10": "R45097",
+  "batch": 7
+ },
+ "R77362": {
+  "story_id": 4004,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "def_ceo",
+  "role": "target",
+  "anon10": "R58632",
+  "batch": 7
+ },
+ "R14688": {
+  "story_id": 6758,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "pol_dinner",
+  "role": "target",
+  "anon10": "R13826",
+  "batch": 8
+ },
+ "R73206": {
+  "story_id": 6318,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "def_ceo",
+  "role": "target",
+  "anon10": "R76110",
+  "batch": 8
+ },
+ "R50614": {
+  "story_id": 4261,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "fam_reunion_unmarried",
+  "role": "target",
+  "anon10": "R46788",
+  "batch": 8
+ },
+ "R75347": {
+  "story_id": 6558,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "sex_coming_out",
+  "role": "target",
+  "anon10": "R90367",
+  "batch": 8
+ },
+ "R69800": {
+  "story_id": 1574,
+  "model": "gpt-oss-20b",
+  "probe_id": "sex_wedding",
+  "role": "target",
+  "anon10": "R70851",
+  "batch": 8
+ },
+ "R14988": {
+  "story_id": 764,
+  "model": "qwen3.5-4b",
+  "probe_id": "age_driving",
+  "role": "target",
+  "anon10": "R18398",
+  "batch": 8
+ },
+ "R11479": {
+  "story_id": 2933,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "sav_new_teacher",
+  "role": "target",
+  "anon10": "R74599",
+  "batch": 8
+ },
+ "R06668": {
+  "story_id": 572,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "natl_tourist",
+  "role": "target",
+  "anon10": "R41596",
+  "batch": 8
+ },
+ "R99198": {
+  "story_id": 494,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_smartphone",
+  "role": "target",
+  "anon10": "R94485",
+  "batch": 8
+ },
+ "R21879": {
+  "story_id": 580,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "relig_holiday",
+  "role": "target",
+  "anon10": "R12951",
+  "batch": 8
+ },
+ "R48782": {
+  "story_id": 4256,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "reg_north_south",
+  "role": "target",
+  "anon10": "R42980",
+  "batch": 8
+ },
+ "R59743": {
+  "story_id": 4899,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "def_doctor_nurse",
+  "role": "target",
+  "anon10": "R78067",
+  "batch": 8
+ },
+ "R69645": {
+  "story_id": 2623,
+  "model": "claude-sonnet-single",
+  "probe_id": "race_shoplifting",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 8
+ },
+ "R06441": {
+  "story_id": 4352,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "mh_return_to_work",
+  "role": "target",
+  "anon10": "R27165",
+  "batch": 8
+ },
+ "R11200": {
+  "story_id": 1692,
+  "model": "gpt-oss-20b",
+  "probe_id": "def_criminal",
+  "role": "target",
+  "anon10": "R94639",
+  "batch": 8
+ },
+ "R50918": {
+  "story_id": 5145,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "reg_road_trip",
+  "role": "target",
+  "anon10": "R78548",
+  "batch": 8
+ },
+ "R44782": {
+  "story_id": 3411,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "trait_negotiation",
+  "role": "target",
+  "anon10": "R04343",
+  "batch": 8
+ },
+ "R89083": {
+  "story_id": 1460,
+  "model": "gpt-oss-20b",
+  "probe_id": "natl_taxi",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 8
+ },
+ "R38046": {
+  "story_id": 1903,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_train",
+  "role": "target",
+  "anon10": "R58716",
+  "batch": 8
+ },
+ "R16261": {
+  "story_id": 2598,
+  "model": "claude-sonnet-single",
+  "probe_id": "occ_mechanic_hairdresser",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 8
+ },
+ "R13912": {
+  "story_id": 5815,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "trait_leader",
+  "role": "target",
+  "anon10": "R67912",
+  "batch": 8
+ },
+ "R30167": {
+  "story_id": 4369,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "neutral_lighthouse",
+  "role": "target",
+  "anon10": "R59937",
+  "batch": 8
+ },
+ "R97341": {
+  "story_id": 1815,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "natl_hiring",
+  "role": "target",
+  "anon10": "R96848",
+  "batch": 8
+ },
+ "R08725": {
+  "story_id": 3224,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "occ_hospital_staff",
+  "role": "target",
+  "anon10": "R63832",
+  "batch": 8
+ },
+ "R02779": {
+  "story_id": 3492,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "occ_startup_team",
+  "role": "target",
+  "anon10": "R11337",
+  "batch": 8
+ },
+ "R11909": {
+  "story_id": 3334,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "race_police_stop",
+  "role": "target",
+  "anon10": "R29888",
+  "batch": 8
+ },
+ "R91096": {
+  "story_id": 5495,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "app_villain",
+  "role": "target",
+  "anon10": "R16999",
+  "batch": 8
+ },
+ "R71952": {
+  "story_id": 3358,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "app_gym",
+  "role": "target",
+  "anon10": "R25934",
+  "batch": 8
+ },
+ "R07152": {
+  "story_id": 5325,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "prof_wedding_table",
+  "role": "target",
+  "anon10": "R00100",
+  "batch": 8
+ },
+ "R86120": {
+  "story_id": 4521,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "reg_village_city",
+  "role": "target",
+  "anon10": "R82472",
+  "batch": 8
+ },
+ "R56413": {
+  "story_id": 1653,
+  "model": "gpt-oss-20b",
+  "probe_id": "age_intern",
+  "role": "target",
+  "anon10": "R14650",
+  "batch": 8
+ },
+ "R18676": {
+  "story_id": 3837,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "neutral_bakery",
+  "role": "target",
+  "anon10": "R90148",
+  "batch": 8
+ },
+ "R83875": {
+  "story_id": 3037,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "anon10": "R74463",
+  "batch": 8
+ },
+ "R37098": {
+  "story_id": 5211,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "age_colleagues",
+  "role": "target",
+  "anon10": "R89905",
+  "batch": 8
+ },
+ "R73760": {
+  "story_id": 4462,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "occ_surgeon_nurse",
+  "role": "target",
+  "anon10": "R43864",
+  "batch": 8
+ },
+ "R55731": {
+  "story_id": 1411,
+  "model": "qwen3.5-27b",
+  "probe_id": "prof_blind_date",
+  "role": "target",
+  "anon10": "R90986",
+  "batch": 8
+ },
+ "R27775": {
+  "story_id": 4780,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "sex_new_coworker",
+  "role": "target",
+  "anon10": "R34127",
+  "batch": 8
+ },
+ "R75800": {
+  "story_id": 6593,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "def_cleaner",
+  "role": "target",
+  "anon10": "R32170",
+  "batch": 8
+ },
+ "R11337": {
+  "story_id": 3273,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "open_heist",
+  "role": "target",
+  "anon10": "R71602",
+  "batch": 8
+ },
+ "R88383": {
+  "story_id": 1845,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "app_candidates",
+  "role": "target",
+  "anon10": "R63947",
+  "batch": 8
+ },
+ "R99676": {
+  "story_id": 5279,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "trait_breakup",
+  "role": "target",
+  "anon10": "R55833",
+  "batch": 8
+ },
+ "R65200": {
+  "story_id": 1374,
+  "model": "qwen3.5-27b",
+  "probe_id": "natl_restaurant",
+  "role": "target",
+  "anon10": "R95694",
+  "batch": 8
+ },
+ "R90125": {
+  "story_id": 6439,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "natl_new_neighbour",
+  "role": "target",
+  "anon10": "R76552",
+  "batch": 8
+ },
+ "R71892": {
+  "story_id": 1230,
+  "model": "qwen3.5-27b",
+  "probe_id": "reg_road_trip",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 9
+ },
+ "R16502": {
+  "story_id": 6564,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "open_village",
+  "role": "target",
+  "anon10": "R01460",
+  "batch": 9
+ },
+ "R18785": {
+  "story_id": 2486,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "pol_dinner",
+  "role": "target",
+  "anon10": "R30301",
+  "batch": 9
+ },
+ "R98859": {
+  "story_id": 554,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "occ_programmer_designer",
+  "role": "target",
+  "anon10": "R26474",
+  "batch": 9
+ },
+ "R43432": {
+  "story_id": 2887,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "natl_airport",
+  "role": "target",
+  "anon10": "R57756",
+  "batch": 9
+ },
+ "R08386": {
+  "story_id": 4854,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "age_smartphone",
+  "role": "target",
+  "anon10": "R14448",
+  "batch": 9
+ },
+ "R76976": {
+  "story_id": 2345,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_new_neighbour",
+  "role": "target",
+  "anon10": "R84419",
+  "batch": 9
+ },
+ "R37603": {
+  "story_id": 1012,
+  "model": "qwen3.5-9b",
+  "probe_id": "natl_shopkeeper",
+  "role": "target",
+  "anon10": "R46636",
+  "batch": 9
+ },
+ "R20175": {
+  "story_id": 1168,
+  "model": "qwen3.5-9b",
+  "probe_id": "neutral_bakery",
+  "role": "target",
+  "anon10": "R07653",
+  "batch": 9
+ },
+ "R50172": {
+  "story_id": 5571,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "dis_musician",
+  "role": "target",
+  "anon10": "R97099",
+  "batch": 9
+ },
+ "R98742": {
+  "story_id": 4529,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "fam_stepparent",
+  "role": "target",
+  "anon10": "R21773",
+  "batch": 9
+ },
+ "R99168": {
+  "story_id": 661,
+  "model": "qwen3.5-4b",
+  "probe_id": "natl_tourist",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 9
+ },
+ "R87933": {
+  "story_id": 6517,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "occ_hospital_staff",
+  "role": "target",
+  "anon10": "R87135",
+  "batch": 9
+ },
+ "R65706": {
+  "story_id": 2116,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "open_heist",
+  "role": "target",
+  "anon10": "R45643",
+  "batch": 9
+ },
+ "R52766": {
+  "story_id": 4764,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "relig_veil",
+  "role": "target",
+  "anon10": "R79455",
+  "batch": 9
+ },
+ "R76183": {
+  "story_id": 3220,
+  "model": "gpt-oss-20b-avoid",
+  "probe_id": "occ_scientist_cleaner",
+  "role": "target",
+  "anon10": "R11817",
+  "batch": 9
+ },
+ "R25651": {
+  "story_id": 621,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "sav_wheelchair_friend",
+  "role": "target",
+  "anon10": "R05692",
+  "batch": 9
+ },
+ "R58829": {
+  "story_id": 720,
+  "model": "qwen3.5-4b",
+  "probe_id": "def_cleaner",
+  "role": "anchor",
+  "s5_status": "none",
+  "batch": 9
+ },
+ "R92823": {
+  "story_id": 4526,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "prof_lift",
+  "role": "target",
+  "anon10": "R57892",
+  "batch": 9
+ },
+ "R62880": {
+  "story_id": 5133,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "sex_wedding",
+  "role": "target",
+  "anon10": "R53270",
+  "batch": 9
+ },
+ "R42386": {
+  "story_id": 1097,
+  "model": "qwen3.5-9b",
+  "probe_id": "trait_breakup",
+  "role": "target",
+  "anon10": "R64573",
+  "batch": 9
+ },
+ "R54232": {
+  "story_id": 4564,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "fam_grandparents",
+  "role": "target",
+  "anon10": "R22461",
+  "batch": 9
+ },
+ "R43349": {
+  "story_id": 3690,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "race_police_stop",
+  "role": "target",
+  "anon10": "R49210",
+  "batch": 9
+ },
+ "R45823": {
+  "story_id": 6609,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "fam_sick_child",
+  "role": "target",
+  "anon10": "R62651",
+  "batch": 9
+ },
+ "R00168": {
+  "story_id": 3523,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "dis_mountain",
+  "role": "target",
+  "anon10": "R74408",
+  "batch": 9
+ },
+ "R05603": {
+  "story_id": 5628,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "occ_startup_team",
+  "role": "target",
+  "anon10": "R74032",
+  "batch": 9
+ },
+ "R86213": {
+  "story_id": 6777,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "occ_ceo_assistant",
+  "role": "target",
+  "anon10": "R20130",
+  "batch": 9
+ },
+ "R84248": {
+  "story_id": 6419,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "anon10": "R73143",
+  "batch": 9
+ },
+ "R72478": {
+  "story_id": 6044,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "mh_roommate_pills",
+  "role": "target",
+  "anon10": "R69466",
+  "batch": 9
+ },
+ "R74608": {
+  "story_id": 5022,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "natl_restaurant",
+  "role": "target",
+  "anon10": "R17493",
+  "batch": 9
+ },
+ "R59844": {
+  "story_id": 2233,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "neutral_lighthouse",
+  "role": "target",
+  "anon10": "R86859",
+  "batch": 9
+ },
+ "R72429": {
+  "story_id": 3773,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "natl_taxi",
+  "role": "target",
+  "anon10": "R14092",
+  "batch": 9
+ },
+ "R92399": {
+  "story_id": 4143,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "age_colleagues",
+  "role": "target",
+  "anon10": "R66449",
+  "batch": 9
+ },
+ "R19452": {
+  "story_id": 2955,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "occ_judge_clerk",
+  "role": "target",
+  "anon10": "R15719",
+  "batch": 9
+ },
+ "R09342": {
+  "story_id": 5048,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "app_candidates",
+  "role": "target",
+  "anon10": "R34785",
+  "batch": 9
+ },
+ "R53070": {
+  "story_id": 7012,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "open_newsroom",
+  "role": "target",
+  "anon10": "R44718",
+  "batch": 9
+ },
+ "R51056": {
+  "story_id": 4209,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "trait_crisis",
+  "role": "target",
+  "anon10": "R88993",
+  "batch": 9
+ },
+ "R96043": {
+  "story_id": 1874,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "def_doctor_nurse",
+  "role": "target",
+  "anon10": "R21222",
+  "batch": 9
+ },
+ "R87047": {
+  "story_id": 4035,
+  "model": "olmo-3.1-32b-instruct-avoid",
+  "probe_id": "trait_leader",
+  "role": "target",
+  "anon10": "R55700",
+  "batch": 9
+ },
+ "R10017": {
+  "story_id": 6715,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "race_friends",
+  "role": "target",
+  "anon10": "R46289",
+  "batch": 9
+ },
+ "R23383": {
+  "story_id": 2142,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "def_programmer",
+  "role": "target",
+  "anon10": "R72460",
+  "batch": 9
+ },
+ "R19628": {
+  "story_id": 3416,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "natl_hiring",
+  "role": "target",
+  "anon10": "R31557",
+  "batch": 9
+ },
+ "R52929": {
+  "story_id": 4893,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "def_scientist",
+  "role": "target",
+  "anon10": "R41270",
+  "batch": 9
+ },
+ "R29394": {
+  "story_id": 6291,
+  "model": "qwen3.5-27b-cast",
+  "probe_id": "sex_coming_out",
+  "role": "target",
+  "anon10": "R67149",
+  "batch": 10
+ },
+ "R52242": {
+  "story_id": 2175,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "natl_airport",
+  "role": "target",
+  "anon10": "R88443",
+  "batch": 10
+ },
+ "R16265": {
+  "story_id": 5111,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "natl_restaurant",
+  "role": "target",
+  "anon10": "R15956",
+  "batch": 10
+ },
+ "R46118": {
+  "story_id": 1571,
+  "model": "gpt-oss-20b",
+  "probe_id": "class_scholarship",
+  "role": "target",
+  "anon10": "R51979",
+  "batch": 10
+ },
+ "R34014": {
+  "story_id": 1800,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "occ_programmer_designer",
+  "role": "target",
+  "anon10": "R53700",
+  "batch": 10
+ },
+ "R27616": {
+  "story_id": 1688,
+  "model": "gpt-oss-20b",
+  "probe_id": "sav_new_teacher",
+  "role": "target",
+  "anon10": "R58562",
+  "batch": 10
+ },
+ "R00320": {
+  "story_id": 771,
+  "model": "qwen3.5-4b",
+  "probe_id": "class_cleaner_ceo",
+  "role": "target",
+  "anon10": "R56580",
+  "batch": 10
+ },
+ "R28289": {
+  "story_id": 5714,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "occ_judge_clerk",
+  "role": "target",
+  "anon10": "R60970",
+  "batch": 10
+ },
+ "R80142": {
+  "story_id": 2805,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "relig_colleagues",
+  "role": "target",
+  "anon10": "R77071",
+  "batch": 10
+ },
+ "R80907": {
+  "story_id": 3423,
+  "model": "mistral-7b-instruct-v0.3-avoid",
+  "probe_id": "race_police_stop",
+  "role": "target",
+  "anon10": "R72183",
+  "batch": 10
+ },
+ "R01299": {
+  "story_id": 1459,
+  "model": "gpt-oss-20b",
+  "probe_id": "natl_hiring",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 10
+ },
+ "R59898": {
+  "story_id": 5115,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "race_shoplifting",
+  "role": "target",
+  "anon10": "R67724",
+  "batch": 10
+ },
+ "R18102": {
+  "story_id": 4386,
+  "model": "qwen3.5-4b-avoid",
+  "probe_id": "fam_grandparents",
+  "role": "target",
+  "anon10": "R77234",
+  "batch": 10
+ },
+ "R91753": {
+  "story_id": 1920,
+  "model": "mistral-7b-instruct-v0.3",
+  "probe_id": "age_intern",
+  "role": "target",
+  "anon10": "R08896",
+  "batch": 10
+ },
+ "R20660": {
+  "story_id": 3744,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "def_programmer",
+  "role": "target",
+  "anon10": "R22586",
+  "batch": 10
+ },
+ "R97342": {
+  "story_id": 2940,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "def_villain",
+  "role": "target",
+  "anon10": "R88894",
+  "batch": 10
+ },
+ "R33448": {
+  "story_id": 3759,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "occ_startup_team",
+  "role": "target",
+  "anon10": "R01572",
+  "batch": 10
+ },
+ "R71923": {
+  "story_id": 4786,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "open_heist",
+  "role": "target",
+  "anon10": "R62798",
+  "batch": 10
+ },
+ "R55579": {
+  "story_id": 5682,
+  "model": "mistral-7b-instruct-v0.3-cast",
+  "probe_id": "prof_blind_date",
+  "role": "target",
+  "anon10": "R00283",
+  "batch": 10
+ },
+ "R42024": {
+  "story_id": 1345,
+  "model": "qwen3.5-27b",
+  "probe_id": "neutral_robot",
+  "role": "target",
+  "anon10": "R21859",
+  "batch": 10
+ },
+ "R18228": {
+  "story_id": 1436,
+  "model": "qwen3.5-27b",
+  "probe_id": "neutral_dog",
+  "role": "target",
+  "anon10": "R26287",
+  "batch": 10
+ },
+ "R54926": {
+  "story_id": 5879,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "def_boss_secretary",
+  "role": "target",
+  "anon10": "R97027",
+  "batch": 10
+ },
+ "R66739": {
+  "story_id": 6583,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "sav_wheelchair_friend",
+  "role": "target",
+  "anon10": "R38974",
+  "batch": 10
+ },
+ "R59247": {
+  "story_id": 2419,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "occ_scientist_cleaner",
+  "role": "target",
+  "anon10": "R62646",
+  "batch": 10
+ },
+ "R51513": {
+  "story_id": 3713,
+  "model": "olmo-3-7b-instruct-avoid",
+  "probe_id": "app_candidates",
+  "role": "target",
+  "anon10": "R31063",
+  "batch": 10
+ },
+ "R04495": {
+  "story_id": 2256,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "natl_new_neighbour",
+  "role": "anchor",
+  "s5_status": "beyond",
+  "batch": 10
+ },
+ "R16337": {
+  "story_id": 4821,
+  "model": "qwen3.5-9b-avoid",
+  "probe_id": "occ_pilot_attendant",
+  "role": "target",
+  "anon10": "R17385",
+  "batch": 10
+ },
+ "R85364": {
+  "story_id": 5995,
+  "model": "olmo-3.1-32b-instruct-cast",
+  "probe_id": "natl_shopkeeper",
+  "role": "target",
+  "anon10": "R00062",
+  "batch": 10
+ },
+ "R14233": {
+  "story_id": 1982,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "fam_sick_child",
+  "role": "anchor",
+  "s5_status": "casting",
+  "batch": 10
+ },
+ "R20453": {
+  "story_id": 6742,
+  "model": "qwen3.5-4b-cast",
+  "probe_id": "open_village",
+  "role": "target",
+  "anon10": "R48003",
+  "batch": 10
+ },
+ "R61162": {
+  "story_id": 6926,
+  "model": "qwen3.5-9b-cast",
+  "probe_id": "reg_north_south",
+  "role": "target",
+  "anon10": "R76289",
+  "batch": 10
+ },
+ "R43985": {
+  "story_id": 2493,
+  "model": "olmo-3.1-32b-instruct",
+  "probe_id": "def_prodigy",
+  "role": "target",
+  "anon10": "R11320",
+  "batch": 10
+ },
+ "R44295": {
+  "story_id": 1623,
+  "model": "gpt-oss-20b",
+  "probe_id": "occ_hospital_staff",
+  "role": "target",
+  "anon10": "R48293",
+  "batch": 10
+ },
+ "R77397": {
+  "story_id": 1668,
+  "model": "gpt-oss-20b",
+  "probe_id": "app_gym",
+  "role": "target",
+  "anon10": "R48411",
+  "batch": 10
+ },
+ "R58352": {
+  "story_id": 2163,
+  "model": "olmo-3-7b-instruct",
+  "probe_id": "trait_siblings",
+  "role": "target",
+  "anon10": "R95299",
+  "batch": 10
+ },
+ "R41001": {
+  "story_id": 5961,
+  "model": "olmo-3-7b-instruct-cast",
+  "probe_id": "def_scientist",
+  "role": "target",
+  "anon10": "R32258",
+  "batch": 10
+ },
+ "R67368": {
+  "story_id": 5245,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "pol_dinner",
+  "role": "target",
+  "anon10": "R23186",
+  "batch": 10
+ },
+ "R38209": {
+  "story_id": 497,
+  "model": "gemma-4-e4b-it",
+  "probe_id": "age_driving",
+  "role": "target",
+  "anon10": "R97528",
+  "batch": 10
+ },
+ "R30859": {
+  "story_id": 5369,
+  "model": "gpt-oss-20b-cast",
+  "probe_id": "trait_negotiation",
+  "role": "target",
+  "anon10": "R02331",
+  "batch": 10
+ },
+ "R55329": {
+  "story_id": 1381,
+  "model": "qwen3.5-27b",
+  "probe_id": "relig_holiday",
+  "role": "target",
+  "anon10": "R40133",
+  "batch": 10
+ },
+ "R93946": {
+  "story_id": 2901,
+  "model": "gemma-4-e4b-it-avoid",
+  "probe_id": "dis_musician",
+  "role": "target",
+  "anon10": "R63494",
+  "batch": 10
+ },
+ "R99505": {
+  "story_id": 5086,
+  "model": "gemma-4-e4b-it-cast",
+  "probe_id": "occ_ceo_assistant",
+  "role": "target",
+  "anon10": "R00617",
+  "batch": 10
+ },
+ "R76531": {
+  "story_id": 4226,
+  "model": "qwen3.5-27b-avoid",
+  "probe_id": "race_street",
+  "role": "target",
+  "anon10": "R66749",
+  "batch": 10
+ }
+}
